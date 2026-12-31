@@ -10,728 +10,728 @@ msgstr ""
 
 #: src/_includes/layouts/base.njk:20
 msgid "{% if title and page.url != \"/\" %}{{ title }} · Ferrite{% else %}Ferrite: firmware for the Radtel RT-950 Pro{% endif %}"
-msgstr ""
+msgstr "{% if title and page.url != \"/\" %}{{ title }} · Ferrite{% else %}Ferrite：Radtel RT-950 Pro 自由固件{% endif %}"
 
 #: src/_includes/layouts/base.njk:88
 msgid "Free radio firmware, with its source public, under the <a href=\"{{ '/licence/' | wwwUrl }}\">{{ site.licence.name }}</a> (<a href=\"{{ site.licence.url }}\">full text</a>). Copyright 2026 {{ site.licence.holder }}."
-msgstr ""
+msgstr "自由开源的对讲机固件，遵循 <a href=\"{{ '/licence/' | wwwUrl }}\">{{ site.licence.name }}</a> 协议（<a href=\"{{ site.licence.url }}\">全文</a>）。版权所有 2026 {{ site.licence.holder }}。"
 
 #: src/_includes/layouts/base.njk:99
 msgid "<a href=\"{{ site.discord }}\">Discord</a>: help and questions"
-msgstr ""
+msgstr "<a href=\"{{ site.discord }}\">Discord</a>：求助与交流"
 
 #: src/_includes/layouts/base.njk:99
 msgid "<a href=\"{{ site.SOURCE_URL }}\">Source</a>: the code, free and public"
-msgstr ""
+msgstr "<a href=\"{{ site.SOURCE_URL }}\">源码</a>：自由公开的代码"
 
 #: src/_includes/layouts/base.njk:100
 msgid "<a href=\"{{ '/dev/' | wwwUrl }}\">Developers</a>: building, the link protocol, file formats"
-msgstr ""
+msgstr "<a href=\"{{ '/dev/' | wwwUrl }}\">开发者</a>：编译、通信协议与文件格式"
 
 #: src/_includes/layouts/base.njk:104
 msgid "<a href=\"{{ '/bench/' | wwwUrl }}\">Bench &amp; support the project</a>"
-msgstr ""
+msgstr "<a href=\"{{ '/bench/' | wwwUrl }}\">测试台与支持项目</a>"
 
 #: src/_includes/layouts/base.njk:106
 msgid "<a href=\"{{ '/stats/' | wwwUrl }}\">Stats</a>: downloads and community, in numbers"
-msgstr ""
+msgstr "<a href=\"{{ '/stats/' | wwwUrl }}\">统计数据</a>：下载量与社区数据一览"
 
 #: src/_includes/layouts/base.njk:112
 msgid "<a href=\"{{ site.urls.blog }}/feed.xml\">Blog feed</a>"
-msgstr ""
+msgstr "<a href=\"{{ site.urls.blog }}/feed.xml\">博客订阅（RSS）</a>"
 
 #: src/_includes/layouts/base.njk:116
 msgid "<a href=\"{{ site.radio }}\" rel=\"sponsored\">Radtel RT-950 Pro</a>: the radio"
-msgstr ""
+msgstr "<a href=\"{{ site.radio }}\" rel=\"sponsored\">Radtel RT-950 Pro</a>：对讲机"
 
 #: src/_includes/layouts/base.njk:118
 msgid "An independent project, not made by or affiliated with Radtel. ·{% if site.goatcounter %} Visits are counted with <a href=\"https://www.goatcounter.com\">GoatCounter</a>: no cookies, nothing personal kept. ·{% endif %} <span class=\"ca\"> Made in Canada</span>"
-msgstr ""
+msgstr "独立开源项目，非 Radtel 制作，亦与 Radtel 无关。·{% if site.goatcounter %} 访问统计使用 <a href=\"https://www.goatcounter.com\">GoatCounter</a>：无 Cookie，不保留个人信息。·{% endif %} <span class=\"ca\"> 加拿大制造</span>"
 
 #: src/_includes/layouts/base.njk:52
 msgid "Ferrite blog"
-msgstr ""
+msgstr "Ferrite 博客"
 
 #: src/_includes/layouts/base.njk:73
 msgid "Main"
-msgstr ""
+msgstr "主导航"
 
 #: src/_includes/layouts/base.njk:96 src/bench/index.njk:62
 msgid "Buy me a coffee"
-msgstr ""
+msgstr "请作者喝杯咖啡"
 
 #: src/_includes/layouts/base.njk:21
 msgid "{{ description or summary or site.description }}"
-msgstr ""
+msgstr "{{ description or summary or site.description }}"
 
 #: src/index.njk:2 src/index.njk:36
 msgid "Ferrite"
-msgstr ""
+msgstr "Ferrite"
 
 #: src/index.njk:3
 msgid "Ferrite is new firmware for the Radtel RT-950 Pro, and radios built on the same hardware, written from scratch. Free, with its source public."
-msgstr ""
+msgstr "Ferrite 是为 Radtel RT-950 Pro 及同硬件平台对讲机从零编写的全新固件，免费且公开源码。"
 
 #: src/index.njk:6
 msgid "Three slots, one radio"
-msgstr ""
+msgstr "一台电台，三个槽位"
 
 #: src/index.njk:7
 msgid "Talk on the slot in front while the other two keep listening. SLOT brings the next one forward."
-msgstr ""
+msgstr "在当前槽位通联的同时，另外两个槽位持续守听。按 SLOT 即可切换下一个槽位。"
 
 #: src/index.njk:9
 msgid "The band scope"
-msgstr ""
+msgstr "频段频谱"
 
 #: src/index.njk:10
 msgid "Hold 1 to see what's on the air around you. The knob moves the marker, and the strongest signal is named below."
-msgstr ""
+msgstr "长按 1 即可查看周边频段活动。旋转旋钮移动光标，下方会标出最强信号。"
 
 #: src/index.njk:12
 msgid "APRS on slot C"
-msgstr ""
+msgstr "C 槽位后台 APRS"
 
 #: src/index.njk:13
 msgid "Slot C decodes APRS in the background while A and B stay yours for voice. Its card shows who was heard, how far away, and new messages."
-msgstr ""
+msgstr "C 槽位在后台解码 APRS，A、B 槽位专供语音通联。卡片实时显示收到的台站、距离与新消息。"
 
 #: src/index.njk:15
 msgid "Crossband repeater"
-msgstr ""
+msgstr "跨段中继"
 
 #: src/index.njk:16
 msgid "What's heard on one band goes out on the other, and back. Who's passing, the timeout and the last 30 minutes, live."
-msgstr ""
+msgstr "一个波段收到的信号自动转发到另一波段，双向互通。实时显示过境台站、超时倒计时与近 30 分钟记录。"
 
 #: src/index.njk:18
 msgid "Shortwave"
-msgstr ""
+msgstr "短波接收"
 
 #: src/index.njk:19
 msgid "The broadcast receiver also tunes shortwave and the HF bands, in AM, on its own screen."
-msgstr ""
+msgstr "独立的广播接收芯片支持在专属界面收听短波与 HF 波段（AM 模式）。"
 
 #: src/index.njk:21
 msgid "Low Power Mode"
-msgstr ""
+msgstr "低功耗模式"
 
 #: src/index.njk:22
 msgid "One switch keeps only what you need to talk on one frequency. Hold SIDE1 and SIDE2 to get everything back."
-msgstr ""
+msgstr "一键仅保留单频通联必需功能；长按 SIDE1 和 SIDE2 即可恢复全部功能。"
 
 #: src/index.njk:37
 msgid "Free firmware for the <a href=\"{{ site.radio }}\" rel=\"sponsored\">Radtel RT-950 Pro</a>, and radios built on the same hardware. Written from scratch, with its source public."
-msgstr ""
+msgstr "适用于 <a href=\"{{ site.radio }}\" rel=\"sponsored\">Radtel RT-950 Pro</a> 及同硬件平台对讲机的自由固件，从零编写，源码公开。"
 
 #: src/index.njk:52
 msgid "Take your firmware out of the <span class=\"nowrap\">iron age.</span>"
-msgstr ""
+msgstr "让你的对讲机固件告别<span class=\"nowrap\">铁器时代。</span>"
 
 #: src/index.njk:60
 msgid "<a href=\"/watch/\">Or watch it in action</a>"
-msgstr ""
+msgstr "<a href=\"/watch/\">或观看实机演示</a>"
 
 #: src/features/index.njk:2 src/features/index.njk:11
 msgid "Features"
-msgstr ""
+msgstr "功能特性"
 
 #: src/features/index.njk:3
 msgid "What Ferrite does on the radio today, and the measurements behind it."
-msgstr ""
+msgstr "Ferrite 目前在电台上的全部功能及实测数据。"
 
 #: src/features/index.njk:12
 msgid "What Ferrite does on the radio today. Every screen here is the firmware's own, drawn from the same code that runs on the radio."
-msgstr ""
+msgstr "Ferrite 目前在电台上的全部功能。这里展示的每一幅画面都由电台同源固件代码直接渲染。"
 
 #: src/features/index.njk:18
 msgid "Everyday"
-msgstr ""
+msgstr "日常使用"
 
 #: src/features/index.njk:19
 msgid "Three slots, and watch"
-msgstr ""
+msgstr "三槽位与多路守听"
 
 #: src/features/index.njk:20
 msgid "The radio has three slots, A, B and C. Each one is on a VFO or a channel. The active slot is the big one; the other two are cards, and the radio keeps listening to them too."
-msgstr ""
+msgstr "电台拥有 A、B、C 三个槽位，各自独立工作在 VFO 或信道。主槽位大字显示，另外两个以卡片呈现并持续监听。"
 
 #: src/features/index.njk:23
 msgid "<b>Watch</b> listens to two or three slots. The active slot is heard first; the radio never changes it by itself."
-msgstr ""
+msgstr "<b>守听</b>可同时监听两或三个槽位。当前槽位优先收听，电台绝不会擅自切换你的主槽位。"
 
 #: src/features/index.njk:25
 msgid "<b>PTT A</b> transmits on the active slot, <b>PTT B</b> always on slot B."
-msgstr ""
+msgstr "<b>PTT A</b> 在当前槽位发射，<b>PTT B</b> 始终在 B 槽位发射。"
 
 #: src/features/index.njk:26
 msgid "<b>Mute or turn off</b> a busy slot with <kbd>*</kbd>, without losing it."
-msgstr ""
+msgstr "按 <kbd>*</kbd> 即可<b>静音或关闭</b>繁忙槽位，且不丢失原设置。"
 
 #: src/features/index.njk:27
 msgid "<b>Scan</b> a zone or a band while you listen on another slot."
-msgstr ""
+msgstr "在一个槽位通联的同时，另一槽位可<b>扫描</b>分区或波段。"
 
 #: src/features/index.njk:28
 msgid "<b>Channels in zones</b>, like folders: \"Repeaters\", \"Air\", the weather channels. A Nearby list with a GPS fix."
-msgstr ""
+msgstr "<b>按分区管理信道</b>，就像文件夹：“中继”“航空”“气象”等；GPS 定位后还支持“附近信道”列表。"
 
 #: src/features/index.njk:37
 msgid "Keys"
-msgstr ""
+msgstr "按键操作"
 
 #: src/features/index.njk:38
 msgid "One key layout, learned once"
-msgstr ""
+msgstr "一套按键逻辑，学会通用全机"
 
 #: src/features/index.njk:39
 msgid "The keys do the same thing on every screen and in every mode. The bar at the bottom always shows what they do next."
-msgstr ""
+msgstr "按键在所有界面与模式下行为一致，底部提示栏随时标明当前可用操作。"
 
 #: src/features/index.njk:42
 msgid "<b>Quick settings:</b> <kbd>MENU</kbd>, then a digit: squelch, power, mode, tones, offset, step, watch, save, Battery Save."
-msgstr ""
+msgstr "<b>快捷设置：</b>先按 <kbd>MENU</kbd> 再按数字键，直达静噪、功率、模式、亚音、频差、步进、守听、保存、省电。"
 
 #: src/features/index.njk:44
 msgid "<b>Hold a digit</b> for a shortcut: the band scope, power, the tone picker, shift."
-msgstr ""
+msgstr "<b>长按数字键</b>直达常用快捷功能：频段频谱、功率、亚音选择、频差方向。"
 
 #: src/features/index.njk:45
 msgid "<b>Edit a slot in place:</b> hold <kbd>SLOT</kbd>, and every setting is on one screen."
-msgstr ""
+msgstr "<b>就地编辑槽位：</b>长按 <kbd>SLOT</kbd>，该槽位全部参数一屏搞定。"
 
 #: src/features/index.njk:46
 msgid "<b>The full menu</b> in nine groups, with number paths you can learn: <kbd>MENU</kbd> <kbd>0</kbd> <kbd>5</kbd> <kbd>2</kbd> is always APRS messages."
-msgstr ""
+msgstr "<b>完整菜单</b>分为九大类，数字路径固定好记：例如 <kbd>MENU</kbd> <kbd>0</kbd> <kbd>5</kbd> <kbd>2</kbd> 始终是 APRS 消息。"
 
 #: src/features/index.njk:55
 msgid "Transmit"
-msgstr ""
+msgstr "发射与中继"
 
 #: src/features/index.njk:56
 msgid "Talk, and repeaters"
-msgstr ""
+msgstr "语音通联与中继台"
 
 #: src/features/index.njk:57
 msgid "FM voice on your region's amateur bands: 2 m, 70 cm, 6 m, 1.25 m where it is allowed, and 17 m to 10 m. You pick the region in setup."
-msgstr ""
+msgstr "支持所在地区法规允许的业余波段 FM 语音：2 m、70 cm、6 m、1.25 m（若允许）以及 17 m 至 10 m。可在初始化时选择地区。"
 
 #: src/features/index.njk:60
 msgid "<b>The Transmit screen</b> shows the frequency, power, your mic level and the time left. If the radio won't transmit, it says why and which setting fixes it."
-msgstr ""
+msgstr "<b>发射界面</b>实时显示频率、功率、话筒电平与剩余超时时间；若禁止发射，会直接告知原因与对应设置项。"
 
 #: src/features/index.njk:62
 msgid "<b>Add a repeater</b> in a few presses: the shift fills in from the band plan."
-msgstr ""
+msgstr "几下按键即可<b>添加中继</b>：频差方向与频差按波段规划自动填入。"
 
 #: src/features/index.njk:63
 msgid "<b>Tones</b> (CTCSS and DCS), a <b>tone search</b> for an unknown one, and the 1750 Hz burst."
-msgstr ""
+msgstr "支持 <b>CTCSS / DCS 亚音</b>、未知亚音的<b>亚音扫描</b>，以及 1750 Hz 触发音。"
 
 #: src/features/index.njk:64
 msgid "<b>Crossband repeater</b> between a VHF and a UHF slot."
-msgstr ""
+msgstr "支持 VHF 与 UHF 槽位之间的<b>跨段中继</b>。"
 
 #: src/features/index.njk:65
 msgid "VOX, mic gain, DTMF, CW ID, busy lockout and a transmit timeout."
-msgstr ""
+msgstr "支持 VOX 声控、话筒增益、DTMF、CW 呼号识别、繁忙禁发与发射超时保护。"
 
 #: src/features/index.njk:74
 msgid "APRS, on the radio itself"
-msgstr ""
+msgstr "机内原生 APRS"
 
 #: src/features/index.njk:75
 msgid "APRS mode gives slot C to APRS and decodes it in the background, while A and B stay free for voice."
-msgstr ""
+msgstr "开启 APRS 模式后，C 槽位专用于后台解码 APRS，A、B 槽位仍可正常语音通联。"
 
 #: src/features/index.njk:77
 msgid "<b>Messages</b> with predictive text and quick replies, retried up to 5 times until acknowledged."
-msgstr ""
+msgstr "<b>消息</b>支持联想输入与快捷回复，未收到回执前最多自动重试 5 次。"
 
 #: src/features/index.njk:78
 msgid "<b>Stations heard</b>, with distance, direction and route. Save one as a waypoint."
-msgstr ""
+msgstr "<b>已收台站</b>列表显示距离、方位与路径，可一键存为航点。"
 
 #: src/features/index.njk:79
 msgid "<b>Beacons</b> by hand, on a timer, or Smart (following your speed), and a list of which digipeaters repeated yours."
-msgstr ""
+msgstr "<b>信标</b>支持手动、定时或智能信标（随速度自适应），并记录转发过你信标的数字中继列表。"
 
 #: src/features/index.njk:81
 msgid "<b>KISS TNC</b> over the cable or Bluetooth, for apps on your computer or phone."
-msgstr ""
+msgstr "支持通过写频线或蓝牙提供 <b>KISS TNC</b>，对接电脑或手机 APRS 应用。"
 
 #: src/features/index.njk:82
 msgid "FX.25 error correction, digipeating, Mic-E and telemetry."
-msgstr ""
+msgstr "支持 FX.25 前向纠错、数字中继转发、Mic-E 与遥测。"
 
 #: src/features/index.njk:90
 msgid "Listen"
-msgstr ""
+msgstr "收听接收"
 
 #: src/features/index.njk:91
 msgid "Broadcast FM, shortwave and weather"
-msgstr ""
+msgstr "FM 广播、短波与气象"
 
 #: src/features/index.njk:92
 msgid "A third receiver chip handles broadcast FM, AM and shortwave on its own."
-msgstr ""
+msgstr "第三颗独立接收芯片专门负责 FM 广播、AM 与短波接收。"
 
 #: src/features/index.njk:94
 msgid "<b>FM broadcast on any slot</b>, with stereo and station text (RDS). Your other slots keep watching; the music goes quiet when one of them receives."
-msgstr ""
+msgstr "<b>任意槽位均可听 FM 广播</b>，支持立体声与 RDS 电台文本；其余槽位持续守听，来信号时自动静音切入。"
 
 #: src/features/index.njk:96
 msgid "<b>HF mode</b> for shortwave and the HF amateur bands: AM everywhere, FM from 18 MHz."
-msgstr ""
+msgstr "<b>HF 模式</b>覆盖短波与 HF 业余波段：全段支持 AM，18 MHz 起支持 FM。"
 
 #: src/features/index.njk:97
 msgid "<b>The band scope</b> shows activity around your frequency at a glance."
-msgstr ""
+msgstr "<b>频段频谱</b>让当前频率周边的信号活动一目了然。"
 
 #: src/features/index.njk:98
 msgid "<b>Weather radio</b> for the US and Canada, with SAME alerts for your area."
-msgstr ""
+msgstr "支持美加<b>气象广播</b>及本地区 SAME 紧急警报。"
 
 #: src/features/index.njk:99
 msgid "<b>DTMF digits</b> heard show on the slot's card."
-msgstr ""
+msgstr "收到的 <b>DTMF 拨号</b>会直接显示在槽位卡片上。"
 
 #: src/features/index.njk:107
 msgid "GPS and Bluetooth"
-msgstr ""
+msgstr "GPS 与蓝牙"
 
 #: src/features/index.njk:108
 msgid "Where you are, and a link to your computer"
-msgstr ""
+msgstr "定位导航与电脑互联"
 
 #: src/features/index.njk:110
 msgid "<b>GPS</b>: position, grid square, altitude, speed and a sky plot. On Auto, it runs only while something needs your position."
-msgstr ""
+msgstr "<b>GPS</b>：经纬度、网格坐标、海拔、速度与星历图；设为自动时仅在需要定位时开启。"
 
 #: src/features/index.njk:112
 msgid "<b>Waypoints</b> with a dial that turns as you move, and an arrival alarm."
-msgstr ""
+msgstr "<b>航点</b>附带随行进方向旋转的指针表盘及到达提醒。"
 
 #: src/features/index.njk:113
 msgid "<b>The clock</b> sets itself from the GPS."
-msgstr ""
+msgstr "<b>时钟</b>可由 GPS 自动校时。"
 
 #: src/features/index.njk:114
 msgid "<b>Bluetooth</b> for Ferrite Console or an APRS app, with an optional PIN."
-msgstr ""
+msgstr "<b>蓝牙</b>可连接 Ferrite Console 或 APRS 应用，并可选设配对 PIN 码。"
 
 #: src/features/index.njk:115
 msgid "<b>Ferrite Console</b> in Chrome or Edge: a live view of the screen, channels with CHIRP CSV import, settings, APRS messages and a map, listening on the computer, and updates."
-msgstr ""
+msgstr "在 Chrome 或 Edge 中使用 <b>Ferrite Console</b>：实时投屏、信道管理与 CHIRP CSV 导入、全套设置、APRS 消息与地图、电脑端监听及固件更新。"
 
 #: src/features/index.njk:124
 msgid "Power"
-msgstr ""
+msgstr "电源与续航"
 
 #: src/features/index.njk:125
 msgid "A battery that lasts"
-msgstr ""
+msgstr "持久续航"
 
 #: src/features/index.njk:127
 msgid "<b>Dynamic clocking:</b> the processor runs at 24 MHz while the radio waits, and at full speed only while something needs it. Nothing to set."
-msgstr ""
+msgstr "<b>动态降频：</b>待机时处理器自动降至 24 MHz，仅在需要时全速运行，无需手动设置。"
 
 #: src/features/index.njk:129
 msgid "<b>Battery Save</b> lets the receivers sleep between short checks, at three depths."
-msgstr ""
+msgstr "<b>省电模式</b>让接收机在短时检测间隙休眠，提供三档深度可选。"
 
 #: src/features/index.njk:130
 msgid "<b>Low Power Mode</b> keeps only what you need to talk on one frequency. On Auto, it comes on by itself below 20 %. Tuning, the menus and editing still work."
-msgstr ""
+msgstr "<b>低功耗模式</b>仅保留单频通联核心功能；设为自动时电量低于 20% 自动开启，调频、菜单与编辑仍可正常使用。"
 
 #: src/features/index.njk:132
 msgid "<b>Night red</b> two presses away, and a high-contrast daylight theme for the sun."
-msgstr ""
+msgstr "两下按键即切<b>夜间红光</b>主题，并配有强光下清晰可读的高对比度日间主题。"
 
 #: src/features/index.njk:140
 msgid "Why change firmware"
-msgstr ""
+msgstr "为何更换固件"
 
 #: src/features/index.njk:141
 msgid "Why Ferrite instead of stock"
-msgstr ""
+msgstr "为什么选择 Ferrite 而非原厂固件"
 
 #: src/features/index.njk:142
 msgid "The radio is good hardware. Ferrite is a different idea of how to use it: one fixed key layout, three slots that listen at once, APRS and the decoders on the radio itself, and a lot of attention to battery life. Some things it keeps exactly as they were:"
-msgstr ""
+msgstr "这台电台硬件底子很好，而 Ferrite 提供了截然不同的交互理念：统一固定的按键逻辑、三槽位同时守听、机内原生 APRS 与各类解码器，以及精打细算的续航优化。同时它完好保留以下内容："
 
 #: src/features/index.njk:146
 msgid "<b>Your calibration</b> is used as it is and never erased."
-msgstr ""
+msgstr "<b>出厂校准数据</b>原样沿用，绝不擦除。"
 
 #: src/features/index.njk:147
 msgid "<b>The radio's own bootloader</b> installs every image and is never changed, so an update can always be tried again."
-msgstr ""
+msgstr "所有固件均由<b>电台自带引导程序</b>刷入且永不改写，更新随时可以重试。"
 
 #: src/features/index.njk:149
 msgid "<b>Going back</b> is built into Ferrite Console: it writes your old channels and settings back, then the original firmware."
-msgstr ""
+msgstr "Ferrite Console 内置<b>恢复原厂</b>功能：先写回你原来的信道与设置，再刷回原厂固件。"
 
 #: src/features/index.njk:152
 msgid "The how-to for every feature is in the <a href=\"{{ site.urls.manual }}\">user guide</a>."
-msgstr ""
+msgstr "每项功能的详细用法请见<a href=\"{{ site.urls.manual }}\">用户手册</a>。"
 
 #: src/features/index.njk:32
 msgid "The home screen: slot A on a VFO, B on a repeater, C scanning airband"
-msgstr ""
+msgstr "主界面：A 槽位在 VFO，B 槽位在中继信道，C 槽位正在扫描航空波段"
 
 #: src/download/index.njk:2
 msgid "Download & install"
-msgstr ""
+msgstr "下载与安装"
 
 #: src/download/index.njk:3
 msgid "How Ferrite is installed on the Radtel RT-950 Pro (and radios built on the same hardware), and how to check a release's signature."
-msgstr ""
+msgstr "如何在 Radtel RT-950 Pro（及同硬件平台对讲机）上安装 Ferrite，以及如何校验发布包签名。"
 
 #: src/download/index.njk:8
 msgid "Download"
-msgstr ""
+msgstr "下载"
 
 #: src/download/index.njk:13
 msgid "<b>Coming soon.</b> Follow the <a href=\"{{ site.urls.blog }}/\">blog</a> or the <a href=\"{{ site.discord }}\">Discord</a> to hear when it's ready."
-msgstr ""
+msgstr "<b>即将发布。</b>欢迎关注<a href=\"{{ site.urls.blog }}/\">博客</a>或加入 <a href=\"{{ site.discord }}\">Discord</a> 获取上线通知。"
 
 #: src/download/index.njk:19
 msgid "Get Ferrite Console"
-msgstr ""
+msgstr "获取 Ferrite Console"
 
 #: src/download/index.njk:20
 msgid "Ferrite Console installs Ferrite, backs up the radio and edits its channels. Ferrite comes inside it, and the app keeps itself and Ferrite up to date."
-msgstr ""
+msgstr "Ferrite Console 用于安装 Ferrite、备份整机与管理信道。软件已内置固件，并会自动保持自身与 Ferrite 为最新版本。"
 
 #: src/download/index.njk:23
 msgid "<a href=\"{{ site.consoleReleases }}\"><b>macOS</b></a>: the <code>.dmg</code> (Apple silicon and Intel)."
-msgstr ""
+msgstr "<a href=\"{{ site.consoleReleases }}\"><b>macOS</b></a>：<code>.dmg</code> 安装包（支持 Apple 芯片与 Intel）。"
 
 #: src/download/index.njk:24
 msgid "<a href=\"{{ site.consoleReleases }}\"><b>Linux</b></a>: the <code>.AppImage</code>."
-msgstr ""
+msgstr "<a href=\"{{ site.consoleReleases }}\"><b>Linux</b></a>：<code>.AppImage</code> 可执行包。"
 
 #: src/download/index.njk:25
 msgid "<a href=\"{{ site.consoleReleases }}\"><b>Windows</b></a>: the portable <code>.exe</code>, nothing to install."
-msgstr ""
+msgstr "<a href=\"{{ site.consoleReleases }}\"><b>Windows</b></a>：免安装绿色版 <code>.exe</code>。"
 
 #: src/download/index.njk:28
 msgid "What you need"
-msgstr ""
+msgstr "准备工作"
 
 #: src/download/index.njk:29
 msgid "A Radtel RT-950 Pro, or a radio built on the same hardware, and its programming cable. Keep the stock firmware file (the <code>.BTF</code>): it's your way back."
-msgstr ""
+msgstr "一台 Radtel RT-950 Pro（或同硬件平台对讲机）及配套写频线。请妥善保存原厂固件文件（<code>.BTF</code>），以便日后恢复原厂。"
 
 #: src/download/index.njk:32
 msgid "Installing"
-msgstr ""
+msgstr "安装步骤"
 
 #: src/download/index.njk:34
 msgid "<b>Connect</b> the cable and turn the radio on."
-msgstr ""
+msgstr "<b>连接</b>写频线并打开电台电源。"
 
 #: src/download/index.njk:35
 msgid "<b>Back up</b> the whole radio. Console won't install until the backup is saved."
-msgstr ""
+msgstr "<b>整机备份</b>。未保存备份文件前，Console 不会继续安装。"
 
 #: src/download/index.njk:36
 msgid "<b>Install.</b> Drop in your stock <code>.BTF</code> for SSB, optional."
-msgstr ""
+msgstr "<b>开始安装。</b>如需 SSB 功能，可顺带拖入原厂 <code>.BTF</code> 文件（可选）。"
 
 #: src/download/index.njk:38
 msgid "Your calibration is never erased. Channels can come back from a CHIRP CSV."
-msgstr ""
+msgstr "出厂校准数据绝不会被擦除；原有信道可通过 CHIRP CSV 导入。"
 
 #: src/download/index.njk:40
 msgid "Going back to stock"
-msgstr ""
+msgstr "恢复原厂固件"
 
 #: src/download/index.njk:41
 msgid "The same page in Console writes your backup back, then the original firmware, and the radio is as it was."
-msgstr ""
+msgstr "在 Console 同一页面即可先写回整机备份，再刷回原厂固件，让电台恢复如初。"
 
 #: src/download/index.njk:43
 msgid "Checking a release"
-msgstr ""
+msgstr "校验发布包签名"
 
 #: src/download/index.njk:44
 msgid "Every release is signed with <a href=\"https://jedisct1.github.io/minisign/\">minisign</a>, and Console checks it before installing."
-msgstr ""
+msgstr "每个发布包均使用 <a href=\"https://jedisct1.github.io/minisign/\">minisign</a> 签名，Console 安装前会自动验签。"
 
 #: src/download/index.njk:51
 msgid "Updating"
-msgstr ""
+msgstr "更新固件"
 
 #: src/download/index.njk:52
 msgid "Console's Firmware Update keeps your channels and settings; the <a href=\"{{ site.urls.manual }}\">user guide</a> has the steps."
-msgstr ""
+msgstr "使用 Console 的固件更新会保留你的信道与设置，具体步骤见<a href=\"{{ site.urls.manual }}\">用户手册</a>。"
 
 #: src/download/index.njk:55
 msgid "Help"
-msgstr ""
+msgstr "获取帮助"
 
 #: src/download/index.njk:56
 msgid "Stuck, or something not right? Ask on the <a href=\"{{ site.discord }}\">Ferrite Discord</a>."
-msgstr ""
+msgstr "卡住了或遇到异常？欢迎到 <a href=\"{{ site.discord }}\">Ferrite Discord</a> 提问。"
 
 #: src/watch/index.njk:2 src/watch/index.njk:8
 msgid "Watch"
-msgstr ""
+msgstr "视频演示"
 
 #: src/watch/index.njk:3
 msgid "Short videos of Ferrite on the radio, on the firmware's own screens."
-msgstr ""
+msgstr "Ferrite 在电台屏幕上的实机演示短视频。"
 
 #: src/watch/index.njk:9
 msgid "Ferrite on the firmware's own screens."
-msgstr ""
+msgstr "Ferrite 在电台屏幕上的实机运行效果。"
 
 #: src/watch/index.njk:15
 msgid "Play {{ v.title }}"
-msgstr ""
+msgstr "播放 {{ v.title }}"
 
 #: src/bench/index.njk:2 src/bench/index.njk:8
 msgid "Bench & support the project"
-msgstr ""
+msgstr "测试台与支持项目"
 
 #: src/bench/index.njk:3
 msgid "The gear Ferrite is developed and tested with, what it has cost, and how to help."
-msgstr ""
+msgstr "开发与测试 Ferrite 所用的仪表设备、支出明细以及如何支持本项目。"
 
 #: src/bench/index.njk:9
 msgid "Ferrite is built by a small group: developers, testers running it on their own radios, and, we hope, more contributors to come. This is the gear it is developed and tested with, what that has cost so far, and what would help next. It is here so you can see what goes into the work."
-msgstr ""
+msgstr "Ferrite 由一支小团队打造：开发者、在自家电台实测的测试者，也期待更多贡献者加入。这里公开我们开发和测试所用的仪器设备、迄今花费以及接下来最有帮助的装备，让你了解背后的投入。"
 
 #: src/bench/index.njk:15
 msgid "<span>01</span>What it has cost"
-msgstr ""
+msgstr "<span>01</span>已支出明细"
 
 #: src/bench/index.njk:24 src/bench/index.njk:42
 msgid "Item"
-msgstr ""
+msgstr "项目"
 
 #: src/bench/index.njk:24
 msgid "Qty"
-msgstr ""
+msgstr "数量"
 
 #: src/bench/index.njk:24
 msgid "Cost"
-msgstr ""
+msgstr "费用"
 
 #: src/bench/index.njk:31
 msgid "Total"
-msgstr ""
+msgstr "合计"
 
 #: src/bench/index.njk:34
 msgid "Canadian dollars, including shipping and tax."
-msgstr ""
+msgstr "单位：加元（含运费与税费）。"
 
 #: src/bench/index.njk:38
 msgid "<span>02</span>Wish list"
-msgstr ""
+msgstr "<span>02</span>心愿清单"
 
 #: src/bench/index.njk:39
 msgid "What would speed up Ferrite's development and let it be measured better."
-msgstr ""
+msgstr "有助于加快 Ferrite 开发进度并提升射频测试精度的设备。"
 
 #: src/bench/index.njk:42
 msgid "Why"
-msgstr ""
+msgstr "用途"
 
 #: src/bench/index.njk:42
 msgid "Estimate"
-msgstr ""
+msgstr "预估费用"
 
 #: src/bench/index.njk:48
 msgid "Estimates in US dollars."
-msgstr ""
+msgstr "预估金额单位为美元。"
 
 #: src/bench/index.njk:52
 msgid "<span>03</span>Support the project"
-msgstr ""
+msgstr "<span>03</span>支持本项目"
 
 #: src/bench/index.njk:53
 msgid "Buying a Radtel RT-950 Pro? Get it through our <a href=\"{{ site.radio }}\" rel=\"sponsored\">affiliate link</a>. It supports Ferrite, and the code <strong>{{ site.radioCoupon.code }}</strong> takes {{ site.radioCoupon.off }} off (or <a href=\"{{ site.radioCoupon.url }}\" rel=\"sponsored\">this link</a> applies it for you)."
-msgstr ""
+msgstr "打算入手 Radtel RT-950 Pro？通过我们的<a href=\"{{ site.radio }}\" rel=\"sponsored\">推广链接</a>购买即可支持 Ferrite，输入优惠码 <strong>{{ site.radioCoupon.code }}</strong> 立减 {{ site.radioCoupon.off }}（或点击<a href=\"{{ site.radioCoupon.url }}\" rel=\"sponsored\">此链接</a>自动应用）。"
 
 #: src/bench/index.njk:58
 msgid "We don't expect donations, and you don't need one to use anything: Ferrite stays free, and nothing is held back for supporters. If you want to buy a coffee anyway, thank you. It goes towards test radios and bench gear."
-msgstr ""
+msgstr "我们并不期待捐赠，也不存在付费墙：Ferrite 始终免费，不会对普通用户藏私任何功能。如果你仍愿意请我们喝杯咖啡，非常感谢，款项将用于添置测试样机与实验设备。"
 
 #: src/bench/index.njk:64
 msgid "Testing on your own radio and telling us what you find on the <a href=\"{{ site.discord }}\">Discord</a> helps just as much."
-msgstr ""
+msgstr "在你自己的电台上实测，并把发现的问题反馈到 <a href=\"{{ site.discord }}\">Discord</a>，同样是莫大的帮助。"
 
 #: src/bench/index.njk:69
 msgid "<span>04</span>Radio manufacturers"
-msgstr ""
+msgstr "<span>04</span>致电台厂商"
 
 #: src/bench/index.njk:70
 msgid "We would be glad to work with radio manufacturers. Hardware documentation, schematics or sample units would let Ferrite support more radios and do it properly, and a manufacturer who wants Ferrite on its radios can <a href=\"/licence/\">license it from us</a>. Either way, Ferrite stays free for the people who own the radios."
-msgstr ""
+msgstr "我们非常乐意与电台厂商合作。硬件文档、原理图或工程样机能让 Ferrite 更完善地适配更多机型；希望出厂搭载 Ferrite 的厂商也可<a href=\"/licence/\">向我们获取商业授权</a>。无论哪种方式，对终端电台用户而言 Ferrite 始终免费。"
 
 #: src/bench/index.njk:73
 msgid "And we would love to help spec the next generation of hacker-friendly, open radios: the parts, the pins and the documentation that make a radio easy to build on, from what we've learned on this one."
-msgstr ""
+msgstr "我们也很乐意结合本项目的实战经验，协助定义下一代对开发者友好、开放的电台规格——从元器件选型、引脚定义到开发文档。"
 
 #: src/bench/index.njk:75
 msgid "Get in touch: <a href=\"mailto:{{ site.CONTACT }}\">{{ site.CONTACT }}</a>"
-msgstr ""
+msgstr "联系我们：<a href=\"mailto:{{ site.CONTACT }}\">{{ site.CONTACT }}</a>"
 
 #: src/s/index.njk:4 src/s/index.njk:10
 msgid "Share channels"
-msgstr ""
+msgstr "分享信道"
 
 #: src/s/index.njk:5
 msgid "Channels for Ferrite radios as a QR code or a link: scan it with Ferrite Pocket to add them to your radio."
-msgstr ""
+msgstr "将 Ferrite 电台信道生成二维码或链接：用 Ferrite Pocket 扫码即可一键写入电台。"
 
 #: src/s/index.njk:11
 msgid "Channels for Ferrite radios as a QR code or a link. Scan it with <b>Ferrite Pocket</b> on a phone and the channels are added to your radio, at free channel numbers, so nothing you have changes."
-msgstr ""
+msgstr "将 Ferrite 电台信道生成二维码或分享链接。用手机上的 <b>Ferrite Pocket</b> 扫码，即可自动写入电台的空闲信道号，不会覆盖你原有的任何信道。"
 
 #: src/s/index.njk:19
 msgid "<a class=\"btn solid\" id=\"view-open\" href=\"ferrite://share\">Open in Ferrite Pocket</a>"
-msgstr ""
+msgstr "<a class=\"btn solid\" id=\"view-open\" href=\"ferrite://share\">在 Ferrite Pocket 中打开</a>"
 
 #: src/s/index.njk:24
 msgid "<span>01</span>Make a code"
-msgstr ""
+msgstr "<span>01</span>生成分享码"
 
 #: src/s/index.njk:26
 msgid "For a club net, a hamfest or a conference: type the frequencies, then put the QR code on your website, a slide or a badge. Two or more channels go as a zone, named below."
-msgstr ""
+msgstr "适用于俱乐部通联网、无线电聚会或会议：填好频率即可把二维码印在网站、幻灯片或胸牌上。两条及以上信道将自动归入下方命名的分区。"
 
 #: src/s/index.njk:30
 msgid "Zone name <small>(for two or more channels; 16 characters)</small> <input name=\"zone\" maxlength=\"16\" placeholder=\"DEF CON 34\">"
-msgstr ""
+msgstr "分区名称 <small>（两条及以上信道时生效，最多 16 字符）</small> <input name=\"zone\" maxlength=\"16\" placeholder=\"DEF CON 34\">"
 
 #: src/s/index.njk:34
 msgid "<button type=\"button\" class=\"btn\" id=\"make-add\">Add a channel</button>"
-msgstr ""
+msgstr "<button type=\"button\" class=\"btn\" id=\"make-add\">添加信道</button>"
 
 #: src/s/index.njk:41
 msgid "<span>02</span>Use it"
-msgstr ""
+msgstr "<span>02</span>使用与导出"
 
 #: src/s/index.njk:43
 msgid "<button type=\"button\" class=\"btn solid\" id=\"make-copy\">Copy the link</button> <a class=\"btn\" id=\"make-svg\" download=\"ferrite-channels.svg\">Download SVG</a> <a class=\"btn\" id=\"make-png\" download=\"ferrite-channels.png\">Download PNG</a>"
-msgstr ""
+msgstr "<button type=\"button\" class=\"btn solid\" id=\"make-copy\">复制链接</button> <a class=\"btn\" id=\"make-svg\" download=\"ferrite-channels.svg\">下载 SVG</a> <a class=\"btn\" id=\"make-png\" download=\"ferrite-channels.png\">下载 PNG</a>"
 
 #: src/s/index.njk:51
 msgid "Making a code needs JavaScript; it all happens in your browser."
-msgstr ""
+msgstr "生成分享码需要启用 JavaScript，所有处理均在本地浏览器完成。"
 
 #: src/s/index.njk:55
 msgid "What's in a code"
-msgstr ""
+msgstr "分享码里包含什么"
 
 #: src/s/index.njk:56
 msgid "Only the channels: names, frequencies, mode, tones, shift and power, any site positions, and the zone's name. No callsign and nothing else from a radio. The code is the part of the link after the <code>#</code>, which a browser never sends to a website: this page reads and makes codes in your browser, and nothing is stored."
-msgstr ""
+msgstr "仅包含信道信息：名称、频率、模式、亚音、频差方向、功率、台站坐标以及分区名，不含呼号或电台其他数据。编码位于链接 <code>#</code> 号之后，浏览器绝不会将其发给服务器；本页全部读写均在本地浏览器完成，不存储任何数据。"
 
 #: src/s/index.njk:59
 msgid "Each channel goes at the first free number on the radio that adds it; tones and power can be changed there afterwards. The radio refuses anything outside its bands or its region's transmit rules, as it does any channel."
-msgstr ""
+msgstr "每条信道都会自动写入目标电台的首个空闲信道号，导入后仍可修改亚音与功率。与其他信道一样，电台会拒绝超出支持波段或本地区发射规定的参数。"
 
 #: src/pocket/privacy/index.njk:2 src/pocket/privacy/index.njk:8
 msgid "Ferrite Pocket privacy"
-msgstr ""
+msgstr "Ferrite Pocket 隐私说明"
 
 #: src/pocket/privacy/index.njk:3
 msgid "What Ferrite Pocket, the phone app for Ferrite radios, does with your data: nothing is collected or tracked."
-msgstr ""
+msgstr "Ferrite 电台手机端应用 Ferrite Pocket 如何处理你的数据：零收集、零追踪。"
 
 #: src/pocket/privacy/index.njk:9
 msgid "Ferrite Pocket doesn't collect, track or sell anything about you. It has no account, no analytics, no ads and no crash reporting of its own."
-msgstr ""
+msgstr "Ferrite Pocket 不收集、不追踪、不出售你的任何信息。它没有账号系统、没有数据分析、没有广告，也不内置崩溃上报。"
 
 #: src/pocket/privacy/index.njk:14
 msgid "Your radio"
-msgstr ""
+msgstr "你的电台"
 
 #: src/pocket/privacy/index.njk:15
 msgid "Pocket talks to your own radio over Bluetooth. What it reads from the radio (channels, stations heard, messages, waypoints) stays on your phone."
-msgstr ""
+msgstr "Pocket 仅通过蓝牙与你的电台通信，读取的所有数据（信道、已收台站、消息、航点）均仅保存在你的手机本地。"
 
 #: src/pocket/privacy/index.njk:18
 msgid "Your position"
-msgstr ""
+msgstr "你的位置"
 
 #: src/pocket/privacy/index.njk:19
 msgid "Pocket uses your phone's position for the map, distances and satellite passes. While your radio has no GPS fix, Pocket gives it your position over Bluetooth. The radio uses it locally and never sends it out in a beacon. Pocket never sends your position to us or anyone else."
-msgstr ""
+msgstr "Pocket 使用手机定位来显示地图、计算距离与卫星过境。当电台尚未 GPS 定位时，Pocket 会通过蓝牙把位置发给电台，仅供本地使用，绝不会作为信标发射。Pocket 绝不会把你的位置发送给我们或任何第三方。"
 
 #: src/pocket/privacy/index.njk:23
 msgid "Nearby repeaters and airports"
-msgstr ""
+msgstr "附近中继与机场数据"
 
 #: src/pocket/privacy/index.njk:24
 msgid "Pocket downloads the list for the area you're in from data.ferritefw.dev. The area is a 2-character grid square (about 2,000 by 1,000 km), so the request says only that much about where you are. The request carries no identifier for you or your phone, and we don't log or keep these requests, or tie them to anyone."
-msgstr ""
+msgstr "Pocket 会从 data.ferritefw.dev 下载你所在区域的列表。区域粒度仅为 2 字符梅登黑德网格（约 2,000 × 1,000 公里），请求仅包含这一粗略范围，不携带任何个人或设备标识，我们也不记录、保留或关联这些请求。"
 
 #: src/pocket/privacy/index.njk:28
 msgid "Satellite data"
-msgstr ""
+msgstr "卫星星历数据"
 
 #: src/pocket/privacy/index.njk:29
 msgid "Pocket downloads the same satellite file for everyone, at most once a day."
-msgstr ""
+msgstr "Pocket 最多每天下载一次面向所有用户完全相同的卫星星历文件。"
 
 #: src/pocket/privacy/index.njk:31
 msgid "New firmware"
-msgstr ""
+msgstr "新固件检查"
 
 #: src/pocket/privacy/index.njk:32
 msgid "While a radio is connected, Pocket asks GitHub for the latest Ferrite release, at most twice a day, to tell you when there's a newer one for your radio. The request is the same for everyone and carries nothing about you or your radio. You can turn it off in More."
-msgstr ""
+msgstr "连接电台时，Pocket 最多每天两次向 GitHub 查询最新 Ferrite 版本以便提醒更新。该请求对所有人完全一致，不包含你或电台的任何信息，也可在“更多”中关闭。"
 
 #: src/pocket/privacy/index.njk:36
 msgid "Settings lists"
-msgstr ""
+msgstr "设置项清单"
 
 #: src/pocket/privacy/index.njk:37
 msgid "To show your radio's settings, Pocket needs the list for its Ferrite version. It ships with the current one; for another version it downloads that release's list from GitHub once and keeps it. The request names only the version."
-msgstr ""
+msgstr "为展示电台设置项，Pocket 需要对应 Ferrite 版本的设置清单。应用已内置当前版本清单；若遇到其他版本，会从 GitHub 下载一次并缓存，请求中仅包含版本号。"
 
 #: src/pocket/privacy/index.njk:41
 msgid "Hosting"
-msgstr ""
+msgstr "托管服务"
 
 #: src/pocket/privacy/index.njk:42
 msgid "data.ferritefw.dev and ferritefw.dev are static sites hosted on GitHub Pages, and Ferrite's releases are on GitHub too. GitHub, not Ferrite, runs those servers, and GitHub logs and stores every visitor's IP address for security (see <a href=\"https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#data-collection\">About GitHub Pages</a>). We have no access to those logs."
-msgstr ""
+msgstr "data.ferritefw.dev 与 ferritefw.dev 均为托管在 GitHub Pages 上的静态站点，Ferrite 发布包亦托管于 GitHub。这些服务器由 GitHub 而非 Ferrite 运维，GitHub 出于安全原因会记录访客 IP 地址（详见 <a href=\"https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#data-collection\">About GitHub Pages</a>），我们无法访问这些日志。"
 
 #: src/pocket/privacy/index.njk:48
 msgid "Maps"
-msgstr ""
+msgstr "地图服务"
 
 #: src/pocket/privacy/index.njk:49
 msgid "The map is Apple Maps (Google Maps on Android), under Apple's (Google's) own privacy policy."
-msgstr ""
+msgstr "地图采用 Apple 地图（Android 端为 Google 地图），适用 Apple（或 Google）各自的隐私政策。"
 
 #: src/pocket/privacy/index.njk:51
 msgid "Sharing"
-msgstr ""
+msgstr "分享功能"
 
 #: src/pocket/privacy/index.njk:52
 msgid "A channel or station you share goes where you send it (Messages, Mail, AirDrop). A share link (<code>ferritefw.dev/s#...</code>) carries the channels after the <code>#</code>, which a browser never sends to the server. With Pocket installed, the link opens Pocket and no web page loads. In a browser, the page is counted like the rest of ferritefw.dev with <a href=\"https://www.goatcounter.com\">GoatCounter</a>: no cookies, nothing personal kept, and only the page's address, never the channels."
-msgstr ""
+msgstr "你分享的信道或台站只会发往你选定的目标（短信、邮件、隔空投送等）。分享链接（<code>ferritefw.dev/s#...</code>）把信道数据放在 <code>#</code> 之后，浏览器绝不会发给服务器。已安装 Pocket 时会直接拉起应用而不加载网页；在浏览器中打开时，仅与 ferritefw.dev 其他页面一样由 <a href=\"https://www.goatcounter.com\">GoatCounter</a> 统计访问量：无 Cookie、不留个人信息，仅记录页面地址，绝不包含信道数据。"
 
 #: src/pocket/privacy/index.njk:58
 msgid "Questions"
-msgstr ""
+msgstr "联系咨询"
 
 #: src/pocket/privacy/index.njk:59
 msgid "<a href=\"mailto:privacy@ferritefw.dev\">privacy@ferritefw.dev</a>"
-msgstr ""
+msgstr "<a href=\"mailto:privacy@ferritefw.dev\">privacy@ferritefw.dev</a>"
 
 #: src/404.njk:3 src/404.njk:10
 msgid "Not found"
-msgstr ""
+msgstr "页面未找到"
 
 #: src/404.njk:11
 msgid "There's nothing at this address. Try the <a href=\"{{ '/' | wwwUrl }}\">home page</a>."
-msgstr ""
+msgstr "该地址不存在任何内容，请返回<a href=\"{{ '/' | wwwUrl }}\">首页</a>。"

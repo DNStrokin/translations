@@ -4,7 +4,7 @@ Help put Ferrite, the free firmware for the Radtel RT-950 Pro and RM-08, into yo
 
 - **One firmware, many languages.** A language is a text pack in the radio's SPI flash, installed by Ferrite Console. Pick it in the menu. A text not translated yet shows in English.
 - **AI drafts, checked by people.** Every language starts as a machine draft. A native speaker reviews it, and only reviewed texts ship.
-- **Native speakers wanted.** See [STATUS.md](STATUS.md) for each language's progress and whether it has a reviewer.
+- **Native speakers wanted.** Browse every language at **https://ferritefw.github.io/translations/**: English beside the translation, what needs review, and an edit link on every text.
 
 ## How you can help
 

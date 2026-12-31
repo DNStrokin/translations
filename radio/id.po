@@ -840,7 +840,7 @@ msgstr "di sini"
 #: src/screens/gps.rs:114
 #, fuzzy
 msgid "can't mark here"
-msgstr "tak bisa tandai di sini"
+msgstr "tak bisa tandai"
 
 #: src/screens/groups.rs:86
 #, fuzzy
@@ -865,7 +865,7 @@ msgstr "Lihat kanal prioritas."
 #: src/screens/groups.rs:156
 #, fuzzy
 msgid "Named ranges to scan."
-msgstr "Rentang bernama untuk di-scan."
+msgstr "Rentang untuk scan."
 
 #: src/screens/groups.rs:157
 #, fuzzy
@@ -1559,7 +1559,7 @@ msgstr "Bunyi saat tombol ditekan."
 #: src/screens/groups.rs:340
 #, fuzzy
 msgid "Low, mid, high or max."
-msgstr "Rendah, sedang, tinggi atau maks."
+msgstr "Rendah, sedang, tinggi, maks."
 
 #: src/screens/groups.rs:341
 #, fuzzy
@@ -1572,2028 +1572,2513 @@ msgid "A tone on reaching a waypoint."
 msgstr "Nada saat sampai di waypoint."
 
 #: src/screens/groups.rs:343
+#, fuzzy
 msgid "Sound for a message to you."
-msgstr ""
+msgstr "Suara untuk pesan bagi Anda."
 
 #: src/screens/groups.rs:344
+#, fuzzy
 msgid "How loud the message sound is."
-msgstr ""
+msgstr "Keras suara pesan."
 
 #: src/screens/groups.rs:345
+#, fuzzy
 msgid "Tones on your speaker as you key up; never sent."
-msgstr ""
+msgstr "Nada di speaker saat TX; tak dikirim."
 
 #: src/screens/groups.rs:346
+#, fuzzy
 msgid "Talk permit, relative to Beep volume, about 6 dB a step."
-msgstr ""
+msgstr "Talk permit, relatif ke volume Beep, ~6 dB per step."
 
 #: src/screens/groups.rs:347
+#, fuzzy
 msgid "Off: received FM isn't gated: less pumping, some more hiss."
-msgstr ""
+msgstr "Off: FM diterima tak di-gate: kurang pumping, lebih desis."
 
 #: src/screens/groups.rs:350
+#, fuzzy
 msgid "Receiver sleep: longer life, slower."
-msgstr ""
+msgstr "Penerima tidur: baterai awet, lebih lambat."
 
 #: src/screens/groups.rs:351
+#, fuzzy
 msgid "One VFO, everything else off. SIDE1+SIDE2 hold: leave."
-msgstr ""
+msgstr "Satu VFO, lainnya mati. Tahan SIDE1+SIDE2: keluar."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:351
+#, fuzzy
 msgctxt "rm08"
 msgid "One VFO, everything else off. P1+P2 hold: leave."
-msgstr ""
+msgstr "Satu VFO, lainnya mati. Tahan P1+P2: keluar."
 
 #: src/screens/groups.rs:352
+#, fuzzy
 msgid "Auto turns it on below this battery."
-msgstr ""
+msgstr "Auto nyala di bawah baterai ini."
 
 #: src/screens/groups.rs:355
+#, fuzzy
 msgid "Transmit when you talk."
-msgstr ""
+msgstr "TX saat Anda bicara."
 
 #: src/screens/groups.rs:356
+#, fuzzy
 msgid "Higher needs a louder voice: 1 keys easiest."
-msgstr ""
+msgstr "Makin tinggi butuh suara keras: 1 paling mudah."
 
 #: src/screens/groups.rs:357
+#, fuzzy
 msgid "Hang time after speech."
-msgstr ""
+msgstr "Waktu tunda setelah bicara."
 
 #: src/screens/groups.rs:361
+#, fuzzy
 msgid "1-12, higher is louder on air (10-12 for quiet mics)."
-msgstr ""
+msgstr "1-12, makin tinggi makin keras (10-12 untuk mic pelan)."
 
 #: src/screens/groups.rs:362
+#, fuzzy
 msgid "A speaker mic's own gain: 1-12, higher is louder."
-msgstr ""
+msgstr "Gain speaker mic: 1-12, makin tinggi makin keras."
 
 #: src/screens/groups.rs:365
+#, fuzzy
 msgid "Type and send DTMF."
-msgstr ""
+msgstr "Ketik dan kirim DTMF."
 
 #: src/screens/groups.rs:366
+#, fuzzy
 msgid "16 stored sequences."
-msgstr ""
+msgstr "16 urutan tersimpan."
 
 #: src/screens/groups.rs:367
+#, fuzzy
 msgid "Each tone and each gap."
-msgstr ""
+msgstr "Tiap nada dan jeda."
 
 #: src/screens/groups.rs:368
+#, fuzzy
 msgid "Hear the digits you send."
-msgstr ""
+msgstr "Dengar angka yang dikirim."
 
 #: src/screens/groups.rs:369
+#, fuzzy
 msgid "Wait after key-up so a repeater opens."
-msgstr ""
+msgstr "Tunggu setelah TX agar repeater buka."
 
 #: src/screens/groups.rs:372
+#, fuzzy
 msgid "For APRS, CW ID, power-on message."
-msgstr ""
+msgstr "Untuk APRS, ID CW, pesan nyala."
 
 #: src/screens/groups.rs:373
+#, fuzzy
 msgid "Send your callsign in CW."
-msgstr ""
+msgstr "Kirim callsign dalam CW."
 
 #: src/screens/groups.rs:376
+#, fuzzy
 msgid "CTCSS/DCS strength: raise for a deaf repeater."
-msgstr ""
+msgstr "Kuat CTCSS/DCS: naikkan untuk repeater tuli."
 
 #: src/screens/groups.rs:377
+#, fuzzy
 msgid "Receive, transmit or both."
-msgstr ""
+msgstr "Terima, TX atau keduanya."
 
 #: src/screens/groups.rs:378
+#, fuzzy
 msgid "55 Hz or a phase shift."
-msgstr ""
+msgstr "55 Hz atau geser fase."
 
 #: src/screens/groups.rs:379
+#, fuzzy
 msgid "Transmit beyond the amateur bands."
-msgstr ""
+msgstr "TX di luar band amatir."
 
 #: src/screens/groups.rs:380
+#, fuzzy
 msgid "Key with no RF out: bench tests."
-msgstr ""
+msgstr "Kunci tanpa RF keluar: tes bench."
 
 #: src/screens/groups.rs:381
+#, fuzzy
 msgid "300 Hz cut on transmit. Off: more bass (not with a tone)."
-msgstr ""
+msgstr "Potong 300 Hz saat TX. Off: bass lebih (tidak dgn nada)."
 
 #: src/screens/groups.rs:382
+#, fuzzy
 msgid "Treble lift on transmit, as FM expects. Off: flatter."
-msgstr ""
+msgstr "Angkat treble saat TX, sesuai FM. Off: lebih datar."
 
 #: src/screens/groups.rs:383
+#, fuzzy
 msgid "300 Hz cut on receive. Off: more bass (not with a tone)."
-msgstr ""
+msgstr "Potong 300 Hz saat RX. Off: bass lebih (tidak dgn nada)."
 
 #: src/screens/groups.rs:384
+#, fuzzy
 msgid "Treble cut on receive, as FM expects. Off: brighter."
-msgstr ""
+msgstr "Potong treble saat RX, sesuai FM. Off: lebih cerah."
 
 #: src/screens/groups.rs:387
+#, fuzzy
 msgid "Lock the keys after a time."
-msgstr ""
+msgstr "Kunci tombol setelah waktu tertentu."
 
 #: src/screens/groups.rs:388
+#, fuzzy
 msgid "Each key's code, name and press."
-msgstr ""
+msgstr "Kode, nama dan tekanan tiap tombol."
 
 #: src/screens/groups.rs:389
+#, fuzzy
 msgid "What holding each digit on home does."
-msgstr ""
+msgstr "Fungsi tahan tiap angka di beranda."
 
 #: src/screens/groups.rs:390
+#, fuzzy
 msgid "Slot B transmits on slot B; Off does nothing."
-msgstr ""
+msgstr "Slot B TX di slot B; Off tak berbuat apa-apa."
 
 #: src/screens/groups.rs:393
+#, fuzzy
 msgid "The Bluetooth link to Ferrite Console."
-msgstr ""
+msgstr "Link Bluetooth ke Ferrite Console."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:393
+#, fuzzy
 msgctxt "rm08"
 msgid "The Bluetooth module on or off (also 0 3 9 1)."
-msgstr ""
+msgstr "Modul Bluetooth on/off (juga 0 3 9 1)."
 
 #: src/screens/groups.rs:394
+#, fuzzy
 msgid "Cable and Bluetooth now."
-msgstr ""
+msgstr "Kabel dan Bluetooth sekarang."
 
 #: src/screens/groups.rs:395
+#, fuzzy
 msgid "Auto, link or terminal; KISS is 0 5 8."
-msgstr ""
+msgstr "Auto, link atau terminal; KISS di 0 5 8."
 
 #: src/screens/groups.rs:398
+#, fuzzy
 msgid "Ask for the PIN at power on, or unlock too."
-msgstr ""
+msgstr "Minta PIN saat nyala, atau juga buka kunci."
 
 #: src/screens/groups.rs:399
+#, fuzzy
 msgid "Hide VFO and editing."
-msgstr ""
+msgstr "Sembunyikan VFO dan edit."
 
 #: src/screens/groups.rs:400
+#, fuzzy
 msgid "Type a new PIN; the old one first."
-msgstr ""
+msgstr "Ketik PIN baru; PIN lama dulu."
 
 #: src/screens/groups.rs:403
+#, fuzzy
 msgid "The first-boot questions."
-msgstr ""
+msgstr "Pertanyaan boot pertama."
 
 #: src/screens/groups.rs:404
+#, fuzzy
 msgid "Everything but calibration."
-msgstr ""
+msgstr "Semua kecuali kalibrasi."
 
 #: src/screens/groups.rs:407
+#, fuzzy
 msgid "Thresholds per band."
-msgstr ""
+msgstr "Ambang per band."
 
 #: src/screens/groups.rs:408
+#, fuzzy
 msgid "The factory calibration, read only."
-msgstr ""
+msgstr "Kalibrasi pabrik, hanya baca."
 
 #: src/screens/groups.rs:409
+#, fuzzy
 msgid "Fast only while needed, or always."
-msgstr ""
+msgstr "Cepat hanya saat perlu, atau selalu."
 
 #: src/screens/groups.rs:515
+#, fuzzy
 msgid "KISS waits. Bluetooth is off: 0 9 2 1."
-msgstr ""
+msgstr "KISS menunggu. Bluetooth mati: 0 9 2 1."
 
 #: src/screens/groups.rs:1787
+#, fuzzy
 msgid "with that number"
-msgstr ""
+msgstr "dengan nomor itu"
 
 #: src/screens/hf.rs:620
+#, fuzzy
 msgid "AM below 18 MHz only"
-msgstr ""
+msgstr "AM hanya di bawah 18 MHz"
 
 #: src/screens/hf.rs:714
+#, fuzzy
 msgid "Knob step: AM 1-10 kHz."
-msgstr ""
+msgstr "Step knob: AM 1-10 kHz."
 
 #: src/screens/hf.rs:715
+#, fuzzy
 msgid "The receiver's filter."
-msgstr ""
+msgstr "Filter penerima."
 
 #: src/screens/hf.rs:717
+#, fuzzy
 msgid "The last 10 frequencies. # clears."
-msgstr ""
+msgstr "10 frekuensi terakhir. # hapus."
 
 #: src/screens/home/mod.rs:437
+#, fuzzy
 msgid "APRS, watch on"
-msgstr ""
+msgstr "APRS, pantau aktif"
 
 #: src/screens/home/mod.rs:439
+#, fuzzy
 msgid "# pauses it"
-msgstr ""
+msgstr "# menjeda"
 
 #: src/screens/home/mod.rs:760
+#, fuzzy
 msgid "V/M: channel"
-msgstr ""
+msgstr "V/M: kanal"
 
 #: src/ui/rm08/info.rs:82
+#, fuzzy
 msgid "Live: CPU is the share of the last 10 s the MCU was awake; RAM is the statics and the stack's peak since power-on; Clock is the MCU's speed now and its switches."
-msgstr ""
+msgstr "Live: CPU = porsi 10 dtk terakhir MCU bangun; RAM = statis dan puncak stack sejak nyala; Clock = kecepatan MCU kini dan pergantiannya."
 
 #: src/ui/rm08/info.rs:88
+#, fuzzy
 msgid "A failed check never stops receive. Transmit needs the MCU and calibration checks to pass."
-msgstr ""
+msgstr "Cek gagal tak hentikan RX. TX butuh cek MCU dan kalibrasi lolos."
 
 #: src/ui/rm08/info.rs:107
+#, fuzzy
 msgid "Read only: Ferrite never writes the factory calibration. A failed check locks transmit on every band."
-msgstr ""
+msgstr "Hanya baca: Ferrite tak pernah tulis kalibrasi pabrik. Cek gagal kunci TX di semua band."
 
 #: src/ui/rm08/info.rs:113
+#, fuzzy
 msgid "Noise open, ceiling, RSSI open, glitch and hysteresis per band come from the calibration. Editing comes later."
-msgstr ""
+msgstr "Noise open, ceiling, RSSI open, glitch dan histeresis per band dari kalibrasi. Edit menyusul."
 
 #: src/ui/rm08/info.rs:119
+#, fuzzy
 msgid "Add it with Ferrite Console, from your stock backup or Radtel's update file. Without it HF mode has AM only."
-msgstr ""
+msgstr "Tambahkan dgn Ferrite Console, dari backup stok atau file update Radtel. Tanpa itu HF hanya AM."
 
 #: src/ui/rm08/info.rs:133
+#, fuzzy
 msgid "Callers connect to your callsign-SSID at 1200 baud to leave and read mail. Settings come with the packet station."
-msgstr ""
+msgstr "Pemanggil konek ke callsign-SSID Anda di 1200 baud untuk tinggal dan baca surat. Pengaturan ikut stasiun paket."
 
 #: src/ui/rt950/info.rs:106
+#, fuzzy
 msgid "Import it from your own stock firmware with the flasher (--ssb-from) or Ferrite Console. Without it HF mode has AM only."
-msgstr ""
+msgstr "Impor dari firmware stok Anda dgn flasher (--ssb-from) atau Ferrite Console. Tanpa itu HF hanya AM."
 
 #: src/ui/rt950xl/info.rs:75
+#, fuzzy
 msgid "CPU: the last 10 s. RAM: the most since power-on. Clock: its speed now, its switches."
-msgstr ""
+msgstr "CPU: 10 dtk terakhir. RAM: maks sejak nyala. Clock: kecepatan kini, pergantian."
 
 #: src/screens/link.rs:159
+#, fuzzy
 msgid "Ferrite Console connects by cable or Bluetooth."
-msgstr ""
+msgstr "Ferrite Console konek via kabel atau Bluetooth."
 
 #: src/screens/map.rs:372
+#, fuzzy
 msgid "not while transmitting"
-msgstr ""
+msgstr "tidak saat TX"
 
 #: src/screens/map.rs:412
+#, fuzzy
 msgid "Slot A or B?"
-msgstr ""
+msgstr "Slot A atau B?"
 
 #: src/screens/msgs.rs:174
+#, fuzzy
 msgid "MENU 0 8 6 1"
-msgstr ""
+msgstr "MENU 0 8 6 1"
 
 #: src/screens/msgs.rs:177
+#, fuzzy
 msgid "4 messages sending"
-msgstr ""
+msgstr "4 pesan dikirim"
 
 #: src/screens/msgs.rs:183
+#, fuzzy
 msgid "try again"
-msgstr ""
+msgstr "coba lagi"
 
 #: src/screens/msgs.rs:982
+#, fuzzy
 msgid "the comment limit"
-msgstr ""
+msgstr "batas komentar"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/msgs.rs:982
+#, fuzzy
 msgctxt "rm08"
 msgid "comment limit"
-msgstr ""
+msgstr "batas komentar"
 
 #: src/screens/msgs.rs:984
+#, fuzzy
 msgid "the reply limit"
-msgstr ""
+msgstr "batas balasan"
 
 #: src/screens/msgs.rs:986
+#, fuzzy
 msgid "the APRS limit"
-msgstr ""
+msgstr "batas APRS"
 
 #: src/screens/msgs.rs:1003
+#, fuzzy
 msgid "# to spell it"
-msgstr ""
+msgstr "# untuk mengeja"
 
 #: src/screens/msgs.rs:1175
+#, fuzzy
 msgid "no APRS"
-msgstr ""
+msgstr "tanpa APRS"
 
 #: src/screens/msgs.rs:1179
+#, fuzzy
 msgid "add a recipient"
-msgstr ""
+msgstr "tambah penerima"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/msgs.rs:1179
+#, fuzzy
 msgctxt "rm08"
 msgid "add a callsign"
-msgstr ""
+msgstr "tambah callsign"
 
 #: src/screens/msgs.rs:1179
+#, fuzzy
 msgid "write a message"
-msgstr ""
+msgstr "tulis pesan"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/msgs.rs:1179
+#, fuzzy
 msgctxt "rm08"
 msgid "type a message"
-msgstr ""
+msgstr "ketik pesan"
 
 #: src/screens/msgs.rs:1358
+#, fuzzy
 msgid "kept"
-msgstr ""
+msgstr "disimpan"
 
 #: src/screens/nav.rs:659
+#, fuzzy
 msgid "channel editor"
-msgstr ""
+msgstr "editor kanal"
 
 #: src/screens/opts.rs:112
+#, fuzzy
 msgid "Clears the log's new count"
-msgstr ""
+msgstr "Hapus hitungan baru di log"
 
 #: src/screens/opts.rs:113
+#, fuzzy
 msgid "All events, unread ones too"
-msgstr ""
+msgstr "Semua kejadian, termasuk belum dibaca"
 
 #: src/screens/opts.rs:114
+#, fuzzy
 msgid "Pagers, DTMF, popups, weather"
-msgstr ""
+msgstr "Pager, DTMF, popup, cuaca"
 
 #: src/screens/opts.rs:117
+#, fuzzy
 msgid "Recipient, then the text"
-msgstr ""
+msgstr "Penerima, lalu teks"
 
 #: src/screens/opts.rs:118
+#, fuzzy
 msgid "The nine shown on an empty message"
-msgstr ""
+msgstr "Sembilan yang tampil di pesan kosong"
 
 #: src/screens/opts.rs:119
+#, fuzzy
 msgid "Saved stations and their names"
-msgstr ""
+msgstr "Stasiun tersimpan dan namanya"
 
 #: src/screens/opts.rs:120
+#, fuzzy
 msgid "Clears the unread count"
-msgstr ""
+msgstr "Hapus hitungan belum dibaca"
 
 #: src/screens/opts.rs:121
+#, fuzzy
 msgid "Inbox and sent, unread too"
-msgstr ""
+msgstr "Masuk, terkirim, belum dibaca"
 
 #: src/screens/opts.rs:122
+#, fuzzy
 msgid "Ringer, path, beacons"
-msgstr ""
+msgstr "Dering, path, beacon"
 
 #: src/screens/opts.rs:124
+#, fuzzy
 msgid "Tries after the first, until an ack"
-msgstr ""
+msgstr "Coba setelah pertama, hingga ack"
 
 #: src/screens/opts.rs:127
+#, fuzzy
 msgid "This one only, either way"
-msgstr ""
+msgstr "Hanya ini, arah mana pun"
 
 #: src/screens/opts.rs:128
+#, fuzzy
 msgid "All with this station"
-msgstr ""
+msgstr "Semua dengan stasiun ini"
 
 #: src/screens/opts.rs:134
+#, fuzzy
 msgid "No more tries; it stays, cancelled"
-msgstr ""
+msgstr "Tak dicoba lagi; tetap ada, batal"
 
 #: src/screens/opts.rs:143
+#, fuzzy
 msgid "As a new message, tried afresh"
-msgstr ""
+msgstr "Sebagai pesan baru, dicoba ulang"
 
 #: src/screens/opts.rs:153
+#, fuzzy
 msgid "A waypoint at this fix"
-msgstr ""
+msgstr "Waypoint di fix ini"
 
 #: src/screens/opts.rs:154
+#, fuzzy
 msgid "Distance and bearing to each"
-msgstr ""
+msgstr "Jarak dan arah ke tiap titik"
 
 #: src/screens/opts.rs:155
+#, fuzzy
 msgid "On or off, format, units, time zone"
-msgstr ""
+msgstr "On/off, format, satuan, zona waktu"
 
 #: src/screens/opts.rs:157
+#, fuzzy
 msgid "Bars, step, speed, trigger, waterfall"
-msgstr ""
+msgstr "Bar, step, kecepatan, pemicu, waterfall"
 
 #: src/screens/opts.rs:164
+#, fuzzy
 msgid "Inbox, sent and compose"
-msgstr ""
+msgstr "Masuk, terkirim dan tulis"
 
 #: src/screens/opts.rs:165
+#, fuzzy
 msgid "Stations heard, newest first"
-msgstr ""
+msgstr "Stasiun terdengar, terbaru dulu"
 
 #: src/screens/opts.rs:166
+#, fuzzy
 msgid "Your beacons and who repeated them"
-msgstr ""
+msgstr "Beacon Anda dan yang mengulangnya"
 
 #: src/screens/opts.rs:167
+#, fuzzy
 msgid "Sends your position once (needs a callsign)"
-msgstr ""
+msgstr "Kirim posisi sekali (perlu callsign)"
 
 #: src/screens/opts.rs:168
+#, fuzzy
 msgid "Everything decoded and logged"
-msgstr ""
+msgstr "Semua yang didekode dan dicatat"
 
 #: src/screens/opts.rs:169
+#, fuzzy
 msgid "Stations return when heard"
-msgstr ""
+msgstr "Stasiun kembali saat terdengar"
 
 #: src/screens/opts.rs:170
+#, fuzzy
 msgid "Beacon, path, symbol, frequency"
-msgstr ""
+msgstr "Beacon, path, simbol, frekuensi"
 
 #: src/screens/opts.rs:172
+#, fuzzy
 msgid "Every packet heard lately, newest first"
-msgstr ""
+msgstr "Semua paket terdengar, terbaru dulu"
 
 #: src/screens/opts.rs:173
+#, fuzzy
 msgid "Stations and channels around you"
-msgstr ""
+msgstr "Stasiun dan kanal di sekitar Anda"
 
 #: src/screens/opts.rs:177
+#, fuzzy
 msgid "Pages heard, newest first"
-msgstr ""
+msgstr "Page terdengar, terbaru dulu"
 
 #: src/screens/opts.rs:179
+#, fuzzy
 msgid "Only this capcode; # in it clears"
-msgstr ""
+msgstr "Hanya capcode ini; # di dalam hapus"
 
 #: src/screens/opts.rs:180
+#, fuzzy
 msgid "Decode, frequency, capcode"
-msgstr ""
+msgstr "Dekode, frekuensi, capcode"
 
 #: src/screens/opts.rs:182
+#, fuzzy
 msgid "Hidden channels stay reachable by number"
-msgstr ""
+msgstr "Kanal tersembunyi tetap via nomor"
 
 #: src/screens/opts.rs:185
+#, fuzzy
 msgid "A waypoint at a square's centre: FN31pr"
-msgstr ""
+msgstr "Waypoint di tengah kotak: FN31pr"
 
 #: src/screens/opts.rs:186
+#, fuzzy
 msgid "Off, 50 m to 1 km from the one you go to"
-msgstr ""
+msgstr "Off, 50 m s/d 1 km dari tujuan"
 
 #: src/screens/opts.rs:187
+#, fuzzy
 msgid "This waypoint, used when there's no fix"
-msgstr ""
+msgstr "Waypoint ini, dipakai bila tanpa fix"
 
 #: src/screens/opts.rs:188
+#, fuzzy
 msgid "Fix, satellites, grid square"
-msgstr ""
+msgstr "Fix, satelit, grid square"
 
 #: src/screens/opts.rs:189
+#, fuzzy
 msgid "This one; the rest move up"
-msgstr ""
+msgstr "Yang ini; sisanya naik"
 
 #: src/screens/opts.rs:192
+#, fuzzy
 msgid "Write this station a message"
-msgstr ""
+msgstr "Tulis pesan ke stasiun ini"
 
 #: src/screens/opts.rs:193
+#, fuzzy
 msgid "Its callsign and a name; renames a saved one"
-msgstr ""
+msgstr "Callsign dan nama; ganti nama tersimpan"
 
 #: src/screens/opts.rs:194
+#, fuzzy
 msgid "Its last position, named with its callsign"
-msgstr ""
+msgstr "Posisi terakhir, bernama callsign-nya"
 
 #: src/screens/opts.rs:197
+#, fuzzy
 msgid "Up to 12 characters"
-msgstr ""
+msgstr "Maks 12 karakter"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/opts.rs:197
+#, fuzzy
 msgctxt "rm08"
 msgid "Up to 12 letters"
-msgstr ""
+msgstr "Maks 12 huruf"
 
 #: src/screens/opts.rs:198
+#, fuzzy
 msgid "Contact goes; messages stay"
-msgstr ""
+msgstr "Kontak hilang; pesan tetap"
 
 #: src/screens/opts.rs:199
+#, fuzzy
 msgid "Its page, when it is in the heard list"
-msgstr ""
+msgstr "Halamannya, bila ada di daftar terdengar"
 
 #: src/screens/opts.rs:468
+#, fuzzy
 msgid "waiting for GPS fix"
-msgstr ""
+msgstr "menunggu fix GPS"
 
 #: src/screens/opts.rs:470
+#, fuzzy
 msgid "done"
-msgstr ""
+msgstr "selesai"
 
 #: src/screens/pin.rs:157
+#, fuzzy
 msgid "4 to 6 digits"
-msgstr ""
+msgstr "4 s/d 6 angka"
 
 #: src/screens/pin.rs:164
+#, fuzzy
 msgid "type it again"
-msgstr ""
+msgstr "ketik lagi"
 
 #: src/screens/posentry.rs:247
+#, fuzzy
 msgid "wait for a lock"
-msgstr ""
+msgstr "tunggu kunci"
 
 #: src/screens/posentry.rs:285
+#, fuzzy
 msgid "none"
-msgstr ""
+msgstr "nihil"
 
 #: src/screens/posentry.rs:318
+#, fuzzy
 msgid "OK keeps the current GPS fix as the fixed position."
-msgstr ""
+msgstr "OK simpan fix GPS kini sebagai posisi tetap."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/posentry.rs:318
+#, fuzzy
 msgctxt "rm08"
 msgid "Push keeps the GPS fix."
-msgstr ""
+msgstr "Push simpan fix GPS."
 
 #: src/screens/posentry.rs:320
+#, fuzzy
 msgid "OK types a grid square: its centre is used. # clears it."
-msgstr ""
+msgstr "OK ketik grid square: tengahnya dipakai. # hapus."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/posentry.rs:320
+#, fuzzy
 msgctxt "rm08"
 msgid "Push types a grid square."
-msgstr ""
+msgstr "Push ketik grid square."
 
 #: src/screens/posentry.rs:322
+#, fuzzy
 msgid "Used when there is no GPS fix (APRS, Nearby). # clears it."
-msgstr ""
+msgstr "Dipakai bila tanpa fix GPS (APRS, Terdekat). # hapus."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/posentry.rs:322
+#, fuzzy
 msgctxt "rm08"
 msgid "Used if no GPS fix. # clears"
-msgstr ""
+msgstr "Dipakai bila tanpa fix. # hapus"
 
 #: src/ui/rm08/quick.rs:156
+#, fuzzy
 msgid "Your broadcast channels: OK plays one."
-msgstr ""
+msgstr "Kanal siaran Anda: OK putar satu."
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/quick.rs:156
+#, fuzzy
 msgctxt "rm08"
 msgid "Your broadcast channels: Push or MENU plays one."
-msgstr ""
+msgstr "Kanal siaran Anda: Push atau MENU putar."
 
 #: src/ui/rm08/quick.rs:157
+#, fuzzy
 msgid "Every setting, by group."
-msgstr ""
+msgstr "Semua pengaturan, per grup."
 
 #: src/screens/samecodes.rs:99
+#, fuzzy
 msgid "six digits, not all 0"
-msgstr ""
+msgstr "enam angka, tak semua 0"
 
 #: src/ui/rm08/samecodes.rs:50
+#, fuzzy
 msgid "None set: every warning shows. Six digits each."
-msgstr ""
+msgstr "Tak diatur: semua peringatan tampil. Enam angka tiap kode."
 
 #: src/ui/rm08/samecodes.rs:52
+#, fuzzy
 msgid "A warning shows when one of its areas is here."
-msgstr ""
+msgstr "Peringatan tampil bila satu areanya di sini."
 
 #: src/screens/sat.rs:599
+#, fuzzy
 msgid "Both sides, or the 70 cm side only"
-msgstr ""
+msgstr "Kedua sisi, atau sisi 70 cm saja"
 
 #: src/screens/sat.rs:600
+#, fuzzy
 msgid "Low to start: a Yagi needs little"
-msgstr ""
+msgstr "Rendah dulu: Yagi butuh sedikit"
 
 #: src/screens/sat.rs:601
+#, fuzzy
 msgid "Half mutes the downlink while you talk"
-msgstr ""
+msgstr "Half bisukan downlink saat bicara"
 
 #: src/screens/sat.rs:602
+#, fuzzy
 msgid "Which mode PTT and the page use"
-msgstr ""
+msgstr "Mode untuk PTT dan halaman"
 
 #: src/screens/sat.rs:603
+#, fuzzy
 msgid "Downlink fine tune; OK sets it to 0"
-msgstr ""
+msgstr "Fine tune downlink; OK set ke 0"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/sat.rs:603
+#, fuzzy
 msgctxt "rm08"
 msgid "Downlink fine tune; Push or MENU sets it to 0"
-msgstr ""
+msgstr "Fine tune downlink; Push atau MENU set ke 0"
 
 #: src/screens/sat.rs:604
+#, fuzzy
 msgid "Every satellite: passes peaking lower aren't listed"
-msgstr ""
+msgstr "Semua satelit: lintasan lebih rendah tak dicantumkan"
 
 #: src/screens/save.rs:274
+#, fuzzy
 msgid "zone full (256)"
-msgstr ""
+msgstr "zona penuh (256)"
 
 #: src/ui/rm08/save.rs:76
+#, fuzzy
 msgid "OK: type the name. It can stay empty."
-msgstr ""
+msgstr "OK: ketik nama. Boleh kosong."
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/save.rs:76
+#, fuzzy
 msgctxt "rm08"
 msgid "Push or MENU: type the name. It can stay empty."
-msgstr ""
+msgstr "Push atau MENU: ketik nama. Boleh kosong."
 
 #: src/ui/rm08/save.rs:77
+#, fuzzy
 msgid "OK: type it. The shift follows the band."
-msgstr ""
+msgstr "OK: ketik. Shift ikut band."
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/save.rs:77
+#, fuzzy
 msgctxt "rm08"
 msgid "Push or MENU: type it. Shift follows the band."
-msgstr ""
+msgstr "Push atau MENU: ketik. Shift ikut band."
 
 #: src/ui/rm08/save.rs:78
+#, fuzzy
 msgid "Knob: the next free number."
-msgstr ""
+msgstr "Knob: nomor kosong berikutnya."
 
 #: src/ui/rm08/save.rs:79
+#, fuzzy
 msgid "Knob: another zone, or none."
-msgstr ""
+msgstr "Knob: zona lain, atau tanpa."
 
 #: src/ui/rm08/save.rs:80
+#, fuzzy
 msgid "Knob: change it. #: back to the usual one."
-msgstr ""
+msgstr "Knob: ubah. #: kembali ke biasa."
 
 #: src/ui/rm08/save.rs:81
+#, fuzzy
 msgid "OK saves it."
-msgstr ""
+msgstr "OK simpan."
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/save.rs:81
+#, fuzzy
 msgctxt "rm08"
 msgid "Push or MENU saves it."
-msgstr ""
+msgstr "Push atau MENU simpan."
 
 #: src/screens/scan.rs:260
+#, fuzzy
 msgid "48 per preset"
-msgstr ""
+msgstr "48 per preset"
 
 #: src/screens/scan.rs:545
+#, fuzzy
 msgid "OK goes to that channel."
-msgstr ""
+msgstr "OK ke kanal itu."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/scan.rs:545
+#, fuzzy
 msgctxt "rm08"
 msgid "Push or MENU: go there."
-msgstr ""
+msgstr "Push atau MENU: ke sana."
 
 #: src/screens/scan.rs:545
+#, fuzzy
 msgid "OK tunes the VFO there; hold 9 saves it."
-msgstr ""
+msgstr "OK tune VFO ke sana; tahan 9 simpan."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/scan.rs:545
+#, fuzzy
 msgctxt "rm08"
 msgid "Push: VFO; hold 9 saves it."
-msgstr ""
+msgstr "Push: VFO; tahan 9 simpan."
 
 #: src/screens/scan.rs:562
+#, fuzzy
 msgid "* skips it once"
-msgstr ""
+msgstr "* lewati sekali"
 
 #: src/screens/scan.rs:607
+#, fuzzy
 msgid "for this scan"
-msgstr ""
+msgstr "untuk scan ini"
 
 #: src/screens/scanlists.rs:50
+#, fuzzy
 msgid "Knob 100 kHz, left and right 1 MHz"
-msgstr ""
+msgstr "Knob 100 kHz, kiri-kanan 1 MHz"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/scanlists.rs:50
+#, fuzzy
 msgctxt "rm08"
 msgid "Knob 100 kHz, BAND 1 MHz up"
-msgstr ""
+msgstr "Knob 100 kHz, BAND 1 MHz naik"
 
 #: src/screens/scanlists.rs:52
+#, fuzzy
 msgid "The scan's step through the range"
-msgstr ""
+msgstr "Step scan dalam rentang"
 
 #: src/screens/scanlists.rs:53
+#, fuzzy
 msgid "FM wide, NFM narrow or AM (VFO-20)"
-msgstr ""
+msgstr "FM lebar, NFM sempit atau AM (VFO-20)"
 
 #: src/screens/scanlists.rs:54
+#, fuzzy
 msgid "Global follows MENU 0 1 2; or this range's own"
-msgstr ""
+msgstr "Global ikut MENU 0 1 2; atau milik rentang ini"
 
 #: src/screens/scanlists.rs:55
+#, fuzzy
 msgid "Never stopped on (up to 48); * on a hit adds"
-msgstr ""
+msgstr "Tak pernah berhenti (maks 48); * saat kena tambah"
 
 #: src/ui/rm08/scanlists.rs:88
+#, fuzzy
 msgid "Crosses 64 MHz: a scan of it is refused (SCAN-14)"
-msgstr ""
+msgstr "Lewat 64 MHz: scan ditolak (SCAN-14)"
 
 #: src/ui/rm08/scanlists.rs:90
+#, fuzzy
 msgid "Spans more than one band"
-msgstr ""
+msgstr "Lebih dari satu band"
 
 #: src/screens/scope.rs:404
+#, fuzzy
 msgid "SIDE1 at the marker"
-msgstr ""
+msgstr "SIDE1 di penanda"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/scope.rs:404
+#, fuzzy
 msgctxt "rm08"
 msgid "P1 at the marker"
-msgstr ""
+msgstr "P1 di penanda"
 
 #: src/screens/setup.rs:45
+#, fuzzy
 msgid "A few questions, one per page. Each has a default, so OK on every page gives a working radio. OK goes on, BACK goes back, # skips the rest (where you type, # changes the letters)."
-msgstr ""
+msgstr "Beberapa pertanyaan, satu per halaman. Tiap ada bawaan, jadi OK di tiap halaman beri radio siap pakai. OK lanjut, BACK kembali, # lewati sisanya (saat mengetik, # ganti huruf)."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/setup.rs:45
+#, fuzzy
 msgctxt "rm08"
 msgid "A few questions, one per page. Each has a default, so Push or MENU on every page gives a working radio. Push or MENU goes on, EXIT goes back, # skips the rest (where you type, # changes the letters)."
-msgstr ""
+msgstr "Beberapa pertanyaan, satu per halaman. Tiap ada bawaan, jadi Push atau MENU di tiap halaman beri radio siap pakai. Push atau MENU lanjut, EXIT kembali, # lewati sisanya (saat mengetik, # ganti huruf)."
 
 #: src/screens/setup.rs:50
+#, fuzzy
 msgid "For APRS, CW ID and the power-on message. May be left empty (MENU 0 8 6 1)."
-msgstr ""
+msgstr "Untuk APRS, ID CW dan pesan nyala. Boleh kosong (MENU 0 8 6 1)."
 
 #: src/screens/setup.rs:53
+#, fuzzy
 msgid "Where you may transmit, and defaults like weather alerts."
-msgstr ""
+msgstr "Di mana boleh TX, dan bawaan seperti peringatan cuaca."
 
 #: src/screens/setup.rs:56
+#, fuzzy
 msgid "Optional. Boot screen (MENU 0 7 3 3) can show it; later, edit it in Ferrite Console."
-msgstr ""
+msgstr "Opsional. Layar boot (MENU 0 7 3 3) bisa menampilkannya; edit nanti di Ferrite Console."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/setup.rs:56
+#, fuzzy
 msgctxt "xl"
 msgid "Optional: the boot screen can show it (MENU 0 7 3 3); edit in Ferrite Console."
-msgstr ""
+msgstr "Opsional: layar boot bisa tampilkan (MENU 0 7 3 3); edit di Ferrite Console."
 
 #: src/screens/setup.rs:59
+#, fuzzy
 msgid "Time zone, clock and units. The GPS sets the time once it has a fix."
-msgstr ""
+msgstr "Zona waktu, jam dan satuan. GPS atur jam setelah fix."
 
 #: src/screens/setup.rs:60
+#, fuzzy
 msgid "What home shows, and the colours."
-msgstr ""
+msgstr "Isi beranda, dan warnanya."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/setup.rs:60
+#, fuzzy
 msgctxt "rm08"
 msgid "Home's layout and colours."
-msgstr ""
+msgstr "Tata letak dan warna beranda."
 
 #: src/screens/setup.rs:63
+#, fuzzy
 msgid "The receivers sleep between checks: deeper lasts longer, but hears a call later."
-msgstr ""
+msgstr "Penerima tidur di antara cek: makin dalam makin awet, tapi panggilan terdengar telat."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/setup.rs:63
+#, fuzzy
 msgctxt "xl"
 msgid "The receivers sleep: deeper lasts longer, hears later."
-msgstr ""
+msgstr "Penerima tidur: makin awet, makin telat."
 
 #: src/screens/setup.rs:84
+#, fuzzy
 msgid "Receivers always on: hears everything, shortest battery life."
-msgstr ""
+msgstr "Penerima selalu nyala: dengar semua, baterai terpendek."
 
 #: src/screens/setup.rs:85
+#, fuzzy
 msgid "On 300 ms, off 500 ms: a signal can be heard up to 0.5 s late."
-msgstr ""
+msgstr "Nyala 300 ms, mati 500 ms: sinyal bisa telat s/d 0,5 dtk."
 
 #: src/screens/setup.rs:86
+#, fuzzy
 msgid "On 180 ms, off 700 ms: a signal can be heard up to 0.7 s late."
-msgstr ""
+msgstr "Nyala 180 ms, mati 700 ms: sinyal bisa telat s/d 0,7 dtk."
 
 #: src/screens/setup.rs:87
+#, fuzzy
 msgid "On 180 ms, off 800 ms: a signal can be heard up to 0.8 s late."
-msgstr ""
+msgstr "Nyala 180 ms, mati 800 ms: sinyal bisa telat s/d 0,8 dtk."
 
 #: src/screens/setup.rs:419
+#, fuzzy
 msgid "No callsign: automatic transmissions stay off. "
-msgstr ""
+msgstr "Tanpa callsign: TX otomatis mati. "
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/setup.rs:419
+#, fuzzy
 msgctxt "xl"
 msgid "No callsign: no automatic TX. "
-msgstr ""
+msgstr "Tanpa callsign: tanpa TX auto. "
 
 #: src/screens/setup.rs:421
+#, fuzzy
 msgid "Add channels with hold 9 on a VFO, or load them with Ferrite Console. Run setup again: MENU 0 9 7 1."
-msgstr ""
+msgstr "Tambah kanal dgn tahan 9 di VFO, atau muat dgn Ferrite Console. Setup lagi: MENU 0 9 7 1."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/setup.rs:421
+#, fuzzy
 msgctxt "rm08"
 msgid "Add channels: hold 9 on a VFO, or Ferrite Console."
-msgstr ""
+msgstr "Tambah kanal: tahan 9 di VFO, atau Ferrite Console."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/setup.rs:421
+#, fuzzy
 msgctxt "xl"
 msgid "Add channels: hold 9 on a VFO, or Ferrite Console. Setup again: MENU 0 9 7 1."
-msgstr ""
+msgstr "Tambah kanal: tahan 9 di VFO, atau Ferrite Console. Setup: MENU 0 9 7 1."
 
 #: src/ui/rm08/setup.rs:104
+#, fuzzy
 msgid "On: transmit outside the amateur bands too. Warns first."
-msgstr ""
+msgstr "On: TX juga di luar band amatir. Ada peringatan."
 
 #: src/ui/rm08/smartbeacon.rs:39
+#, fuzzy
 msgid "Slow rate under the slow speed, fast rate from the fast speed; a turn beacons sooner."
-msgstr ""
+msgstr "Laju lambat di bawah kecepatan lambat, cepat dari kecepatan cepat; belokan beacon lebih awal."
 
 #: src/ui/rm08/smartbeacon.rs:41
+#, fuzzy
 msgid "Used when the beacon mode is Smart."
-msgstr ""
+msgstr "Dipakai bila mode beacon Smart."
 
 #: src/screens/text.rs:402
+#, fuzzy
 msgid "up to 2097151"
-msgstr ""
+msgstr "maks 2097151"
 
 #: src/screens/text.rs:409
+#, fuzzy
 msgid "like 202610081430"
-msgstr ""
+msgstr "seperti 202610081430"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/text.rs:409
+#, fuzzy
 msgctxt "rm08"
 msgid "as 202610081430"
-msgstr ""
+msgstr "mis. 202610081430"
 
 #: src/screens/text.rs:414
+#, fuzzy
 msgid "set"
-msgstr ""
+msgstr "diatur"
 
 #: src/screens/text.rs:423
+#, fuzzy
 msgid "like WIDE1-1,WIDE2-1"
-msgstr ""
+msgstr "seperti WIDE1-1,WIDE2-1"
 
 #: src/screens/text.rs:430
+#, fuzzy
 msgid "like FN31 or FN31PR"
-msgstr ""
+msgstr "seperti FN31 atau FN31PR"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/text.rs:430
+#, fuzzy
 msgctxt "rm08"
 msgid "like FN31PR"
-msgstr ""
+msgstr "seperti FN31PR"
 
 #: src/screens/text.rs:440
+#, fuzzy
 msgid "no room"
-msgstr ""
+msgstr "penuh"
 
 #: src/ui/rm08/text.rs:53
+#, fuzzy
 msgid "Year, month, day, hour, minute: 202610081430. Local time."
-msgstr ""
+msgstr "Tahun, bulan, hari, jam, menit: 202610081430. Waktu lokal."
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/text.rs:53
+#, fuzzy
 msgctxt "rm08"
 msgid "Local year, month, day, hour, minute: 202610081430."
-msgstr ""
+msgstr "Tahun, bulan, hari, jam, menit lokal: 202610081430."
 
 #: src/ui/rm08/text.rs:55
+#, fuzzy
 msgid "The capcode's digits. Empty keeps every capcode."
-msgstr ""
+msgstr "Angka capcode. Kosong = semua capcode."
 
 #: src/ui/rm08/text.rs:57
+#, fuzzy
 msgid "* alone: everyone. VE7*: every call starting VE7. Else one callsign-SSID."
-msgstr ""
+msgstr "* saja: semua. VE7*: semua call awalan VE7. Selain itu satu callsign-SSID."
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/text.rs:57
+#, fuzzy
 msgctxt "rm08"
 msgid "* is everyone; VE7* every VE7 call; or one callsign-SSID."
-msgstr ""
+msgstr "* semua; VE7* semua call VE7; atau satu callsign-SSID."
 
 #: src/ui/rm08/text.rs:59
+#, fuzzy
 msgid "Like WIDE1-1,WIDE2-1: up to 2 entries, * between."
-msgstr ""
+msgstr "Seperti WIDE1-1,WIDE2-1: maks 2 entri, * di antaranya."
 
 #: src/ui/rm08/text.rs:61
+#, fuzzy
 msgid "Tap a key again for its next letter. Capitals only."
-msgstr ""
+msgstr "Tekan lagi untuk huruf berikut. Hanya huruf besar."
 
 #: src/ui/rm08/text.rs:63
+#, fuzzy
 msgid "Tap a key again for its next letter; # changes case, * is a space."
-msgstr ""
+msgstr "Tekan lagi untuk huruf berikut; # ganti kapital, * spasi."
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/text.rs:63
+#, fuzzy
 msgctxt "rm08"
 msgid "Tap again for the next letter; # changes case, * is a space."
-msgstr ""
+msgstr "Tekan lagi untuk huruf berikut; # kapital, * spasi."
 
 #: src/ui/rm08/tones.rs:79
+#, fuzzy
 msgid "Below: end tone and tail."
-msgstr ""
+msgstr "Di bawah: nada akhir dan tail."
 
 #: src/ui/rm08/tones.rs:79
+#, fuzzy
 msgid "RX and TX are set apart."
-msgstr ""
+msgstr "RX dan TX diatur terpisah."
 
 #: src/ui/rm08/tones.rs:150
+#, fuzzy
 msgid "This channel's end tone and tail removal."
-msgstr ""
+msgstr "Nada akhir dan hapus tail kanal ini."
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/tones.rs:150
+#, fuzzy
 msgctxt "rm08"
 msgid "Its end tone and tail."
-msgstr ""
+msgstr "Nada akhir dan tail-nya."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/ui/rm08/tones.rs:150
+#, fuzzy
 msgctxt "xl"
 msgid "This channel's end tone and tail."
-msgstr ""
+msgstr "Nada akhir dan tail kanal."
 
 #: src/ui/rt950/tones.rs:72
+#, fuzzy
 msgid "RX and TX apart; further down, end tone and tail."
-msgstr ""
+msgstr "RX dan TX terpisah; di bawah, nada akhir dan tail."
 
 #: src/ui/rt950/tones.rs:72
+#, fuzzy
 msgid "RX and TX are set apart: any cross mode is a pair."
-msgstr ""
+msgstr "RX dan TX terpisah: mode silang jadi pasangan."
 
 #: src/screens/transmit.rs:630
+#, fuzzy
 msgid "Region isn't set. To set it:"
-msgstr ""
+msgstr "Wilayah belum diatur. Untuk mengatur:"
 
 #: src/screens/transmit.rs:632
+#, fuzzy
 msgid "To allow any band the radio is calibrated for:"
-msgstr ""
+msgstr "Untuk izinkan band apa pun yang dikalibrasi:"
 
 #: src/screens/transmit.rs:634
+#, fuzzy
 msgid "{} MHz is outside the {} band in {} ({}-{})."
-msgstr ""
+msgstr "{} MHz di luar band {} di {} ({}-{})."
 
 #: src/screens/transmit.rs:636
+#, fuzzy
 msgid "{} MHz is outside every band the radio is calibrated for."
-msgstr ""
+msgstr "{} MHz di luar semua band yang dikalibrasi."
 
 #: src/screens/transmit.rs:636
+#, fuzzy
 msgid "The calibration, read only:"
-msgstr ""
+msgstr "Kalibrasi, hanya baca:"
 
 #: src/screens/transmit.rs:637
+#, fuzzy
 msgid "This channel is receive only."
-msgstr ""
+msgstr "Kanal ini hanya terima."
 
 #: src/screens/transmit.rs:640
+#, fuzzy
 msgid "Busy lockout: the channel is in use."
-msgstr ""
+msgstr "Busy lockout: kanal sedang dipakai."
 
 #: src/screens/transmit.rs:641
+#, fuzzy
 msgid "The battery is below the transmit cut-off."
-msgstr ""
+msgstr "Baterai di bawah batas TX."
 
 #: src/screens/transmit.rs:641
+#, fuzzy
 msgid "Charge it or fit a fresh one. Its level:"
-msgstr ""
+msgstr "Isi daya atau ganti baterai. Levelnya:"
 
 #: src/screens/transmit.rs:647
+#, fuzzy
 msgid "Transmit is locked: the MCU isn't the one this radio has."
-msgstr ""
+msgstr "TX dikunci: MCU bukan milik radio ini."
 
 #: src/screens/transmit.rs:647
+#, fuzzy
 msgid "The check:"
-msgstr ""
+msgstr "Cek:"
 
 #: src/screens/transmit.rs:648
+#, fuzzy
 msgid "Transmit is locked: the calibration is blank."
-msgstr ""
+msgstr "TX dikunci: kalibrasi kosong."
 
 #: src/screens/transmit.rs:652
+#, fuzzy
 msgid "Transmit is locked on this band: its calibration failed a check ({})."
-msgstr ""
+msgstr "TX dikunci di band ini: kalibrasi gagal cek ({})."
 
 #: src/screens/transmit.rs:652
+#, fuzzy
 msgid "The other bands transmit. The check:"
-msgstr ""
+msgstr "Band lain tetap TX. Cek:"
 
 #: src/screens/transmit.rs:657
+#, fuzzy
 msgid "Transmit is locked: a calibration value failed its check ({})."
-msgstr ""
+msgstr "TX dikunci: nilai kalibrasi gagal cek ({})."
 
 #: src/screens/transmit.rs:660
+#, fuzzy
 msgid "Transmit is locked: the calibration couldn't be checked (the store isn't ready)."
-msgstr ""
+msgstr "TX dikunci: kalibrasi tak bisa dicek (store belum siap)."
 
 #: src/screens/transmit.rs:660
+#, fuzzy
 msgid "Turn the radio off and on. The check:"
-msgstr ""
+msgstr "Matikan dan nyalakan radio. Cek:"
 
 #: src/screens/transmit.rs:663
+#, fuzzy
 msgid "Transmit is locked: the calibration changed since Ferrite first read it."
-msgstr ""
+msgstr "TX dikunci: kalibrasi berubah sejak Ferrite pertama baca."
 
 #: src/screens/transmit.rs:663
+#, fuzzy
 msgid "OK on About uses it as it is, if it checks out:"
-msgstr ""
+msgstr "OK di About pakai apa adanya, jika lolos cek:"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/transmit.rs:663
+#, fuzzy
 msgctxt "rm08"
 msgid "Push or MENU on About uses it if it checks out:"
-msgstr ""
+msgstr "Push atau MENU di About pakai jika lolos cek:"
 
 #: src/screens/transmit.rs:665
+#, fuzzy
 msgid "Transmit is locked: a calibration or hardware check failed."
-msgstr ""
+msgstr "TX dikunci: cek kalibrasi atau hardware gagal."
 
 #: src/screens/transmit.rs:665
+#, fuzzy
 msgid "Which check failed:"
-msgstr ""
+msgstr "Cek yang gagal:"
 
 #: src/screens/transmit.rs:668
+#, fuzzy
 msgid "Another transmission is in progress."
-msgstr ""
+msgstr "Transmisi lain sedang berjalan."
 
 #: src/screens/transmit.rs:669
+#, fuzzy
 msgid "Automatic transmit needs a callsign."
-msgstr ""
+msgstr "TX otomatis butuh callsign."
 
 #: src/screens/transmit.rs:669
+#, fuzzy
 msgid "OK sets it, on its own page:"
-msgstr ""
+msgstr "OK mengaturnya, di halamannya:"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/transmit.rs:669
+#, fuzzy
 msgctxt "rm08"
 msgid "Push or MENU sets it, on its own page:"
-msgstr ""
+msgstr "Push atau MENU mengatur, di halamannya:"
 
 #: src/screens/transmit.rs:670
+#, fuzzy
 msgid "This build of Ferrite has no transmit code."
-msgstr ""
+msgstr "Build Ferrite ini tanpa kode TX."
 
 #: src/screens/transmit.rs:670
+#, fuzzy
 msgid "Flash a transmit build. The version:"
-msgstr ""
+msgstr "Flash build TX. Versinya:"
 
 #: src/screens/transmit.rs:671
+#, fuzzy
 msgid "Receive only here: below 18 MHz, USB, LSB and CW are on the SI4732."
-msgstr ""
+msgstr "Hanya terima di sini: di bawah 18 MHz, USB, LSB dan CW di SI4732."
 
 #: src/screens/transmit.rs:672
+#, fuzzy
 msgid "The crossband repeater is running. Any key on its screen stops it."
-msgstr ""
+msgstr "Repeater crossband berjalan. Tombol apa pun di layarnya hentikan."
 
 #: src/screens/transmit.rs:674
+#, fuzzy
 msgid "Split TX needs the HF relay: not allowed with this RX frequency."
-msgstr ""
+msgstr "Split TX butuh relay HF: tak boleh dgn frekuensi RX ini."
 
 #: src/screens/transmit.rs:674
+#, fuzzy
 msgid "Keep RX and TX on the same side of 64 MHz."
-msgstr ""
+msgstr "Jaga RX dan TX di sisi sama dari 64 MHz."
 
 #: src/screens/transmit.rs:676
+#, fuzzy
 msgid "AM is receive only: the radio has no AM modulator."
-msgstr ""
+msgstr "AM hanya terima: radio tanpa modulator AM."
 
 #: src/screens/transmit.rs:677
+#, fuzzy
 msgid "WFM is broadcast FM, receive only. For 25 kHz two-way FM pick FM, for 12.5 kHz NFM."
-msgstr ""
+msgstr "WFM = FM siaran, hanya terima. FM dua arah 25 kHz pilih FM, 12,5 kHz NFM."
 
 #: src/screens/transmit.rs:678
+#, fuzzy
 msgid "An emergency frequency: only a person pressing PTT twice transmits here."
-msgstr ""
+msgstr "Frekuensi darurat: hanya orang yang tekan PTT dua kali bisa TX."
 
 #: src/screens/transmit.rs:679
+#, fuzzy
 msgid "The timeout ended the last transmission. Release PTT, then press it again."
-msgstr ""
+msgstr "Timeout akhiri TX terakhir. Lepas PTT, lalu tekan lagi."
 
 #: src/screens/transmit.rs:680
+#, fuzzy
 msgid "The broadcast receiver was still playing at key-up. Release PTT, then press it again. (TX-24)"
-msgstr ""
+msgstr "Penerima siaran masih main saat TX. Lepas PTT, lalu tekan lagi. (TX-24)"
 
 #: src/screens/transmit.rs:681
+#, fuzzy
 msgid "Console is connected over the cable: PTT is off until it disconnects. (TX-52)"
-msgstr ""
+msgstr "Console terhubung via kabel: PTT mati hingga putus. (TX-52)"
 
 #: src/screens/transmit.rs:682
+#, fuzzy
 msgid "PTT was held at power-on. Release every PTT, then press it again. (SAFE-14)"
-msgstr ""
+msgstr "PTT ditahan saat nyala. Lepas semua PTT, lalu tekan lagi. (SAFE-14)"
 
 #: src/screens/transmit.rs:683
+#, fuzzy
 msgid "The transmitter is cooling after a long time keyed."
-msgstr ""
+msgstr "Pemancar mendingin setelah lama TX."
 
 #: src/screens/transmit.rs:683
+#, fuzzy
 msgid "It transmits again in a few minutes. (TX-31)"
-msgstr ""
+msgstr "Bisa TX lagi beberapa menit lagi. (TX-31)"
 
 #: src/screens/zones.rs:626
+#, fuzzy
 msgid "In the set \"zones in scan all\" scans"
-msgstr ""
+msgstr "Di set \"zones in scan all\" scan"
 
 #: src/screens/zones.rs:627
+#, fuzzy
 msgid "Home's left and right stop on it (CHAN-11)"
-msgstr ""
+msgstr "Kiri dan kanan beranda berhenti di sini (CHAN-11)"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/zones.rs:627
+#, fuzzy
 msgctxt "rm08"
 msgid "Home's BAND key stops on it"
-msgstr ""
+msgstr "Tombol BAND beranda berhenti di sini"
 
 #: src/screens/zones.rs:628
+#, fuzzy
 msgid "Nearest channel first, with a GPS fix"
-msgstr ""
+msgstr "Kanal terdekat dulu, dengan fix GPS"
 
 #: src/screens/zones.rs:629
+#, fuzzy
 msgid "After a hit; the radio's rule unless set"
-msgstr ""
+msgstr "Setelah kena; aturan radio bila tak diatur"
 
 #: src/screens/zones.rs:630
+#, fuzzy
 msgid "Wait before resuming"
-msgstr ""
+msgstr "Tunggu sebelum lanjut"
 
 #: src/screens/zones.rs:631
+#, fuzzy
 msgid "Checked during scans (SCAN-12)"
-msgstr ""
+msgstr "Dicek saat scan (SCAN-12)"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/zones.rs:631
+#, fuzzy
 msgctxt "rm08"
 msgid "Checked during scans"
-msgstr ""
+msgstr "Dicek saat scan"
 
 #: src/screens/zones.rs:925
+#, fuzzy
 msgid "in this zone"
-msgstr ""
+msgstr "di zona ini"
 
 #: src/screens/zones.rs:927
+#, fuzzy
 msgid "<18 MHz or hidden"
-msgstr ""
+msgstr "<18 MHz/tersembunyi"
 
 #: src/slot.rs:501
+#, fuzzy
 msgid "Audio opens above this level. Home: SIDE1 + knob."
-msgstr ""
+msgstr "Audio buka di atas level ini. Beranda: SIDE1 + knob."
 
 #. the RM-08's wording (its own key names)
 #: src/slot.rs:501
+#, fuzzy
 msgctxt "rm08"
 msgid "Audio opens above this level. Home: P1 + knob."
-msgstr ""
+msgstr "Audio buka di atas level ini. Beranda: P1 + knob."
 
 #: src/slot.rs:502
+#, fuzzy
 msgid "Transmit power on this slot. Home: hold 2."
-msgstr ""
+msgstr "Daya TX di slot ini. Beranda: tahan 2."
 
 #: src/slot.rs:503
+#, fuzzy
 msgid "The tone that opens squelch. Off: any carrier."
-msgstr ""
+msgstr "Nada pembuka squelch. Off: carrier apa pun."
 
 #: src/slot.rs:504
+#, fuzzy
 msgid "CTCSS or DCS sent with TX. OK: RX and TX apart."
-msgstr ""
+msgstr "CTCSS atau DCS saat TX. OK: RX dan TX terpisah."
 
 #. the RM-08's wording (its own key names)
 #: src/slot.rs:504
+#, fuzzy
 msgctxt "rm08"
 msgid "CTCSS/DCS with TX. Push or MENU: RX, TX apart."
-msgstr ""
+msgstr "CTCSS/DCS saat TX. Push atau MENU: RX, TX pisah."
 
 #: src/slot.rs:505
+#, fuzzy
 msgid "Simplex, + or -, or Split: a TX freq. Hold 7."
-msgstr ""
+msgstr "Simplex, + atau -, atau Split: frek TX. Tahan 7."
 
 #: src/slot.rs:506
+#, fuzzy
 msgid "How far a VFO tunes. Home: hold 6."
-msgstr ""
+msgstr "Step tuning VFO. Beranda: tahan 6."
 
 #: src/slot.rs:507
+#, fuzzy
 msgid "Listen on two or three slots. Home: hold 4."
-msgstr ""
+msgstr "Dengar di dua atau tiga slot. Beranda: tahan 4."
 
 #: src/slot.rs:508
+#, fuzzy
 msgid "Save this VFO as a channel. Home: hold 9."
-msgstr ""
+msgstr "Simpan VFO ini sebagai kanal. Beranda: tahan 9."
 
 #: src/slot.rs:509
+#, fuzzy
 msgid "Edit this channel: name, zone, number, flags."
-msgstr ""
+msgstr "Edit kanal ini: nama, zona, nomor, flag."
 
 #: src/slot.rs:510
+#, fuzzy
 msgid "Receiver sleep: deeper saves more, hears later."
-msgstr ""
+msgstr "Penerima tidur: makin dalam makin hemat, telat dengar."
 
 #: src/slot.rs:511
+#, fuzzy
 msgid "Everything else, in nine groups."
-msgstr ""
+msgstr "Lainnya, dalam sembilan grup."
 
 #: src/slot.rs:512
+#, fuzzy
 msgid "FM, NFM, AM, NAM (8.33 kHz). WFM: broadcast RX."
-msgstr ""
+msgstr "FM, NFM, AM, NAM (8.33 kHz). WFM: RX siaran."
 
 #: src/slot.rs:513
+#, fuzzy
 msgid "Refuse transmit while the channel is busy."
-msgstr ""
+msgstr "Tolak TX saat kanal sibuk."
 
 #: src/slot.rs:514
+#, fuzzy
 msgid "Listen on the repeater's input. Hold *, PTT A."
-msgstr ""
+msgstr "Dengar input repeater. Tahan *, PTT A."
 
 #. the RM-08's wording (its own key names)
 #: src/slot.rs:514
+#, fuzzy
 msgctxt "rm08"
 msgid "Listen on the repeater's input. Hold *, then PTT."
-msgstr ""
+msgstr "Dengar input repeater. Tahan *, lalu PTT."
 
 #: src/term/cmd.rs:374
+#, fuzzy
 msgid "{}: on or off"
-msgstr ""
+msgstr "{}: on atau off"
 
 #: src/term/cmd.rs:390
+#, fuzzy
 msgid "{}: letters, digits and punctuation only"
-msgstr ""
+msgstr "{}: hanya huruf, angka dan tanda baca"
 
 #: src/term/cmd.rs:393
+#, fuzzy
 msgid "{}: {} characters at most"
-msgstr ""
+msgstr "{}: maks {} karakter"
 
 #: src/term/cmd.rs:425
+#, fuzzy
 msgid "{}: a number from 1 to {}"
-msgstr ""
+msgstr "{}: angka 1 s/d {}"
 
 #: src/term/cmd.rs:433
+#, fuzzy
 msgid "{}: MHz from 0.15 to 1300, e.g. 146.52"
-msgstr ""
+msgstr "{}: MHz 0.15 s/d 1300, mis. 146.52"
 
 #: src/term/cmd.rs:488
+#, fuzzy
 msgid "{}: lat,lon in degrees (45.42,-75.69), a grid square, or none"
-msgstr ""
+msgstr "{}: lat,lon dalam derajat (45.42,-75.69), grid square, atau none"
 
 #: src/term/cmd.rs:543
+#, fuzzy
 msgid "{}: off, a CTCSS tone (100.0) or a DCS code (D023N, D023I)"
-msgstr ""
+msgstr "{}: off, nada CTCSS (100.0) atau kode DCS (D023N, D023I)"
 
 #: src/term/cmd.rs:565
+#, fuzzy
 msgid "{}: {}.{} Hz is outside 60.0 to 260.0 Hz"
-msgstr ""
+msgstr "{}: {}.{} Hz di luar 60.0 s/d 260.0 Hz"
 
 #: src/term/cmd.rs:574
+#, fuzzy
 msgid "{}{}"
-msgstr ""
+msgstr "{}{}"
 
 #: src/term/cmd.rs:577
+#, fuzzy
 msgid "{}: {} takes {}"
-msgstr ""
+msgstr "{}: {} menerima {}"
 
 #: src/term/cmd.rs:626
+#, fuzzy
 msgid "offset: simplex, or MHz with a sign, e.g. +5 or -0.6"
-msgstr ""
+msgstr "offset: simplex, atau MHz bertanda, mis. +5 atau -0.6"
 
 #: src/term/cmd.rs:638
+#, fuzzy
 msgid "step: one of the radio's steps, e.g. 12.5kHz or 25kHz"
-msgstr ""
+msgstr "step: salah satu step radio, mis. 12.5kHz atau 25kHz"
 
 #: src/term/cmd.rs:731
+#, fuzzy
 msgid "{}: no such field; help lists them"
-msgstr ""
+msgstr "{}: field tak ada; help mendaftarnya"
 
 #: src/term/cmd.rs:753
+#, fuzzy
 msgid "reverse: on or off"
-msgstr ""
+msgstr "reverse: on atau off"
 
 #: src/term/cmd.rs:771
+#, fuzzy
 msgid "{}: needs a value, e.g. {}=..."
-msgstr ""
+msgstr "{}: perlu nilai, mis. {}=..."
 
 #: src/term/cmd.rs:813
+#, fuzzy
 msgid "zone: zone {} doesn't exist; the radio has {}"
-msgstr ""
+msgstr "zone: zona {} tak ada; radio punya {}"
 
 #: src/term/cmd.rs:822
+#, fuzzy
 msgid "squelch: global, or 0 to 9"
-msgstr ""
+msgstr "squelch: global, atau 0 s/d 9"
 
 #: src/term/cmd.rs:888
+#, fuzzy
 msgid "ch {}: no such channel"
-msgstr ""
+msgstr "ch {}: kanal tak ada"
 
 #: src/term/cmd.rs:890
+#, fuzzy
 msgid "Channel {} is open in the radio's editor"
-msgstr ""
+msgstr "Kanal {} terbuka di editor radio"
 
 #: src/term/cmd.rs:902
+#, fuzzy
 msgid "ch: a name in quotes goes right after the number"
-msgstr ""
+msgstr "ch: nama dalam kutip tepat setelah nomor"
 
 #: src/term/cmd.rs:929
+#, fuzzy
 msgid "pos: latitude,longitude, a grid square, or none"
-msgstr ""
+msgstr "pos: lintang,bujur, grid square, atau none"
 
 #: src/term/cmd.rs:932
+#, fuzzy
 msgid "ch: one field at a time"
-msgstr ""
+msgstr "ch: satu field sekaligus"
 
 #: src/term/cmd.rs:968
+#, fuzzy
 msgid "resume: radio, 1s to 10s, carrier or stop"
-msgstr ""
+msgstr "resume: radio, 1s s/d 10s, carrier atau stop"
 
 #: src/term/cmd.rs:975
+#, fuzzy
 msgid "{}: radio, or 1s to {}s"
-msgstr ""
+msgstr "{}: radio, atau 1s s/d {}s"
 
 #: src/term/cmd.rs:1011
+#, fuzzy
 msgid "{}: one name per {}"
-msgstr ""
+msgstr "{}: satu nama per {}"
 
 #: src/term/cmd.rs:1013
+#, fuzzy
 msgid "{}: fields are key=value, e.g. {}"
-msgstr ""
+msgstr "{}: field berbentuk key=value, mis. {}"
 
 #: src/term/cmd.rs:1022
+#, fuzzy
 msgid "{} {}: {}s are made in order; the radio has {}, so the next is {} {}"
-msgstr ""
+msgstr "{} {}: {}s dibuat berurutan; radio punya {}, jadi berikutnya {} {}"
 
 #: src/term/cmd.rs:1033
+#, fuzzy
 msgid "{} {}: the radio is full or busy; try again"
-msgstr ""
+msgstr "{} {}: radio penuh atau sibuk; coba lagi"
 
 #: src/term/cmd.rs:1045
+#, fuzzy
 msgid "zone {}: its name in quotes, e.g. zone {} \"Repeaters\""
-msgstr ""
+msgstr "zone {}: namanya dalam kutip, mis. zone {} \"Repeaters\""
 
 #: src/term/cmd.rs:1051
+#, fuzzy
 msgid "zone: no field {}; they are scan, shown, distance, resume, dwell, pri1, pri2"
-msgstr ""
+msgstr "zone: field {} tak ada; yang ada scan, shown, distance, resume, dwell, pri1, pri2"
 
 #: src/term/cmd.rs:1084
+#, fuzzy
 msgid "preset: its name in quotes, then start and end in MHz"
-msgstr ""
+msgstr "preset: nama dalam kutip, lalu awal dan akhir MHz"
 
 #: src/term/cmd.rs:1089
+#, fuzzy
 msgid "preset: the end must be above the start"
-msgstr ""
+msgstr "preset: akhir harus di atas awal"
 
 #: src/term/cmd.rs:1109
+#, fuzzy
 msgid "preset: no field {}; they are step, mode, bw, resume"
-msgstr ""
+msgstr "preset: field {} tak ada; yang ada step, mode, bw, resume"
 
 #: src/term/cmd.rs:1138
+#, fuzzy
 msgid "quick: APRS can't carry {}"
-msgstr ""
+msgstr "quick: APRS tak bisa bawa {}"
 
 #: src/term/cmd.rs:1236
+#, fuzzy
 msgid "Dry TX goes off only on the radio"
-msgstr ""
+msgstr "Dry TX hanya bisa dimatikan di radio"
 
 #: src/term/cmd.rs:1247
+#, fuzzy
 msgid "Line commands: not in this build."
-msgstr ""
+msgstr "Perintah baris: tidak di build ini."
 
 #: src/term/cmd.rs:1265
+#, fuzzy
 msgid "{} changes only on the radio"
-msgstr ""
+msgstr "{} hanya diubah di radio"
 
 #: src/term/cmd.rs:1269
+#, fuzzy
 msgid "{} is open on the radio's menu"
-msgstr ""
+msgstr "{} terbuka di menu radio"
 
 #: src/term/cmd.rs:1272
+#, fuzzy
 msgid "{}: {}"
-msgstr ""
+msgstr "{}: {}"
 
 #: src/term/cmd.rs:1294
+#, fuzzy
 msgid "{} can't be set yet"
-msgstr ""
+msgstr "{} belum bisa diatur"
 
 #: src/term/cmd.rs:1298
+#, fuzzy
 msgid "set needs a value, e.g. set 0 7 1 Dark"
-msgstr ""
+msgstr "set perlu nilai, mis. set 0 7 1 Dark"
 
 #: src/term/cmd.rs:1311
+#, fuzzy
 msgid "{}: a capcode up to 2097151, or None"
-msgstr ""
+msgstr "{}: capcode maks 2097151, atau None"
 
 #: src/term/cmd.rs:1319
+#, fuzzy
 msgid "{}: up to 40 characters (no #), or None"
-msgstr ""
+msgstr "{}: maks 40 karakter (tanpa #), atau None"
 
 #: src/term/cmd.rs:1326
+#, fuzzy
 msgid "{}: a frequency in MHz, e.g. 145.495"
-msgstr ""
+msgstr "{}: frekuensi MHz, mis. 145.495"
 
 #: src/term/cmd.rs:1341
+#, fuzzy
 msgid "{}: one or two entries like WIDE1-1,WIDE2-1 (16 characters at most), or None"
-msgstr ""
+msgstr "{}: satu atau dua entri seperti WIDE1-1,WIDE2-1 (maks 16 karakter), atau None"
 
 #: src/term/cmd.rs:1364
+#, fuzzy
 msgid "{}: no picture stored, {}"
-msgstr ""
+msgstr "{}: tak ada gambar tersimpan, {}"
 
 #: src/term/cmd.rs:1374
+#, fuzzy
 msgid "{}: not changed"
-msgstr ""
+msgstr "{}: tak diubah"
 
 #: src/term/cmd.rs:1481
+#, fuzzy
 msgid "{}: not a setting changed from here"
-msgstr ""
+msgstr "{}: bukan pengaturan yang diubah dari sini"
 
 #: src/term/cmd.rs:1567
+#, fuzzy
 msgid "sat add can't be in a load"
-msgstr ""
+msgstr "sat add tak boleh dalam load"
 
 #: src/term/cmd.rs:1570
+#, fuzzy
 msgid "sat del N: N as sat lists it, 1-32"
-msgstr ""
+msgstr "sat del N: N seperti daftar sat, 1-32"
 
 #: src/term/cmd.rs:1572
+#, fuzzy
 msgid "No satellite at {}"
-msgstr ""
+msgstr "Tak ada satelit di {}"
 
 #: src/term/cmd.rs:1576
+#, fuzzy
 msgid "busy: try again"
-msgstr ""
+msgstr "sibuk: coba lagi"
 
 #: src/term/cmd.rs:1643
+#, fuzzy
 msgid "not a TLE: catalogue number"
-msgstr ""
+msgstr "bukan TLE: nomor katalog"
 
 #: src/term/cmd.rs:1643
+#, fuzzy
 msgid "not a TLE: line 1"
-msgstr ""
+msgstr "bukan TLE: baris 1"
 
 #: src/term/cmd.rs:1646
+#, fuzzy
 msgid "not a TLE: line 1, then line 2"
-msgstr ""
+msgstr "bukan TLE: baris 1, lalu baris 2"
 
 #: src/term/cmd.rs:1651
+#, fuzzy
 msgid "not OMM CSV: CelesTrak's columns, NAME,ID,EPOCH,..."
-msgstr ""
+msgstr "bukan OMM CSV: kolom CelesTrak, NAME,ID,EPOCH,..."
 
 #: src/term/cmd.rs:1662
+#, fuzzy
 msgid "32 satellites held: sat del N first"
-msgstr ""
+msgstr "32 satelit tersimpan: sat del N dulu"
 
 #: src/term/cmd.rs:1677
+#, fuzzy
 msgid "elements out of range"
-msgstr ""
+msgstr "elemen di luar batas"
 
 #: src/term/cmd.rs:1680
+#, fuzzy
 msgid "busy: paste it again"
-msgstr ""
+msgstr "sibuk: tempel lagi"
 
 #: src/term/cmd.rs:1836
+#, fuzzy
 msgid "{} can't be in a load"
-msgstr ""
+msgstr "{} tak boleh dalam load"
 
 #: src/term/cmd.rs:1842
+#, fuzzy
 msgid "{}: not in this build: a bench-extra build has it"
-msgstr ""
+msgstr "{}: tidak di build ini: ada di build bench-extra"
 
 #: src/term/cmd.rs:1843
+#, fuzzy
 msgid "{}: no such command; help lists them"
-msgstr ""
+msgstr "{}: perintah tak ada; help mendaftarnya"
 
 #: src/term/cmd.rs:1922
+#, fuzzy
 msgid "home: channel {} doesn't exist"
-msgstr ""
+msgstr "home: kanal {} tak ada"
 
 #: src/term/cmd.rs:1941
+#, fuzzy
 msgid "This deletes all {} channels. To go ahead, type: clear channels {}"
-msgstr ""
+msgstr "Ini hapus semua {} kanal. Untuk lanjut, ketik: clear channels {}"
 
 #: src/term/cmd.rs:1952
+#, fuzzy
 msgid "{}: no such key; ui keys lists them"
-msgstr ""
+msgstr "{}: tombol tak ada; ui keys mendaftarnya"
 
 #: src/term/cmd.rs:1964
+#, fuzzy
 msgid "key: {}"
-msgstr ""
+msgstr "key: {}"
 
 #: src/term/cmd.rs:1981
+#, fuzzy
 msgid "knob: {}"
-msgstr ""
+msgstr "knob: {}"
 
 #: src/term/cmd.rs:2023
+#, fuzzy
 msgid "xb start: already running; xb stop stops it"
-msgstr ""
+msgstr "xb start: sudah berjalan; xb stop menghentikan"
 
 #: src/term/cmd.rs:2026
+#, fuzzy
 msgid "xb start: transmitting: send it after the unkey"
-msgstr ""
+msgstr "xb start: sedang TX: kirim setelah lepas"
 
 #: src/term/cmd.rs:2029
+#, fuzzy
 msgid "xb start: not now: the radio shows {}"
-msgstr ""
+msgstr "xb start: tidak sekarang: radio tampilkan {}"
 
 #: src/term/cmd.rs:2032
+#, fuzzy
 msgid "xb start: channel-only mode (PIN-5): no repeater"
-msgstr ""
+msgstr "xb start: mode hanya kanal (PIN-5): tanpa repeater"
 
 #: src/term/cmd.rs:2040
+#, fuzzy
 msgid "xb start: can't start: {}"
-msgstr ""
+msgstr "xb start: tak bisa mulai: {}"
 
 #: src/term/cmd.rs:2045
+#, fuzzy
 msgid "xb stop: the repeater isn't running"
-msgstr ""
+msgstr "xb stop: repeater tidak berjalan"
 
 #: src/term/cmd.rs:2050
+#, fuzzy
 msgid "xb, xb start or xb stop: the crossband repeater"
-msgstr ""
+msgstr "xb, xb start atau xb stop: repeater crossband"
 
 #: src/term/cmd.rs:2115
+#, fuzzy
 msgid "{}: not in this build: a bench build has it"
-msgstr ""
+msgstr "{}: tidak di build ini: ada di build bench"
 
 #: src/term/cmd.rs:2178
+#, fuzzy
 msgid "refused: {}"
-msgstr ""
+msgstr "ditolak: {}"
 
 #: src/term/cmd.rs:2704
+#, fuzzy
 msgid "gps {}: not in this build: a bench build has it"
-msgstr ""
+msgstr "gps {}: tidak di build ini: ada di build bench"
 
 #: src/term/cmd.rs:2705
+#, fuzzy
 msgid "gps alone: query, nmea and standby need a bench build"
-msgstr ""
+msgstr "gps saja: query, nmea dan standby perlu build bench"
 
 #: src/term/cmd.rs:2861
+#, fuzzy
 msgid "reply: 1 to 16 bytes"
-msgstr ""
+msgstr "reply: 1 s/d 16 byte"
 
 #: src/term/cmd.rs:2865
+#, fuzzy
 msgid "si: at most 8 command bytes"
-msgstr ""
+msgstr "si: maks 8 byte perintah"
 
 #: src/term/cmd.rs:3171
+#, fuzzy
 msgid "{}: not a slot word; {}"
-msgstr ""
+msgstr "{}: bukan kata slot; {}"
 
 #: src/term/cmd.rs:3175
+#, fuzzy
 msgid "slot {}: {}"
-msgstr ""
+msgstr "slot {}: {}"
 
 #: src/term/cmd.rs:309
+#, fuzzy
 msgid "a name has no closing quote"
-msgstr ""
+msgstr "nama tanpa kutip penutup"
 
 #: src/term/cmd.rs:573
+#, fuzzy
 msgid ": off, 100.0, D023N, or a mode and value (ctcss 100.0, dcs-n 023, dcs-i 023)"
-msgstr ""
+msgstr ": off, 100.0, D023N, atau mode dan nilai (ctcss 100.0, dcs-n 023, dcs-i 023)"
 
 #: src/term/cmd.rs:853
+#, fuzzy
 msgid "zone: full (256 channels at most)"
-msgstr ""
+msgstr "zone: penuh (maks 256 kanal)"
 
 #: src/term/cmd.rs:886
+#, fuzzy
 msgid "ch: which channel, e.g. ch 12"
-msgstr ""
+msgstr "ch: kanal mana, mis. ch 12"
 
 #: src/term/cmd.rs:897
+#, fuzzy
 msgid "ch: the RX MHz after the name"
-msgstr ""
+msgstr "ch: MHz RX setelah nama"
 
 #: src/term/cmd.rs:1041
+#, fuzzy
 msgid "zone: which zone, e.g. zone 2 \"Repeaters\""
-msgstr ""
+msgstr "zone: zona mana, mis. zone 2 \"Repeaters\""
 
 #: src/term/cmd.rs:1082
+#, fuzzy
 msgid "preset: which one, e.g. preset 1 \"2 m\" 144 148"
-msgstr ""
+msgstr "preset: yang mana, mis. preset 1 \"2 m\" 144 148"
 
 #: src/term/cmd.rs:1086
+#, fuzzy
 msgid "preset: the start in MHz after the name"
-msgstr ""
+msgstr "preset: awal MHz setelah nama"
 
 #: src/term/cmd.rs:1087
+#, fuzzy
 msgid "preset: the end in MHz after the start"
-msgstr ""
+msgstr "preset: akhir MHz setelah awal"
 
 #: src/term/cmd.rs:1119
+#, fuzzy
 msgid "quick 3 \"On my way\", quick 3 factory, or quick 3 to show it"
-msgstr ""
+msgstr "quick 3 \"On my way\", quick 3 factory, atau quick 3 untuk melihat"
 
 #: src/term/cmd.rs:1154
+#, fuzzy
 msgid "a menu number from MENU, e.g. 0 7 1 (Theme)"
-msgstr ""
+msgstr "nomor menu dari MENU, mis. 0 7 1 (Theme)"
 
 #: src/term/cmd.rs:1478
+#, fuzzy
 msgid "choices: a menu number alone, e.g. choices 0 7 1"
-msgstr ""
+msgstr "choices: nomor menu saja, mis. choices 0 7 1"
 
 #: src/term/cmd.rs:1564
+#, fuzzy
 msgid "sat lists them; sat add pastes a TLE or OMM CSV; sat del N deletes one"
-msgstr ""
+msgstr "sat mendaftar; sat add tempel TLE atau OMM CSV; sat del N hapus satu"
 
 #: src/term/cmd.rs:1831
+#, fuzzy
 msgid "a command first; help lists them"
-msgstr ""
+msgstr "perintah dulu; help mendaftarnya"
 
 #: src/term/cmd.rs:1860
+#, fuzzy
 msgid "ui, ui keys, ui status or ui radio"
-msgstr ""
+msgstr "ui, ui keys, ui status atau ui radio"
 
 #: src/term/cmd.rs:1915
+#, fuzzy
 msgid "home: a channel number, or none"
-msgstr ""
+msgstr "home: nomor kanal, atau none"
 
 #: src/term/cmd.rs:1930
+#, fuzzy
 msgid "clear channels N: deletes every channel"
-msgstr ""
+msgstr "clear channels N: hapus semua kanal"
 
 #: src/term/cmd.rs:1940
+#, fuzzy
 msgid "There are no channels to delete"
-msgstr ""
+msgstr "Tak ada kanal untuk dihapus"
 
 #: src/term/cmd.rs:1950
+#, fuzzy
 msgid "key NAME [long|down|up]: ui keys lists the names"
-msgstr ""
+msgstr "key NAME [long|down|up]: ui keys mendaftar nama"
 
 #: src/term/cmd.rs:1970
+#, fuzzy
 msgid "knob +N or -N: 1 to 20 steps, + clockwise"
-msgstr ""
+msgstr "knob +N atau -N: 1 s/d 20 step, + searah jarum jam"
 
 #: src/term/cmd.rs:2075
+#, fuzzy
 msgid "acars, acars feed [N] (the first N sample frames), acars clear, acars tune FREQ|off"
-msgstr ""
+msgstr "acars, acars feed [N] (N frame contoh pertama), acars clear, acars tune FREQ|off"
 
 #: src/term/cmd.rs:2076
+#, fuzzy
 msgid "acars: no ACARS list here"
-msgstr ""
+msgstr "acars: tak ada daftar ACARS di sini"
 
 #: src/term/cmd.rs:2135
+#, fuzzy
 msgid "mem32 ADDR [WORDS]: hex address, word-aligned; up to 256 words"
-msgstr ""
+msgstr "mem32 ADDR [WORDS]: alamat hex, rata word; maks 256 word"
 
 #: src/term/cmd.rs:2135
+#, fuzzy
 msgid "mem ADDR [LEN]: hex address, up to 1024 bytes"
-msgstr ""
+msgstr "mem ADDR [LEN]: alamat hex, maks 1024 byte"
 
 #: src/term/cmd.rs:2154
+#, fuzzy
 msgid "bk CHIP REG [VALUE] (hex; 0 VHF, 1 UHF/HF), bk CHIP dump, bk settle|save|turns|spi|rxaf|rxif|hold"
-msgstr ""
+msgstr "bk CHIP REG [VALUE] (hex; 0 VHF, 1 UHF/HF), bk CHIP dump, bk settle|save|turns|spi|rxaf|rxif|hold"
 
 #: src/term/cmd.rs:2192
+#, fuzzy
 msgid "bk rxaf [HEX|off]: REG_2B 10:8 after FM tunes (400 HPF, 200 LPF, 100 de-emph off); 9xxx: route 9"
-msgstr ""
+msgstr "bk rxaf [HEX|off]: REG_2B 10:8 setelah tune FM (400 HPF, 200 LPF, 100 de-emph off); 9xxx: rute 9"
 
 #: src/term/cmd.rs:2210
+#, fuzzy
 msgid "bk rxif [HEX|off]: REG_43 after FM tunes (14:12 IF width, 11:9 weak, 5:4 BW; 5A20: 25 kHz data)"
-msgstr ""
+msgstr "bk rxif [HEX|off]: REG_43 setelah tune FM (14:12 lebar IF, 11:9 lemah, 5:4 BW; 5A20: data 25 kHz)"
 
 #: src/term/cmd.rs:2228
+#, fuzzy
 msgid "bk swap [A|B|C|off]: the slot on the other band's chip, a bench test"
-msgstr ""
+msgstr "bk swap [A|B|C|off]: slot di chip band lain, tes bench"
 
 #: src/term/cmd.rs:2246
+#, fuzzy
 msgid "bk hold [REG VALUE|off]: hex register (not 00) and value, both chips after FM tunes; up to four"
-msgstr ""
+msgstr "bk hold [REG VALUE|off]: register hex (bukan 00) dan nilai, kedua chip setelah tune FM; maks empat"
 
 #: src/term/cmd.rs:2274
+#, fuzzy
 msgid "pin pa15|pc12|pc9|pb8|pe1|pe4 0|1|u|d (u, d: an input with a pull), until the next path step"
-msgstr ""
+msgstr "pin pa15|pc12|pc9|pb8|pe1|pe4 0|1|u|d (u, d: input dgn pull), hingga langkah path berikut"
 
 #: src/term/cmd.rs:2296
+#, fuzzy
 msgid "dac HZ [LEVEL] (HZ 100-5000, LEVEL 1-11), or dac off"
-msgstr ""
+msgstr "dac HZ [LEVEL] (HZ 100-5000, LEVEL 1-11), atau dac off"
 
 #: src/term/cmd.rs:2323
+#, fuzzy
 msgid "synthfsk cal MS SHIFT DEV, or synthfsk MS SUB SHIFT DEV G0 G1 G2 G3: while keyed, Dry TX only"
-msgstr ""
+msgstr "synthfsk cal MS SHIFT DEV, atau synthfsk MS SUB SHIFT DEV G0 G1 G2 G3: saat TX, Dry TX saja"
 
 #: src/term/cmd.rs:2356
+#, fuzzy
 msgid "meter [on|off]: receive audio levels, 50 Hz-12.5 kHz from ADC1 at 48 kHz, loudest 100 ms"
-msgstr ""
+msgstr "meter [on|off]: level audio RX, 50 Hz-12.5 kHz dari ADC1 di 48 kHz, 100 ms terkeras"
 
 #: src/term/cmd.rs:2378
+#, fuzzy
 msgid "fsk [off], fsk rx|tx SPEED [N] [nocrc] [sync=HEX pre=N ptype=N inv scr base=fsk|ffsk]: SPEED 300-9600, ffsk1800, ffsk2400 or acars; tx N 1-999"
-msgstr ""
+msgstr "fsk [off], fsk rx|tx SPEED [N] [nocrc] [sync=HEX pre=N ptype=N inv scr base=fsk|ffsk]: SPEED 300-9600, ffsk1800, ffsk2400 atau acars; tx N 1-999"
 
 #: src/term/cmd.rs:2425
+#, fuzzy
 msgid "txtest 4fsk|sweep|afsk[-bk]|fsk|gmsk B|g3ruh|suite|off [voice|flat|data] [bypass] [eq|eq8] [%]"
-msgstr ""
+msgstr "txtest 4fsk|sweep|afsk[-bk]|fsk|gmsk B|g3ruh|suite|off [voice|flat|data] [bypass] [eq|eq8] [%]"
 
 #: src/term/cmd.rs:2482
+#, fuzzy
 msgid "bk save [lp|normal|ON_MS OFF_MS [HOLD_S [RECENT_S]]]: on/off 10-5000 ms, hold/recent 0-3600 s"
-msgstr ""
+msgstr "bk save [lp|normal|ON_MS OFF_MS [HOLD_S [RECENT_S]]]: on/off 10-5000 ms, hold/recent 0-3600 dtk"
 
 #: src/term/cmd.rs:2526
+#, fuzzy
 msgid "lcd [idle|partial|sleep on|off] [fps 0-20] [bl|keys 0-100|normal] [hz 2000-60000|normal] [dither 0-50|normal] [paint old|new] [bus] [reset]"
-msgstr ""
+msgstr "lcd [idle|partial|sleep on|off] [fps 0-20] [bl|keys 0-100|normal] [hz 2000-60000|normal] [dither 0-50|normal] [paint old|new] [bus] [reset]"
 
 #: src/term/cmd.rs:2590
+#, fuzzy
 msgid "bk turns [reset]: each slot's turns on a chip and their ms"
-msgstr ""
+msgstr "bk turns [reset]: giliran tiap slot di chip dan ms-nya"
 
 #: src/term/cmd.rs:2619
+#, fuzzy
 msgid "bk spi [HALF [READS]] | bk spi use RD WR: the BK4829 bus's half SCK period, 1-5 us in tenths (2.5; 5 is stock's): a test of READS rounds, or the read and write speeds set"
-msgstr ""
+msgstr "bk spi [HALF [READS]] | bk spi use RD WR: setengah periode SCK bus BK4829, 1-5 us per persepuluh (2.5; 5 milik stok): tes READS putaran, atau kecepatan baca dan tulis"
 
 #: src/term/cmd.rs:2650
+#, fuzzy
 msgid "bk settle [WAKE [SLEEP]]: ms, 0 to 20 (0 is stock's, no wait); bk settle alone shows them"
-msgstr ""
+msgstr "bk settle [WAKE [SLEEP]]: ms, 0 s/d 20 (0 milik stok, tanpa tunggu); bk settle saja menampilkan"
 
 #: src/term/cmd.rs:2670
+#, fuzzy
 msgid "rx both, rx one, or rx to ask: both band receive selects held on (a bench test)"
-msgstr ""
+msgstr "rx both, rx one, atau rx untuk tanya: kedua select RX band tetap on (tes bench)"
 
 #: src/term/cmd.rs:2687
+#, fuzzy
 msgid "crash fault or crash hang: the radio restarts (a bench test of SAFE-8.1)"
-msgstr ""
+msgstr "crash fault atau crash hang: radio restart (tes bench SAFE-8.1)"
 
 #: src/term/cmd.rs:2715
+#, fuzzy
 msgid "gps, gps query [0|1|2|4|6] (CAS06), gps nmea off|on (CAS03), gps standby N [quiet] (1-65535 s)"
-msgstr ""
+msgstr "gps, gps query [0|1|2|4|6] (CAS06), gps nmea off|on (CAS03), gps standby N [quiet] (1-65535 dtk)"
 
 #: src/term/cmd.rs:2798
+#, fuzzy
 msgid "bt AT, bt AT+HELP or bt AT+WORD? (queries only); bt stat; bt baud 9600; bt pace 20 50"
-msgstr ""
+msgstr "bt AT, bt AT+HELP atau bt AT+WORD? (hanya query); bt stat; bt baud 9600; bt pace 20 50"
 
 #: src/term/cmd.rs:2841
+#, fuzzy
 msgid "si BYTES... [reply N], si prop P [V]: hex; the reply starts with the status byte"
-msgstr ""
+msgstr "si BYTES... [reply N], si prop P [V]: hex; balasan diawali byte status"
 
 #: src/term/cmd.rs:3044
+#, fuzzy
 msgid "Commands: type : then one of these, and Enter. A dump is made of the same lines."
-msgstr ""
+msgstr "Perintah: ketik : lalu salah satu ini, dan Enter. Dump berisi baris yang sama."
 
 #: src/term/cmd.rs:3046
+#, fuzzy
 msgid "  set 0 7 1 Dark         a setting, by its number in the radio's menu"
-msgstr ""
+msgstr "  set 0 7 1 Dark         pengaturan, via nomornya di menu radio"
 
 #: src/term/cmd.rs:3047
+#, fuzzy
 msgid "  get 0 7 1   get        one setting; every setting not at its default"
-msgstr ""
+msgstr "  get 0 7 1   get        satu pengaturan; semua yang bukan bawaan"
 
 #: src/term/cmd.rs:3048
+#, fuzzy
 msgid "  choices 0 7 1          what a setting can be, one value a line; changes nothing"
-msgstr ""
+msgstr "  choices 0 7 1          nilai yang mungkin, satu per baris; tak mengubah"
 
 #: src/term/cmd.rs:3049
+#, fuzzy
 msgid "  ch 12                  channel 12, as its ch line"
-msgstr ""
+msgstr "  ch 12                  kanal 12, sebagai baris ch"
 
 #: src/term/cmd.rs:3050
+#, fuzzy
 msgid "  slot, slot A           the slots now; slot A 146.52 nfm high tone 100.0, slot A vfo,"
-msgstr ""
+msgstr "  slot, slot A           slot saat ini; slot A 146.52 nfm high tone 100.0, slot A vfo,"
 
 #: src/term/cmd.rs:3051
+#, fuzzy
 msgid "                         slot B active, slot A offset off|-0.6, slot A split 446.0:"
-msgstr ""
+msgstr "                         slot B active, slot A offset off|-0.6, slot A split 446.0:"
 
 #: src/term/cmd.rs:3052
+#, fuzzy
 msgid "                         as the keys would (a channel slot: add vfo)"
-msgstr ""
+msgstr "                         seperti tombol (slot kanal: tambah vfo)"
 
 #: src/term/cmd.rs:3053
+#, fuzzy
 msgid "                         slot A sql 4, slot A step 12.5kHz: its squelch, its VFO's step"
-msgstr ""
+msgstr "                         slot A sql 4, slot A step 12.5kHz: squelch-nya, step VFO-nya"
 
 #: src/term/cmd.rs:3054
+#, fuzzy
 msgid "  ch 12 power high       one field: name rx offset tx mode bw tone rxtone txtone"
-msgstr ""
+msgstr "  ch 12 power high       satu field: name rx offset tx mode bw tone rxtone txtone"
 
 #: src/term/cmd.rs:3055
+#, fuzzy
 msgid "                         power zone step squelch busy reverse skip aprs rxonly hidden priority"
-msgstr ""
+msgstr "                         power zone step squelch busy reverse skip aprs rxonly hidden priority"
 
 #: src/term/cmd.rs:3056
+#, fuzzy
 msgid "  ch 12 \"Name\" 146.52 offset=+0.6 tone=100.0 ...   a whole channel"
-msgstr ""
+msgstr "  ch 12 \"Name\" 146.52 offset=+0.6 tone=100.0 ...   satu kanal utuh"
 
 #: src/term/cmd.rs:3057
+#, fuzzy
 msgid "  ch 12 delete           delete channel 12"
-msgstr ""
+msgstr "  ch 12 delete           hapus kanal 12"
 
 #: src/term/cmd.rs:3058
+#, fuzzy
 msgid "  zone 2 \"Repeaters\"     a zone (made in order); fields scan shown resume ..."
-msgstr ""
+msgstr "  zone 2 \"Repeaters\"     zona (dibuat urut); field scan shown resume ..."
 
 #: src/term/cmd.rs:3059
+#, fuzzy
 msgid "  preset 1 \"2 m\" 144 148 a range preset; fields step mode bw"
-msgstr ""
+msgstr "  preset 1 \"2 m\" 144 148 preset rentang; field step mode bw"
 
 #: src/term/cmd.rs:3060
+#, fuzzy
 msgid "  home 12   home none    the home channel"
-msgstr ""
+msgstr "  home 12   home none    kanal beranda"
 
 #: src/term/cmd.rs:3061
+#, fuzzy
 msgid "  quick 3 \"On my way\"   quick message 3; quick 3 shows it, quick 3 factory resets it"
-msgstr ""
+msgstr "  quick 3 \"On my way\"   pesan cepat 3; quick 3 tampilkan, quick 3 factory reset"
 
 #: src/term/cmd.rs:3062
+#, fuzzy
 msgid "  dump                   everything, as these lines; save it with your terminal's log"
-msgstr ""
+msgstr "  dump                   semua, sebagai baris ini; simpan dgn log terminal"
 
 #: src/term/cmd.rs:3063
+#, fuzzy
 msgid "  load                   read a dump back: send the file, it ends at the line end"
-msgstr ""
+msgstr "  load                   baca dump kembali: kirim file, berakhir di akhir baris"
 
 #: src/term/cmd.rs:3064
+#, fuzzy
 msgid "  sat                    the satellites; sat add pastes a TLE or OMM CSV, sat del N"
-msgstr ""
+msgstr "  sat                    satelit; sat add tempel TLE atau OMM CSV, sat del N"
 
 #: src/term/cmd.rs:3065
+#, fuzzy
 msgid "  clear channels N       delete every channel (N: how many there are)"
-msgstr ""
+msgstr "  clear channels N       hapus semua kanal (N: jumlahnya)"
 
 #: src/term/cmd.rs:3066
+#, fuzzy
 msgid "  gps                    the GPS module's last GGA sentence, its age and heights"
-msgstr ""
+msgstr "  gps                    kalimat GGA terakhir modul GPS, umur dan tinggi"
 
 #: src/term/cmd.rs:3067
+#, fuzzy
 msgid "  xb   xb start  xb stop the crossband repeater: its state; start it as its # does; stop it"
-msgstr ""
+msgstr "  xb   xb start  xb stop repeater crossband: status; mulai seperti #; henti"
 
 #: src/term/cmd.rs:3073
+#, fuzzy
 msgid "Bench builds only (bring-up, tx-bench; hex addresses, registers and values; Esc stops):"
-msgstr ""
+msgstr "Hanya build bench (bring-up, tx-bench; alamat, register dan nilai hex; Esc henti):"
 
 #: src/term/cmd.rs:3074
+#, fuzzy
 msgid "  mem 20000000 64        bytes of MCU memory (flash, RAM)"
-msgstr ""
+msgstr "  mem 20000000 64        byte memori MCU (flash, RAM)"
 
 #: src/term/cmd.rs:3075
+#, fuzzy
 msgid "  mem32 40010808 4       32-bit words: use this for peripheral registers"
-msgstr ""
+msgstr "  mem32 40010808 4       word 32-bit: untuk register periferal"
 
 #: src/term/cmd.rs:3076
+#, fuzzy
 msgid "  gpio                   ports A to E: input and output bits, 15 to 0"
-msgstr ""
+msgstr "  gpio                   port A s/d E: bit input dan output, 15 s/d 0"
 
 #: src/term/cmd.rs:3077
+#, fuzzy
 msgid "  bk 0 30   bk 0 dump    a BK4829 register, or all of them (0 VHF, 1 UHF/HF)"
-msgstr ""
+msgstr "  bk 0 30   bk 0 dump    register BK4829, atau semua (0 VHF, 1 UHF/HF)"
 
 #: src/term/cmd.rs:3078
+#, fuzzy
 msgid "  bk 1 47 6142           write one, then read it back (no TX/PA bits, no GPIO)"
-msgstr ""
+msgstr "  bk 1 47 6142           tulis satu, lalu baca lagi (tanpa bit TX/PA, GPIO)"
 
 #: src/term/cmd.rs:3079
+#, fuzzy
 msgid "  si 10 00   si prop 4001 [0003]   an SI4732 command; get or set a property"
-msgstr ""
+msgstr "  si 10 00   si prop 4001 [0003]   perintah SI4732; baca atau atur properti"
 
 #: src/term/cmd.rs:3080
+#, fuzzy
 msgid "  bt AT+VERS?            ask the Bluetooth module (AT, AT+HELP, AT+WORD? only)"
-msgstr ""
+msgstr "  bt AT+VERS?            tanya modul Bluetooth (hanya AT, AT+HELP, AT+WORD?)"
 
 #. the RM-08's wording (its own key names)
 #: src/term/cmd.rs:3080
+#, fuzzy
 msgctxt "rm08"
 msgid "  bt   bt list   bt ver  the Bluetooth module: its state, devices found, version"
-msgstr ""
+msgstr "  bt   bt list   bt ver  modul Bluetooth: status, perangkat, versi"
 
 #: src/term/cmd.rs:3081
+#, fuzzy
 msgid "  bt stat, bt baud N     USART1's byte and error counts; its rate (the MCU's side)"
-msgstr ""
+msgstr "  bt stat, bt baud N     hitungan byte dan galat USART1; lajunya (sisi MCU)"
 
 #. the RM-08's wording (its own key names)
 #: src/term/cmd.rs:3081
+#, fuzzy
 msgctxt "rm08"
 msgid "  bt search   bt stop   search for devices (30 s); stop searching"
-msgstr ""
+msgstr "  bt search   bt stop   cari perangkat (30 dtk); berhenti mencari"
 
 #: src/term/cmd.rs:3082
+#, fuzzy
 msgid "  bt pace B G            Bluetooth sends B-byte bursts G ms apart (RAM only)"
-msgstr ""
+msgstr "  bt pace B G            Bluetooth kirim burst B byte berjarak G ms (RAM saja)"
 
 #. the RM-08's wording (its own key names)
 #: src/term/cmd.rs:3082
+#, fuzzy
 msgctxt "rm08"
 msgid "  bt conn N   bt disc   bt role emitter|receiver   connect, disconnect, role"
-msgstr ""
+msgstr "  bt conn N   bt disc   bt role emitter|receiver   konek, putus, peran"
 
 #: src/term/cmd.rs:3083
+#, fuzzy
 msgid "  rx both   rx one       bench test: VHF and UHF receive selects both on, or one"
-msgstr ""
+msgstr "  rx both   rx one       tes bench: select RX VHF dan UHF keduanya, atau satu"
 
 #: src/term/cmd.rs:3084
+#, fuzzy
 msgid "  crash fault|hang       bench test: the radio restarts and says so (SAFE-8.1)"
-msgstr ""
+msgstr "  crash fault|hang       tes bench: radio restart dan memberi tahu (SAFE-8.1)"
 
 #: src/term/cmd.rs:3085
+#, fuzzy
 msgid "  bk settle 2 1          bench test: BK4829 wake and sleep waits, ms (0 stock's)"
-msgstr ""
+msgstr "  bk settle 2 1          tes bench: tunggu bangun dan tidur BK4829, ms (0 stok)"
 
 #: src/term/cmd.rs:3086
+#, fuzzy
 msgid "  gps query [0|1|2|4|6]  ask the GPS module (CAS06: 0 firmware, 1 hardware, 6 chip)"
-msgstr ""
+msgstr "  gps query [0|1|2|4|6]  tanya modul GPS (CAS06: 0 firmware, 1 hardware, 6 chip)"
 
 #: src/term/cmd.rs:3087
+#, fuzzy
 msgid "  gps nmea off   on      bench test: CAS03, all NMEA off (RAM only); on: Ferrite's set"
-msgstr ""
+msgstr "  gps nmea off   on      tes bench: CAS03, semua NMEA off (RAM); on: set Ferrite"
 
 #: src/term/cmd.rs:3088
+#, fuzzy
 msgid "  gps standby 60         bench test: CAS12, the module asleep 60 s (cable log)"
-msgstr ""
+msgstr "  gps standby 60         tes bench: CAS12, modul tidur 60 dtk (log kabel)"
 
 #: src/term/cmd.rs:3089
+#, fuzzy
 msgid "  gps standby 60 quiet   bench test: NMEA off, CAS12; NMEA on after the wake or 63 s"
-msgstr ""
+msgstr "  gps standby 60 quiet   tes bench: NMEA off, CAS12; NMEA on setelah bangun atau 63 dtk"
 
 #: src/term/cmd.rs:3090
+#, fuzzy
 msgid "  mic                    bench test: 32 ms of the mic tap (PA0) at 8 kHz, summed up"
-msgstr ""
+msgstr "  mic                    tes bench: 32 ms tap mic (PA0) di 8 kHz, diringkas"
 
 #: src/term/cmd.rs:3091
+#, fuzzy
 msgid "  txtest 4fsk|sweep|afsk [voice|flat|data] [10-150]   bench test: that signal"
-msgstr ""
+msgstr "  txtest 4fsk|sweep|afsk [voice|flat|data] [10-150]   tes bench: sinyal itu"
 
 #: src/term/cmd.rs:3092
+#, fuzzy
 msgid "                         at that % on the next PTT key-up until release (tx builds)"
-msgstr ""
+msgstr "                         pada % itu di PTT berikut hingga lepas (build tx)"
 
 #: src/term/cmd.rs:3093
+#, fuzzy
 msgid "  txtest afsk-bk [10-150]  the same AFSK flags from the BK4829's tone generator"
-msgstr ""
+msgstr "  txtest afsk-bk [10-150]  flag AFSK sama dari generator nada BK4829"
 
 #: src/term/cmd.rs:3094
+#, fuzzy
 msgid "  txtest fsk 2400 [rc]   PRBS9 NRZ at 300-9600 Bd, +-3 kHz; gmsk 4800: BT 0.5, h 0.5"
-msgstr ""
+msgstr "  txtest fsk 2400 [rc]   PRBS9 NRZ di 300-9600 Bd, +-3 kHz; gmsk 4800: BT 0.5, h 0.5"
 
 #: src/term/cmd.rs:3095
+#, fuzzy
 msgid "  txtest g3ruh           9600 Bd packet's scrambled NRZ (txdata.py counts the errors)"
-msgstr ""
+msgstr "  txtest g3ruh           NRZ teracak paket 9600 Bd (txdata.py hitung galat)"
 
 #: src/term/cmd.rs:3096
+#, fuzzy
 msgid "  txtest sweep data bypass eq   REG_47 bypass, limiter off; eq flat to 5 kHz, eq8 8 kHz"
-msgstr ""
+msgstr "  txtest sweep data bypass eq   bypass REG_47, limiter off; eq datar s/d 5 kHz, eq8 8 kHz"
 
 #: src/term/cmd.rs:3097
+#, fuzzy
 msgid "  txtest suite           every transmit test in one key-up, 60 s (sdrsuite.py)"
-msgstr ""
+msgstr "  txtest suite           semua tes TX dalam satu PTT, 60 dtk (sdrsuite.py)"
 
 #: src/term/cmd.rs:3098
+#, fuzzy
 msgid "  bk rxaf 700   bk rxaf off   bench test: REG_2B 10:8 after every FM tune (RX filters)"
-msgstr ""
+msgstr "  bk rxaf 700   bk rxaf off   tes bench: REG_2B 10:8 tiap tune FM (filter RX)"
 
 #: src/term/cmd.rs:3099
+#, fuzzy
 msgid "  bk rxif 5A20  bk rxif off   bench test: REG_43 after every FM tune (RX IF width)"
-msgstr ""
+msgstr "  bk rxif 5A20  bk rxif off   tes bench: REG_43 tiap tune FM (lebar IF RX)"
 
 #: src/term/cmd.rs:3100
+#, fuzzy
 msgid "  bk hold 73 4692   bk hold off   bench test: up to 4 registers after every FM tune"
-msgstr ""
+msgstr "  bk hold 73 4692   bk hold off   tes bench: maks 4 register tiap tune FM"
 
 #: src/term/cmd.rs:3101
+#, fuzzy
 msgid "  meter on       meter        bench test: RX audio levels 50 Hz-12.5 kHz at 48 kHz"
-msgstr ""
+msgstr "  meter on       meter        tes bench: level audio RX 50 Hz-12.5 kHz di 48 kHz"
 
 #: src/term/cmd.rs:3102
+#, fuzzy
 msgid "  acars feed [N]         the ACARS list: N sample messages heard now; acars clear; acars"
-msgstr ""
+msgstr "  acars feed [N]         daftar ACARS: N pesan contoh terdengar kini; acars clear; acars"
 
 #: src/term/cmd.rs:3107
+#, fuzzy
 msgid "  synthfsk 3000 4 2400 1290 10 40 70 100   bench test while keyed: 4FSK from tone 1's gain"
-msgstr ""
+msgstr "  synthfsk 3000 4 2400 1290 10 40 70 100   tes bench saat TX: 4FSK dari gain nada 1"
 
 #: src/term/cmd.rs:3108
+#, fuzzy
 msgid "  fsk rx 2400 [nocrc]    bench test: the BK4829's FSK modem on the active slot; fsk, fsk off"
-msgstr ""
+msgstr "  fsk rx 2400 [nocrc]    tes bench: modem FSK BK4829 di slot aktif; fsk, fsk off"
 
 #: src/term/cmd.rs:3109
+#, fuzzy
 msgid "  fsk tx 2400 20         20 test frames at the next PTT key-up (Dry TX only; ffsk1800 ...)"
-msgstr ""
+msgstr "  fsk tx 2400 20         20 frame tes di PTT berikut (Dry TX saja; ffsk1800 ...)"
 
 #: src/term/cmd.rs:3114
+#, fuzzy
 msgid "  The radio's own logic may rewrite a register you set (a tune, Battery Save)."
-msgstr ""
+msgstr "  Logika radio bisa menulis ulang register yang diatur (tune, Hemat Baterai)."
 
 #: src/term/cmd.rs:3120
+#, fuzzy
 msgid "Bench commands: mem mem32 gpio bk si bt rx mic txtest fsk, gps query|nmea|standby:"
-msgstr ""
+msgstr "Perintah bench: mem mem32 gpio bk si bt rx mic txtest fsk, gps query|nmea|standby:"
 
 #: src/term/cmd.rs:3121
+#, fuzzy
 msgid "  not in this build; a bench build (bring-up, tx-bench) has them."
-msgstr ""
+msgstr "  tidak di build ini; ada di build bench (bring-up, tx-bench)."
 
 #: src/term/cmd.rs:3130
+#, fuzzy
 msgid "slot A|B|C [vfo] [FREQ] [MODE] [POWER] [tone T] [offset N] [split TX] [sql N] [step S] [active]"
-msgstr ""
+msgstr "slot A|B|C [vfo] [FREQ] [MODE] [POWER] [tone T] [offset N] [split TX] [sql N] [step S] [active]"
 
 #: src/term/cmd.rs:3155
+#, fuzzy
 msgid "offset: off, or MHz with a sign, e.g. -0.6"
-msgstr ""
+msgstr "offset: off, atau MHz bertanda, mis. -0.6"
 
 #: src/term/cmd.rs:3158
+#, fuzzy
 msgid "sql: 0 to 9"
-msgstr ""
+msgstr "sql: 0 s/d 9"
 
 #: src/term/cmd.rs:3164
+#, fuzzy
 msgid "step: one of the radio's steps, e.g. 12.5kHz"
-msgstr ""
+msgstr "step: salah satu step radio, mis. 12.5kHz"
 
 #: src/term/cmd.rs:3167
+#, fuzzy
 msgid "split: the TX frequency in MHz"
-msgstr ""
+msgstr "split: frekuensi TX dalam MHz"
 
 #: src/term/line.rs:508
 msgid "Paste satellites: a TLE (name, line 1, line 2) or OMM CSV lines. One with a catalogue number\r\nheld gets the new elements; another is added. It ends at \"end\" or Ctrl-D; Ctrl-C stops.\r\n\r\n"
@@ -3605,46 +4090,55 @@ msgstr ""
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:21
+#, fuzzy
 msgid "Headsets and speakers: search, connect, volume."
-msgstr ""
+msgstr "Headset dan speaker: cari, konek, volume."
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:28
+#, fuzzy
 msgid "The Bluetooth module on or off (also 0 9 2 1)."
-msgstr ""
+msgstr "Modul Bluetooth on/off (juga 0 9 2 1)."
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:29
+#, fuzzy
 msgid "Search, then Push on a device to connect."
-msgstr ""
+msgstr "Cari, lalu Push di perangkat untuk konek."
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:30
+#, fuzzy
 msgid "Devices connected before: connect or forget."
-msgstr ""
+msgstr "Perangkat yang pernah konek: konek atau lupakan."
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:31
+#, fuzzy
 msgid "Drop the connected headset or speaker."
-msgstr ""
+msgstr "Putus headset atau speaker yang terhubung."
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:32
+#, fuzzy
 msgid "The headset's level: 1 to 5."
-msgstr ""
+msgstr "Level headset: 1 s/d 5."
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:33
+#, fuzzy
 msgid "The headset mic's level: 1 to 6."
-msgstr ""
+msgstr "Level mic headset: 1 s/d 6."
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:34
+#, fuzzy
 msgid "One at a time: a phone or PC app, or a headset or speaker."
-msgstr ""
+msgstr "Satu sekaligus: app ponsel atau PC, atau headset atau speaker."
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:35
+#, fuzzy
 msgid "On: a connected headset's PTT button transmits."
-msgstr ""
+msgstr "On: tombol PTT headset terhubung untuk TX."
 

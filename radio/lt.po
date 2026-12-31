@@ -423,7 +423,7 @@ msgstr "Aktyvus lizdas pereina į jį"
 #: src/screens/browse.rs:54
 #, fuzzy
 msgid "Left out of every scan"
-msgstr "Praleidžiamas visuose skenavimuose"
+msgstr "Praleidžiamas skenuojant"
 
 #: src/screens/browse.rs:55
 #, fuzzy
@@ -450,7 +450,7 @@ msgstr "vėl skenuojamas"
 #: src/screens/browse.rs:332
 #, fuzzy
 msgid "skipped in scans"
-msgstr "praleidžiamas skenuojant"
+msgstr "praleistas skenuojant"
 
 #: src/screens/browse.rs:339
 #, fuzzy
@@ -470,7 +470,7 @@ msgstr "daugiausia 256 kanalai"
 #: src/screens/browse.rs:455
 #, fuzzy
 msgid "pick A or B"
-msgstr "rinkitės A arba B"
+msgstr "rinkitės A ar B"
 
 #: src/ui/rm08/browse.rs:170
 #, fuzzy
@@ -524,2876 +524,3561 @@ msgid "Every channel on this band"
 msgstr "Visi šios juostos kanalai"
 
 #: src/ui/rm08/browse.rs:196
+#, fuzzy
 msgid "Knob picks the zone; OK moves it"
-msgstr ""
+msgstr "Rankenėlė renka zoną; OK perkelia"
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/browse.rs:196
+#, fuzzy
 msgctxt "rm08"
 msgid "Knob picks the zone; Push or MENU moves it"
-msgstr ""
+msgstr "Rankenėlė renka zoną; Push ar MENU perkelia"
 
 #: src/ui/rm08/browse.rs:197
+#, fuzzy
 msgid "Knob steps 1, left and right 10; OK sets it"
-msgstr ""
+msgstr "Rankenėlė po 1, kairė ir dešinė po 10; OK nustato"
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/browse.rs:197
+#, fuzzy
 msgctxt "rm08"
 msgid "Knob steps 1, BAND 10 up; Push or MENU sets it"
-msgstr ""
+msgstr "Rankenėlė po 1, BAND po 10; Push ar MENU nustato"
 
 #: src/screens/confirm.rs:83
+#, fuzzy
 msgid "Every setting and the PIN, channels, zones, range presets, the home channel, messages, the event log, waypoints. Setup runs again."
-msgstr ""
+msgstr "Visi nustatymai ir PIN, kanalai, zonos, sričių profiliai, namų kanalas, žinutės, įvykių žurnalas, maršruto taškai. Sąranka vėl paleidžiama."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/confirm.rs:83
+#, fuzzy
 msgctxt "rm08"
 msgid "Settings, PIN, channels, zones, ranges, messages, event log, home channel, waypoints. Setup runs again."
-msgstr ""
+msgstr "Nustatymai, PIN, kanalai, zonos, sritys, žinutės, žurnalas, namų kanalas, taškai. Sąranka iš naujo."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/confirm.rs:83
+#, fuzzy
 msgctxt "xl"
 msgid "Every setting and the PIN, channels, zones, ranges, home channel, messages, event log, waypoints. Setup runs again."
-msgstr ""
+msgstr "Nustatymai, PIN, kanalai, zonos, sritys, namų kanalas, žinutės, žurnalas, taškai. Sąranka iš naujo."
 
 #: src/screens/confirm.rs:84
+#, fuzzy
 msgid "Calibration, the SSB patch, the bootloader."
-msgstr ""
+msgstr "Kalibravimas, SSB pataisa, paleidyklė."
 
 #: src/screens/confirm.rs:87
+#, fuzzy
 msgid "Every other channel, and the zone it was in."
-msgstr ""
+msgstr "Visi kiti kanalai ir jų zona."
 
 #: src/screens/confirm.rs:88
+#, fuzzy
 msgid "Its channels: they move to no zone and stay in All."
-msgstr ""
+msgstr "Jos kanalai: lieka be zonos ir sąraše Visi."
 
 #: src/screens/confirm.rs:89
+#, fuzzy
 msgid "Its skipped frequencies too."
-msgstr ""
+msgstr "Ir jos praleisti dažniai."
 
 #: src/screens/confirm.rs:89
+#, fuzzy
 msgid "Every other range preset, and the channels."
-msgstr ""
+msgstr "Visi kiti sričių profiliai ir kanalai."
 
 #: src/screens/confirm.rs:90
+#, fuzzy
 msgid "The channels and frequencies themselves, and the range presets."
-msgstr ""
+msgstr "Patys kanalai ir dažniai bei sričių profiliai."
 
 #: src/screens/confirm.rs:91
+#, fuzzy
 msgid "The HF VFOs and your channels."
-msgstr ""
+msgstr "HF VFO ir jūsų kanalai."
 
 #: src/screens/confirm.rs:92
+#, fuzzy
 msgid "The RX tone is already set. BACK leaves TX as it is."
-msgstr ""
+msgstr "RX tonas jau nustatytas. BACK palieka TX kaip yra."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/confirm.rs:92
+#, fuzzy
 msgctxt "rm08"
 msgid "The RX tone is already set. EXIT leaves TX as it is."
-msgstr ""
+msgstr "RX tonas jau nustatytas. EXIT palieka TX kaip yra."
 
 #: src/screens/confirm.rs:95
+#, fuzzy
 msgid "Ferrite's record of it. It changed since Ferrite first read it: another firmware may have written it."
-msgstr ""
+msgstr "Ferrite įrašas apie jį. Pasikeitė nuo pirmo nuskaitymo: galbūt rašė kita programinė įranga."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/confirm.rs:95
+#, fuzzy
 msgctxt "xl"
 msgid "Ferrite's record of it: another firmware may have changed it since."
-msgstr ""
+msgstr "Ferrite įrašas: galbūt keitė kita programinė įranga."
 
 #: src/screens/confirm.rs:96
+#, fuzzy
 msgid "The calibration, read only. Each value is checked first: it is used only if all of them pass."
-msgstr ""
+msgstr "Kalibravimas, tik skaitymui. Kiekviena reikšmė tikrinama: naudojama, tik jei visos tinka."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/confirm.rs:96
+#, fuzzy
 msgctxt "rm08"
 msgid "The calibration, read only, used only if all checks pass."
-msgstr ""
+msgstr "Kalibravimas, tik skaityti, naudojamas, jei visi patikrinimai tinka."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/confirm.rs:96
+#, fuzzy
 msgctxt "xl"
 msgid "The calibration, read only, used only if every value passes its check."
-msgstr ""
+msgstr "Kalibravimas, tik skaityti, naudojamas, jei visos reikšmės tinka."
 
 #: src/screens/confirm.rs:101
+#, fuzzy
 msgid "The VFO's frequency and settings: the channel's take their place."
-msgstr ""
+msgstr "VFO dažnis ir nustatymai: juos pakeičia kanalo."
 
 #: src/screens/confirm.rs:102
+#, fuzzy
 msgid "The channel, untouched: V/M goes back to it."
-msgstr ""
+msgstr "Kanalas nepaliestas: V/M grįžta į jį."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/confirm.rs:102
+#, fuzzy
 msgctxt "rm08"
 msgid "The channel; V/M: back to it."
-msgstr ""
+msgstr "Kanalas; V/M: atgal į jį."
 
 #: src/screens/confirm.rs:172
+#, fuzzy
 msgid "cleared"
-msgstr ""
+msgstr "išvalyta"
 
 #: src/screens/confirm.rs:212
+#, fuzzy
 msgid "in the channel"
-msgstr ""
+msgstr "kanale"
 
 #: src/screens/contacts.rs:294
+#, fuzzy
 msgid "none selected"
-msgstr ""
+msgstr "nieko nepasirinkta"
 
 #: src/screens/contacts.rs:305
+#, fuzzy
 msgid "deleted"
-msgstr ""
+msgstr "ištrinta"
 
 #: src/screens/contacts.rs:305
+#, fuzzy
 msgid "not deleted"
-msgstr ""
+msgstr "neištrinta"
 
 #: src/screens/contacts.rs:307
+#, fuzzy
 msgid "nothing selected"
-msgstr ""
+msgstr "nieko nepažymėta"
 
 #: src/screens/contacts.rs:331
+#, fuzzy
 msgid "like VE3KPW-9"
-msgstr ""
+msgstr "pvz. VE3KPW-9"
 
 #: src/screens/contacts.rs:342
+#, fuzzy
 msgid "delete one first"
-msgstr ""
+msgstr "pirma ištrinkite vieną"
 
 #: src/screens/dtmf.rs:55
+#, fuzzy
 msgid "type digits first"
-msgstr ""
+msgstr "pirma skaitmenys"
 
 #: src/screens/dtmf.rs:76
+#, fuzzy
 msgid "all 16 are used"
-msgstr ""
+msgstr "visi 16 užimti"
 
 #: src/screens/dtmf.rs:182
+#, fuzzy
 msgid "OK opens one; # names it; * clears it."
-msgstr ""
+msgstr "OK atidaro; # pavadina; * išvalo."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/dtmf.rs:182
+#, fuzzy
 msgctxt "rm08"
 msgid "Push: open, # name, * clear"
-msgstr ""
+msgstr "Push: atidaryti, # vardas, * valyti"
 
 #: src/screens/dtmf.rs:218
+#, fuzzy
 msgid "Hold 1-4 for A-D. Hold MENU keeps it as a memory."
-msgstr ""
+msgstr "Laikykite 1-4: A-D. Laikykite MENU: įrašyti į atmintį."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/dtmf.rs:218
+#, fuzzy
 msgctxt "rm08"
 msgid "Hold 1-4 for A-D. Hold Push or MENU: save it."
-msgstr ""
+msgstr "Laikykite 1-4: A-D. Laikykite Push ar MENU: įrašyti."
 
 #: src/screens/entry.rs:569
+#, fuzzy
 msgid "0.15 to 64 MHz"
-msgstr ""
+msgstr "0,15–64 MHz"
 
 #: src/screens/entry.rs:590
+#, fuzzy
 msgid "10 kHz to 100 MHz"
-msgstr ""
+msgstr "10 kHz–100 MHz"
 
 #: src/screens/entry.rs:752
+#, fuzzy
 msgid "The point comes after 3 digits; * types it, * again enters (52*525*)."
-msgstr ""
+msgstr "Taškas po 3 skaitmenų; * jį įveda, dar * patvirtina (52*525*)."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/entry.rs:752
+#, fuzzy
 msgctxt "xl"
 msgid "The point comes by itself; * types it, * again enters."
-msgstr ""
+msgstr "Taškas atsiranda pats; * jį įveda, dar * patvirtina."
 
 #: src/screens/entry.rs:753
+#, fuzzy
 msgid "Type the channel number, then OK."
-msgstr ""
+msgstr "Įveskite kanalo numerį, tada OK."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/entry.rs:753
+#, fuzzy
 msgctxt "rm08"
 msgid "Type the channel number, then Push or MENU."
-msgstr ""
+msgstr "Įveskite kanalo numerį, tada Push ar MENU."
 
 #: src/screens/entry.rs:754
+#, fuzzy
 msgid "The repeater offset in MHz: 7*6 is 7.6. Up makes it +, Down -; OK keeps it."
-msgstr ""
+msgstr "Retransliatoriaus poslinkis MHz: 7*6 yra 7,6. Up daro +, Down -; OK palieka."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/entry.rs:754
+#, fuzzy
 msgctxt "rm08"
 msgid "The repeater offset in MHz: 7*6 is 7.6. Up makes it +, Down -; Push or MENU keeps it."
-msgstr ""
+msgstr "Retransliatoriaus poslinkis MHz: 7*6 yra 7,6. Up daro +, Down -; Push ar MENU palieka."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/entry.rs:754
+#, fuzzy
 msgctxt "xl"
 msgid "In MHz: 7*6 is 7.6. Up makes it +, Down -; OK keeps it."
-msgstr ""
+msgstr "MHz: 7*6 yra 7,6. Up +, Down -; OK palieka."
 
 #: src/screens/entry.rs:755
+#, fuzzy
 msgid "Transmit here whatever RX is on. OK or * keeps it; BACK keeps the old shift."
-msgstr ""
+msgstr "Siųsti čia, kad ir koks RX. OK ar * palieka; BACK grąžina seną poslinkį."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/entry.rs:755
+#, fuzzy
 msgctxt "rm08"
 msgid "Transmit here whatever RX is on. Push, MENU or * keeps it; EXIT keeps the old shift."
-msgstr ""
+msgstr "Siųsti čia, kad ir koks RX. Push, MENU ar * palieka; EXIT grąžina seną poslinkį."
 
 #: src/screens/entry.rs:756
+#, fuzzy
 msgid "* is the point, then * or OK keeps it. BACK deletes."
-msgstr ""
+msgstr "* yra taškas, tada * ar OK palieka. BACK trina."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/entry.rs:756
+#, fuzzy
 msgctxt "rm08"
 msgid "* is the point, then *, Push or MENU keeps it. EXIT deletes."
-msgstr ""
+msgstr "* yra taškas, tada *, Push ar MENU palieka. EXIT trina."
 
 #: src/screens/fm.rs:12
+#, fuzzy
 msgid "Tuning step: 50, 100 or 200 kHz."
-msgstr ""
+msgstr "Derinimo žingsnis: 50, 100 ar 200 kHz."
 
 #: src/screens/fm.rs:13
+#, fuzzy
 msgid "Automatic gain, or a fixed gain."
-msgstr ""
+msgstr "Automatinis ar fiksuotas stiprinimas."
 
 #: src/screens/fm.rs:14
+#, fuzzy
 msgid "Slots keep watching; one opening interrupts."
-msgstr ""
+msgstr "Lizdai toliau stebi; atsidaręs pertraukia."
 
 #: src/screens/fm.rs:15
+#, fuzzy
 msgid "End the broadcast after a time."
-msgstr ""
+msgstr "Baigti transliaciją po laiko."
 
 #: src/screens/gps.rs:110
+#, fuzzy
 msgid "here"
-msgstr ""
+msgstr "čia"
 
 #: src/screens/gps.rs:114
+#, fuzzy
 msgid "can't mark here"
-msgstr ""
+msgstr "čia pažymėti negalima"
 
 #: src/screens/groups.rs:86
+#, fuzzy
 msgid "Plain log on the cable at power on."
-msgstr ""
+msgstr "Paprastas žurnalas per kabelį įjungus."
 
 #: src/screens/groups.rs:153
+#, fuzzy
 msgid "Which slots are heard besides the active one."
-msgstr ""
+msgstr "Kurie lizdai girdimi be aktyvaus."
 
 #: src/screens/groups.rs:154
+#, fuzzy
 msgid "When a stopped scan moves on."
-msgstr ""
+msgstr "Kada sustojęs skenavimas tęsiasi."
 
 #: src/screens/groups.rs:155
+#, fuzzy
 msgid "Look at the priority channels."
-msgstr ""
+msgstr "Tikrinti prioritetinius kanalus."
 
 #: src/screens/groups.rs:156
+#, fuzzy
 msgid "Named ranges to scan."
-msgstr ""
+msgstr "Pavadintos skenavimo sritys."
 
 #: src/screens/groups.rs:157
+#, fuzzy
 msgid "Frequencies * skipped in this scan."
-msgstr ""
+msgstr "Dažniai, praleisti * šiame skenavime."
 
 #: src/screens/groups.rs:158
+#, fuzzy
 msgid "VHF and UHF at once. Pauses Watch; more battery."
-msgstr ""
+msgstr "VHF ir UHF kartu. Stabdo stebėjimą; daugiau baterijos."
 
 #: src/screens/groups.rs:159
+#, fuzzy
 msgid "Pause time, direction, scan inputs, return to."
-msgstr ""
+msgstr "Pauzė, kryptis, skenavimo šaltiniai, grįžti į."
 
 #: src/screens/groups.rs:162
+#, fuzzy
 msgid "Zones, all channels, nearby, recent."
-msgstr ""
+msgstr "Zonos, visi kanalai, šalia, neseni."
 
 #: src/screens/groups.rs:163
+#, fuzzy
 msgid "Frequency, shift, tone, name."
-msgstr ""
+msgstr "Dažnis, poslinkis, tonas, vardas."
 
 #: src/screens/groups.rs:164
+#, fuzzy
 msgid "Name, scan options, priority channels."
-msgstr ""
+msgstr "Vardas, skenavimo parinktys, prioritetiniai kanalai."
 
 #: src/screens/groups.rs:165
+#, fuzzy
 msgid "Name, number or frequency on home."
-msgstr ""
+msgstr "Vardas, numeris ar dažnis pradžioje."
 
 #: src/screens/groups.rs:166
+#, fuzzy
 msgid "Channels this near to you, nearest first (GPS or 0 6 9)."
-msgstr ""
+msgstr "Kanalai tokiu atstumu, artimiausi pirma (GPS ar 0 6 9)."
 
 #: src/screens/groups.rs:167
+#, fuzzy
 msgid "Step, AGC, radio monitor, sleep timer."
-msgstr ""
+msgstr "Žingsnis, AGC, radijo stebėjimas, laikmatis."
 
 #: src/screens/groups.rs:170
+#, fuzzy
 msgid "Bars, step, speed, trigger, waterfall."
-msgstr ""
+msgstr "Stulpeliai, žingsnis, greitis, trigeris, krioklys."
 
 #: src/screens/groups.rs:171
+#, fuzzy
 msgid "Find a nearby transmitter's frequency."
-msgstr ""
+msgstr "Rasti artimo siųstuvo dažnį."
 
 #: src/screens/groups.rs:172
+#, fuzzy
 msgid "Below 64 MHz. Everything else pauses."
-msgstr ""
+msgstr "Žemiau 64 MHz. Visa kita pristabdoma."
 
 #: src/screens/groups.rs:173
+#, fuzzy
 msgid "Repeat one slot's band on another's."
-msgstr ""
+msgstr "Kartoti vieno lizdo juostą kitame."
 
 #: src/screens/groups.rs:174
+#, fuzzy
 msgid "Find the CTCSS or DCS in use."
-msgstr ""
+msgstr "Rasti naudojamą CTCSS ar DCS."
 
 #: src/screens/groups.rs:175
+#, fuzzy
 msgid "Passes, pointing and Doppler for FM satellites."
-msgstr ""
+msgstr "Praskridimai, kryptis ir Doplerio efektas FM palydovams."
 
 #: src/screens/groups.rs:176
+#, fuzzy
 msgid "Receive and send pictures."
-msgstr ""
+msgstr "Priimti ir siųsti vaizdus."
 
 #: src/screens/groups.rs:177
+#, fuzzy
 msgid "Aircraft data messages (on trial)."
-msgstr ""
+msgstr "Lėktuvų duomenų žinutės (bandomosios)."
 
 #: src/screens/groups.rs:181
+#, fuzzy
 msgid "Every decode and alert."
-msgstr ""
+msgstr "Visi dekodavimai ir įspėjimai."
 
 #: src/screens/groups.rs:182
+#, fuzzy
 msgid "Pager frequency and capcode filter."
-msgstr ""
+msgstr "Peidžerio dažnis ir capcode filtras."
 
 #: src/screens/groups.rs:183
+#, fuzzy
 msgid "DTMF digits heard, on the slot's card."
-msgstr ""
+msgstr "Girdėti DTMF skaitmenys lizdo kortelėje."
 
 #: src/screens/groups.rs:184
+#, fuzzy
 msgid "A 3 s toast for each decode."
-msgstr ""
+msgstr "3 s pranešimas kiekvienam dekodavimui."
 
 #: src/screens/groups.rs:185
+#, fuzzy
 msgid "SAME and your location codes."
-msgstr ""
+msgstr "SAME ir jūsų vietovės kodai."
 
 #: src/screens/groups.rs:186
+#, fuzzy
 msgid "A repeater's Morse ID on the card. Uses more battery."
-msgstr ""
+msgstr "Retransliatoriaus Morzės ID kortelėje. Daugiau baterijos."
 
 #: src/screens/groups.rs:187
+#, fuzzy
 msgid "The signal level, big, with its peak and history."
-msgstr ""
+msgstr "Signalo lygis, didelis, su piku ir istorija."
 
 #: src/screens/groups.rs:188
+#, fuzzy
 msgid "APRS messages to you: a card over home, or a 3 s toast."
-msgstr ""
+msgstr "APRS žinutės jums: kortelė pradžioje ar 3 s pranešimas."
 
 #: src/screens/groups.rs:191
+#, fuzzy
 msgid "Stations heard, newest first."
-msgstr ""
+msgstr "Girdėtos stotys, naujausios pirma."
 
 #: src/screens/groups.rs:192
+#, fuzzy
 msgid "Messages sent to you and by you."
-msgstr ""
+msgstr "Jums ir jūsų siųstos žinutės."
 
 #: src/screens/groups.rs:193
+#, fuzzy
 msgid "Off, Tracker (beacons only), On, KISS or Pager."
-msgstr ""
+msgstr "Off, Tracker (tik švyturiai), On, KISS ar Pager."
 
 #: src/screens/groups.rs:194
+#, fuzzy
 msgid "OK types it; # the region's."
-msgstr ""
+msgstr "OK įveda; # regiono."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:194
+#, fuzzy
 msgctxt "rm08"
 msgid "Push or MENU types it; # the region's."
-msgstr ""
+msgstr "Push ar MENU įveda; # regiono."
 
 #: src/screens/groups.rs:195
+#, fuzzy
 msgid "SSID, symbol, comment, position."
-msgstr ""
+msgstr "SSID, simbolis, komentaras, padėtis."
 
 #: src/screens/groups.rs:196
+#, fuzzy
 msgid "When to beacon: manual, timed, smart."
-msgstr ""
+msgstr "Kada švyturiuoti: rankiniu, laiku, išmaniai."
 
 #: src/screens/groups.rs:197
+#, fuzzy
 msgid "Relay others' packets."
-msgstr ""
+msgstr "Retransliuoti kitų paketus."
 
 #: src/screens/groups.rs:199
+#, fuzzy
 msgid "Where 0 5 3's KISS goes: cable or Bluetooth."
-msgstr ""
+msgstr "Kur eina 0 5 3 KISS: kabelis ar Bluetooth."
 
 #: src/screens/groups.rs:200
+#, fuzzy
 msgid "Path, TX delay and level, FX.25."
-msgstr ""
+msgstr "Kelias, TX delsa ir lygis, FX.25."
 
 #: src/screens/groups.rs:203
+#, fuzzy
 msgid "Off, Auto (when needed) or On."
-msgstr ""
+msgstr "Off, Auto (kai reikia) ar On."
 
 #: src/screens/groups.rs:204
+#, fuzzy
 msgid "Fix, satellites, position, grid."
-msgstr ""
+msgstr "Fiksacija, palydovai, padėtis, lokatorius."
 
 #: src/screens/groups.rs:205
+#, fuzzy
 msgid "Decimal, DDM, DMS or grid square."
-msgstr ""
+msgstr "Dešimtainis, DDM, DMS ar lokatorius."
 
 #: src/screens/groups.rs:206
+#, fuzzy
 msgid "Distance, altitude and speed units."
-msgstr ""
+msgstr "Atstumo, aukščio ir greičio vienetai."
 
 #: src/screens/groups.rs:207
+#, fuzzy
 msgid "The clock's offset from UTC."
-msgstr ""
+msgstr "Laikrodžio skirtumas nuo UTC."
 
 #: src/screens/groups.rs:208
+#, fuzzy
 msgid "12 or 24 h, from GPS; OK sets it by hand."
-msgstr ""
+msgstr "12 ar 24 h, iš GPS; OK nustato rankiniu būdu."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:208
+#, fuzzy
 msgctxt "rm08"
 msgid "12 or 24 h, from GPS; Push or MENU sets it by hand."
-msgstr ""
+msgstr "12 ar 24 h, iš GPS; Push ar MENU nustato ranka."
 
 #: src/screens/groups.rs:209
+#, fuzzy
 msgid "Marked places; go to one."
-msgstr ""
+msgstr "Pažymėtos vietos; eiti į vieną."
 
 #: src/screens/groups.rs:210
+#, fuzzy
 msgid "GPS off while receiving, transmitting or both."
-msgstr ""
+msgstr "GPS išj. priimant, siunčiant ar abiem atvejais."
 
 #: src/screens/groups.rs:211
+#, fuzzy
 msgid "Used when there is no fix."
-msgstr ""
+msgstr "Naudojama, kai nėra fiksacijos."
 
 #: src/screens/groups.rs:214
+#, fuzzy
 msgid "Dark, daylight, night red, cyberpunk or colour."
-msgstr ""
+msgstr "Tamsi, dieninė, naktinė raudona, cyberpunk ar spalvota."
 
 #: src/screens/groups.rs:215
+#, fuzzy
 msgid "What home shows."
-msgstr ""
+msgstr "Ką rodo pradžia."
 
 #: src/screens/groups.rs:216
+#, fuzzy
 msgid "S-meter, power-on message, boot screen, airband 8.33 kHz names."
-msgstr ""
+msgstr "S-metras, įjungimo žinutė, paleidimo ekranas, 8,33 kHz aviacijos pavadinimai."
 
 #: src/screens/groups.rs:217
+#, fuzzy
 msgid "Timeout, brightness, wake, dim."
-msgstr ""
+msgstr "Laikas, ryškumas, žadinimas, pritemdymas."
 
 #: src/screens/groups.rs:218
+#, fuzzy
 msgid "Key beep, volume, alert tones."
-msgstr ""
+msgstr "Klavišų pyptelėjimas, garsumas, įspėjimai."
 
 #: src/screens/groups.rs:219
+#, fuzzy
 msgid "And a flash while the screen is dark."
-msgstr ""
+msgstr "Ir blyksnis, kai ekranas tamsus."
 
 #: src/screens/groups.rs:220
+#, fuzzy
 msgid "Battery Save, Low Power Mode."
-msgstr ""
+msgstr "Baterijos taupymas, Taupymo režimas."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:220
+#, fuzzy
 msgctxt "rm08"
 msgid "None here: it runs on its supply."
-msgstr ""
+msgstr "Čia nėra: maitinama iš šaltinio."
 
 #: src/screens/groups.rs:221
+#, fuzzy
 msgid "Off after a time without key or signal."
-msgstr ""
+msgstr "Išsijungia po laiko be klavišo ar signalo."
 
 #: src/screens/groups.rs:222
+#, fuzzy
 msgid "An idle menu returns home."
-msgstr ""
+msgstr "Neveiklus meniu grįžta į pradžią."
 
 #: src/screens/groups.rs:225
+#, fuzzy
 msgid "Transmit stops after this; a beep says so."
-msgstr ""
+msgstr "Po šio laiko siuntimas stoja; praneša pyptelėjimas."
 
 #: src/screens/groups.rs:226
+#, fuzzy
 msgid "Voice-operated transmit."
-msgstr ""
+msgstr "Balsu valdomas siuntimas."
 
 #: src/screens/groups.rs:227
+#, fuzzy
 msgid "The radio's mic and a speaker mic, each its own."
-msgstr ""
+msgstr "Radijos ir garsiakalbio mikrofonas, kiekvienas atskirai."
 
 #: src/screens/groups.rs:228
+#, fuzzy
 msgid "A short tone as you let go of PTT."
-msgstr ""
+msgstr "Trumpas tonas atleidus PTT."
 
 #: src/screens/groups.rs:229
+#, fuzzy
 msgid "Dialer, memories, timing."
-msgstr ""
+msgstr "Rinkiklis, atmintys, laikai."
 
 #: src/screens/groups.rs:230
+#, fuzzy
 msgid "Your callsign, and CW ID."
-msgstr ""
+msgstr "Jūsų šaukinys ir CW ID."
 
 #: src/screens/groups.rs:231
+#, fuzzy
 msgid "For new channels and the VFO."
-msgstr ""
+msgstr "Naujiems kanalams ir VFO."
 
 #: src/screens/groups.rs:232
+#, fuzzy
 msgid "Subtone level, tail, Extend TX, Dry TX, audio filters."
-msgstr ""
+msgstr "Subtono lygis, uodega, Extend TX, Dry TX, garso filtrai."
 
 #: src/screens/groups.rs:235
+#, fuzzy
 msgid "Auto lock, key test, shortcuts, PTT B."
-msgstr ""
+msgstr "Auto užraktas, klavišų testas, trumpiniai, PTT B."
 
 #: src/screens/groups.rs:236
+#, fuzzy
 msgid "Bluetooth, link status, cable port."
-msgstr ""
+msgstr "Bluetooth, ryšio būsena, kabelio prievadas."
 
 #: src/screens/groups.rs:237
+#, fuzzy
 msgid "PIN lock, channel-only mode, PIN."
-msgstr ""
+msgstr "PIN užraktas, tik kanalų režimas, PIN."
 
 #: src/screens/groups.rs:238
+#, fuzzy
 msgid "Your amateur bands and defaults."
-msgstr ""
+msgstr "Jūsų mėgėjų juostos ir numatytieji."
 
 #: src/screens/groups.rs:239
+#, fuzzy
 msgid "Decided by the chip as stock, or in software."
-msgstr ""
+msgstr "Sprendžia mikroschema kaip gamyklinėje, ar programa."
 
 #: src/screens/groups.rs:240
+#, fuzzy
 msgid "USB, LSB and CW in HF mode."
-msgstr ""
+msgstr "USB, LSB ir CW HF režime."
 
 #: src/screens/groups.rs:241
+#, fuzzy
 msgid "Run setup again, reset settings."
-msgstr ""
+msgstr "Vėl paleisti sąranką, atstatyti nustatymus."
 
 #: src/screens/groups.rs:242
+#, fuzzy
 msgid "Version, identity, checks, battery."
-msgstr ""
+msgstr "Versija, tapatybė, patikros, baterija."
 
 #: src/screens/groups.rs:243
+#, fuzzy
 msgid "Squelch, calibration, terminal colour, MCU clock."
-msgstr ""
+msgstr "Slopintuvas, kalibravimas, terminalo spalva, MCU taktas."
 
 #: src/screens/groups.rs:253
+#, fuzzy
 msgid "# on home pauses watch this long."
-msgstr ""
+msgstr "# pradžioje tiek pristabdo stebėjimą."
 
 #: src/screens/groups.rs:254
+#, fuzzy
 msgid "Scan up or down."
-msgstr ""
+msgstr "Skenuoti aukštyn ar žemyn."
 
 #: src/screens/groups.rs:255
+#, fuzzy
 msgid "Also a channel's TX frequency."
-msgstr ""
+msgstr "Taip pat kanalo TX dažnis."
 
 #: src/screens/groups.rs:256
+#, fuzzy
 msgid "Where a stopped scan returns."
-msgstr ""
+msgstr "Kur grįžta sustojęs skenavimas."
 
 #: src/screens/groups.rs:259
+#, fuzzy
 msgid "Tuning step."
-msgstr ""
+msgstr "Derinimo žingsnis."
 
 #: src/screens/groups.rs:260
+#, fuzzy
 msgid "Auto, or a fixed gain: 1 the most, 10 the least."
-msgstr ""
+msgstr "Auto ar fiksuotas: 1 daugiausia, 10 mažiausia."
 
 #: src/screens/groups.rs:261
+#, fuzzy
 msgid "A slot opening interrupts the broadcast."
-msgstr ""
+msgstr "Atsidaręs lizdas pertraukia transliaciją."
 
 #: src/screens/groups.rs:265
+#, fuzzy
 msgid "Bars across; span is bars x step."
-msgstr ""
+msgstr "Stulpeliai; plotis = stulpeliai x žingsnis."
 
 #: src/screens/groups.rs:266
+#, fuzzy
 msgid "Distance between bars."
-msgstr ""
+msgstr "Atstumas tarp stulpelių."
 
 #: src/screens/groups.rs:267
+#, fuzzy
 msgid "Time on each point."
-msgstr ""
+msgstr "Laikas kiekviename taške."
 
 #: src/screens/groups.rs:268
+#, fuzzy
 msgid "Over the line: monitor or log."
-msgstr ""
+msgstr "Virš linijos: klausyti ar registruoti."
 
 #: src/screens/groups.rs:269
+#, fuzzy
 msgid "History under the scope."
-msgstr ""
+msgstr "Istorija po spektru."
 
 #: src/screens/groups.rs:270
+#, fuzzy
 msgid "Sweep around the active slot. Home: hold 1."
-msgstr ""
+msgstr "Skenuoti apie aktyvų lizdą. Pradžioje: laikykite 1."
 
 #: src/screens/groups.rs:273
+#, fuzzy
 msgid "Pages heard, newest first."
-msgstr ""
+msgstr "Girdėti pranešimai, naujausi pirma."
 
 #: src/screens/groups.rs:274
+#, fuzzy
 msgid "Pager mode: takes slot C from APRS."
-msgstr ""
+msgstr "Peidžerio režimas: perima lizdą C iš APRS."
 
 #: src/screens/groups.rs:275
+#, fuzzy
 msgid "The pager channel, any baud; OK types it."
-msgstr ""
+msgstr "Peidžerio kanalas, bet koks baud; OK įveda."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:275
+#, fuzzy
 msgctxt "rm08"
 msgid "The pager channel, any baud; Push or MENU types it."
-msgstr ""
+msgstr "Peidžerio kanalas, bet koks baud; Push ar MENU įveda."
 
 #: src/screens/groups.rs:276
+#, fuzzy
 msgid "Only this capcode: OK types it, # clears it."
-msgstr ""
+msgstr "Tik šis capcode: OK įveda, # išvalo."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:276
+#, fuzzy
 msgctxt "rm08"
 msgid "Only this capcode: Push or MENU types it, # clears it."
-msgstr ""
+msgstr "Tik šis capcode: Push ar MENU įveda, # išvalo."
 
 #: src/screens/groups.rs:277
+#, fuzzy
 msgid "The channel's baud: ham paging is 1200."
-msgstr ""
+msgstr "Kanalo baud: mėgėjų peidžingas yra 1200."
 
 #: src/screens/groups.rs:278
+#, fuzzy
 msgid "Only pages from capcodes with a name."
-msgstr ""
+msgstr "Tik pranešimai iš pavadintų capcode."
 
 #: src/screens/groups.rs:281
+#, fuzzy
 msgid "Decode weather alerts."
-msgstr ""
+msgstr "Dekoduoti orų įspėjimus."
 
 #: src/screens/groups.rs:282
+#, fuzzy
 msgid "Up to 8 FIPS or CLC codes."
-msgstr ""
+msgstr "Iki 8 FIPS ar CLC kodų."
 
 #: src/screens/groups.rs:285
+#, fuzzy
 msgid "0-15 after your callsign."
-msgstr ""
+msgstr "0-15 po jūsų šaukinio."
 
 #: src/screens/groups.rs:286
+#, fuzzy
 msgid "Your map symbol."
-msgstr ""
+msgstr "Jūsų žemėlapio simbolis."
 
 #: src/screens/groups.rs:287
+#, fuzzy
 msgid "Up to 40 characters."
-msgstr ""
+msgstr "Iki 40 simbolių."
 
 #: src/screens/groups.rs:288
+#, fuzzy
 msgid "GPS, or always the fixed position."
-msgstr ""
+msgstr "GPS arba visada fiksuota padėtis."
 
 #: src/screens/groups.rs:289
+#, fuzzy
 msgid "Used without GPS."
-msgstr ""
+msgstr "Naudojama be GPS."
 
 #: src/screens/groups.rs:290
+#, fuzzy
 msgid "Digits dropped from your position."
-msgstr ""
+msgstr "Skaitmenys, atmesti iš jūsų padėties."
 
 #: src/screens/groups.rs:291
+#, fuzzy
 msgid "Short beacons with a status."
-msgstr ""
+msgstr "Trumpi švyturiai su būsena."
 
 #: src/screens/groups.rs:294
+#, fuzzy
 msgid "Manual, timed or smart."
-msgstr ""
+msgstr "Rankinis, laiku ar išmanus."
 
 #: src/screens/groups.rs:295
+#, fuzzy
 msgid "Beacon after you talk."
-msgstr ""
+msgstr "Švyturys po jūsų kalbos."
 
 #: src/screens/groups.rs:296
+#, fuzzy
 msgid "Beacon and message power."
-msgstr ""
+msgstr "Švyturio ir žinučių galia."
 
 #: src/screens/groups.rs:297
+#, fuzzy
 msgid "Battery, temperature, power in the comment."
-msgstr ""
+msgstr "Baterija, temperatūra, galia komentare."
 
 #: src/screens/groups.rs:298
+#, fuzzy
 msgid "How often timed beacons carry your beacon text."
-msgstr ""
+msgstr "Kaip dažnai laiko švyturiai neša jūsų tekstą."
 
 #: src/screens/groups.rs:299
+#, fuzzy
 msgid "Walking, cycling, driving or your own speeds. OK opens it."
-msgstr ""
+msgstr "Ėjimas, dviratis, vairavimas ar savi greičiai. OK atidaro."
 
 #: src/screens/groups.rs:303
+#, fuzzy
 msgid "WIDE1-1, and your call if chosen."
-msgstr ""
+msgstr "WIDE1-1 ir jūsų šaukinys, jei pasirinkta."
 
 #: src/screens/groups.rs:304
+#, fuzzy
 msgid "Delay before relaying, 0-5 s."
-msgstr ""
+msgstr "Delsa prieš retransliuojant, 0-5 s."
 
 #: src/screens/groups.rs:307
+#, fuzzy
 msgid "The digipeater path; most use WIDE1-1,WIDE2-1."
-msgstr ""
+msgstr "Digipeater kelias; dauguma naudoja WIDE1-1,WIDE2-1."
 
 #: src/screens/groups.rs:308
+#, fuzzy
 msgid "Your own path, like WIDE2-2: OK types it."
-msgstr ""
+msgstr "Savas kelias, pvz. WIDE2-2: OK įveda."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:308
+#, fuzzy
 msgctxt "rm08"
 msgid "Your own path, like WIDE2-2: Push or MENU types it."
-msgstr ""
+msgstr "Savas kelias, pvz. WIDE2-2: Push ar MENU įveda."
 
 #: src/screens/groups.rs:309
+#, fuzzy
 msgid "Carrier before data."
-msgstr ""
+msgstr "Nešlys prieš duomenis."
 
 #: src/screens/groups.rs:310
+#, fuzzy
 msgid "How wide your packets swing; power is 0 5 6 3."
-msgstr ""
+msgstr "Kiek plačiai svyruoja paketai; galia yra 0 5 6 3."
 
 #: src/screens/groups.rs:311
+#, fuzzy
 msgid "Error correction on what you send."
-msgstr ""
+msgstr "Klaidų taisymas siunčiamiems duomenims."
 
 #: src/screens/groups.rs:312
+#, fuzzy
 msgid "Mute packets and pages on the speaker."
-msgstr ""
+msgstr "Nutildyti paketus ir pranešimus garsiakalbyje."
 
 #: src/screens/groups.rs:313
+#, fuzzy
 msgid "Who gets more time when A or B shares C's VHF chip."
-msgstr ""
+msgstr "Kas gauna daugiau laiko, kai A ar B dalijasi C VHF mikroschema."
 
 #: src/screens/groups.rs:314
+#, fuzzy
 msgid "Logs packets that failed to decode, with a likely sender."
-msgstr ""
+msgstr "Registruoja nedekoduotus paketus su tikėtinu siuntėju."
 
 #: src/screens/groups.rs:315
+#, fuzzy
 msgid "Replies while you're away. OK opens it: who, when and what."
-msgstr ""
+msgstr "Atsako, kai jūsų nėra. OK atidaro: kam, kada ir ką."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:315
+#, fuzzy
 msgctxt "rm08"
 msgid "Replies while you're away. Push opens it: who, when and what."
-msgstr ""
+msgstr "Atsako, kai jūsų nėra. Push atidaro: kam, kada ir ką."
 
 #: src/screens/groups.rs:320
+#, fuzzy
 msgid "The Colour theme's colour: Phosphor green, Amber, Ice, Neon and six more."
-msgstr ""
+msgstr "Spalvotos temos spalva: Phosphor green, Amber, Ice, Neon ir dar šešios."
 
 #: src/screens/groups.rs:323
+#, fuzzy
 msgid "Bars or dBm."
-msgstr ""
+msgstr "Stulpeliai ar dBm."
 
 #: src/screens/groups.rs:324
+#, fuzzy
 msgid "Off, callsign or text."
-msgstr ""
+msgstr "Išj., šaukinys ar tekstas."
 
 #: src/screens/groups.rs:325
+#, fuzzy
 msgid "Logo, the owner card, or your picture after the logo."
-msgstr ""
+msgstr "Logotipas, savininko kortelė ar jūsų vaizdas po logotipo."
 
 #: src/screens/groups.rs:326
+#, fuzzy
 msgid "How long your picture shows; any key skips it."
-msgstr ""
+msgstr "Kiek rodomas jūsų vaizdas; bet kuris klavišas praleidžia."
 
 #: src/screens/groups.rs:327
+#, fuzzy
 msgid "8.33 kHz airband as ICAO name 118.010 or frequency 118.008."
-msgstr ""
+msgstr "8,33 kHz aviacija kaip ICAO pavadinimas 118.010 ar dažnis 118.008."
 
 #: src/screens/groups.rs:330
+#, fuzzy
 msgid "Backlight off after this."
-msgstr ""
+msgstr "Apšvietimas išsijungia po to."
 
 #: src/screens/groups.rs:331
+#, fuzzy
 msgid "1-10; night red keeps its own."
-msgstr ""
+msgstr "1-10; naktinė raudona turi savo."
 
 #: src/screens/groups.rs:332
+#, fuzzy
 msgid "Light up while transmitting."
-msgstr ""
+msgstr "Šviesti siunčiant."
 
 #: src/screens/groups.rs:333
+#, fuzzy
 msgid "What wakes the screen."
-msgstr ""
+msgstr "Kas pažadina ekraną."
 
 #: src/screens/groups.rs:334
+#, fuzzy
 msgid "Off, with the screen, on key press, always."
-msgstr ""
+msgstr "Išj., su ekranu, paspaudus klavišą, visada."
 
 #: src/screens/groups.rs:335
+#, fuzzy
 msgid "At the timeout the screen dims instead of going dark."
-msgstr ""
+msgstr "Pasibaigus laikui ekranas pritemsta, o ne užgęsta."
 
 #: src/screens/groups.rs:336
+#, fuzzy
 msgid "With Dim on: how long dimmed before the screen goes dark."
-msgstr ""
+msgstr "Su Dim: kiek pritemdytas prieš užgęstant."
 
 #: src/screens/groups.rs:339
+#, fuzzy
 msgid "Beep on key presses."
-msgstr ""
+msgstr "Pyptelėti spaudžiant klavišus."
 
 #: src/screens/groups.rs:340
+#, fuzzy
 msgid "Low, mid, high or max."
-msgstr ""
+msgstr "Žemas, vid., aukštas ar maks."
 
 #: src/screens/groups.rs:341
+#, fuzzy
 msgid "Tones for alerts."
-msgstr ""
+msgstr "Įspėjimų tonai."
 
 #: src/screens/groups.rs:342
+#, fuzzy
 msgid "A tone on reaching a waypoint."
-msgstr ""
+msgstr "Tonas pasiekus maršruto tašką."
 
 #: src/screens/groups.rs:343
+#, fuzzy
 msgid "Sound for a message to you."
-msgstr ""
+msgstr "Garsas jums skirtai žinutei."
 
 #: src/screens/groups.rs:344
+#, fuzzy
 msgid "How loud the message sound is."
-msgstr ""
+msgstr "Žinutės garso garsumas."
 
 #: src/screens/groups.rs:345
+#, fuzzy
 msgid "Tones on your speaker as you key up; never sent."
-msgstr ""
+msgstr "Tonai garsiakalbyje įjungiant siuntimą; nesiunčiami."
 
 #: src/screens/groups.rs:346
+#, fuzzy
 msgid "Talk permit, relative to Beep volume, about 6 dB a step."
-msgstr ""
+msgstr "Kalbos leidimas, pagal Beep garsumą, ~6 dB žingsnis."
 
 #: src/screens/groups.rs:347
+#, fuzzy
 msgid "Off: received FM isn't gated: less pumping, some more hiss."
-msgstr ""
+msgstr "Išj.: priimamas FM nevaldomas: mažiau pumpavimo, daugiau šnypštimo."
 
 #: src/screens/groups.rs:350
+#, fuzzy
 msgid "Receiver sleep: longer life, slower."
-msgstr ""
+msgstr "Imtuvo miegas: ilgiau veikia, lėtesnis."
 
 #: src/screens/groups.rs:351
+#, fuzzy
 msgid "One VFO, everything else off. SIDE1+SIDE2 hold: leave."
-msgstr ""
+msgstr "Vienas VFO, visa kita išj. Laikykite SIDE1+SIDE2: išeiti."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:351
+#, fuzzy
 msgctxt "rm08"
 msgid "One VFO, everything else off. P1+P2 hold: leave."
-msgstr ""
+msgstr "Vienas VFO, visa kita išj. Laikykite P1+P2: išeiti."
 
 #: src/screens/groups.rs:352
+#, fuzzy
 msgid "Auto turns it on below this battery."
-msgstr ""
+msgstr "Auto įjungia, kai baterija žemiau šio lygio."
 
 #: src/screens/groups.rs:355
+#, fuzzy
 msgid "Transmit when you talk."
-msgstr ""
+msgstr "Siųsti, kai kalbate."
 
 #: src/screens/groups.rs:356
+#, fuzzy
 msgid "Higher needs a louder voice: 1 keys easiest."
-msgstr ""
+msgstr "Didesniam reikia garsesnio balso: 1 įsijungia lengviausiai."
 
 #: src/screens/groups.rs:357
+#, fuzzy
 msgid "Hang time after speech."
-msgstr ""
+msgstr "Laikymo laikas po kalbos."
 
 #: src/screens/groups.rs:361
+#, fuzzy
 msgid "1-12, higher is louder on air (10-12 for quiet mics)."
-msgstr ""
+msgstr "1-12, didesnis garsiau eteryje (10-12 tyliems mikrofonams)."
 
 #: src/screens/groups.rs:362
+#, fuzzy
 msgid "A speaker mic's own gain: 1-12, higher is louder."
-msgstr ""
+msgstr "Garsiakalbio mikrofono stiprinimas: 1-12, didesnis garsiau."
 
 #: src/screens/groups.rs:365
+#, fuzzy
 msgid "Type and send DTMF."
-msgstr ""
+msgstr "Įvesti ir siųsti DTMF."
 
 #: src/screens/groups.rs:366
+#, fuzzy
 msgid "16 stored sequences."
-msgstr ""
+msgstr "16 įrašytų sekų."
 
 #: src/screens/groups.rs:367
+#, fuzzy
 msgid "Each tone and each gap."
-msgstr ""
+msgstr "Kiekvienas tonas ir tarpas."
 
 #: src/screens/groups.rs:368
+#, fuzzy
 msgid "Hear the digits you send."
-msgstr ""
+msgstr "Girdėti siunčiamus skaitmenis."
 
 #: src/screens/groups.rs:369
+#, fuzzy
 msgid "Wait after key-up so a repeater opens."
-msgstr ""
+msgstr "Laukti įjungus, kad retransliatorius atsidarytų."
 
 #: src/screens/groups.rs:372
+#, fuzzy
 msgid "For APRS, CW ID, power-on message."
-msgstr ""
+msgstr "APRS, CW ID, įjungimo žinutei."
 
 #: src/screens/groups.rs:373
+#, fuzzy
 msgid "Send your callsign in CW."
-msgstr ""
+msgstr "Siųsti šaukinį CW."
 
 #: src/screens/groups.rs:376
+#, fuzzy
 msgid "CTCSS/DCS strength: raise for a deaf repeater."
-msgstr ""
+msgstr "CTCSS/DCS stiprumas: kelkite kurčiam retransliatoriui."
 
 #: src/screens/groups.rs:377
+#, fuzzy
 msgid "Receive, transmit or both."
-msgstr ""
+msgstr "Priėmimas, siuntimas ar abu."
 
 #: src/screens/groups.rs:378
+#, fuzzy
 msgid "55 Hz or a phase shift."
-msgstr ""
+msgstr "55 Hz ar fazės poslinkis."
 
 #: src/screens/groups.rs:379
+#, fuzzy
 msgid "Transmit beyond the amateur bands."
-msgstr ""
+msgstr "Siųsti už mėgėjų juostų."
 
 #: src/screens/groups.rs:380
+#, fuzzy
 msgid "Key with no RF out: bench tests."
-msgstr ""
+msgstr "Įjungti be RF išvesties: stendo testai."
 
 #: src/screens/groups.rs:381
+#, fuzzy
 msgid "300 Hz cut on transmit. Off: more bass (not with a tone)."
-msgstr ""
+msgstr "300 Hz filtras siunčiant. Išj.: daugiau bosų (ne su tonu)."
 
 #: src/screens/groups.rs:382
+#, fuzzy
 msgid "Treble lift on transmit, as FM expects. Off: flatter."
-msgstr ""
+msgstr "Aukštų kėlimas siunčiant, kaip FM tikisi. Išj.: lygiau."
 
 #: src/screens/groups.rs:383
+#, fuzzy
 msgid "300 Hz cut on receive. Off: more bass (not with a tone)."
-msgstr ""
+msgstr "300 Hz filtras priimant. Išj.: daugiau bosų (ne su tonu)."
 
 #: src/screens/groups.rs:384
+#, fuzzy
 msgid "Treble cut on receive, as FM expects. Off: brighter."
-msgstr ""
+msgstr "Aukštų slopinimas priimant, kaip FM tikisi. Išj.: skambiau."
 
 #: src/screens/groups.rs:387
+#, fuzzy
 msgid "Lock the keys after a time."
-msgstr ""
+msgstr "Užrakinti klavišus po laiko."
 
 #: src/screens/groups.rs:388
+#, fuzzy
 msgid "Each key's code, name and press."
-msgstr ""
+msgstr "Klavišo kodas, vardas ir paspaudimas."
 
 #: src/screens/groups.rs:389
+#, fuzzy
 msgid "What holding each digit on home does."
-msgstr ""
+msgstr "Ką daro skaitmens laikymas pradžioje."
 
 #: src/screens/groups.rs:390
+#, fuzzy
 msgid "Slot B transmits on slot B; Off does nothing."
-msgstr ""
+msgstr "Lizdas B siunčia lizde B; Išj. nieko nedaro."
 
 #: src/screens/groups.rs:393
+#, fuzzy
 msgid "The Bluetooth link to Ferrite Console."
-msgstr ""
+msgstr "Bluetooth ryšys su Ferrite Console."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:393
+#, fuzzy
 msgctxt "rm08"
 msgid "The Bluetooth module on or off (also 0 3 9 1)."
-msgstr ""
+msgstr "Bluetooth modulis įj. ar išj. (taip pat 0 3 9 1)."
 
 #: src/screens/groups.rs:394
+#, fuzzy
 msgid "Cable and Bluetooth now."
-msgstr ""
+msgstr "Kabelis ir Bluetooth dabar."
 
 #: src/screens/groups.rs:395
+#, fuzzy
 msgid "Auto, link or terminal; KISS is 0 5 8."
-msgstr ""
+msgstr "Auto, ryšys ar terminalas; KISS yra 0 5 8."
 
 #: src/screens/groups.rs:398
+#, fuzzy
 msgid "Ask for the PIN at power on, or unlock too."
-msgstr ""
+msgstr "Prašyti PIN įjungiant ar ir atrakinant."
 
 #: src/screens/groups.rs:399
+#, fuzzy
 msgid "Hide VFO and editing."
-msgstr ""
+msgstr "Slėpti VFO ir redagavimą."
 
 #: src/screens/groups.rs:400
+#, fuzzy
 msgid "Type a new PIN; the old one first."
-msgstr ""
+msgstr "Įveskite naują PIN; pirma seną."
 
 #: src/screens/groups.rs:403
+#, fuzzy
 msgid "The first-boot questions."
-msgstr ""
+msgstr "Pirmojo paleidimo klausimai."
 
 #: src/screens/groups.rs:404
+#, fuzzy
 msgid "Everything but calibration."
-msgstr ""
+msgstr "Viskas, išskyrus kalibravimą."
 
 #: src/screens/groups.rs:407
+#, fuzzy
 msgid "Thresholds per band."
-msgstr ""
+msgstr "Slenksčiai juostoms."
 
 #: src/screens/groups.rs:408
+#, fuzzy
 msgid "The factory calibration, read only."
-msgstr ""
+msgstr "Gamyklinis kalibravimas, tik skaityti."
 
 #: src/screens/groups.rs:409
+#, fuzzy
 msgid "Fast only while needed, or always."
-msgstr ""
+msgstr "Greitas tik kai reikia, ar visada."
 
 #: src/screens/groups.rs:515
+#, fuzzy
 msgid "KISS waits. Bluetooth is off: 0 9 2 1."
-msgstr ""
+msgstr "KISS laukia. Bluetooth išj.: 0 9 2 1."
 
 #: src/screens/groups.rs:1787
+#, fuzzy
 msgid "with that number"
-msgstr ""
+msgstr "su tuo numeriu"
 
 #: src/screens/hf.rs:620
+#, fuzzy
 msgid "AM below 18 MHz only"
-msgstr ""
+msgstr "AM tik žemiau 18 MHz"
 
 #: src/screens/hf.rs:714
+#, fuzzy
 msgid "Knob step: AM 1-10 kHz."
-msgstr ""
+msgstr "Rankenėlės žingsnis: AM 1-10 kHz."
 
 #: src/screens/hf.rs:715
+#, fuzzy
 msgid "The receiver's filter."
-msgstr ""
+msgstr "Imtuvo filtras."
 
 #: src/screens/hf.rs:717
+#, fuzzy
 msgid "The last 10 frequencies. # clears."
-msgstr ""
+msgstr "Paskutiniai 10 dažnių. # išvalo."
 
 #: src/screens/home/mod.rs:437
+#, fuzzy
 msgid "APRS, watch on"
-msgstr ""
+msgstr "APRS, stebėjimas"
 
 #: src/screens/home/mod.rs:439
+#, fuzzy
 msgid "# pauses it"
-msgstr ""
+msgstr "# pristabdo"
 
 #: src/screens/home/mod.rs:760
+#, fuzzy
 msgid "V/M: channel"
-msgstr ""
+msgstr "V/M: kanalas"
 
 #: src/ui/rm08/info.rs:82
+#, fuzzy
 msgid "Live: CPU is the share of the last 10 s the MCU was awake; RAM is the statics and the stack's peak since power-on; Clock is the MCU's speed now and its switches."
-msgstr ""
+msgstr "Gyvai: CPU – dalis paskutinių 10 s, kai MCU budėjo; RAM – statiniai ir steko pikas nuo įjungimo; Clock – dabartinis MCU greitis ir jo perjungimai."
 
 #: src/ui/rm08/info.rs:88
+#, fuzzy
 msgid "A failed check never stops receive. Transmit needs the MCU and calibration checks to pass."
-msgstr ""
+msgstr "Nepavykusi patikra niekada nestabdo priėmimo. Siuntimui reikia, kad MCU ir kalibravimo patikros pavyktų."
 
 #: src/ui/rm08/info.rs:107
+#, fuzzy
 msgid "Read only: Ferrite never writes the factory calibration. A failed check locks transmit on every band."
-msgstr ""
+msgstr "Tik skaityti: Ferrite niekada nerašo gamyklinio kalibravimo. Nepavykusi patikra blokuoja siuntimą visose juostose."
 
 #: src/ui/rm08/info.rs:113
+#, fuzzy
 msgid "Noise open, ceiling, RSSI open, glitch and hysteresis per band come from the calibration. Editing comes later."
-msgstr ""
+msgstr "Triukšmo atidarymas, lubos, RSSI atidarymas, trikdžiai ir histerezė kiekvienai juostai – iš kalibravimo. Redagavimas vėliau."
 
 #: src/ui/rm08/info.rs:119
+#, fuzzy
 msgid "Add it with Ferrite Console, from your stock backup or Radtel's update file. Without it HF mode has AM only."
-msgstr ""
+msgstr "Pridėkite su Ferrite Console iš gamyklinės kopijos ar Radtel atnaujinimo failo. Be jos HF režime tik AM."
 
 #: src/ui/rm08/info.rs:133
+#, fuzzy
 msgid "Callers connect to your callsign-SSID at 1200 baud to leave and read mail. Settings come with the packet station."
-msgstr ""
+msgstr "Skambintojai jungiasi prie jūsų šaukinio-SSID 1200 baud palikti ir skaityti laiškų. Nustatymai kartu su paketine stotimi."
 
 #: src/ui/rt950/info.rs:106
+#, fuzzy
 msgid "Import it from your own stock firmware with the flasher (--ssb-from) or Ferrite Console. Without it HF mode has AM only."
-msgstr ""
+msgstr "Importuokite iš savo gamyklinės programinės įrangos flasheriu (--ssb-from) ar Ferrite Console. Be jos HF režime tik AM."
 
 #: src/ui/rt950xl/info.rs:75
+#, fuzzy
 msgid "CPU: the last 10 s. RAM: the most since power-on. Clock: its speed now, its switches."
-msgstr ""
+msgstr "CPU: paskutinės 10 s. RAM: daugiausia nuo įjungimo. Clock: greitis dabar, perjungimai."
 
 #: src/screens/link.rs:159
+#, fuzzy
 msgid "Ferrite Console connects by cable or Bluetooth."
-msgstr ""
+msgstr "Ferrite Console jungiasi kabeliu ar Bluetooth."
 
 #: src/screens/map.rs:372
+#, fuzzy
 msgid "not while transmitting"
-msgstr ""
+msgstr "ne siunčiant"
 
 #: src/screens/map.rs:412
+#, fuzzy
 msgid "Slot A or B?"
-msgstr ""
+msgstr "Lizdas A ar B?"
 
 #: src/screens/msgs.rs:174
+#, fuzzy
 msgid "MENU 0 8 6 1"
-msgstr ""
+msgstr "MENU 0 8 6 1"
 
 #: src/screens/msgs.rs:177
+#, fuzzy
 msgid "4 messages sending"
-msgstr ""
+msgstr "siunčiamos 4 žinutės"
 
 #: src/screens/msgs.rs:183
+#, fuzzy
 msgid "try again"
-msgstr ""
+msgstr "bandykite vėl"
 
 #: src/screens/msgs.rs:982
+#, fuzzy
 msgid "the comment limit"
-msgstr ""
+msgstr "komentaro riba"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/msgs.rs:982
+#, fuzzy
 msgctxt "rm08"
 msgid "comment limit"
-msgstr ""
+msgstr "komentaro riba"
 
 #: src/screens/msgs.rs:984
+#, fuzzy
 msgid "the reply limit"
-msgstr ""
+msgstr "atsakymo riba"
 
 #: src/screens/msgs.rs:986
+#, fuzzy
 msgid "the APRS limit"
-msgstr ""
+msgstr "APRS riba"
 
 #: src/screens/msgs.rs:1003
+#, fuzzy
 msgid "# to spell it"
-msgstr ""
+msgstr "# rašyti raidėmis"
 
 #: src/screens/msgs.rs:1175
+#, fuzzy
 msgid "no APRS"
-msgstr ""
+msgstr "nėra APRS"
 
 #: src/screens/msgs.rs:1179
+#, fuzzy
 msgid "add a recipient"
-msgstr ""
+msgstr "pridėkite gavėją"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/msgs.rs:1179
+#, fuzzy
 msgctxt "rm08"
 msgid "add a callsign"
-msgstr ""
+msgstr "pridėkite šaukinį"
 
 #: src/screens/msgs.rs:1179
+#, fuzzy
 msgid "write a message"
-msgstr ""
+msgstr "parašykite žinutę"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/msgs.rs:1179
+#, fuzzy
 msgctxt "rm08"
 msgid "type a message"
-msgstr ""
+msgstr "įveskite žinutę"
 
 #: src/screens/msgs.rs:1358
+#, fuzzy
 msgid "kept"
-msgstr ""
+msgstr "palikta"
 
 #: src/screens/nav.rs:659
+#, fuzzy
 msgid "channel editor"
-msgstr ""
+msgstr "kanalo redaktorius"
 
 #: src/screens/opts.rs:112
+#, fuzzy
 msgid "Clears the log's new count"
-msgstr ""
+msgstr "Išvalo žurnalo naujų skaičių"
 
 #: src/screens/opts.rs:113
+#, fuzzy
 msgid "All events, unread ones too"
-msgstr ""
+msgstr "Visi įvykiai, ir neskaityti"
 
 #: src/screens/opts.rs:114
+#, fuzzy
 msgid "Pagers, DTMF, popups, weather"
-msgstr ""
+msgstr "Peidžeriai, DTMF, iššokantys, orai"
 
 #: src/screens/opts.rs:117
+#, fuzzy
 msgid "Recipient, then the text"
-msgstr ""
+msgstr "Gavėjas, tada tekstas"
 
 #: src/screens/opts.rs:118
+#, fuzzy
 msgid "The nine shown on an empty message"
-msgstr ""
+msgstr "Devynios, rodomos tuščioje žinutėje"
 
 #: src/screens/opts.rs:119
+#, fuzzy
 msgid "Saved stations and their names"
-msgstr ""
+msgstr "Išsaugotos stotys ir jų vardai"
 
 #: src/screens/opts.rs:120
+#, fuzzy
 msgid "Clears the unread count"
-msgstr ""
+msgstr "Išvalo neskaitytų skaičių"
 
 #: src/screens/opts.rs:121
+#, fuzzy
 msgid "Inbox and sent, unread too"
-msgstr ""
+msgstr "Gauti ir išsiųsti, ir neskaityti"
 
 #: src/screens/opts.rs:122
+#, fuzzy
 msgid "Ringer, path, beacons"
-msgstr ""
+msgstr "Skambutis, kelias, švyturiai"
 
 #: src/screens/opts.rs:124
+#, fuzzy
 msgid "Tries after the first, until an ack"
-msgstr ""
+msgstr "Bandymai po pirmo, iki patvirtinimo"
 
 #: src/screens/opts.rs:127
+#, fuzzy
 msgid "This one only, either way"
-msgstr ""
+msgstr "Tik šią, bet kuria kryptimi"
 
 #: src/screens/opts.rs:128
+#, fuzzy
 msgid "All with this station"
-msgstr ""
+msgstr "Visas su šia stotimi"
 
 #: src/screens/opts.rs:134
+#, fuzzy
 msgid "No more tries; it stays, cancelled"
-msgstr ""
+msgstr "Daugiau bandymų nėra; lieka atšaukta"
 
 #: src/screens/opts.rs:143
+#, fuzzy
 msgid "As a new message, tried afresh"
-msgstr ""
+msgstr "Kaip nauja žinutė, bandoma iš naujo"
 
 #: src/screens/opts.rs:153
+#, fuzzy
 msgid "A waypoint at this fix"
-msgstr ""
+msgstr "Maršruto taškas čia"
 
 #: src/screens/opts.rs:154
+#, fuzzy
 msgid "Distance and bearing to each"
-msgstr ""
+msgstr "Atstumas ir azimutas iki kiekvieno"
 
 #: src/screens/opts.rs:155
+#, fuzzy
 msgid "On or off, format, units, time zone"
-msgstr ""
+msgstr "Įj./išj., formatas, vienetai, laiko juosta"
 
 #: src/screens/opts.rs:157
+#, fuzzy
 msgid "Bars, step, speed, trigger, waterfall"
-msgstr ""
+msgstr "Stulpeliai, žingsnis, greitis, trigeris, krioklys"
 
 #: src/screens/opts.rs:164
+#, fuzzy
 msgid "Inbox, sent and compose"
-msgstr ""
+msgstr "Gauti, išsiųsti ir rašyti"
 
 #: src/screens/opts.rs:165
+#, fuzzy
 msgid "Stations heard, newest first"
-msgstr ""
+msgstr "Girdėtos stotys, naujausios pirma"
 
 #: src/screens/opts.rs:166
+#, fuzzy
 msgid "Your beacons and who repeated them"
-msgstr ""
+msgstr "Jūsų švyturiai ir kas juos kartojo"
 
 #: src/screens/opts.rs:167
+#, fuzzy
 msgid "Sends your position once (needs a callsign)"
-msgstr ""
+msgstr "Siunčia padėtį kartą (reikia šaukinio)"
 
 #: src/screens/opts.rs:168
+#, fuzzy
 msgid "Everything decoded and logged"
-msgstr ""
+msgstr "Viskas dekoduota ir užregistruota"
 
 #: src/screens/opts.rs:169
+#, fuzzy
 msgid "Stations return when heard"
-msgstr ""
+msgstr "Stotys grįžta, kai išgirstos"
 
 #: src/screens/opts.rs:170
+#, fuzzy
 msgid "Beacon, path, symbol, frequency"
-msgstr ""
+msgstr "Švyturys, kelias, simbolis, dažnis"
 
 #: src/screens/opts.rs:172
+#, fuzzy
 msgid "Every packet heard lately, newest first"
-msgstr ""
+msgstr "Visi neseniai girdėti paketai, naujausi pirma"
 
 #: src/screens/opts.rs:173
+#, fuzzy
 msgid "Stations and channels around you"
-msgstr ""
+msgstr "Stotys ir kanalai aplink jus"
 
 #: src/screens/opts.rs:177
+#, fuzzy
 msgid "Pages heard, newest first"
-msgstr ""
+msgstr "Girdėti pranešimai, naujausi pirma"
 
 #: src/screens/opts.rs:179
+#, fuzzy
 msgid "Only this capcode; # in it clears"
-msgstr ""
+msgstr "Tik šis capcode; # jame išvalo"
 
 #: src/screens/opts.rs:180
+#, fuzzy
 msgid "Decode, frequency, capcode"
-msgstr ""
+msgstr "Dekodavimas, dažnis, capcode"
 
 #: src/screens/opts.rs:182
+#, fuzzy
 msgid "Hidden channels stay reachable by number"
-msgstr ""
+msgstr "Paslėpti kanalai pasiekiami numeriu"
 
 #: src/screens/opts.rs:185
+#, fuzzy
 msgid "A waypoint at a square's centre: FN31pr"
-msgstr ""
+msgstr "Maršruto taškas kvadrato centre: FN31pr"
 
 #: src/screens/opts.rs:186
+#, fuzzy
 msgid "Off, 50 m to 1 km from the one you go to"
-msgstr ""
+msgstr "Išj., 50 m–1 km nuo to, į kurį einate"
 
 #: src/screens/opts.rs:187
+#, fuzzy
 msgid "This waypoint, used when there's no fix"
-msgstr ""
+msgstr "Šis taškas, naudojamas be fiksacijos"
 
 #: src/screens/opts.rs:188
+#, fuzzy
 msgid "Fix, satellites, grid square"
-msgstr ""
+msgstr "Fiksacija, palydovai, lokatorius"
 
 #: src/screens/opts.rs:189
+#, fuzzy
 msgid "This one; the rest move up"
-msgstr ""
+msgstr "Šį; kiti pakyla aukštyn"
 
 #: src/screens/opts.rs:192
+#, fuzzy
 msgid "Write this station a message"
-msgstr ""
+msgstr "Rašyti šiai stočiai žinutę"
 
 #: src/screens/opts.rs:193
+#, fuzzy
 msgid "Its callsign and a name; renames a saved one"
-msgstr ""
+msgstr "Jos šaukinys ir vardas; pervadina išsaugotą"
 
 #: src/screens/opts.rs:194
+#, fuzzy
 msgid "Its last position, named with its callsign"
-msgstr ""
+msgstr "Jos paskutinė padėtis, pavadinta šaukiniu"
 
 #: src/screens/opts.rs:197
+#, fuzzy
 msgid "Up to 12 characters"
-msgstr ""
+msgstr "Iki 12 simbolių"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/opts.rs:197
+#, fuzzy
 msgctxt "rm08"
 msgid "Up to 12 letters"
-msgstr ""
+msgstr "Iki 12 raidžių"
 
 #: src/screens/opts.rs:198
+#, fuzzy
 msgid "Contact goes; messages stay"
-msgstr ""
+msgstr "Kontaktas dingsta; žinutės lieka"
 
 #: src/screens/opts.rs:199
+#, fuzzy
 msgid "Its page, when it is in the heard list"
-msgstr ""
+msgstr "Jos puslapis, kai ji girdėtų sąraše"
 
 #: src/screens/opts.rs:468
+#, fuzzy
 msgid "waiting for GPS fix"
-msgstr ""
+msgstr "laukiama GPS fiksacijos"
 
 #: src/screens/opts.rs:470
+#, fuzzy
 msgid "done"
-msgstr ""
+msgstr "atlikta"
 
 #: src/screens/pin.rs:157
+#, fuzzy
 msgid "4 to 6 digits"
-msgstr ""
+msgstr "4–6 skaitmenys"
 
 #: src/screens/pin.rs:164
+#, fuzzy
 msgid "type it again"
-msgstr ""
+msgstr "įveskite dar kartą"
 
 #: src/screens/posentry.rs:247
+#, fuzzy
 msgid "wait for a lock"
-msgstr ""
+msgstr "laukite fiksacijos"
 
 #: src/screens/posentry.rs:285
+#, fuzzy
 msgid "none"
-msgstr ""
+msgstr "nėra"
 
 #: src/screens/posentry.rs:318
+#, fuzzy
 msgid "OK keeps the current GPS fix as the fixed position."
-msgstr ""
+msgstr "OK išsaugo dabartinę GPS fiksaciją kaip fiksuotą padėtį."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/posentry.rs:318
+#, fuzzy
 msgctxt "rm08"
 msgid "Push keeps the GPS fix."
-msgstr ""
+msgstr "Push išsaugo GPS fiksaciją."
 
 #: src/screens/posentry.rs:320
+#, fuzzy
 msgid "OK types a grid square: its centre is used. # clears it."
-msgstr ""
+msgstr "OK įveda lokatoriaus kvadratą: naudojamas jo centras. # išvalo."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/posentry.rs:320
+#, fuzzy
 msgctxt "rm08"
 msgid "Push types a grid square."
-msgstr ""
+msgstr "Push įveda lokatoriaus kvadratą."
 
 #: src/screens/posentry.rs:322
+#, fuzzy
 msgid "Used when there is no GPS fix (APRS, Nearby). # clears it."
-msgstr ""
+msgstr "Naudojama be GPS fiksacijos (APRS, Šalia). # išvalo."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/posentry.rs:322
+#, fuzzy
 msgctxt "rm08"
 msgid "Used if no GPS fix. # clears"
-msgstr ""
+msgstr "Be GPS fiksacijos. # išvalo"
 
 #: src/ui/rm08/quick.rs:156
+#, fuzzy
 msgid "Your broadcast channels: OK plays one."
-msgstr ""
+msgstr "Jūsų transliacijų kanalai: OK groja vieną."
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/quick.rs:156
+#, fuzzy
 msgctxt "rm08"
 msgid "Your broadcast channels: Push or MENU plays one."
-msgstr ""
+msgstr "Jūsų transliacijų kanalai: Push ar MENU groja vieną."
 
 #: src/ui/rm08/quick.rs:157
+#, fuzzy
 msgid "Every setting, by group."
-msgstr ""
+msgstr "Visi nustatymai pagal grupes."
 
 #: src/screens/samecodes.rs:99
+#, fuzzy
 msgid "six digits, not all 0"
-msgstr ""
+msgstr "šeši skaitmenys, ne visi 0"
 
 #: src/ui/rm08/samecodes.rs:50
+#, fuzzy
 msgid "None set: every warning shows. Six digits each."
-msgstr ""
+msgstr "Nenustatyta: rodomi visi įspėjimai. Po šešis skaitmenis."
 
 #: src/ui/rm08/samecodes.rs:52
+#, fuzzy
 msgid "A warning shows when one of its areas is here."
-msgstr ""
+msgstr "Įspėjimas rodomas, kai viena jo sričių yra čia."
 
 #: src/screens/sat.rs:599
+#, fuzzy
 msgid "Both sides, or the 70 cm side only"
-msgstr ""
+msgstr "Abi pusės ar tik 70 cm pusė"
 
 #: src/screens/sat.rs:600
+#, fuzzy
 msgid "Low to start: a Yagi needs little"
-msgstr ""
+msgstr "Pradžiai žema: Yagi reikia mažai"
 
 #: src/screens/sat.rs:601
+#, fuzzy
 msgid "Half mutes the downlink while you talk"
-msgstr ""
+msgstr "Half nutildo downlink, kai kalbate"
 
 #: src/screens/sat.rs:602
+#, fuzzy
 msgid "Which mode PTT and the page use"
-msgstr ""
+msgstr "Kurį režimą naudoja PTT ir puslapis"
 
 #: src/screens/sat.rs:603
+#, fuzzy
 msgid "Downlink fine tune; OK sets it to 0"
-msgstr ""
+msgstr "Downlink tikslus derinimas; OK nustato 0"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/sat.rs:603
+#, fuzzy
 msgctxt "rm08"
 msgid "Downlink fine tune; Push or MENU sets it to 0"
-msgstr ""
+msgstr "Downlink tikslus derinimas; Push ar MENU nustato 0"
 
 #: src/screens/sat.rs:604
+#, fuzzy
 msgid "Every satellite: passes peaking lower aren't listed"
-msgstr ""
+msgstr "Visi palydovai: žemesni praskridimai nerodomi"
 
 #: src/screens/save.rs:274
+#, fuzzy
 msgid "zone full (256)"
-msgstr ""
+msgstr "zona pilna (256)"
 
 #: src/ui/rm08/save.rs:76
+#, fuzzy
 msgid "OK: type the name. It can stay empty."
-msgstr ""
+msgstr "OK: įveskite vardą. Gali likti tuščias."
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/save.rs:76
+#, fuzzy
 msgctxt "rm08"
 msgid "Push or MENU: type the name. It can stay empty."
-msgstr ""
+msgstr "Push ar MENU: įveskite vardą. Gali likti tuščias."
 
 #: src/ui/rm08/save.rs:77
+#, fuzzy
 msgid "OK: type it. The shift follows the band."
-msgstr ""
+msgstr "OK: įveskite. Poslinkis pagal juostą."
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/save.rs:77
+#, fuzzy
 msgctxt "rm08"
 msgid "Push or MENU: type it. Shift follows the band."
-msgstr ""
+msgstr "Push ar MENU: įveskite. Poslinkis pagal juostą."
 
 #: src/ui/rm08/save.rs:78
+#, fuzzy
 msgid "Knob: the next free number."
-msgstr ""
+msgstr "Rankenėlė: kitas laisvas numeris."
 
 #: src/ui/rm08/save.rs:79
+#, fuzzy
 msgid "Knob: another zone, or none."
-msgstr ""
+msgstr "Rankenėlė: kita zona ar jokia."
 
 #: src/ui/rm08/save.rs:80
+#, fuzzy
 msgid "Knob: change it. #: back to the usual one."
-msgstr ""
+msgstr "Rankenėlė: keisti. #: atgal į įprastą."
 
 #: src/ui/rm08/save.rs:81
+#, fuzzy
 msgid "OK saves it."
-msgstr ""
+msgstr "OK išsaugo."
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/save.rs:81
+#, fuzzy
 msgctxt "rm08"
 msgid "Push or MENU saves it."
-msgstr ""
+msgstr "Push ar MENU išsaugo."
 
 #: src/screens/scan.rs:260
+#, fuzzy
 msgid "48 per preset"
-msgstr ""
+msgstr "48 profiliui"
 
 #: src/screens/scan.rs:545
+#, fuzzy
 msgid "OK goes to that channel."
-msgstr ""
+msgstr "OK eina į tą kanalą."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/scan.rs:545
+#, fuzzy
 msgctxt "rm08"
 msgid "Push or MENU: go there."
-msgstr ""
+msgstr "Push ar MENU: eiti ten."
 
 #: src/screens/scan.rs:545
+#, fuzzy
 msgid "OK tunes the VFO there; hold 9 saves it."
-msgstr ""
+msgstr "OK derina VFO ten; laikykite 9 – išsaugoti."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/scan.rs:545
+#, fuzzy
 msgctxt "rm08"
 msgid "Push: VFO; hold 9 saves it."
-msgstr ""
+msgstr "Push: VFO; laikykite 9 – išsaugoti."
 
 #: src/screens/scan.rs:562
+#, fuzzy
 msgid "* skips it once"
-msgstr ""
+msgstr "* praleidžia kartą"
 
 #: src/screens/scan.rs:607
+#, fuzzy
 msgid "for this scan"
-msgstr ""
+msgstr "šiam skenavimui"
 
 #: src/screens/scanlists.rs:50
+#, fuzzy
 msgid "Knob 100 kHz, left and right 1 MHz"
-msgstr ""
+msgstr "Rankenėlė 100 kHz, kairė ir dešinė 1 MHz"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/scanlists.rs:50
+#, fuzzy
 msgctxt "rm08"
 msgid "Knob 100 kHz, BAND 1 MHz up"
-msgstr ""
+msgstr "Rankenėlė 100 kHz, BAND 1 MHz"
 
 #: src/screens/scanlists.rs:52
+#, fuzzy
 msgid "The scan's step through the range"
-msgstr ""
+msgstr "Skenavimo žingsnis srityje"
 
 #: src/screens/scanlists.rs:53
+#, fuzzy
 msgid "FM wide, NFM narrow or AM (VFO-20)"
-msgstr ""
+msgstr "FM platus, NFM siauras ar AM (VFO-20)"
 
 #: src/screens/scanlists.rs:54
+#, fuzzy
 msgid "Global follows MENU 0 1 2; or this range's own"
-msgstr ""
+msgstr "Global seka MENU 0 1 2; arba šios srities"
 
 #: src/screens/scanlists.rs:55
+#, fuzzy
 msgid "Never stopped on (up to 48); * on a hit adds"
-msgstr ""
+msgstr "Niekada nestoja (iki 48); * radus prideda"
 
 #: src/ui/rm08/scanlists.rs:88
+#, fuzzy
 msgid "Crosses 64 MHz: a scan of it is refused (SCAN-14)"
-msgstr ""
+msgstr "Kerta 64 MHz: skenavimas atmestas (SCAN-14)"
 
 #: src/ui/rm08/scanlists.rs:90
+#, fuzzy
 msgid "Spans more than one band"
-msgstr ""
+msgstr "Apima daugiau nei vieną juostą"
 
 #: src/screens/scope.rs:404
+#, fuzzy
 msgid "SIDE1 at the marker"
-msgstr ""
+msgstr "SIDE1 ties žyma"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/scope.rs:404
+#, fuzzy
 msgctxt "rm08"
 msgid "P1 at the marker"
-msgstr ""
+msgstr "P1 ties žyma"
 
 #: src/screens/setup.rs:45
+#, fuzzy
 msgid "A few questions, one per page. Each has a default, so OK on every page gives a working radio. OK goes on, BACK goes back, # skips the rest (where you type, # changes the letters)."
-msgstr ""
+msgstr "Keli klausimai, po vieną puslapyje. Kiekvienas turi numatytąjį, tad OK kiekviename duoda veikiančią radiją. OK – toliau, BACK – atgal, # praleidžia likusius (kur rašote, # keičia raides)."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/setup.rs:45
+#, fuzzy
 msgctxt "rm08"
 msgid "A few questions, one per page. Each has a default, so Push or MENU on every page gives a working radio. Push or MENU goes on, EXIT goes back, # skips the rest (where you type, # changes the letters)."
-msgstr ""
+msgstr "Keli klausimai, po vieną puslapyje. Kiekvienas turi numatytąjį, tad Push ar MENU kiekviename duoda veikiančią radiją. Push ar MENU – toliau, EXIT – atgal, # praleidžia likusius (kur rašote, # keičia raides)."
 
 #: src/screens/setup.rs:50
+#, fuzzy
 msgid "For APRS, CW ID and the power-on message. May be left empty (MENU 0 8 6 1)."
-msgstr ""
+msgstr "APRS, CW ID ir įjungimo žinutei. Gali likti tuščias (MENU 0 8 6 1)."
 
 #: src/screens/setup.rs:53
+#, fuzzy
 msgid "Where you may transmit, and defaults like weather alerts."
-msgstr ""
+msgstr "Kur galite siųsti, ir numatytieji, pvz. orų įspėjimai."
 
 #: src/screens/setup.rs:56
+#, fuzzy
 msgid "Optional. Boot screen (MENU 0 7 3 3) can show it; later, edit it in Ferrite Console."
-msgstr ""
+msgstr "Neprivaloma. Paleidimo ekranas (MENU 0 7 3 3) gali rodyti; vėliau keiskite Ferrite Console."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/setup.rs:56
+#, fuzzy
 msgctxt "xl"
 msgid "Optional: the boot screen can show it (MENU 0 7 3 3); edit in Ferrite Console."
-msgstr ""
+msgstr "Neprivaloma: rodo paleidimo ekranas (MENU 0 7 3 3); keisti Ferrite Console."
 
 #: src/screens/setup.rs:59
+#, fuzzy
 msgid "Time zone, clock and units. The GPS sets the time once it has a fix."
-msgstr ""
+msgstr "Laiko juosta, laikrodis ir vienetai. GPS nustato laiką, kai turi fiksaciją."
 
 #: src/screens/setup.rs:60
+#, fuzzy
 msgid "What home shows, and the colours."
-msgstr ""
+msgstr "Ką rodo pradžia ir spalvos."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/setup.rs:60
+#, fuzzy
 msgctxt "rm08"
 msgid "Home's layout and colours."
-msgstr ""
+msgstr "Pradžios išdėstymas ir spalvos."
 
 #: src/screens/setup.rs:63
+#, fuzzy
 msgid "The receivers sleep between checks: deeper lasts longer, but hears a call later."
-msgstr ""
+msgstr "Imtuvai miega tarp patikrų: giliau – ilgiau veikia, bet išgirsta vėliau."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/setup.rs:63
+#, fuzzy
 msgctxt "xl"
 msgid "The receivers sleep: deeper lasts longer, hears later."
-msgstr ""
+msgstr "Imtuvai miega: giliau – ilgiau, išgirsta vėliau."
 
 #: src/screens/setup.rs:84
+#, fuzzy
 msgid "Receivers always on: hears everything, shortest battery life."
-msgstr ""
+msgstr "Imtuvai visada įj.: girdi viską, trumpiausiai veikia baterija."
 
 #: src/screens/setup.rs:85
+#, fuzzy
 msgid "On 300 ms, off 500 ms: a signal can be heard up to 0.5 s late."
-msgstr ""
+msgstr "Įj. 300 ms, išj. 500 ms: signalas išgirstamas iki 0,5 s vėliau."
 
 #: src/screens/setup.rs:86
+#, fuzzy
 msgid "On 180 ms, off 700 ms: a signal can be heard up to 0.7 s late."
-msgstr ""
+msgstr "Įj. 180 ms, išj. 700 ms: signalas išgirstamas iki 0,7 s vėliau."
 
 #: src/screens/setup.rs:87
+#, fuzzy
 msgid "On 180 ms, off 800 ms: a signal can be heard up to 0.8 s late."
-msgstr ""
+msgstr "Įj. 180 ms, išj. 800 ms: signalas išgirstamas iki 0,8 s vėliau."
 
 #: src/screens/setup.rs:419
+#, fuzzy
 msgid "No callsign: automatic transmissions stay off. "
-msgstr ""
+msgstr "Nėra šaukinio: automatinis siuntimas išj. "
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/setup.rs:419
+#, fuzzy
 msgctxt "xl"
 msgid "No callsign: no automatic TX. "
-msgstr ""
+msgstr "Nėra šaukinio: be auto TX. "
 
 #: src/screens/setup.rs:421
+#, fuzzy
 msgid "Add channels with hold 9 on a VFO, or load them with Ferrite Console. Run setup again: MENU 0 9 7 1."
-msgstr ""
+msgstr "Pridėkite kanalus laikydami 9 VFO arba įkelkite su Ferrite Console. Sąranka iš naujo: MENU 0 9 7 1."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/setup.rs:421
+#, fuzzy
 msgctxt "rm08"
 msgid "Add channels: hold 9 on a VFO, or Ferrite Console."
-msgstr ""
+msgstr "Kanalai: laikykite 9 VFO arba Ferrite Console."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/setup.rs:421
+#, fuzzy
 msgctxt "xl"
 msgid "Add channels: hold 9 on a VFO, or Ferrite Console. Setup again: MENU 0 9 7 1."
-msgstr ""
+msgstr "Kanalai: laikykite 9 VFO ar Ferrite Console. Sąranka: MENU 0 9 7 1."
 
 #: src/ui/rm08/setup.rs:104
+#, fuzzy
 msgid "On: transmit outside the amateur bands too. Warns first."
-msgstr ""
+msgstr "Įj.: siųsti ir už mėgėjų juostų. Pirma įspėja."
 
 #: src/ui/rm08/smartbeacon.rs:39
+#, fuzzy
 msgid "Slow rate under the slow speed, fast rate from the fast speed; a turn beacons sooner."
-msgstr ""
+msgstr "Lėtas dažnis žemiau lėto greičio, greitas nuo greito; posūkis švyturiuoja anksčiau."
 
 #: src/ui/rm08/smartbeacon.rs:41
+#, fuzzy
 msgid "Used when the beacon mode is Smart."
-msgstr ""
+msgstr "Naudojama, kai švyturio režimas Smart."
 
 #: src/screens/text.rs:402
+#, fuzzy
 msgid "up to 2097151"
-msgstr ""
+msgstr "iki 2097151"
 
 #: src/screens/text.rs:409
+#, fuzzy
 msgid "like 202610081430"
-msgstr ""
+msgstr "pvz. 202610081430"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/text.rs:409
+#, fuzzy
 msgctxt "rm08"
 msgid "as 202610081430"
-msgstr ""
+msgstr "kaip 202610081430"
 
 #: src/screens/text.rs:414
+#, fuzzy
 msgid "set"
-msgstr ""
+msgstr "nustatyta"
 
 #: src/screens/text.rs:423
+#, fuzzy
 msgid "like WIDE1-1,WIDE2-1"
-msgstr ""
+msgstr "pvz. WIDE1-1,WIDE2-1"
 
 #: src/screens/text.rs:430
+#, fuzzy
 msgid "like FN31 or FN31PR"
-msgstr ""
+msgstr "pvz. FN31 ar FN31PR"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/text.rs:430
+#, fuzzy
 msgctxt "rm08"
 msgid "like FN31PR"
-msgstr ""
+msgstr "pvz. FN31PR"
 
 #: src/screens/text.rs:440
+#, fuzzy
 msgid "no room"
-msgstr ""
+msgstr "nėra vietos"
 
 #: src/ui/rm08/text.rs:53
+#, fuzzy
 msgid "Year, month, day, hour, minute: 202610081430. Local time."
-msgstr ""
+msgstr "Metai, mėnuo, diena, valanda, minutė: 202610081430. Vietos laikas."
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/text.rs:53
+#, fuzzy
 msgctxt "rm08"
 msgid "Local year, month, day, hour, minute: 202610081430."
-msgstr ""
+msgstr "Vietos metai, mėnuo, diena, val., min.: 202610081430."
 
 #: src/ui/rm08/text.rs:55
+#, fuzzy
 msgid "The capcode's digits. Empty keeps every capcode."
-msgstr ""
+msgstr "Capcode skaitmenys. Tuščias – visi capcode."
 
 #: src/ui/rm08/text.rs:57
+#, fuzzy
 msgid "* alone: everyone. VE7*: every call starting VE7. Else one callsign-SSID."
-msgstr ""
+msgstr "Vien *: visi. VE7*: visi šaukiniai nuo VE7. Kitaip vienas šaukinys-SSID."
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/text.rs:57
+#, fuzzy
 msgctxt "rm08"
 msgid "* is everyone; VE7* every VE7 call; or one callsign-SSID."
-msgstr ""
+msgstr "* – visi; VE7* – visi VE7; ar vienas šaukinys-SSID."
 
 #: src/ui/rm08/text.rs:59
+#, fuzzy
 msgid "Like WIDE1-1,WIDE2-1: up to 2 entries, * between."
-msgstr ""
+msgstr "Pvz. WIDE1-1,WIDE2-1: iki 2 įrašų, * tarp jų."
 
 #: src/ui/rm08/text.rs:61
+#, fuzzy
 msgid "Tap a key again for its next letter. Capitals only."
-msgstr ""
+msgstr "Spauskite klavišą dar kartą kitai raidei. Tik didžiosios."
 
 #: src/ui/rm08/text.rs:63
+#, fuzzy
 msgid "Tap a key again for its next letter; # changes case, * is a space."
-msgstr ""
+msgstr "Spauskite klavišą dar kartą kitai raidei; # keičia dydį, * tarpas."
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/text.rs:63
+#, fuzzy
 msgctxt "rm08"
 msgid "Tap again for the next letter; # changes case, * is a space."
-msgstr ""
+msgstr "Spauskite vėl kitai raidei; # keičia dydį, * tarpas."
 
 #: src/ui/rm08/tones.rs:79
+#, fuzzy
 msgid "Below: end tone and tail."
-msgstr ""
+msgstr "Žemiau: pabaigos tonas ir uodega."
 
 #: src/ui/rm08/tones.rs:79
+#, fuzzy
 msgid "RX and TX are set apart."
-msgstr ""
+msgstr "RX ir TX nustatyti atskirai."
 
 #: src/ui/rm08/tones.rs:150
+#, fuzzy
 msgid "This channel's end tone and tail removal."
-msgstr ""
+msgstr "Šio kanalo pabaigos tonas ir uodegos šalinimas."
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/tones.rs:150
+#, fuzzy
 msgctxt "rm08"
 msgid "Its end tone and tail."
-msgstr ""
+msgstr "Jo pabaigos tonas ir uodega."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/ui/rm08/tones.rs:150
+#, fuzzy
 msgctxt "xl"
 msgid "This channel's end tone and tail."
-msgstr ""
+msgstr "Kanalo pabaigos tonas ir uodega."
 
 #: src/ui/rt950/tones.rs:72
+#, fuzzy
 msgid "RX and TX apart; further down, end tone and tail."
-msgstr ""
+msgstr "RX ir TX atskirai; žemiau pabaigos tonas ir uodega."
 
 #: src/ui/rt950/tones.rs:72
+#, fuzzy
 msgid "RX and TX are set apart: any cross mode is a pair."
-msgstr ""
+msgstr "RX ir TX atskirai: bet koks kryžminis režimas yra pora."
 
 #: src/screens/transmit.rs:630
+#, fuzzy
 msgid "Region isn't set. To set it:"
-msgstr ""
+msgstr "Regionas nenustatytas. Nustatyti:"
 
 #: src/screens/transmit.rs:632
+#, fuzzy
 msgid "To allow any band the radio is calibrated for:"
-msgstr ""
+msgstr "Leisti bet kurią juostą, kuriai radija kalibruota:"
 
 #: src/screens/transmit.rs:634
+#, fuzzy
 msgid "{} MHz is outside the {} band in {} ({}-{})."
-msgstr ""
+msgstr "{} MHz už juostos {} ribų regione {} ({}-{})."
 
 #: src/screens/transmit.rs:636
+#, fuzzy
 msgid "{} MHz is outside every band the radio is calibrated for."
-msgstr ""
+msgstr "{} MHz už visų juostų, kurioms radija kalibruota."
 
 #: src/screens/transmit.rs:636
+#, fuzzy
 msgid "The calibration, read only:"
-msgstr ""
+msgstr "Kalibravimas, tik skaityti:"
 
 #: src/screens/transmit.rs:637
+#, fuzzy
 msgid "This channel is receive only."
-msgstr ""
+msgstr "Šis kanalas tik priėmimui."
 
 #: src/screens/transmit.rs:640
+#, fuzzy
 msgid "Busy lockout: the channel is in use."
-msgstr ""
+msgstr "Užimtumo blokas: kanalas užimtas."
 
 #: src/screens/transmit.rs:641
+#, fuzzy
 msgid "The battery is below the transmit cut-off."
-msgstr ""
+msgstr "Baterija žemiau siuntimo ribos."
 
 #: src/screens/transmit.rs:641
+#, fuzzy
 msgid "Charge it or fit a fresh one. Its level:"
-msgstr ""
+msgstr "Įkraukite arba įdėkite naują. Lygis:"
 
 #: src/screens/transmit.rs:647
+#, fuzzy
 msgid "Transmit is locked: the MCU isn't the one this radio has."
-msgstr ""
+msgstr "Siuntimas užrakintas: ne ta MCU, kuri yra šioje radijoje."
 
 #: src/screens/transmit.rs:647
+#, fuzzy
 msgid "The check:"
-msgstr ""
+msgstr "Patikra:"
 
 #: src/screens/transmit.rs:648
+#, fuzzy
 msgid "Transmit is locked: the calibration is blank."
-msgstr ""
+msgstr "Siuntimas užrakintas: kalibravimas tuščias."
 
 #: src/screens/transmit.rs:652
+#, fuzzy
 msgid "Transmit is locked on this band: its calibration failed a check ({})."
-msgstr ""
+msgstr "Siuntimas šioje juostoje užrakintas: kalibravimas nepraėjo patikros ({})."
 
 #: src/screens/transmit.rs:652
+#, fuzzy
 msgid "The other bands transmit. The check:"
-msgstr ""
+msgstr "Kitos juostos siunčia. Patikra:"
 
 #: src/screens/transmit.rs:657
+#, fuzzy
 msgid "Transmit is locked: a calibration value failed its check ({})."
-msgstr ""
+msgstr "Siuntimas užrakintas: kalibravimo reikšmė nepraėjo patikros ({})."
 
 #: src/screens/transmit.rs:660
+#, fuzzy
 msgid "Transmit is locked: the calibration couldn't be checked (the store isn't ready)."
-msgstr ""
+msgstr "Siuntimas užrakintas: kalibravimo nepavyko patikrinti (saugykla neparengta)."
 
 #: src/screens/transmit.rs:660
+#, fuzzy
 msgid "Turn the radio off and on. The check:"
-msgstr ""
+msgstr "Išjunkite ir įjunkite radiją. Patikra:"
 
 #: src/screens/transmit.rs:663
+#, fuzzy
 msgid "Transmit is locked: the calibration changed since Ferrite first read it."
-msgstr ""
+msgstr "Siuntimas užrakintas: kalibravimas pasikeitė nuo pirmo Ferrite nuskaitymo."
 
 #: src/screens/transmit.rs:663
+#, fuzzy
 msgid "OK on About uses it as it is, if it checks out:"
-msgstr ""
+msgstr "OK puslapyje Apie naudoja jį kaip yra, jei patikra pavyksta:"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/transmit.rs:663
+#, fuzzy
 msgctxt "rm08"
 msgid "Push or MENU on About uses it if it checks out:"
-msgstr ""
+msgstr "Push ar MENU puslapyje Apie naudoja, jei patikra pavyksta:"
 
 #: src/screens/transmit.rs:665
+#, fuzzy
 msgid "Transmit is locked: a calibration or hardware check failed."
-msgstr ""
+msgstr "Siuntimas užrakintas: kalibravimo ar aparatūros patikra nepavyko."
 
 #: src/screens/transmit.rs:665
+#, fuzzy
 msgid "Which check failed:"
-msgstr ""
+msgstr "Kuri patikra nepavyko:"
 
 #: src/screens/transmit.rs:668
+#, fuzzy
 msgid "Another transmission is in progress."
-msgstr ""
+msgstr "Vyksta kitas siuntimas."
 
 #: src/screens/transmit.rs:669
+#, fuzzy
 msgid "Automatic transmit needs a callsign."
-msgstr ""
+msgstr "Automatiniam siuntimui reikia šaukinio."
 
 #: src/screens/transmit.rs:669
+#, fuzzy
 msgid "OK sets it, on its own page:"
-msgstr ""
+msgstr "OK nustato atskirame puslapyje:"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/transmit.rs:669
+#, fuzzy
 msgctxt "rm08"
 msgid "Push or MENU sets it, on its own page:"
-msgstr ""
+msgstr "Push ar MENU nustato atskirame puslapyje:"
 
 #: src/screens/transmit.rs:670
+#, fuzzy
 msgid "This build of Ferrite has no transmit code."
-msgstr ""
+msgstr "Ši Ferrite versija neturi siuntimo kodo."
 
 #: src/screens/transmit.rs:670
+#, fuzzy
 msgid "Flash a transmit build. The version:"
-msgstr ""
+msgstr "Įrašykite siuntimo versiją. Versija:"
 
 #: src/screens/transmit.rs:671
+#, fuzzy
 msgid "Receive only here: below 18 MHz, USB, LSB and CW are on the SI4732."
-msgstr ""
+msgstr "Čia tik priėmimas: žemiau 18 MHz USB, LSB ir CW yra SI4732."
 
 #: src/screens/transmit.rs:672
+#, fuzzy
 msgid "The crossband repeater is running. Any key on its screen stops it."
-msgstr ""
+msgstr "Veikia kryžminis retransliatorius. Bet kuris klavišas jo ekrane jį sustabdo."
 
 #: src/screens/transmit.rs:674
+#, fuzzy
 msgid "Split TX needs the HF relay: not allowed with this RX frequency."
-msgstr ""
+msgstr "Split TX reikia HF relės: su šiuo RX dažniu negalima."
 
 #: src/screens/transmit.rs:674
+#, fuzzy
 msgid "Keep RX and TX on the same side of 64 MHz."
-msgstr ""
+msgstr "Laikykite RX ir TX toje pačioje 64 MHz pusėje."
 
 #: src/screens/transmit.rs:676
+#, fuzzy
 msgid "AM is receive only: the radio has no AM modulator."
-msgstr ""
+msgstr "AM tik priėmimui: radija neturi AM moduliatoriaus."
 
 #: src/screens/transmit.rs:677
+#, fuzzy
 msgid "WFM is broadcast FM, receive only. For 25 kHz two-way FM pick FM, for 12.5 kHz NFM."
-msgstr ""
+msgstr "WFM – transliacijų FM, tik priėmimui. 25 kHz dvipusiam FM rinkitės FM, 12,5 kHz – NFM."
 
 #: src/screens/transmit.rs:678
+#, fuzzy
 msgid "An emergency frequency: only a person pressing PTT twice transmits here."
-msgstr ""
+msgstr "Avarinis dažnis: čia siunčia tik žmogus, du kartus paspaudęs PTT."
 
 #: src/screens/transmit.rs:679
+#, fuzzy
 msgid "The timeout ended the last transmission. Release PTT, then press it again."
-msgstr ""
+msgstr "Laiko riba baigė paskutinį siuntimą. Atleiskite PTT, tada spauskite vėl."
 
 #: src/screens/transmit.rs:680
+#, fuzzy
 msgid "The broadcast receiver was still playing at key-up. Release PTT, then press it again. (TX-24)"
-msgstr ""
+msgstr "Įjungiant siuntimą dar grojo transliacijų imtuvas. Atleiskite PTT, tada spauskite vėl. (TX-24)"
 
 #: src/screens/transmit.rs:681
+#, fuzzy
 msgid "Console is connected over the cable: PTT is off until it disconnects. (TX-52)"
-msgstr ""
+msgstr "Console prijungta kabeliu: PTT išj., kol atsijungs. (TX-52)"
 
 #: src/screens/transmit.rs:682
+#, fuzzy
 msgid "PTT was held at power-on. Release every PTT, then press it again. (SAFE-14)"
-msgstr ""
+msgstr "PTT buvo laikomas įjungiant. Atleiskite visus PTT, tada spauskite vėl. (SAFE-14)"
 
 #: src/screens/transmit.rs:683
+#, fuzzy
 msgid "The transmitter is cooling after a long time keyed."
-msgstr ""
+msgstr "Siųstuvas vėsta po ilgo siuntimo."
 
 #: src/screens/transmit.rs:683
+#, fuzzy
 msgid "It transmits again in a few minutes. (TX-31)"
-msgstr ""
+msgstr "Vėl siųs po kelių minučių. (TX-31)"
 
 #: src/screens/zones.rs:626
+#, fuzzy
 msgid "In the set \"zones in scan all\" scans"
-msgstr ""
+msgstr "Rinkinyje, kurį skenuoja \"zonos skenuojant viską\""
 
 #: src/screens/zones.rs:627
+#, fuzzy
 msgid "Home's left and right stop on it (CHAN-11)"
-msgstr ""
+msgstr "Pradžios kairė ir dešinė jame stoja (CHAN-11)"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/zones.rs:627
+#, fuzzy
 msgctxt "rm08"
 msgid "Home's BAND key stops on it"
-msgstr ""
+msgstr "Pradžios BAND klavišas jame stoja"
 
 #: src/screens/zones.rs:628
+#, fuzzy
 msgid "Nearest channel first, with a GPS fix"
-msgstr ""
+msgstr "Artimiausias kanalas pirma, su GPS fiksacija"
 
 #: src/screens/zones.rs:629
+#, fuzzy
 msgid "After a hit; the radio's rule unless set"
-msgstr ""
+msgstr "Po radinio; radijos taisyklė, jei nenustatyta"
 
 #: src/screens/zones.rs:630
+#, fuzzy
 msgid "Wait before resuming"
-msgstr ""
+msgstr "Laukti prieš tęsiant"
 
 #: src/screens/zones.rs:631
+#, fuzzy
 msgid "Checked during scans (SCAN-12)"
-msgstr ""
+msgstr "Tikrinami skenuojant (SCAN-12)"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/zones.rs:631
+#, fuzzy
 msgctxt "rm08"
 msgid "Checked during scans"
-msgstr ""
+msgstr "Tikrinami skenuojant"
 
 #: src/screens/zones.rs:925
+#, fuzzy
 msgid "in this zone"
-msgstr ""
+msgstr "šioje zonoje"
 
 #: src/screens/zones.rs:927
+#, fuzzy
 msgid "<18 MHz or hidden"
-msgstr ""
+msgstr "<18 MHz ar paslėptas"
 
 #: src/slot.rs:501
+#, fuzzy
 msgid "Audio opens above this level. Home: SIDE1 + knob."
-msgstr ""
+msgstr "Garsas atsidaro virš šio lygio. Pradžia: SIDE1 + rankenėlė."
 
 #. the RM-08's wording (its own key names)
 #: src/slot.rs:501
+#, fuzzy
 msgctxt "rm08"
 msgid "Audio opens above this level. Home: P1 + knob."
-msgstr ""
+msgstr "Garsas atsidaro virš šio lygio. Pradžia: P1 + rankenėlė."
 
 #: src/slot.rs:502
+#, fuzzy
 msgid "Transmit power on this slot. Home: hold 2."
-msgstr ""
+msgstr "Siuntimo galia šiame lizde. Pradžia: laikykite 2."
 
 #: src/slot.rs:503
+#, fuzzy
 msgid "The tone that opens squelch. Off: any carrier."
-msgstr ""
+msgstr "Tonas, atidarantis slopintuvą. Išj.: bet koks nešlys."
 
 #: src/slot.rs:504
+#, fuzzy
 msgid "CTCSS or DCS sent with TX. OK: RX and TX apart."
-msgstr ""
+msgstr "CTCSS ar DCS siunčiamas su TX. OK: RX ir TX atskirai."
 
 #. the RM-08's wording (its own key names)
 #: src/slot.rs:504
+#, fuzzy
 msgctxt "rm08"
 msgid "CTCSS/DCS with TX. Push or MENU: RX, TX apart."
-msgstr ""
+msgstr "CTCSS/DCS su TX. Push ar MENU: RX, TX atskirai."
 
 #: src/slot.rs:505
+#, fuzzy
 msgid "Simplex, + or -, or Split: a TX freq. Hold 7."
-msgstr ""
+msgstr "Simpleksas, + ar -, ar Split: TX dažnis. Laikykite 7."
 
 #: src/slot.rs:506
+#, fuzzy
 msgid "How far a VFO tunes. Home: hold 6."
-msgstr ""
+msgstr "Kiek derina VFO. Pradžia: laikykite 6."
 
 #: src/slot.rs:507
+#, fuzzy
 msgid "Listen on two or three slots. Home: hold 4."
-msgstr ""
+msgstr "Klausytis dviejų ar trijų lizdų. Pradžia: laikykite 4."
 
 #: src/slot.rs:508
+#, fuzzy
 msgid "Save this VFO as a channel. Home: hold 9."
-msgstr ""
+msgstr "Išsaugoti šį VFO kaip kanalą. Pradžia: laikykite 9."
 
 #: src/slot.rs:509
+#, fuzzy
 msgid "Edit this channel: name, zone, number, flags."
-msgstr ""
+msgstr "Redaguoti kanalą: vardas, zona, numeris, žymos."
 
 #: src/slot.rs:510
+#, fuzzy
 msgid "Receiver sleep: deeper saves more, hears later."
-msgstr ""
+msgstr "Imtuvo miegas: giliau taupo daugiau, girdi vėliau."
 
 #: src/slot.rs:511
+#, fuzzy
 msgid "Everything else, in nine groups."
-msgstr ""
+msgstr "Visa kita, devyniose grupėse."
 
 #: src/slot.rs:512
+#, fuzzy
 msgid "FM, NFM, AM, NAM (8.33 kHz). WFM: broadcast RX."
-msgstr ""
+msgstr "FM, NFM, AM, NAM (8,33 kHz). WFM: transliacijų RX."
 
 #: src/slot.rs:513
+#, fuzzy
 msgid "Refuse transmit while the channel is busy."
-msgstr ""
+msgstr "Neleisti siųsti, kol kanalas užimtas."
 
 #: src/slot.rs:514
+#, fuzzy
 msgid "Listen on the repeater's input. Hold *, PTT A."
-msgstr ""
+msgstr "Klausytis retransliatoriaus įėjimo. Laikykite *, PTT A."
 
 #. the RM-08's wording (its own key names)
 #: src/slot.rs:514
+#, fuzzy
 msgctxt "rm08"
 msgid "Listen on the repeater's input. Hold *, then PTT."
-msgstr ""
+msgstr "Klausytis retransliatoriaus įėjimo. Laikykite *, tada PTT."
 
 #: src/term/cmd.rs:374
+#, fuzzy
 msgid "{}: on or off"
-msgstr ""
+msgstr "{}: on arba off"
 
 #: src/term/cmd.rs:390
+#, fuzzy
 msgid "{}: letters, digits and punctuation only"
-msgstr ""
+msgstr "{}: tik raidės, skaitmenys ir skyrybos ženklai"
 
 #: src/term/cmd.rs:393
+#, fuzzy
 msgid "{}: {} characters at most"
-msgstr ""
+msgstr "{}: daugiausia {} simbolių"
 
 #: src/term/cmd.rs:425
+#, fuzzy
 msgid "{}: a number from 1 to {}"
-msgstr ""
+msgstr "{}: skaičius nuo 1 iki {}"
 
 #: src/term/cmd.rs:433
+#, fuzzy
 msgid "{}: MHz from 0.15 to 1300, e.g. 146.52"
-msgstr ""
+msgstr "{}: MHz nuo 0.15 iki 1300, pvz. 146.52"
 
 #: src/term/cmd.rs:488
+#, fuzzy
 msgid "{}: lat,lon in degrees (45.42,-75.69), a grid square, or none"
-msgstr ""
+msgstr "{}: plat.,ilg. laipsniais (45.42,-75.69), lokatorius arba none"
 
 #: src/term/cmd.rs:543
+#, fuzzy
 msgid "{}: off, a CTCSS tone (100.0) or a DCS code (D023N, D023I)"
-msgstr ""
+msgstr "{}: off, CTCSS tonas (100.0) arba DCS kodas (D023N, D023I)"
 
 #: src/term/cmd.rs:565
+#, fuzzy
 msgid "{}: {}.{} Hz is outside 60.0 to 260.0 Hz"
-msgstr ""
+msgstr "{}: {}.{} Hz už 60.0–260.0 Hz ribų"
 
 #: src/term/cmd.rs:574
+#, fuzzy
 msgid "{}{}"
-msgstr ""
+msgstr "{}{}"
 
 #: src/term/cmd.rs:577
+#, fuzzy
 msgid "{}: {} takes {}"
-msgstr ""
+msgstr "{}: {} priima {}"
 
 #: src/term/cmd.rs:626
+#, fuzzy
 msgid "offset: simplex, or MHz with a sign, e.g. +5 or -0.6"
-msgstr ""
+msgstr "offset: simplex arba MHz su ženklu, pvz. +5 ar -0.6"
 
 #: src/term/cmd.rs:638
+#, fuzzy
 msgid "step: one of the radio's steps, e.g. 12.5kHz or 25kHz"
-msgstr ""
+msgstr "step: vienas iš radijos žingsnių, pvz. 12.5kHz ar 25kHz"
 
 #: src/term/cmd.rs:731
+#, fuzzy
 msgid "{}: no such field; help lists them"
-msgstr ""
+msgstr "{}: tokio lauko nėra; help juos išvardija"
 
 #: src/term/cmd.rs:753
+#, fuzzy
 msgid "reverse: on or off"
-msgstr ""
+msgstr "reverse: on arba off"
 
 #: src/term/cmd.rs:771
+#, fuzzy
 msgid "{}: needs a value, e.g. {}=..."
-msgstr ""
+msgstr "{}: reikia reikšmės, pvz. {}=..."
 
 #: src/term/cmd.rs:813
+#, fuzzy
 msgid "zone: zone {} doesn't exist; the radio has {}"
-msgstr ""
+msgstr "zone: zonos {} nėra; radijoje yra {}"
 
 #: src/term/cmd.rs:822
+#, fuzzy
 msgid "squelch: global, or 0 to 9"
-msgstr ""
+msgstr "squelch: global arba 0–9"
 
 #: src/term/cmd.rs:888
+#, fuzzy
 msgid "ch {}: no such channel"
-msgstr ""
+msgstr "ch {}: tokio kanalo nėra"
 
 #: src/term/cmd.rs:890
+#, fuzzy
 msgid "Channel {} is open in the radio's editor"
-msgstr ""
+msgstr "Kanalas {} atidarytas radijos redaktoriuje"
 
 #: src/term/cmd.rs:902
+#, fuzzy
 msgid "ch: a name in quotes goes right after the number"
-msgstr ""
+msgstr "ch: vardas kabutėse eina iškart po numerio"
 
 #: src/term/cmd.rs:929
+#, fuzzy
 msgid "pos: latitude,longitude, a grid square, or none"
-msgstr ""
+msgstr "pos: platuma,ilguma, lokatorius arba none"
 
 #: src/term/cmd.rs:932
+#, fuzzy
 msgid "ch: one field at a time"
-msgstr ""
+msgstr "ch: po vieną lauką"
 
 #: src/term/cmd.rs:968
+#, fuzzy
 msgid "resume: radio, 1s to 10s, carrier or stop"
-msgstr ""
+msgstr "resume: radio, 1s–10s, carrier arba stop"
 
 #: src/term/cmd.rs:975
+#, fuzzy
 msgid "{}: radio, or 1s to {}s"
-msgstr ""
+msgstr "{}: radio arba 1s–{}s"
 
 #: src/term/cmd.rs:1011
+#, fuzzy
 msgid "{}: one name per {}"
-msgstr ""
+msgstr "{}: vienas vardas {}"
 
 #: src/term/cmd.rs:1013
+#, fuzzy
 msgid "{}: fields are key=value, e.g. {}"
-msgstr ""
+msgstr "{}: laukai yra key=value, pvz. {}"
 
 #: src/term/cmd.rs:1022
+#, fuzzy
 msgid "{} {}: {}s are made in order; the radio has {}, so the next is {} {}"
-msgstr ""
+msgstr "{} {}: {} kuriami iš eilės; radijoje yra {}, tad kitas – {} {}"
 
 #: src/term/cmd.rs:1033
+#, fuzzy
 msgid "{} {}: the radio is full or busy; try again"
-msgstr ""
+msgstr "{} {}: radija pilna ar užimta; bandykite vėl"
 
 #: src/term/cmd.rs:1045
+#, fuzzy
 msgid "zone {}: its name in quotes, e.g. zone {} \"Repeaters\""
-msgstr ""
+msgstr "zone {}: vardas kabutėse, pvz. zone {} \"Repeaters\""
 
 #: src/term/cmd.rs:1051
+#, fuzzy
 msgid "zone: no field {}; they are scan, shown, distance, resume, dwell, pri1, pri2"
-msgstr ""
+msgstr "zone: lauko {} nėra; laukai: scan, shown, distance, resume, dwell, pri1, pri2"
 
 #: src/term/cmd.rs:1084
+#, fuzzy
 msgid "preset: its name in quotes, then start and end in MHz"
-msgstr ""
+msgstr "preset: vardas kabutėse, tada pradžia ir pabaiga MHz"
 
 #: src/term/cmd.rs:1089
+#, fuzzy
 msgid "preset: the end must be above the start"
-msgstr ""
+msgstr "preset: pabaiga turi būti virš pradžios"
 
 #: src/term/cmd.rs:1109
+#, fuzzy
 msgid "preset: no field {}; they are step, mode, bw, resume"
-msgstr ""
+msgstr "preset: lauko {} nėra; laukai: step, mode, bw, resume"
 
 #: src/term/cmd.rs:1138
+#, fuzzy
 msgid "quick: APRS can't carry {}"
-msgstr ""
+msgstr "quick: APRS negali perduoti {}"
 
 #: src/term/cmd.rs:1236
+#, fuzzy
 msgid "Dry TX goes off only on the radio"
-msgstr ""
+msgstr "Dry TX išjungiamas tik radijoje"
 
 #: src/term/cmd.rs:1247
+#, fuzzy
 msgid "Line commands: not in this build."
-msgstr ""
+msgstr "Eilutės komandos: ne šioje versijoje."
 
 #: src/term/cmd.rs:1265
+#, fuzzy
 msgid "{} changes only on the radio"
-msgstr ""
+msgstr "{} keičiamas tik radijoje"
 
 #: src/term/cmd.rs:1269
+#, fuzzy
 msgid "{} is open on the radio's menu"
-msgstr ""
+msgstr "{} atidarytas radijos meniu"
 
 #: src/term/cmd.rs:1272
+#, fuzzy
 msgid "{}: {}"
-msgstr ""
+msgstr "{}: {}"
 
 #: src/term/cmd.rs:1294
+#, fuzzy
 msgid "{} can't be set yet"
-msgstr ""
+msgstr "{} dar negalima nustatyti"
 
 #: src/term/cmd.rs:1298
+#, fuzzy
 msgid "set needs a value, e.g. set 0 7 1 Dark"
-msgstr ""
+msgstr "set reikia reikšmės, pvz. set 0 7 1 Dark"
 
 #: src/term/cmd.rs:1311
+#, fuzzy
 msgid "{}: a capcode up to 2097151, or None"
-msgstr ""
+msgstr "{}: capcode iki 2097151 arba None"
 
 #: src/term/cmd.rs:1319
+#, fuzzy
 msgid "{}: up to 40 characters (no #), or None"
-msgstr ""
+msgstr "{}: iki 40 simbolių (be #) arba None"
 
 #: src/term/cmd.rs:1326
+#, fuzzy
 msgid "{}: a frequency in MHz, e.g. 145.495"
-msgstr ""
+msgstr "{}: dažnis MHz, pvz. 145.495"
 
 #: src/term/cmd.rs:1341
+#, fuzzy
 msgid "{}: one or two entries like WIDE1-1,WIDE2-1 (16 characters at most), or None"
-msgstr ""
+msgstr "{}: vienas ar du įrašai kaip WIDE1-1,WIDE2-1 (daugiausia 16 simbolių) arba None"
 
 #: src/term/cmd.rs:1364
+#, fuzzy
 msgid "{}: no picture stored, {}"
-msgstr ""
+msgstr "{}: vaizdas neišsaugotas, {}"
 
 #: src/term/cmd.rs:1374
+#, fuzzy
 msgid "{}: not changed"
-msgstr ""
+msgstr "{}: nepakeista"
 
 #: src/term/cmd.rs:1481
+#, fuzzy
 msgid "{}: not a setting changed from here"
-msgstr ""
+msgstr "{}: šis nustatymas čia nekeičiamas"
 
 #: src/term/cmd.rs:1567
+#, fuzzy
 msgid "sat add can't be in a load"
-msgstr ""
+msgstr "sat add negali būti įkėlime"
 
 #: src/term/cmd.rs:1570
+#, fuzzy
 msgid "sat del N: N as sat lists it, 1-32"
-msgstr ""
+msgstr "sat del N: N kaip rodo sat, 1-32"
 
 #: src/term/cmd.rs:1572
+#, fuzzy
 msgid "No satellite at {}"
-msgstr ""
+msgstr "Palydovo {} nėra"
 
 #: src/term/cmd.rs:1576
+#, fuzzy
 msgid "busy: try again"
-msgstr ""
+msgstr "užimta: bandykite vėl"
 
 #: src/term/cmd.rs:1643
+#, fuzzy
 msgid "not a TLE: catalogue number"
-msgstr ""
+msgstr "ne TLE: katalogo numeris"
 
 #: src/term/cmd.rs:1643
+#, fuzzy
 msgid "not a TLE: line 1"
-msgstr ""
+msgstr "ne TLE: 1 eilutė"
 
 #: src/term/cmd.rs:1646
+#, fuzzy
 msgid "not a TLE: line 1, then line 2"
-msgstr ""
+msgstr "ne TLE: 1 eilutė, tada 2 eilutė"
 
 #: src/term/cmd.rs:1651
+#, fuzzy
 msgid "not OMM CSV: CelesTrak's columns, NAME,ID,EPOCH,..."
-msgstr ""
+msgstr "ne OMM CSV: CelesTrak stulpeliai, NAME,ID,EPOCH,..."
 
 #: src/term/cmd.rs:1662
+#, fuzzy
 msgid "32 satellites held: sat del N first"
-msgstr ""
+msgstr "laikoma 32 palydovai: pirma sat del N"
 
 #: src/term/cmd.rs:1677
+#, fuzzy
 msgid "elements out of range"
-msgstr ""
+msgstr "elementai už ribų"
 
 #: src/term/cmd.rs:1680
+#, fuzzy
 msgid "busy: paste it again"
-msgstr ""
+msgstr "užimta: įklijuokite vėl"
 
 #: src/term/cmd.rs:1836
+#, fuzzy
 msgid "{} can't be in a load"
-msgstr ""
+msgstr "{} negali būti įkėlime"
 
 #: src/term/cmd.rs:1842
+#, fuzzy
 msgid "{}: not in this build: a bench-extra build has it"
-msgstr ""
+msgstr "{}: ne šioje versijoje: yra bench-extra versijoje"
 
 #: src/term/cmd.rs:1843
+#, fuzzy
 msgid "{}: no such command; help lists them"
-msgstr ""
+msgstr "{}: tokios komandos nėra; help jas išvardija"
 
 #: src/term/cmd.rs:1922
+#, fuzzy
 msgid "home: channel {} doesn't exist"
-msgstr ""
+msgstr "home: kanalo {} nėra"
 
 #: src/term/cmd.rs:1941
+#, fuzzy
 msgid "This deletes all {} channels. To go ahead, type: clear channels {}"
-msgstr ""
+msgstr "Tai ištrins visus {} kanalus. Norėdami tęsti, įveskite: clear channels {}"
 
 #: src/term/cmd.rs:1952
+#, fuzzy
 msgid "{}: no such key; ui keys lists them"
-msgstr ""
+msgstr "{}: tokio klavišo nėra; ui keys juos išvardija"
 
 #: src/term/cmd.rs:1964
+#, fuzzy
 msgid "key: {}"
-msgstr ""
+msgstr "key: {}"
 
 #: src/term/cmd.rs:1981
+#, fuzzy
 msgid "knob: {}"
-msgstr ""
+msgstr "knob: {}"
 
 #: src/term/cmd.rs:2023
+#, fuzzy
 msgid "xb start: already running; xb stop stops it"
-msgstr ""
+msgstr "xb start: jau veikia; xb stop sustabdo"
 
 #: src/term/cmd.rs:2026
+#, fuzzy
 msgid "xb start: transmitting: send it after the unkey"
-msgstr ""
+msgstr "xb start: siunčiama: siųskite po atleidimo"
 
 #: src/term/cmd.rs:2029
+#, fuzzy
 msgid "xb start: not now: the radio shows {}"
-msgstr ""
+msgstr "xb start: ne dabar: radija rodo {}"
 
 #: src/term/cmd.rs:2032
+#, fuzzy
 msgid "xb start: channel-only mode (PIN-5): no repeater"
-msgstr ""
+msgstr "xb start: tik kanalų režimas (PIN-5): be retransliatoriaus"
 
 #: src/term/cmd.rs:2040
+#, fuzzy
 msgid "xb start: can't start: {}"
-msgstr ""
+msgstr "xb start: nepavyksta paleisti: {}"
 
 #: src/term/cmd.rs:2045
+#, fuzzy
 msgid "xb stop: the repeater isn't running"
-msgstr ""
+msgstr "xb stop: retransliatorius neveikia"
 
 #: src/term/cmd.rs:2050
+#, fuzzy
 msgid "xb, xb start or xb stop: the crossband repeater"
-msgstr ""
+msgstr "xb, xb start arba xb stop: kryžminis retransliatorius"
 
 #: src/term/cmd.rs:2115
+#, fuzzy
 msgid "{}: not in this build: a bench build has it"
-msgstr ""
+msgstr "{}: ne šioje versijoje: yra bench versijoje"
 
 #: src/term/cmd.rs:2178
+#, fuzzy
 msgid "refused: {}"
-msgstr ""
+msgstr "atmesta: {}"
 
 #: src/term/cmd.rs:2704
+#, fuzzy
 msgid "gps {}: not in this build: a bench build has it"
-msgstr ""
+msgstr "gps {}: ne šioje versijoje: yra bench versijoje"
 
 #: src/term/cmd.rs:2705
+#, fuzzy
 msgid "gps alone: query, nmea and standby need a bench build"
-msgstr ""
+msgstr "tik gps: query, nmea ir standby reikia bench versijos"
 
 #: src/term/cmd.rs:2861
+#, fuzzy
 msgid "reply: 1 to 16 bytes"
-msgstr ""
+msgstr "reply: 1–16 baitų"
 
 #: src/term/cmd.rs:2865
+#, fuzzy
 msgid "si: at most 8 command bytes"
-msgstr ""
+msgstr "si: daugiausia 8 komandos baitai"
 
 #: src/term/cmd.rs:3171
+#, fuzzy
 msgid "{}: not a slot word; {}"
-msgstr ""
+msgstr "{}: ne lizdo žodis; {}"
 
 #: src/term/cmd.rs:3175
+#, fuzzy
 msgid "slot {}: {}"
-msgstr ""
+msgstr "slot {}: {}"
 
 #: src/term/cmd.rs:309
+#, fuzzy
 msgid "a name has no closing quote"
-msgstr ""
+msgstr "vardas neturi uždarančios kabutės"
 
 #: src/term/cmd.rs:573
+#, fuzzy
 msgid ": off, 100.0, D023N, or a mode and value (ctcss 100.0, dcs-n 023, dcs-i 023)"
-msgstr ""
+msgstr ": off, 100.0, D023N arba režimas ir reikšmė (ctcss 100.0, dcs-n 023, dcs-i 023)"
 
 #: src/term/cmd.rs:853
+#, fuzzy
 msgid "zone: full (256 channels at most)"
-msgstr ""
+msgstr "zone: pilna (daugiausia 256 kanalai)"
 
 #: src/term/cmd.rs:886
+#, fuzzy
 msgid "ch: which channel, e.g. ch 12"
-msgstr ""
+msgstr "ch: kuris kanalas, pvz. ch 12"
 
 #: src/term/cmd.rs:897
+#, fuzzy
 msgid "ch: the RX MHz after the name"
-msgstr ""
+msgstr "ch: RX MHz po vardo"
 
 #: src/term/cmd.rs:1041
+#, fuzzy
 msgid "zone: which zone, e.g. zone 2 \"Repeaters\""
-msgstr ""
+msgstr "zone: kuri zona, pvz. zone 2 \"Repeaters\""
 
 #: src/term/cmd.rs:1082
+#, fuzzy
 msgid "preset: which one, e.g. preset 1 \"2 m\" 144 148"
-msgstr ""
+msgstr "preset: kuris, pvz. preset 1 \"2 m\" 144 148"
 
 #: src/term/cmd.rs:1086
+#, fuzzy
 msgid "preset: the start in MHz after the name"
-msgstr ""
+msgstr "preset: pradžia MHz po vardo"
 
 #: src/term/cmd.rs:1087
+#, fuzzy
 msgid "preset: the end in MHz after the start"
-msgstr ""
+msgstr "preset: pabaiga MHz po pradžios"
 
 #: src/term/cmd.rs:1119
+#, fuzzy
 msgid "quick 3 \"On my way\", quick 3 factory, or quick 3 to show it"
-msgstr ""
+msgstr "quick 3 \"On my way\", quick 3 factory arba quick 3 parodyti"
 
 #: src/term/cmd.rs:1154
+#, fuzzy
 msgid "a menu number from MENU, e.g. 0 7 1 (Theme)"
-msgstr ""
+msgstr "meniu numeris iš MENU, pvz. 0 7 1 (Tema)"
 
 #: src/term/cmd.rs:1478
+#, fuzzy
 msgid "choices: a menu number alone, e.g. choices 0 7 1"
-msgstr ""
+msgstr "choices: tik meniu numeris, pvz. choices 0 7 1"
 
 #: src/term/cmd.rs:1564
+#, fuzzy
 msgid "sat lists them; sat add pastes a TLE or OMM CSV; sat del N deletes one"
-msgstr ""
+msgstr "sat išvardija; sat add įklijuoja TLE ar OMM CSV; sat del N ištrina vieną"
 
 #: src/term/cmd.rs:1831
+#, fuzzy
 msgid "a command first; help lists them"
-msgstr ""
+msgstr "pirma komanda; help jas išvardija"
 
 #: src/term/cmd.rs:1860
+#, fuzzy
 msgid "ui, ui keys, ui status or ui radio"
-msgstr ""
+msgstr "ui, ui keys, ui status arba ui radio"
 
 #: src/term/cmd.rs:1915
+#, fuzzy
 msgid "home: a channel number, or none"
-msgstr ""
+msgstr "home: kanalo numeris arba none"
 
 #: src/term/cmd.rs:1930
+#, fuzzy
 msgid "clear channels N: deletes every channel"
-msgstr ""
+msgstr "clear channels N: ištrina visus kanalus"
 
 #: src/term/cmd.rs:1940
+#, fuzzy
 msgid "There are no channels to delete"
-msgstr ""
+msgstr "Nėra kanalų ištrinti"
 
 #: src/term/cmd.rs:1950
+#, fuzzy
 msgid "key NAME [long|down|up]: ui keys lists the names"
-msgstr ""
+msgstr "key NAME [long|down|up]: ui keys išvardija vardus"
 
 #: src/term/cmd.rs:1970
+#, fuzzy
 msgid "knob +N or -N: 1 to 20 steps, + clockwise"
-msgstr ""
+msgstr "knob +N ar -N: 1–20 žingsnių, + pagal laikrodžio rodyklę"
 
 #: src/term/cmd.rs:2075
+#, fuzzy
 msgid "acars, acars feed [N] (the first N sample frames), acars clear, acars tune FREQ|off"
-msgstr ""
+msgstr "acars, acars feed [N] (pirmi N pavyzdiniai kadrai), acars clear, acars tune FREQ|off"
 
 #: src/term/cmd.rs:2076
+#, fuzzy
 msgid "acars: no ACARS list here"
-msgstr ""
+msgstr "acars: čia nėra ACARS sąrašo"
 
 #: src/term/cmd.rs:2135
+#, fuzzy
 msgid "mem32 ADDR [WORDS]: hex address, word-aligned; up to 256 words"
-msgstr ""
+msgstr "mem32 ADDR [WORDS]: šešioliktainis adresas, lygiuotas žodžiu; iki 256 žodžių"
 
 #: src/term/cmd.rs:2135
+#, fuzzy
 msgid "mem ADDR [LEN]: hex address, up to 1024 bytes"
-msgstr ""
+msgstr "mem ADDR [LEN]: šešioliktainis adresas, iki 1024 baitų"
 
 #: src/term/cmd.rs:2154
+#, fuzzy
 msgid "bk CHIP REG [VALUE] (hex; 0 VHF, 1 UHF/HF), bk CHIP dump, bk settle|save|turns|spi|rxaf|rxif|hold"
-msgstr ""
+msgstr "bk CHIP REG [VALUE] (hex; 0 VHF, 1 UHF/HF), bk CHIP dump, bk settle|save|turns|spi|rxaf|rxif|hold"
 
 #: src/term/cmd.rs:2192
+#, fuzzy
 msgid "bk rxaf [HEX|off]: REG_2B 10:8 after FM tunes (400 HPF, 200 LPF, 100 de-emph off); 9xxx: route 9"
-msgstr ""
+msgstr "bk rxaf [HEX|off]: REG_2B 10:8 po FM derinimo (400 HPF, 200 LPF, 100 de-emph išj.); 9xxx: maršrutas 9"
 
 #: src/term/cmd.rs:2210
+#, fuzzy
 msgid "bk rxif [HEX|off]: REG_43 after FM tunes (14:12 IF width, 11:9 weak, 5:4 BW; 5A20: 25 kHz data)"
-msgstr ""
+msgstr "bk rxif [HEX|off]: REG_43 po FM derinimo (14:12 IF plotis, 11:9 silpnas, 5:4 BW; 5A20: 25 kHz duomenys)"
 
 #: src/term/cmd.rs:2228
+#, fuzzy
 msgid "bk swap [A|B|C|off]: the slot on the other band's chip, a bench test"
-msgstr ""
+msgstr "bk swap [A|B|C|off]: lizdas kitos juostos mikroschemoje, stendo testas"
 
 #: src/term/cmd.rs:2246
+#, fuzzy
 msgid "bk hold [REG VALUE|off]: hex register (not 00) and value, both chips after FM tunes; up to four"
-msgstr ""
+msgstr "bk hold [REG VALUE|off]: hex registras (ne 00) ir reikšmė, abi mikroschemos po FM derinimo; iki keturių"
 
 #: src/term/cmd.rs:2274
+#, fuzzy
 msgid "pin pa15|pc12|pc9|pb8|pe1|pe4 0|1|u|d (u, d: an input with a pull), until the next path step"
-msgstr ""
+msgstr "pin pa15|pc12|pc9|pb8|pe1|pe4 0|1|u|d (u, d: įėjimas su pritraukimu), iki kito kelio žingsnio"
 
 #: src/term/cmd.rs:2296
+#, fuzzy
 msgid "dac HZ [LEVEL] (HZ 100-5000, LEVEL 1-11), or dac off"
-msgstr ""
+msgstr "dac HZ [LEVEL] (HZ 100-5000, LEVEL 1-11) arba dac off"
 
 #: src/term/cmd.rs:2323
+#, fuzzy
 msgid "synthfsk cal MS SHIFT DEV, or synthfsk MS SUB SHIFT DEV G0 G1 G2 G3: while keyed, Dry TX only"
-msgstr ""
+msgstr "synthfsk cal MS SHIFT DEV arba synthfsk MS SUB SHIFT DEV G0 G1 G2 G3: siunčiant, tik Dry TX"
 
 #: src/term/cmd.rs:2356
+#, fuzzy
 msgid "meter [on|off]: receive audio levels, 50 Hz-12.5 kHz from ADC1 at 48 kHz, loudest 100 ms"
-msgstr ""
+msgstr "meter [on|off]: priimamo garso lygiai, 50 Hz-12,5 kHz iš ADC1 48 kHz, garsiausi 100 ms"
 
 #: src/term/cmd.rs:2378
+#, fuzzy
 msgid "fsk [off], fsk rx|tx SPEED [N] [nocrc] [sync=HEX pre=N ptype=N inv scr base=fsk|ffsk]: SPEED 300-9600, ffsk1800, ffsk2400 or acars; tx N 1-999"
-msgstr ""
+msgstr "fsk [off], fsk rx|tx SPEED [N] [nocrc] [sync=HEX pre=N ptype=N inv scr base=fsk|ffsk]: SPEED 300-9600, ffsk1800, ffsk2400 ar acars; tx N 1-999"
 
 #: src/term/cmd.rs:2425
+#, fuzzy
 msgid "txtest 4fsk|sweep|afsk[-bk]|fsk|gmsk B|g3ruh|suite|off [voice|flat|data] [bypass] [eq|eq8] [%]"
-msgstr ""
+msgstr "txtest 4fsk|sweep|afsk[-bk]|fsk|gmsk B|g3ruh|suite|off [voice|flat|data] [bypass] [eq|eq8] [%]"
 
 #: src/term/cmd.rs:2482
+#, fuzzy
 msgid "bk save [lp|normal|ON_MS OFF_MS [HOLD_S [RECENT_S]]]: on/off 10-5000 ms, hold/recent 0-3600 s"
-msgstr ""
+msgstr "bk save [lp|normal|ON_MS OFF_MS [HOLD_S [RECENT_S]]]: on/off 10-5000 ms, hold/recent 0-3600 s"
 
 #: src/term/cmd.rs:2526
+#, fuzzy
 msgid "lcd [idle|partial|sleep on|off] [fps 0-20] [bl|keys 0-100|normal] [hz 2000-60000|normal] [dither 0-50|normal] [paint old|new] [bus] [reset]"
-msgstr ""
+msgstr "lcd [idle|partial|sleep on|off] [fps 0-20] [bl|keys 0-100|normal] [hz 2000-60000|normal] [dither 0-50|normal] [paint old|new] [bus] [reset]"
 
 #: src/term/cmd.rs:2590
+#, fuzzy
 msgid "bk turns [reset]: each slot's turns on a chip and their ms"
-msgstr ""
+msgstr "bk turns [reset]: kiekvieno lizdo eilės mikroschemoje ir jų ms"
 
 #: src/term/cmd.rs:2619
+#, fuzzy
 msgid "bk spi [HALF [READS]] | bk spi use RD WR: the BK4829 bus's half SCK period, 1-5 us in tenths (2.5; 5 is stock's): a test of READS rounds, or the read and write speeds set"
-msgstr ""
+msgstr "bk spi [HALF [READS]] | bk spi use RD WR: BK4829 magistralės pusė SCK periodo, 1-5 us dešimtosiomis (2.5; 5 gamyklinis): READS ciklų testas arba skaitymo ir rašymo greičių nustatymas"
 
 #: src/term/cmd.rs:2650
+#, fuzzy
 msgid "bk settle [WAKE [SLEEP]]: ms, 0 to 20 (0 is stock's, no wait); bk settle alone shows them"
-msgstr ""
+msgstr "bk settle [WAKE [SLEEP]]: ms, 0–20 (0 gamyklinis, be laukimo); vien bk settle juos rodo"
 
 #: src/term/cmd.rs:2670
+#, fuzzy
 msgid "rx both, rx one, or rx to ask: both band receive selects held on (a bench test)"
-msgstr ""
+msgstr "rx both, rx one arba rx paklausti: abiejų juostų priėmimo pasirinkimai laikomi įj. (stendo testas)"
 
 #: src/term/cmd.rs:2687
+#, fuzzy
 msgid "crash fault or crash hang: the radio restarts (a bench test of SAFE-8.1)"
-msgstr ""
+msgstr "crash fault arba crash hang: radija persikrauna (SAFE-8.1 stendo testas)"
 
 #: src/term/cmd.rs:2715
+#, fuzzy
 msgid "gps, gps query [0|1|2|4|6] (CAS06), gps nmea off|on (CAS03), gps standby N [quiet] (1-65535 s)"
-msgstr ""
+msgstr "gps, gps query [0|1|2|4|6] (CAS06), gps nmea off|on (CAS03), gps standby N [quiet] (1-65535 s)"
 
 #: src/term/cmd.rs:2798
+#, fuzzy
 msgid "bt AT, bt AT+HELP or bt AT+WORD? (queries only); bt stat; bt baud 9600; bt pace 20 50"
-msgstr ""
+msgstr "bt AT, bt AT+HELP ar bt AT+WORD? (tik užklausos); bt stat; bt baud 9600; bt pace 20 50"
 
 #: src/term/cmd.rs:2841
+#, fuzzy
 msgid "si BYTES... [reply N], si prop P [V]: hex; the reply starts with the status byte"
-msgstr ""
+msgstr "si BYTES... [reply N], si prop P [V]: hex; atsakymas prasideda būsenos baitu"
 
 #: src/term/cmd.rs:3044
+#, fuzzy
 msgid "Commands: type : then one of these, and Enter. A dump is made of the same lines."
-msgstr ""
+msgstr "Komandos: įveskite : ir vieną iš jų, tada Enter. Dump sudarytas iš tų pačių eilučių."
 
 #: src/term/cmd.rs:3046
+#, fuzzy
 msgid "  set 0 7 1 Dark         a setting, by its number in the radio's menu"
-msgstr ""
+msgstr "  set 0 7 1 Dark         nustatymas pagal numerį radijos meniu"
 
 #: src/term/cmd.rs:3047
+#, fuzzy
 msgid "  get 0 7 1   get        one setting; every setting not at its default"
-msgstr ""
+msgstr "  get 0 7 1   get        vienas nustatymas; visi ne numatytieji"
 
 #: src/term/cmd.rs:3048
+#, fuzzy
 msgid "  choices 0 7 1          what a setting can be, one value a line; changes nothing"
-msgstr ""
+msgstr "  choices 0 7 1          galimos reikšmės, po vieną eilutėje; nieko nekeičia"
 
 #: src/term/cmd.rs:3049
+#, fuzzy
 msgid "  ch 12                  channel 12, as its ch line"
-msgstr ""
+msgstr "  ch 12                  kanalas 12, kaip jo ch eilutė"
 
 #: src/term/cmd.rs:3050
+#, fuzzy
 msgid "  slot, slot A           the slots now; slot A 146.52 nfm high tone 100.0, slot A vfo,"
-msgstr ""
+msgstr "  slot, slot A           lizdai dabar; slot A 146.52 nfm high tone 100.0, slot A vfo,"
 
 #: src/term/cmd.rs:3051
+#, fuzzy
 msgid "                         slot B active, slot A offset off|-0.6, slot A split 446.0:"
-msgstr ""
+msgstr "                         slot B active, slot A offset off|-0.6, slot A split 446.0:"
 
 #: src/term/cmd.rs:3052
+#, fuzzy
 msgid "                         as the keys would (a channel slot: add vfo)"
-msgstr ""
+msgstr "                         kaip klavišai (kanalo lizdas: pridėkite vfo)"
 
 #: src/term/cmd.rs:3053
+#, fuzzy
 msgid "                         slot A sql 4, slot A step 12.5kHz: its squelch, its VFO's step"
-msgstr ""
+msgstr "                         slot A sql 4, slot A step 12.5kHz: slopintuvas, VFO žingsnis"
 
 #: src/term/cmd.rs:3054
+#, fuzzy
 msgid "  ch 12 power high       one field: name rx offset tx mode bw tone rxtone txtone"
-msgstr ""
+msgstr "  ch 12 power high       vienas laukas: name rx offset tx mode bw tone rxtone txtone"
 
 #: src/term/cmd.rs:3055
+#, fuzzy
 msgid "                         power zone step squelch busy reverse skip aprs rxonly hidden priority"
-msgstr ""
+msgstr "                         power zone step squelch busy reverse skip aprs rxonly hidden priority"
 
 #: src/term/cmd.rs:3056
+#, fuzzy
 msgid "  ch 12 \"Name\" 146.52 offset=+0.6 tone=100.0 ...   a whole channel"
-msgstr ""
+msgstr "  ch 12 \"Name\" 146.52 offset=+0.6 tone=100.0 ...   visas kanalas"
 
 #: src/term/cmd.rs:3057
+#, fuzzy
 msgid "  ch 12 delete           delete channel 12"
-msgstr ""
+msgstr "  ch 12 delete           ištrinti kanalą 12"
 
 #: src/term/cmd.rs:3058
+#, fuzzy
 msgid "  zone 2 \"Repeaters\"     a zone (made in order); fields scan shown resume ..."
-msgstr ""
+msgstr "  zone 2 \"Repeaters\"     zona (kuriama iš eilės); laukai scan shown resume ..."
 
 #: src/term/cmd.rs:3059
+#, fuzzy
 msgid "  preset 1 \"2 m\" 144 148 a range preset; fields step mode bw"
-msgstr ""
+msgstr "  preset 1 \"2 m\" 144 148 srities profilis; laukai step mode bw"
 
 #: src/term/cmd.rs:3060
+#, fuzzy
 msgid "  home 12   home none    the home channel"
-msgstr ""
+msgstr "  home 12   home none    namų kanalas"
 
 #: src/term/cmd.rs:3061
+#, fuzzy
 msgid "  quick 3 \"On my way\"   quick message 3; quick 3 shows it, quick 3 factory resets it"
-msgstr ""
+msgstr "  quick 3 \"On my way\"   greita žinutė 3; quick 3 rodo, quick 3 factory atstato"
 
 #: src/term/cmd.rs:3062
+#, fuzzy
 msgid "  dump                   everything, as these lines; save it with your terminal's log"
-msgstr ""
+msgstr "  dump                   viskas šiomis eilutėmis; išsaugokite terminalo žurnalu"
 
 #: src/term/cmd.rs:3063
+#, fuzzy
 msgid "  load                   read a dump back: send the file, it ends at the line end"
-msgstr ""
+msgstr "  load                   įkelti dump: siųskite failą, baigiasi eilutės gale"
 
 #: src/term/cmd.rs:3064
+#, fuzzy
 msgid "  sat                    the satellites; sat add pastes a TLE or OMM CSV, sat del N"
-msgstr ""
+msgstr "  sat                    palydovai; sat add įklijuoja TLE ar OMM CSV, sat del N"
 
 #: src/term/cmd.rs:3065
+#, fuzzy
 msgid "  clear channels N       delete every channel (N: how many there are)"
-msgstr ""
+msgstr "  clear channels N       ištrinti visus kanalus (N: kiek jų yra)"
 
 #: src/term/cmd.rs:3066
+#, fuzzy
 msgid "  gps                    the GPS module's last GGA sentence, its age and heights"
-msgstr ""
+msgstr "  gps                    paskutinis GPS GGA sakinys, jo amžius ir aukščiai"
 
 #: src/term/cmd.rs:3067
+#, fuzzy
 msgid "  xb   xb start  xb stop the crossband repeater: its state; start it as its # does; stop it"
-msgstr ""
+msgstr "  xb   xb start  xb stop kryžminis retransliatorius: būsena; paleisti kaip #; stabdyti"
 
 #: src/term/cmd.rs:3073
+#, fuzzy
 msgid "Bench builds only (bring-up, tx-bench; hex addresses, registers and values; Esc stops):"
-msgstr ""
+msgstr "Tik bench versijos (bring-up, tx-bench; hex adresai, registrai ir reikšmės; Esc stabdo):"
 
 #: src/term/cmd.rs:3074
+#, fuzzy
 msgid "  mem 20000000 64        bytes of MCU memory (flash, RAM)"
-msgstr ""
+msgstr "  mem 20000000 64        MCU atminties baitai (flash, RAM)"
 
 #: src/term/cmd.rs:3075
+#, fuzzy
 msgid "  mem32 40010808 4       32-bit words: use this for peripheral registers"
-msgstr ""
+msgstr "  mem32 40010808 4       32 bitų žodžiai: periferijos registrams"
 
 #: src/term/cmd.rs:3076
+#, fuzzy
 msgid "  gpio                   ports A to E: input and output bits, 15 to 0"
-msgstr ""
+msgstr "  gpio                   prievadai A–E: įėjimo ir išėjimo bitai, 15–0"
 
 #: src/term/cmd.rs:3077
+#, fuzzy
 msgid "  bk 0 30   bk 0 dump    a BK4829 register, or all of them (0 VHF, 1 UHF/HF)"
-msgstr ""
+msgstr "  bk 0 30   bk 0 dump    BK4829 registras arba visi (0 VHF, 1 UHF/HF)"
 
 #: src/term/cmd.rs:3078
+#, fuzzy
 msgid "  bk 1 47 6142           write one, then read it back (no TX/PA bits, no GPIO)"
-msgstr ""
+msgstr "  bk 1 47 6142           įrašyti vieną ir nuskaityti (be TX/PA bitų, be GPIO)"
 
 #: src/term/cmd.rs:3079
+#, fuzzy
 msgid "  si 10 00   si prop 4001 [0003]   an SI4732 command; get or set a property"
-msgstr ""
+msgstr "  si 10 00   si prop 4001 [0003]   SI4732 komanda; gauti ar nustatyti savybę"
 
 #: src/term/cmd.rs:3080
+#, fuzzy
 msgid "  bt AT+VERS?            ask the Bluetooth module (AT, AT+HELP, AT+WORD? only)"
-msgstr ""
+msgstr "  bt AT+VERS?            klausti Bluetooth modulio (tik AT, AT+HELP, AT+WORD?)"
 
 #. the RM-08's wording (its own key names)
 #: src/term/cmd.rs:3080
+#, fuzzy
 msgctxt "rm08"
 msgid "  bt   bt list   bt ver  the Bluetooth module: its state, devices found, version"
-msgstr ""
+msgstr "  bt   bt list   bt ver  Bluetooth modulis: būsena, rasti įrenginiai, versija"
 
 #: src/term/cmd.rs:3081
+#, fuzzy
 msgid "  bt stat, bt baud N     USART1's byte and error counts; its rate (the MCU's side)"
-msgstr ""
+msgstr "  bt stat, bt baud N     USART1 baitų ir klaidų skaičiai; greitis (MCU pusė)"
 
 #. the RM-08's wording (its own key names)
 #: src/term/cmd.rs:3081
+#, fuzzy
 msgctxt "rm08"
 msgid "  bt search   bt stop   search for devices (30 s); stop searching"
-msgstr ""
+msgstr "  bt search   bt stop   ieškoti įrenginių (30 s); baigti paiešką"
 
 #: src/term/cmd.rs:3082
+#, fuzzy
 msgid "  bt pace B G            Bluetooth sends B-byte bursts G ms apart (RAM only)"
-msgstr ""
+msgstr "  bt pace B G            Bluetooth siunčia B baitų paketus kas G ms (tik RAM)"
 
 #. the RM-08's wording (its own key names)
 #: src/term/cmd.rs:3082
+#, fuzzy
 msgctxt "rm08"
 msgid "  bt conn N   bt disc   bt role emitter|receiver   connect, disconnect, role"
-msgstr ""
+msgstr "  bt conn N   bt disc   bt role emitter|receiver   jungti, atjungti, vaidmuo"
 
 #: src/term/cmd.rs:3083
+#, fuzzy
 msgid "  rx both   rx one       bench test: VHF and UHF receive selects both on, or one"
-msgstr ""
+msgstr "  rx both   rx one       stendo testas: VHF ir UHF priėmimas abu įj. arba vienas"
 
 #: src/term/cmd.rs:3084
+#, fuzzy
 msgid "  crash fault|hang       bench test: the radio restarts and says so (SAFE-8.1)"
-msgstr ""
+msgstr "  crash fault|hang       stendo testas: radija persikrauna ir tai praneša (SAFE-8.1)"
 
 #: src/term/cmd.rs:3085
+#, fuzzy
 msgid "  bk settle 2 1          bench test: BK4829 wake and sleep waits, ms (0 stock's)"
-msgstr ""
+msgstr "  bk settle 2 1          stendo testas: BK4829 pabudimo ir miego laukimai, ms (0 gamykl.)"
 
 #: src/term/cmd.rs:3086
+#, fuzzy
 msgid "  gps query [0|1|2|4|6]  ask the GPS module (CAS06: 0 firmware, 1 hardware, 6 chip)"
-msgstr ""
+msgstr "  gps query [0|1|2|4|6]  klausti GPS modulio (CAS06: 0 programa, 1 aparatūra, 6 lustas)"
 
 #: src/term/cmd.rs:3087
+#, fuzzy
 msgid "  gps nmea off   on      bench test: CAS03, all NMEA off (RAM only); on: Ferrite's set"
-msgstr ""
+msgstr "  gps nmea off   on      stendo testas: CAS03, visi NMEA išj. (tik RAM); on: Ferrite rinkinys"
 
 #: src/term/cmd.rs:3088
+#, fuzzy
 msgid "  gps standby 60         bench test: CAS12, the module asleep 60 s (cable log)"
-msgstr ""
+msgstr "  gps standby 60         stendo testas: CAS12, modulis miega 60 s (kabelio žurnalas)"
 
 #: src/term/cmd.rs:3089
+#, fuzzy
 msgid "  gps standby 60 quiet   bench test: NMEA off, CAS12; NMEA on after the wake or 63 s"
-msgstr ""
+msgstr "  gps standby 60 quiet   stendo testas: NMEA išj., CAS12; NMEA įj. pabudus ar po 63 s"
 
 #: src/term/cmd.rs:3090
+#, fuzzy
 msgid "  mic                    bench test: 32 ms of the mic tap (PA0) at 8 kHz, summed up"
-msgstr ""
+msgstr "  mic                    stendo testas: 32 ms mikrofono signalo (PA0) 8 kHz, suvestinė"
 
 #: src/term/cmd.rs:3091
+#, fuzzy
 msgid "  txtest 4fsk|sweep|afsk [voice|flat|data] [10-150]   bench test: that signal"
-msgstr ""
+msgstr "  txtest 4fsk|sweep|afsk [voice|flat|data] [10-150]   stendo testas: tas signalas"
 
 #: src/term/cmd.rs:3092
+#, fuzzy
 msgid "                         at that % on the next PTT key-up until release (tx builds)"
-msgstr ""
+msgstr "                         tuo % kitą kartą paspaudus PTT iki atleidimo (tx versijos)"
 
 #: src/term/cmd.rs:3093
+#, fuzzy
 msgid "  txtest afsk-bk [10-150]  the same AFSK flags from the BK4829's tone generator"
-msgstr ""
+msgstr "  txtest afsk-bk [10-150]  tos pačios AFSK vėliavos iš BK4829 tonų generatoriaus"
 
 #: src/term/cmd.rs:3094
+#, fuzzy
 msgid "  txtest fsk 2400 [rc]   PRBS9 NRZ at 300-9600 Bd, +-3 kHz; gmsk 4800: BT 0.5, h 0.5"
-msgstr ""
+msgstr "  txtest fsk 2400 [rc]   PRBS9 NRZ 300-9600 Bd, +-3 kHz; gmsk 4800: BT 0.5, h 0.5"
 
 #: src/term/cmd.rs:3095
+#, fuzzy
 msgid "  txtest g3ruh           9600 Bd packet's scrambled NRZ (txdata.py counts the errors)"
-msgstr ""
+msgstr "  txtest g3ruh           9600 Bd paketų maišytas NRZ (txdata.py skaičiuoja klaidas)"
 
 #: src/term/cmd.rs:3096
+#, fuzzy
 msgid "  txtest sweep data bypass eq   REG_47 bypass, limiter off; eq flat to 5 kHz, eq8 8 kHz"
-msgstr ""
+msgstr "  txtest sweep data bypass eq   REG_47 apėjimas, ribotuvas išj.; eq lygus iki 5 kHz, eq8 8 kHz"
 
 #: src/term/cmd.rs:3097
+#, fuzzy
 msgid "  txtest suite           every transmit test in one key-up, 60 s (sdrsuite.py)"
-msgstr ""
+msgstr "  txtest suite           visi siuntimo testai vienu siuntimu, 60 s (sdrsuite.py)"
 
 #: src/term/cmd.rs:3098
+#, fuzzy
 msgid "  bk rxaf 700   bk rxaf off   bench test: REG_2B 10:8 after every FM tune (RX filters)"
-msgstr ""
+msgstr "  bk rxaf 700   bk rxaf off   stendo testas: REG_2B 10:8 po kiekvieno FM derinimo (RX filtrai)"
 
 #: src/term/cmd.rs:3099
+#, fuzzy
 msgid "  bk rxif 5A20  bk rxif off   bench test: REG_43 after every FM tune (RX IF width)"
-msgstr ""
+msgstr "  bk rxif 5A20  bk rxif off   stendo testas: REG_43 po kiekvieno FM derinimo (RX IF plotis)"
 
 #: src/term/cmd.rs:3100
+#, fuzzy
 msgid "  bk hold 73 4692   bk hold off   bench test: up to 4 registers after every FM tune"
-msgstr ""
+msgstr "  bk hold 73 4692   bk hold off   stendo testas: iki 4 registrų po kiekvieno FM derinimo"
 
 #: src/term/cmd.rs:3101
+#, fuzzy
 msgid "  meter on       meter        bench test: RX audio levels 50 Hz-12.5 kHz at 48 kHz"
-msgstr ""
+msgstr "  meter on       meter        stendo testas: RX garso lygiai 50 Hz-12,5 kHz, 48 kHz"
 
 #: src/term/cmd.rs:3102
+#, fuzzy
 msgid "  acars feed [N]         the ACARS list: N sample messages heard now; acars clear; acars"
-msgstr ""
+msgstr "  acars feed [N]         ACARS sąrašas: N pavyzdinių žinučių dabar; acars clear; acars"
 
 #: src/term/cmd.rs:3107
+#, fuzzy
 msgid "  synthfsk 3000 4 2400 1290 10 40 70 100   bench test while keyed: 4FSK from tone 1's gain"
-msgstr ""
+msgstr "  synthfsk 3000 4 2400 1290 10 40 70 100   stendo testas siunčiant: 4FSK iš tono 1 stiprinimo"
 
 #: src/term/cmd.rs:3108
+#, fuzzy
 msgid "  fsk rx 2400 [nocrc]    bench test: the BK4829's FSK modem on the active slot; fsk, fsk off"
-msgstr ""
+msgstr "  fsk rx 2400 [nocrc]    stendo testas: BK4829 FSK modemas aktyviame lizde; fsk, fsk off"
 
 #: src/term/cmd.rs:3109
+#, fuzzy
 msgid "  fsk tx 2400 20         20 test frames at the next PTT key-up (Dry TX only; ffsk1800 ...)"
-msgstr ""
+msgstr "  fsk tx 2400 20         20 testinių kadrų kitą kartą paspaudus PTT (tik Dry TX; ffsk1800 ...)"
 
 #: src/term/cmd.rs:3114
+#, fuzzy
 msgid "  The radio's own logic may rewrite a register you set (a tune, Battery Save)."
-msgstr ""
+msgstr "  Radijos logika gali perrašyti jūsų nustatytą registrą (derinimas, Baterijos taupymas)."
 
 #: src/term/cmd.rs:3120
+#, fuzzy
 msgid "Bench commands: mem mem32 gpio bk si bt rx mic txtest fsk, gps query|nmea|standby:"
-msgstr ""
+msgstr "Stendo komandos: mem mem32 gpio bk si bt rx mic txtest fsk, gps query|nmea|standby:"
 
 #: src/term/cmd.rs:3121
+#, fuzzy
 msgid "  not in this build; a bench build (bring-up, tx-bench) has them."
-msgstr ""
+msgstr "  ne šioje versijoje; jas turi bench versija (bring-up, tx-bench)."
 
 #: src/term/cmd.rs:3130
+#, fuzzy
 msgid "slot A|B|C [vfo] [FREQ] [MODE] [POWER] [tone T] [offset N] [split TX] [sql N] [step S] [active]"
-msgstr ""
+msgstr "slot A|B|C [vfo] [FREQ] [MODE] [POWER] [tone T] [offset N] [split TX] [sql N] [step S] [active]"
 
 #: src/term/cmd.rs:3155
+#, fuzzy
 msgid "offset: off, or MHz with a sign, e.g. -0.6"
-msgstr ""
+msgstr "offset: off arba MHz su ženklu, pvz. -0.6"
 
 #: src/term/cmd.rs:3158
+#, fuzzy
 msgid "sql: 0 to 9"
-msgstr ""
+msgstr "sql: 0–9"
 
 #: src/term/cmd.rs:3164
+#, fuzzy
 msgid "step: one of the radio's steps, e.g. 12.5kHz"
-msgstr ""
+msgstr "step: vienas iš radijos žingsnių, pvz. 12.5kHz"
 
 #: src/term/cmd.rs:3167
+#, fuzzy
 msgid "split: the TX frequency in MHz"
-msgstr ""
+msgstr "split: TX dažnis MHz"
 
 #: src/term/line.rs:508
 msgid "Paste satellites: a TLE (name, line 1, line 2) or OMM CSV lines. One with a catalogue number\r\nheld gets the new elements; another is added. It ends at \"end\" or Ctrl-D; Ctrl-C stops.\r\n\r\n"
@@ -3405,46 +4090,55 @@ msgstr ""
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:21
+#, fuzzy
 msgid "Headsets and speakers: search, connect, volume."
-msgstr ""
+msgstr "Ausinės ir garsiakalbiai: paieška, jungimas, garsumas."
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:28
+#, fuzzy
 msgid "The Bluetooth module on or off (also 0 9 2 1)."
-msgstr ""
+msgstr "Bluetooth modulis įj. ar išj. (taip pat 0 9 2 1)."
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:29
+#, fuzzy
 msgid "Search, then Push on a device to connect."
-msgstr ""
+msgstr "Ieškokite, tada Push ant įrenginio – prijungti."
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:30
+#, fuzzy
 msgid "Devices connected before: connect or forget."
-msgstr ""
+msgstr "Anksčiau jungti įrenginiai: jungti ar pamiršti."
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:31
+#, fuzzy
 msgid "Drop the connected headset or speaker."
-msgstr ""
+msgstr "Atjungti prijungtas ausines ar garsiakalbį."
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:32
+#, fuzzy
 msgid "The headset's level: 1 to 5."
-msgstr ""
+msgstr "Ausinių lygis: 1–5."
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:33
+#, fuzzy
 msgid "The headset mic's level: 1 to 6."
-msgstr ""
+msgstr "Ausinių mikrofono lygis: 1–6."
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:34
+#, fuzzy
 msgid "One at a time: a phone or PC app, or a headset or speaker."
-msgstr ""
+msgstr "Po vieną: telefono ar PC programa, ar ausinės ar garsiakalbis."
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:35
+#, fuzzy
 msgid "On: a connected headset's PTT button transmits."
-msgstr ""
+msgstr "Įj.: prijungtų ausinių PTT mygtukas siunčia."
 

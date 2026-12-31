@@ -322,7 +322,7 @@ msgstr "diapazonā nav kanālu"
 #: src/screens/advanced.rs:46
 #, fuzzy
 msgid "Watch, resume, priority, ranges, skips."
-msgstr "Uzraudzība, atsākšana, prioritāte, diapazoni, izlaidumi."
+msgstr "Uzraudzība, atsākšana, prioritāte, diapazoni, izlaist."
 
 #: src/screens/advanced.rs:47
 #, fuzzy
@@ -423,7 +423,7 @@ msgstr "Aktīvais slots pāriet uz to"
 #: src/screens/browse.rs:54
 #, fuzzy
 msgid "Left out of every scan"
-msgstr "Izlaists visās skenēšanās"
+msgstr "Izlaists skenēšanā"
 
 #: src/screens/browse.rs:55
 #, fuzzy
@@ -470,7 +470,7 @@ msgstr "ne vairāk kā 256 kanāli"
 #: src/screens/browse.rs:455
 #, fuzzy
 msgid "pick A or B"
-msgstr "izvēlieties A vai B"
+msgstr "izvēlies A vai B"
 
 #: src/ui/rm08/browse.rs:170
 #, fuzzy
@@ -524,2876 +524,3561 @@ msgid "Every channel on this band"
 msgstr "Visi šīs joslas kanāli"
 
 #: src/ui/rm08/browse.rs:196
+#, fuzzy
 msgid "Knob picks the zone; OK moves it"
-msgstr ""
+msgstr "Regulators izvēlas zonu; OK pārvieto"
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/browse.rs:196
+#, fuzzy
 msgctxt "rm08"
 msgid "Knob picks the zone; Push or MENU moves it"
-msgstr ""
+msgstr "Regulators izvēlas zonu; Push vai MENU pārvieto"
 
 #: src/ui/rm08/browse.rs:197
+#, fuzzy
 msgid "Knob steps 1, left and right 10; OK sets it"
-msgstr ""
+msgstr "Regulators pa 1, pa kreisi/labi pa 10; OK iestata"
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/browse.rs:197
+#, fuzzy
 msgctxt "rm08"
 msgid "Knob steps 1, BAND 10 up; Push or MENU sets it"
-msgstr ""
+msgstr "Regulators pa 1, BAND pa 10; Push vai MENU iestata"
 
 #: src/screens/confirm.rs:83
+#, fuzzy
 msgid "Every setting and the PIN, channels, zones, range presets, the home channel, messages, the event log, waypoints. Setup runs again."
-msgstr ""
+msgstr "Visi iestatījumi un PIN, kanāli, zonas, diapazonu profili, mājas kanāls, ziņas, notikumu žurnāls, ceļa punkti. Iestatīšana sāksies no jauna."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/confirm.rs:83
+#, fuzzy
 msgctxt "rm08"
 msgid "Settings, PIN, channels, zones, ranges, messages, event log, home channel, waypoints. Setup runs again."
-msgstr ""
+msgstr "Iestatījumi, PIN, kanāli, zonas, diapazoni, ziņas, žurnāls, mājas kanāls, punkti. Iestatīšana no jauna."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/confirm.rs:83
+#, fuzzy
 msgctxt "xl"
 msgid "Every setting and the PIN, channels, zones, ranges, home channel, messages, event log, waypoints. Setup runs again."
-msgstr ""
+msgstr "Iestatījumi, PIN, kanāli, zonas, diapazoni, mājas kanāls, ziņas, žurnāls, punkti. Iestatīšana no jauna."
 
 #: src/screens/confirm.rs:84
+#, fuzzy
 msgid "Calibration, the SSB patch, the bootloader."
-msgstr ""
+msgstr "Kalibrēšana, SSB ielāps, palaidējs."
 
 #: src/screens/confirm.rs:87
+#, fuzzy
 msgid "Every other channel, and the zone it was in."
-msgstr ""
+msgstr "Visi pārējie kanāli un to zona."
 
 #: src/screens/confirm.rs:88
+#, fuzzy
 msgid "Its channels: they move to no zone and stay in All."
-msgstr ""
+msgstr "Tās kanāli: paliek bez zonas un sarakstā Visi."
 
 #: src/screens/confirm.rs:89
+#, fuzzy
 msgid "Its skipped frequencies too."
-msgstr ""
+msgstr "Arī tā izlaistās frekvences."
 
 #: src/screens/confirm.rs:89
+#, fuzzy
 msgid "Every other range preset, and the channels."
-msgstr ""
+msgstr "Visi pārējie diapazonu profili un kanāli."
 
 #: src/screens/confirm.rs:90
+#, fuzzy
 msgid "The channels and frequencies themselves, and the range presets."
-msgstr ""
+msgstr "Paši kanāli un frekvences, un diapazonu profili."
 
 #: src/screens/confirm.rs:91
+#, fuzzy
 msgid "The HF VFOs and your channels."
-msgstr ""
+msgstr "HF VFO un jūsu kanāli."
 
 #: src/screens/confirm.rs:92
+#, fuzzy
 msgid "The RX tone is already set. BACK leaves TX as it is."
-msgstr ""
+msgstr "RX tonis jau iestatīts. BACK atstāj TX kā ir."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/confirm.rs:92
+#, fuzzy
 msgctxt "rm08"
 msgid "The RX tone is already set. EXIT leaves TX as it is."
-msgstr ""
+msgstr "RX tonis jau iestatīts. EXIT atstāj TX kā ir."
 
 #: src/screens/confirm.rs:95
+#, fuzzy
 msgid "Ferrite's record of it. It changed since Ferrite first read it: another firmware may have written it."
-msgstr ""
+msgstr "Ferrite ieraksts par to. Mainījies kopš pirmās nolasīšanas: varbūt rakstījusi cita programmatūra."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/confirm.rs:95
+#, fuzzy
 msgctxt "xl"
 msgid "Ferrite's record of it: another firmware may have changed it since."
-msgstr ""
+msgstr "Ferrite ieraksts: varbūt mainīja cita programmatūra."
 
 #: src/screens/confirm.rs:96
+#, fuzzy
 msgid "The calibration, read only. Each value is checked first: it is used only if all of them pass."
-msgstr ""
+msgstr "Kalibrēšana, tikai lasāma. Katra vērtība tiek pārbaudīta: lieto, tikai ja visas der."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/confirm.rs:96
+#, fuzzy
 msgctxt "rm08"
 msgid "The calibration, read only, used only if all checks pass."
-msgstr ""
+msgstr "Kalibrēšana, tikai lasāma, lieto, ja visas pārbaudes der."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/confirm.rs:96
+#, fuzzy
 msgctxt "xl"
 msgid "The calibration, read only, used only if every value passes its check."
-msgstr ""
+msgstr "Kalibrēšana, tikai lasāma, lieto, ja visas vērtības der."
 
 #: src/screens/confirm.rs:101
+#, fuzzy
 msgid "The VFO's frequency and settings: the channel's take their place."
-msgstr ""
+msgstr "VFO frekvence un iestatījumi: tos aizstāj kanāla."
 
 #: src/screens/confirm.rs:102
+#, fuzzy
 msgid "The channel, untouched: V/M goes back to it."
-msgstr ""
+msgstr "Kanāls neskarts: V/M atgriežas pie tā."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/confirm.rs:102
+#, fuzzy
 msgctxt "rm08"
 msgid "The channel; V/M: back to it."
-msgstr ""
+msgstr "Kanāls; V/M: atpakaļ."
 
 #: src/screens/confirm.rs:172
+#, fuzzy
 msgid "cleared"
-msgstr ""
+msgstr "notīrīts"
 
 #: src/screens/confirm.rs:212
+#, fuzzy
 msgid "in the channel"
-msgstr ""
+msgstr "kanālā"
 
 #: src/screens/contacts.rs:294
+#, fuzzy
 msgid "none selected"
-msgstr ""
+msgstr "nekas nav izvēlēts"
 
 #: src/screens/contacts.rs:305
+#, fuzzy
 msgid "deleted"
-msgstr ""
+msgstr "izdzēsts"
 
 #: src/screens/contacts.rs:305
+#, fuzzy
 msgid "not deleted"
-msgstr ""
+msgstr "nav izdzēsts"
 
 #: src/screens/contacts.rs:307
+#, fuzzy
 msgid "nothing selected"
-msgstr ""
+msgstr "nekas nav atlasīts"
 
 #: src/screens/contacts.rs:331
+#, fuzzy
 msgid "like VE3KPW-9"
-msgstr ""
+msgstr "piem. VE3KPW-9"
 
 #: src/screens/contacts.rs:342
+#, fuzzy
 msgid "delete one first"
-msgstr ""
+msgstr "vispirms dzēsiet vienu"
 
 #: src/screens/dtmf.rs:55
+#, fuzzy
 msgid "type digits first"
-msgstr ""
+msgstr "vispirms cipari"
 
 #: src/screens/dtmf.rs:76
+#, fuzzy
 msgid "all 16 are used"
-msgstr ""
+msgstr "visi 16 aizņemti"
 
 #: src/screens/dtmf.rs:182
+#, fuzzy
 msgid "OK opens one; # names it; * clears it."
-msgstr ""
+msgstr "OK atver; # nosauc; * notīra."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/dtmf.rs:182
+#, fuzzy
 msgctxt "rm08"
 msgid "Push: open, # name, * clear"
-msgstr ""
+msgstr "Push: atvērt, # nosaukt, * notīrīt"
 
 #: src/screens/dtmf.rs:218
+#, fuzzy
 msgid "Hold 1-4 for A-D. Hold MENU keeps it as a memory."
-msgstr ""
+msgstr "Turiet 1-4: A-D. Turiet MENU: saglabāt atmiņā."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/dtmf.rs:218
+#, fuzzy
 msgctxt "rm08"
 msgid "Hold 1-4 for A-D. Hold Push or MENU: save it."
-msgstr ""
+msgstr "Turiet 1-4: A-D. Turiet Push vai MENU: saglabāt."
 
 #: src/screens/entry.rs:569
+#, fuzzy
 msgid "0.15 to 64 MHz"
-msgstr ""
+msgstr "0,15–64 MHz"
 
 #: src/screens/entry.rs:590
+#, fuzzy
 msgid "10 kHz to 100 MHz"
-msgstr ""
+msgstr "10 kHz–100 MHz"
 
 #: src/screens/entry.rs:752
+#, fuzzy
 msgid "The point comes after 3 digits; * types it, * again enters (52*525*)."
-msgstr ""
+msgstr "Punkts pēc 3 cipariem; * to ievada, vēlreiz * apstiprina (52*525*)."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/entry.rs:752
+#, fuzzy
 msgctxt "xl"
 msgid "The point comes by itself; * types it, * again enters."
-msgstr ""
+msgstr "Punkts nāk pats; * to ievada, vēlreiz * apstiprina."
 
 #: src/screens/entry.rs:753
+#, fuzzy
 msgid "Type the channel number, then OK."
-msgstr ""
+msgstr "Ievadiet kanāla numuru, tad OK."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/entry.rs:753
+#, fuzzy
 msgctxt "rm08"
 msgid "Type the channel number, then Push or MENU."
-msgstr ""
+msgstr "Ievadiet kanāla numuru, tad Push vai MENU."
 
 #: src/screens/entry.rs:754
+#, fuzzy
 msgid "The repeater offset in MHz: 7*6 is 7.6. Up makes it +, Down -; OK keeps it."
-msgstr ""
+msgstr "Retranslatora nobīde MHz: 7*6 ir 7,6. Up dara +, Down -; OK patur."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/entry.rs:754
+#, fuzzy
 msgctxt "rm08"
 msgid "The repeater offset in MHz: 7*6 is 7.6. Up makes it +, Down -; Push or MENU keeps it."
-msgstr ""
+msgstr "Retranslatora nobīde MHz: 7*6 ir 7,6. Up dara +, Down -; Push vai MENU patur."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/entry.rs:754
+#, fuzzy
 msgctxt "xl"
 msgid "In MHz: 7*6 is 7.6. Up makes it +, Down -; OK keeps it."
-msgstr ""
+msgstr "MHz: 7*6 ir 7,6. Up +, Down -; OK patur."
 
 #: src/screens/entry.rs:755
+#, fuzzy
 msgid "Transmit here whatever RX is on. OK or * keeps it; BACK keeps the old shift."
-msgstr ""
+msgstr "Raidīt šeit, lai kāds RX. OK vai * patur; BACK atstāj veco nobīdi."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/entry.rs:755
+#, fuzzy
 msgctxt "rm08"
 msgid "Transmit here whatever RX is on. Push, MENU or * keeps it; EXIT keeps the old shift."
-msgstr ""
+msgstr "Raidīt šeit, lai kāds RX. Push, MENU vai * patur; EXIT atstāj veco nobīdi."
 
 #: src/screens/entry.rs:756
+#, fuzzy
 msgid "* is the point, then * or OK keeps it. BACK deletes."
-msgstr ""
+msgstr "* ir punkts, tad * vai OK patur. BACK dzēš."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/entry.rs:756
+#, fuzzy
 msgctxt "rm08"
 msgid "* is the point, then *, Push or MENU keeps it. EXIT deletes."
-msgstr ""
+msgstr "* ir punkts, tad *, Push vai MENU patur. EXIT dzēš."
 
 #: src/screens/fm.rs:12
+#, fuzzy
 msgid "Tuning step: 50, 100 or 200 kHz."
-msgstr ""
+msgstr "Skaņošanas solis: 50, 100 vai 200 kHz."
 
 #: src/screens/fm.rs:13
+#, fuzzy
 msgid "Automatic gain, or a fixed gain."
-msgstr ""
+msgstr "Automātisks vai fiksēts pastiprinājums."
 
 #: src/screens/fm.rs:14
+#, fuzzy
 msgid "Slots keep watching; one opening interrupts."
-msgstr ""
+msgstr "Sloti turpina uzraudzīt; atvēršanās pārtrauc."
 
 #: src/screens/fm.rs:15
+#, fuzzy
 msgid "End the broadcast after a time."
-msgstr ""
+msgstr "Beigt raidījumu pēc laika."
 
 #: src/screens/gps.rs:110
+#, fuzzy
 msgid "here"
-msgstr ""
+msgstr "šeit"
 
 #: src/screens/gps.rs:114
+#, fuzzy
 msgid "can't mark here"
-msgstr ""
+msgstr "šeit nevar atzīmēt"
 
 #: src/screens/groups.rs:86
+#, fuzzy
 msgid "Plain log on the cable at power on."
-msgstr ""
+msgstr "Vienkāršs žurnāls pa kabeli ieslēdzot."
 
 #: src/screens/groups.rs:153
+#, fuzzy
 msgid "Which slots are heard besides the active one."
-msgstr ""
+msgstr "Kuri sloti dzirdami bez aktīvā."
 
 #: src/screens/groups.rs:154
+#, fuzzy
 msgid "When a stopped scan moves on."
-msgstr ""
+msgstr "Kad apturēta skenēšana turpinās."
 
 #: src/screens/groups.rs:155
+#, fuzzy
 msgid "Look at the priority channels."
-msgstr ""
+msgstr "Pārbaudīt prioritāros kanālus."
 
 #: src/screens/groups.rs:156
+#, fuzzy
 msgid "Named ranges to scan."
-msgstr ""
+msgstr "Nosaukti skenēšanas diapazoni."
 
 #: src/screens/groups.rs:157
+#, fuzzy
 msgid "Frequencies * skipped in this scan."
-msgstr ""
+msgstr "Frekvences, izlaistas ar * šajā skenēšanā."
 
 #: src/screens/groups.rs:158
+#, fuzzy
 msgid "VHF and UHF at once. Pauses Watch; more battery."
-msgstr ""
+msgstr "VHF un UHF reizē. Aptur uzraudzību; vairāk baterijas."
 
 #: src/screens/groups.rs:159
+#, fuzzy
 msgid "Pause time, direction, scan inputs, return to."
-msgstr ""
+msgstr "Pauze, virziens, skenēšanas avoti, atgriezties uz."
 
 #: src/screens/groups.rs:162
+#, fuzzy
 msgid "Zones, all channels, nearby, recent."
-msgstr ""
+msgstr "Zonas, visi kanāli, tuvumā, nesenie."
 
 #: src/screens/groups.rs:163
+#, fuzzy
 msgid "Frequency, shift, tone, name."
-msgstr ""
+msgstr "Frekvence, nobīde, tonis, nosaukums."
 
 #: src/screens/groups.rs:164
+#, fuzzy
 msgid "Name, scan options, priority channels."
-msgstr ""
+msgstr "Nosaukums, skenēšanas opcijas, prioritārie kanāli."
 
 #: src/screens/groups.rs:165
+#, fuzzy
 msgid "Name, number or frequency on home."
-msgstr ""
+msgstr "Nosaukums, numurs vai frekvence sākumā."
 
 #: src/screens/groups.rs:166
+#, fuzzy
 msgid "Channels this near to you, nearest first (GPS or 0 6 9)."
-msgstr ""
+msgstr "Kanāli tik tuvu, tuvākie vispirms (GPS vai 0 6 9)."
 
 #: src/screens/groups.rs:167
+#, fuzzy
 msgid "Step, AGC, radio monitor, sleep timer."
-msgstr ""
+msgstr "Solis, AGC, rācijas uzraudzība, miega taimeris."
 
 #: src/screens/groups.rs:170
+#, fuzzy
 msgid "Bars, step, speed, trigger, waterfall."
-msgstr ""
+msgstr "Stabiņi, solis, ātrums, trigeris, ūdenskritums."
 
 #: src/screens/groups.rs:171
+#, fuzzy
 msgid "Find a nearby transmitter's frequency."
-msgstr ""
+msgstr "Atrast tuvēja raidītāja frekvenci."
 
 #: src/screens/groups.rs:172
+#, fuzzy
 msgid "Below 64 MHz. Everything else pauses."
-msgstr ""
+msgstr "Zem 64 MHz. Viss pārējais pauzē."
 
 #: src/screens/groups.rs:173
+#, fuzzy
 msgid "Repeat one slot's band on another's."
-msgstr ""
+msgstr "Atkārtot viena slota joslu citā."
 
 #: src/screens/groups.rs:174
+#, fuzzy
 msgid "Find the CTCSS or DCS in use."
-msgstr ""
+msgstr "Atrast lietoto CTCSS vai DCS."
 
 #: src/screens/groups.rs:175
+#, fuzzy
 msgid "Passes, pointing and Doppler for FM satellites."
-msgstr ""
+msgstr "Pārlidojumi, tēmēšana un Doplers FM satelītiem."
 
 #: src/screens/groups.rs:176
+#, fuzzy
 msgid "Receive and send pictures."
-msgstr ""
+msgstr "Uztvert un sūtīt attēlus."
 
 #: src/screens/groups.rs:177
+#, fuzzy
 msgid "Aircraft data messages (on trial)."
-msgstr ""
+msgstr "Lidmašīnu datu ziņas (izmēģinājumā)."
 
 #: src/screens/groups.rs:181
+#, fuzzy
 msgid "Every decode and alert."
-msgstr ""
+msgstr "Katra dekodēšana un brīdinājums."
 
 #: src/screens/groups.rs:182
+#, fuzzy
 msgid "Pager frequency and capcode filter."
-msgstr ""
+msgstr "Peidžera frekvence un capcode filtrs."
 
 #: src/screens/groups.rs:183
+#, fuzzy
 msgid "DTMF digits heard, on the slot's card."
-msgstr ""
+msgstr "Dzirdētie DTMF cipari slota kartītē."
 
 #: src/screens/groups.rs:184
+#, fuzzy
 msgid "A 3 s toast for each decode."
-msgstr ""
+msgstr "3 s paziņojums katrai dekodēšanai."
 
 #: src/screens/groups.rs:185
+#, fuzzy
 msgid "SAME and your location codes."
-msgstr ""
+msgstr "SAME un jūsu vietas kodi."
 
 #: src/screens/groups.rs:186
+#, fuzzy
 msgid "A repeater's Morse ID on the card. Uses more battery."
-msgstr ""
+msgstr "Retranslatora Morzes ID kartītē. Vairāk baterijas."
 
 #: src/screens/groups.rs:187
+#, fuzzy
 msgid "The signal level, big, with its peak and history."
-msgstr ""
+msgstr "Signāla līmenis, liels, ar maksimumu un vēsturi."
 
 #: src/screens/groups.rs:188
+#, fuzzy
 msgid "APRS messages to you: a card over home, or a 3 s toast."
-msgstr ""
+msgstr "APRS ziņas jums: kartīte sākumā vai 3 s paziņojums."
 
 #: src/screens/groups.rs:191
+#, fuzzy
 msgid "Stations heard, newest first."
-msgstr ""
+msgstr "Dzirdētās stacijas, jaunākās vispirms."
 
 #: src/screens/groups.rs:192
+#, fuzzy
 msgid "Messages sent to you and by you."
-msgstr ""
+msgstr "Jums un jūsu sūtītās ziņas."
 
 #: src/screens/groups.rs:193
+#, fuzzy
 msgid "Off, Tracker (beacons only), On, KISS or Pager."
-msgstr ""
+msgstr "Off, Tracker (tikai bākas), On, KISS vai Pager."
 
 #: src/screens/groups.rs:194
+#, fuzzy
 msgid "OK types it; # the region's."
-msgstr ""
+msgstr "OK ievada; # reģiona."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:194
+#, fuzzy
 msgctxt "rm08"
 msgid "Push or MENU types it; # the region's."
-msgstr ""
+msgstr "Push vai MENU ievada; # reģiona."
 
 #: src/screens/groups.rs:195
+#, fuzzy
 msgid "SSID, symbol, comment, position."
-msgstr ""
+msgstr "SSID, simbols, komentārs, pozīcija."
 
 #: src/screens/groups.rs:196
+#, fuzzy
 msgid "When to beacon: manual, timed, smart."
-msgstr ""
+msgstr "Kad bākot: manuāli, pēc laika, gudri."
 
 #: src/screens/groups.rs:197
+#, fuzzy
 msgid "Relay others' packets."
-msgstr ""
+msgstr "Pārraidīt citu paketes."
 
 #: src/screens/groups.rs:199
+#, fuzzy
 msgid "Where 0 5 3's KISS goes: cable or Bluetooth."
-msgstr ""
+msgstr "Kur iet 0 5 3 KISS: kabelis vai Bluetooth."
 
 #: src/screens/groups.rs:200
+#, fuzzy
 msgid "Path, TX delay and level, FX.25."
-msgstr ""
+msgstr "Ceļš, TX aizture un līmenis, FX.25."
 
 #: src/screens/groups.rs:203
+#, fuzzy
 msgid "Off, Auto (when needed) or On."
-msgstr ""
+msgstr "Off, Auto (kad vajag) vai On."
 
 #: src/screens/groups.rs:204
+#, fuzzy
 msgid "Fix, satellites, position, grid."
-msgstr ""
+msgstr "Fiksācija, satelīti, pozīcija, lokators."
 
 #: src/screens/groups.rs:205
+#, fuzzy
 msgid "Decimal, DDM, DMS or grid square."
-msgstr ""
+msgstr "Decimāli, DDM, DMS vai lokatora kvadrāts."
 
 #: src/screens/groups.rs:206
+#, fuzzy
 msgid "Distance, altitude and speed units."
-msgstr ""
+msgstr "Attāluma, augstuma un ātruma vienības."
 
 #: src/screens/groups.rs:207
+#, fuzzy
 msgid "The clock's offset from UTC."
-msgstr ""
+msgstr "Pulksteņa nobīde no UTC."
 
 #: src/screens/groups.rs:208
+#, fuzzy
 msgid "12 or 24 h, from GPS; OK sets it by hand."
-msgstr ""
+msgstr "12 vai 24 h, no GPS; OK iestata manuāli."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:208
+#, fuzzy
 msgctxt "rm08"
 msgid "12 or 24 h, from GPS; Push or MENU sets it by hand."
-msgstr ""
+msgstr "12 vai 24 h, no GPS; Push vai MENU iestata manuāli."
 
 #: src/screens/groups.rs:209
+#, fuzzy
 msgid "Marked places; go to one."
-msgstr ""
+msgstr "Atzīmētas vietas; doties uz kādu."
 
 #: src/screens/groups.rs:210
+#, fuzzy
 msgid "GPS off while receiving, transmitting or both."
-msgstr ""
+msgstr "GPS izsl. uztverot, raidot vai abos."
 
 #: src/screens/groups.rs:211
+#, fuzzy
 msgid "Used when there is no fix."
-msgstr ""
+msgstr "Lieto, ja nav fiksācijas."
 
 #: src/screens/groups.rs:214
+#, fuzzy
 msgid "Dark, daylight, night red, cyberpunk or colour."
-msgstr ""
+msgstr "Tumša, dienas, nakts sarkanā, cyberpunk vai krāsaina."
 
 #: src/screens/groups.rs:215
+#, fuzzy
 msgid "What home shows."
-msgstr ""
+msgstr "Ko rāda sākums."
 
 #: src/screens/groups.rs:216
+#, fuzzy
 msgid "S-meter, power-on message, boot screen, airband 8.33 kHz names."
-msgstr ""
+msgstr "S-metrs, ieslēgšanas ziņa, sāknēšanas ekrāns, aviojoslas 8,33 kHz nosaukumi."
 
 #: src/screens/groups.rs:217
+#, fuzzy
 msgid "Timeout, brightness, wake, dim."
-msgstr ""
+msgstr "Taimauts, spilgtums, pamošana, aptumšošana."
 
 #: src/screens/groups.rs:218
+#, fuzzy
 msgid "Key beep, volume, alert tones."
-msgstr ""
+msgstr "Taustiņu pīkstiens, skaļums, brīdinājumi."
 
 #: src/screens/groups.rs:219
+#, fuzzy
 msgid "And a flash while the screen is dark."
-msgstr ""
+msgstr "Un zibsnis, kad ekrāns ir tumšs."
 
 #: src/screens/groups.rs:220
+#, fuzzy
 msgid "Battery Save, Low Power Mode."
-msgstr ""
+msgstr "Baterijas taupīšana, Taupības režīms."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:220
+#, fuzzy
 msgctxt "rm08"
 msgid "None here: it runs on its supply."
-msgstr ""
+msgstr "Šeit nav: darbojas no barošanas."
 
 #: src/screens/groups.rs:221
+#, fuzzy
 msgid "Off after a time without key or signal."
-msgstr ""
+msgstr "Izslēdzas pēc laika bez taustiņa vai signāla."
 
 #: src/screens/groups.rs:222
+#, fuzzy
 msgid "An idle menu returns home."
-msgstr ""
+msgstr "Neaktīva izvēlne atgriežas sākumā."
 
 #: src/screens/groups.rs:225
+#, fuzzy
 msgid "Transmit stops after this; a beep says so."
-msgstr ""
+msgstr "Pēc tā raidīšana apstājas; to paziņo pīkstiens."
 
 #: src/screens/groups.rs:226
+#, fuzzy
 msgid "Voice-operated transmit."
-msgstr ""
+msgstr "Balss vadīta raidīšana."
 
 #: src/screens/groups.rs:227
+#, fuzzy
 msgid "The radio's mic and a speaker mic, each its own."
-msgstr ""
+msgstr "Rācijas un skaļruņa mikrofons, katram savs."
 
 #: src/screens/groups.rs:228
+#, fuzzy
 msgid "A short tone as you let go of PTT."
-msgstr ""
+msgstr "Īss tonis, atlaižot PTT."
 
 #: src/screens/groups.rs:229
+#, fuzzy
 msgid "Dialer, memories, timing."
-msgstr ""
+msgstr "Numurētājs, atmiņas, laiki."
 
 #: src/screens/groups.rs:230
+#, fuzzy
 msgid "Your callsign, and CW ID."
-msgstr ""
+msgstr "Jūsu izsaukums un CW ID."
 
 #: src/screens/groups.rs:231
+#, fuzzy
 msgid "For new channels and the VFO."
-msgstr ""
+msgstr "Jauniem kanāliem un VFO."
 
 #: src/screens/groups.rs:232
+#, fuzzy
 msgid "Subtone level, tail, Extend TX, Dry TX, audio filters."
-msgstr ""
+msgstr "Subtoņa līmenis, aste, Extend TX, Dry TX, audio filtri."
 
 #: src/screens/groups.rs:235
+#, fuzzy
 msgid "Auto lock, key test, shortcuts, PTT B."
-msgstr ""
+msgstr "Autobloķēšana, taustiņu tests, īsceļi, PTT B."
 
 #: src/screens/groups.rs:236
+#, fuzzy
 msgid "Bluetooth, link status, cable port."
-msgstr ""
+msgstr "Bluetooth, saites statuss, kabeļa ports."
 
 #: src/screens/groups.rs:237
+#, fuzzy
 msgid "PIN lock, channel-only mode, PIN."
-msgstr ""
+msgstr "PIN bloķēšana, tikai kanālu režīms, PIN."
 
 #: src/screens/groups.rs:238
+#, fuzzy
 msgid "Your amateur bands and defaults."
-msgstr ""
+msgstr "Jūsu amatieru joslas un noklusējumi."
 
 #: src/screens/groups.rs:239
+#, fuzzy
 msgid "Decided by the chip as stock, or in software."
-msgstr ""
+msgstr "Izlemj mikroshēma kā rūpnīcas, vai programma."
 
 #: src/screens/groups.rs:240
+#, fuzzy
 msgid "USB, LSB and CW in HF mode."
-msgstr ""
+msgstr "USB, LSB un CW HF režīmā."
 
 #: src/screens/groups.rs:241
+#, fuzzy
 msgid "Run setup again, reset settings."
-msgstr ""
+msgstr "Iestatīšana no jauna, atiestatīšana."
 
 #: src/screens/groups.rs:242
+#, fuzzy
 msgid "Version, identity, checks, battery."
-msgstr ""
+msgstr "Versija, identitāte, pārbaudes, baterija."
 
 #: src/screens/groups.rs:243
+#, fuzzy
 msgid "Squelch, calibration, terminal colour, MCU clock."
-msgstr ""
+msgstr "Slāpētājs, kalibrēšana, termināļa krāsa, MCU takts."
 
 #: src/screens/groups.rs:253
+#, fuzzy
 msgid "# on home pauses watch this long."
-msgstr ""
+msgstr "# sākumā aptur uzraudzību uz tik ilgu."
 
 #: src/screens/groups.rs:254
+#, fuzzy
 msgid "Scan up or down."
-msgstr ""
+msgstr "Skenēt uz augšu vai leju."
 
 #: src/screens/groups.rs:255
+#, fuzzy
 msgid "Also a channel's TX frequency."
-msgstr ""
+msgstr "Arī kanāla TX frekvence."
 
 #: src/screens/groups.rs:256
+#, fuzzy
 msgid "Where a stopped scan returns."
-msgstr ""
+msgstr "Kur atgriežas apturēta skenēšana."
 
 #: src/screens/groups.rs:259
+#, fuzzy
 msgid "Tuning step."
-msgstr ""
+msgstr "Skaņošanas solis."
 
 #: src/screens/groups.rs:260
+#, fuzzy
 msgid "Auto, or a fixed gain: 1 the most, 10 the least."
-msgstr ""
+msgstr "Auto vai fiksēts: 1 lielākais, 10 mazākais."
 
 #: src/screens/groups.rs:261
+#, fuzzy
 msgid "A slot opening interrupts the broadcast."
-msgstr ""
+msgstr "Slota atvēršanās pārtrauc raidījumu."
 
 #: src/screens/groups.rs:265
+#, fuzzy
 msgid "Bars across; span is bars x step."
-msgstr ""
+msgstr "Stabiņi pāri; platums = stabiņi x solis."
 
 #: src/screens/groups.rs:266
+#, fuzzy
 msgid "Distance between bars."
-msgstr ""
+msgstr "Attālums starp stabiņiem."
 
 #: src/screens/groups.rs:267
+#, fuzzy
 msgid "Time on each point."
-msgstr ""
+msgstr "Laiks katrā punktā."
 
 #: src/screens/groups.rs:268
+#, fuzzy
 msgid "Over the line: monitor or log."
-msgstr ""
+msgstr "Virs līnijas: klausīties vai reģistrēt."
 
 #: src/screens/groups.rs:269
+#, fuzzy
 msgid "History under the scope."
-msgstr ""
+msgstr "Vēsture zem spektra."
 
 #: src/screens/groups.rs:270
+#, fuzzy
 msgid "Sweep around the active slot. Home: hold 1."
-msgstr ""
+msgstr "Skenēt ap aktīvo slotu. Sākumā: turiet 1."
 
 #: src/screens/groups.rs:273
+#, fuzzy
 msgid "Pages heard, newest first."
-msgstr ""
+msgstr "Dzirdētās lapas, jaunākās vispirms."
 
 #: src/screens/groups.rs:274
+#, fuzzy
 msgid "Pager mode: takes slot C from APRS."
-msgstr ""
+msgstr "Peidžera režīms: paņem slotu C no APRS."
 
 #: src/screens/groups.rs:275
+#, fuzzy
 msgid "The pager channel, any baud; OK types it."
-msgstr ""
+msgstr "Peidžera kanāls, jebkurš bods; OK ievada."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:275
+#, fuzzy
 msgctxt "rm08"
 msgid "The pager channel, any baud; Push or MENU types it."
-msgstr ""
+msgstr "Peidžera kanāls, jebkurš bods; Push vai MENU ievada."
 
 #: src/screens/groups.rs:276
+#, fuzzy
 msgid "Only this capcode: OK types it, # clears it."
-msgstr ""
+msgstr "Tikai šis capcode: OK ievada, # notīra."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:276
+#, fuzzy
 msgctxt "rm08"
 msgid "Only this capcode: Push or MENU types it, # clears it."
-msgstr ""
+msgstr "Tikai šis capcode: Push vai MENU ievada, # notīra."
 
 #: src/screens/groups.rs:277
+#, fuzzy
 msgid "The channel's baud: ham paging is 1200."
-msgstr ""
+msgstr "Kanāla bodi: amatieru peidžings ir 1200."
 
 #: src/screens/groups.rs:278
+#, fuzzy
 msgid "Only pages from capcodes with a name."
-msgstr ""
+msgstr "Tikai lapas no nosauktiem capcode."
 
 #: src/screens/groups.rs:281
+#, fuzzy
 msgid "Decode weather alerts."
-msgstr ""
+msgstr "Dekodēt laika brīdinājumus."
 
 #: src/screens/groups.rs:282
+#, fuzzy
 msgid "Up to 8 FIPS or CLC codes."
-msgstr ""
+msgstr "Līdz 8 FIPS vai CLC kodiem."
 
 #: src/screens/groups.rs:285
+#, fuzzy
 msgid "0-15 after your callsign."
-msgstr ""
+msgstr "0-15 pēc jūsu izsaukuma."
 
 #: src/screens/groups.rs:286
+#, fuzzy
 msgid "Your map symbol."
-msgstr ""
+msgstr "Jūsu kartes simbols."
 
 #: src/screens/groups.rs:287
+#, fuzzy
 msgid "Up to 40 characters."
-msgstr ""
+msgstr "Līdz 40 rakstzīmēm."
 
 #: src/screens/groups.rs:288
+#, fuzzy
 msgid "GPS, or always the fixed position."
-msgstr ""
+msgstr "GPS vai vienmēr fiksētā pozīcija."
 
 #: src/screens/groups.rs:289
+#, fuzzy
 msgid "Used without GPS."
-msgstr ""
+msgstr "Lieto bez GPS."
 
 #: src/screens/groups.rs:290
+#, fuzzy
 msgid "Digits dropped from your position."
-msgstr ""
+msgstr "Cipari, atmesti no jūsu pozīcijas."
 
 #: src/screens/groups.rs:291
+#, fuzzy
 msgid "Short beacons with a status."
-msgstr ""
+msgstr "Īsas bākas ar statusu."
 
 #: src/screens/groups.rs:294
+#, fuzzy
 msgid "Manual, timed or smart."
-msgstr ""
+msgstr "Manuāli, pēc laika vai gudri."
 
 #: src/screens/groups.rs:295
+#, fuzzy
 msgid "Beacon after you talk."
-msgstr ""
+msgstr "Bāka pēc jūsu runas."
 
 #: src/screens/groups.rs:296
+#, fuzzy
 msgid "Beacon and message power."
-msgstr ""
+msgstr "Bākas un ziņu jauda."
 
 #: src/screens/groups.rs:297
+#, fuzzy
 msgid "Battery, temperature, power in the comment."
-msgstr ""
+msgstr "Baterija, temperatūra, jauda komentārā."
 
 #: src/screens/groups.rs:298
+#, fuzzy
 msgid "How often timed beacons carry your beacon text."
-msgstr ""
+msgstr "Cik bieži laika bākas nes jūsu tekstu."
 
 #: src/screens/groups.rs:299
+#, fuzzy
 msgid "Walking, cycling, driving or your own speeds. OK opens it."
-msgstr ""
+msgstr "Iešana, ritenis, braukšana vai savi ātrumi. OK atver."
 
 #: src/screens/groups.rs:303
+#, fuzzy
 msgid "WIDE1-1, and your call if chosen."
-msgstr ""
+msgstr "WIDE1-1 un jūsu izsaukums, ja izvēlēts."
 
 #: src/screens/groups.rs:304
+#, fuzzy
 msgid "Delay before relaying, 0-5 s."
-msgstr ""
+msgstr "Aizture pirms pārraides, 0-5 s."
 
 #: src/screens/groups.rs:307
+#, fuzzy
 msgid "The digipeater path; most use WIDE1-1,WIDE2-1."
-msgstr ""
+msgstr "Digipeater ceļš; vairums lieto WIDE1-1,WIDE2-1."
 
 #: src/screens/groups.rs:308
+#, fuzzy
 msgid "Your own path, like WIDE2-2: OK types it."
-msgstr ""
+msgstr "Savs ceļš, piem. WIDE2-2: OK ievada."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:308
+#, fuzzy
 msgctxt "rm08"
 msgid "Your own path, like WIDE2-2: Push or MENU types it."
-msgstr ""
+msgstr "Savs ceļš, piem. WIDE2-2: Push vai MENU ievada."
 
 #: src/screens/groups.rs:309
+#, fuzzy
 msgid "Carrier before data."
-msgstr ""
+msgstr "Nesējs pirms datiem."
 
 #: src/screens/groups.rs:310
+#, fuzzy
 msgid "How wide your packets swing; power is 0 5 6 3."
-msgstr ""
+msgstr "Cik plaši svārstās paketes; jauda ir 0 5 6 3."
 
 #: src/screens/groups.rs:311
+#, fuzzy
 msgid "Error correction on what you send."
-msgstr ""
+msgstr "Kļūdu labošana sūtītajam."
 
 #: src/screens/groups.rs:312
+#, fuzzy
 msgid "Mute packets and pages on the speaker."
-msgstr ""
+msgstr "Apklusināt paketes un lapas skaļrunī."
 
 #: src/screens/groups.rs:313
+#, fuzzy
 msgid "Who gets more time when A or B shares C's VHF chip."
-msgstr ""
+msgstr "Kurš saņem vairāk laika, kad A vai B dala C VHF mikroshēmu."
 
 #: src/screens/groups.rs:314
+#, fuzzy
 msgid "Logs packets that failed to decode, with a likely sender."
-msgstr ""
+msgstr "Reģistrē nedekodētās paketes ar iespējamo sūtītāju."
 
 #: src/screens/groups.rs:315
+#, fuzzy
 msgid "Replies while you're away. OK opens it: who, when and what."
-msgstr ""
+msgstr "Atbild, kad jūs neesat. OK atver: kam, kad un ko."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:315
+#, fuzzy
 msgctxt "rm08"
 msgid "Replies while you're away. Push opens it: who, when and what."
-msgstr ""
+msgstr "Atbild, kad jūs neesat. Push atver: kam, kad un ko."
 
 #: src/screens/groups.rs:320
+#, fuzzy
 msgid "The Colour theme's colour: Phosphor green, Amber, Ice, Neon and six more."
-msgstr ""
+msgstr "Krāsainās tēmas krāsa: Phosphor green, Amber, Ice, Neon un vēl seši."
 
 #: src/screens/groups.rs:323
+#, fuzzy
 msgid "Bars or dBm."
-msgstr ""
+msgstr "Stabiņi vai dBm."
 
 #: src/screens/groups.rs:324
+#, fuzzy
 msgid "Off, callsign or text."
-msgstr ""
+msgstr "Izsl., izsaukums vai teksts."
 
 #: src/screens/groups.rs:325
+#, fuzzy
 msgid "Logo, the owner card, or your picture after the logo."
-msgstr ""
+msgstr "Logo, īpašnieka kartīte vai jūsu attēls pēc logo."
 
 #: src/screens/groups.rs:326
+#, fuzzy
 msgid "How long your picture shows; any key skips it."
-msgstr ""
+msgstr "Cik ilgi rāda jūsu attēlu; jebkurš taustiņš izlaiž."
 
 #: src/screens/groups.rs:327
+#, fuzzy
 msgid "8.33 kHz airband as ICAO name 118.010 or frequency 118.008."
-msgstr ""
+msgstr "8,33 kHz aviojosla kā ICAO nosaukums 118.010 vai frekvence 118.008."
 
 #: src/screens/groups.rs:330
+#, fuzzy
 msgid "Backlight off after this."
-msgstr ""
+msgstr "Apgaismojums izslēdzas pēc tā."
 
 #: src/screens/groups.rs:331
+#, fuzzy
 msgid "1-10; night red keeps its own."
-msgstr ""
+msgstr "1-10; nakts sarkanajai savs."
 
 #: src/screens/groups.rs:332
+#, fuzzy
 msgid "Light up while transmitting."
-msgstr ""
+msgstr "Iedegties raidot."
 
 #: src/screens/groups.rs:333
+#, fuzzy
 msgid "What wakes the screen."
-msgstr ""
+msgstr "Kas pamodina ekrānu."
 
 #: src/screens/groups.rs:334
+#, fuzzy
 msgid "Off, with the screen, on key press, always."
-msgstr ""
+msgstr "Izsl., ar ekrānu, nospiežot taustiņu, vienmēr."
 
 #: src/screens/groups.rs:335
+#, fuzzy
 msgid "At the timeout the screen dims instead of going dark."
-msgstr ""
+msgstr "Taimautā ekrāns aptumšojas, nevis nodziest."
 
 #: src/screens/groups.rs:336
+#, fuzzy
 msgid "With Dim on: how long dimmed before the screen goes dark."
-msgstr ""
+msgstr "Ar Dim: cik ilgi aptumšots pirms nodziest."
 
 #: src/screens/groups.rs:339
+#, fuzzy
 msgid "Beep on key presses."
-msgstr ""
+msgstr "Pīkstiens taustiņu spiedienam."
 
 #: src/screens/groups.rs:340
+#, fuzzy
 msgid "Low, mid, high or max."
-msgstr ""
+msgstr "Zems, vidējs, augsts vai maks."
 
 #: src/screens/groups.rs:341
+#, fuzzy
 msgid "Tones for alerts."
-msgstr ""
+msgstr "Brīdinājumu toņi."
 
 #: src/screens/groups.rs:342
+#, fuzzy
 msgid "A tone on reaching a waypoint."
-msgstr ""
+msgstr "Tonis, sasniedzot ceļa punktu."
 
 #: src/screens/groups.rs:343
+#, fuzzy
 msgid "Sound for a message to you."
-msgstr ""
+msgstr "Skaņa ziņai jums."
 
 #: src/screens/groups.rs:344
+#, fuzzy
 msgid "How loud the message sound is."
-msgstr ""
+msgstr "Cik skaļa ir ziņas skaņa."
 
 #: src/screens/groups.rs:345
+#, fuzzy
 msgid "Tones on your speaker as you key up; never sent."
-msgstr ""
+msgstr "Toņi skaļrunī, sākot raidīt; netiek sūtīti."
 
 #: src/screens/groups.rs:346
+#, fuzzy
 msgid "Talk permit, relative to Beep volume, about 6 dB a step."
-msgstr ""
+msgstr "Runas atļauja, pret Beep skaļumu, ap 6 dB solī."
 
 #: src/screens/groups.rs:347
+#, fuzzy
 msgid "Off: received FM isn't gated: less pumping, some more hiss."
-msgstr ""
+msgstr "Izsl.: uztvertais FM netiek vārtots: mazāk pumpēšanas, vairāk šņākoņas."
 
 #: src/screens/groups.rs:350
+#, fuzzy
 msgid "Receiver sleep: longer life, slower."
-msgstr ""
+msgstr "Uztvērēja miegs: ilgāks darbs, lēnāks."
 
 #: src/screens/groups.rs:351
+#, fuzzy
 msgid "One VFO, everything else off. SIDE1+SIDE2 hold: leave."
-msgstr ""
+msgstr "Viens VFO, viss cits izsl. Turiet SIDE1+SIDE2: iziet."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:351
+#, fuzzy
 msgctxt "rm08"
 msgid "One VFO, everything else off. P1+P2 hold: leave."
-msgstr ""
+msgstr "Viens VFO, viss cits izsl. Turiet P1+P2: iziet."
 
 #: src/screens/groups.rs:352
+#, fuzzy
 msgid "Auto turns it on below this battery."
-msgstr ""
+msgstr "Auto ieslēdz zem šī baterijas līmeņa."
 
 #: src/screens/groups.rs:355
+#, fuzzy
 msgid "Transmit when you talk."
-msgstr ""
+msgstr "Raidīt, kad runājat."
 
 #: src/screens/groups.rs:356
+#, fuzzy
 msgid "Higher needs a louder voice: 1 keys easiest."
-msgstr ""
+msgstr "Augstākam vajag skaļāku balsi: 1 ieslēdzas vieglāk."
 
 #: src/screens/groups.rs:357
+#, fuzzy
 msgid "Hang time after speech."
-msgstr ""
+msgstr "Aiztures laiks pēc runas."
 
 #: src/screens/groups.rs:361
+#, fuzzy
 msgid "1-12, higher is louder on air (10-12 for quiet mics)."
-msgstr ""
+msgstr "1-12, lielāks skaļāk ēterā (10-12 klusiem mikrofoniem)."
 
 #: src/screens/groups.rs:362
+#, fuzzy
 msgid "A speaker mic's own gain: 1-12, higher is louder."
-msgstr ""
+msgstr "Skaļruņa mikrofona pastiprinājums: 1-12, lielāks skaļāk."
 
 #: src/screens/groups.rs:365
+#, fuzzy
 msgid "Type and send DTMF."
-msgstr ""
+msgstr "Ievadīt un sūtīt DTMF."
 
 #: src/screens/groups.rs:366
+#, fuzzy
 msgid "16 stored sequences."
-msgstr ""
+msgstr "16 saglabātas secības."
 
 #: src/screens/groups.rs:367
+#, fuzzy
 msgid "Each tone and each gap."
-msgstr ""
+msgstr "Katrs tonis un pauze."
 
 #: src/screens/groups.rs:368
+#, fuzzy
 msgid "Hear the digits you send."
-msgstr ""
+msgstr "Dzirdēt sūtītos ciparus."
 
 #: src/screens/groups.rs:369
+#, fuzzy
 msgid "Wait after key-up so a repeater opens."
-msgstr ""
+msgstr "Gaidīt pēc ieslēgšanas, lai retranslators atveras."
 
 #: src/screens/groups.rs:372
+#, fuzzy
 msgid "For APRS, CW ID, power-on message."
-msgstr ""
+msgstr "APRS, CW ID, ieslēgšanas ziņai."
 
 #: src/screens/groups.rs:373
+#, fuzzy
 msgid "Send your callsign in CW."
-msgstr ""
+msgstr "Sūtīt izsaukumu CW."
 
 #: src/screens/groups.rs:376
+#, fuzzy
 msgid "CTCSS/DCS strength: raise for a deaf repeater."
-msgstr ""
+msgstr "CTCSS/DCS stiprums: paceliet kurlam retranslatoram."
 
 #: src/screens/groups.rs:377
+#, fuzzy
 msgid "Receive, transmit or both."
-msgstr ""
+msgstr "Uztveršana, raidīšana vai abi."
 
 #: src/screens/groups.rs:378
+#, fuzzy
 msgid "55 Hz or a phase shift."
-msgstr ""
+msgstr "55 Hz vai fāzes nobīde."
 
 #: src/screens/groups.rs:379
+#, fuzzy
 msgid "Transmit beyond the amateur bands."
-msgstr ""
+msgstr "Raidīt ārpus amatieru joslām."
 
 #: src/screens/groups.rs:380
+#, fuzzy
 msgid "Key with no RF out: bench tests."
-msgstr ""
+msgstr "Raidīt bez RF izejas: stenda testi."
 
 #: src/screens/groups.rs:381
+#, fuzzy
 msgid "300 Hz cut on transmit. Off: more bass (not with a tone)."
-msgstr ""
+msgstr "300 Hz filtrs raidot. Izsl.: vairāk basu (ne ar toni)."
 
 #: src/screens/groups.rs:382
+#, fuzzy
 msgid "Treble lift on transmit, as FM expects. Off: flatter."
-msgstr ""
+msgstr "Augsto pacelšana raidot, kā FM gaida. Izsl.: līdzenāk."
 
 #: src/screens/groups.rs:383
+#, fuzzy
 msgid "300 Hz cut on receive. Off: more bass (not with a tone)."
-msgstr ""
+msgstr "300 Hz filtrs uztverot. Izsl.: vairāk basu (ne ar toni)."
 
 #: src/screens/groups.rs:384
+#, fuzzy
 msgid "Treble cut on receive, as FM expects. Off: brighter."
-msgstr ""
+msgstr "Augsto samazināšana uztverot, kā FM gaida. Izsl.: spožāk."
 
 #: src/screens/groups.rs:387
+#, fuzzy
 msgid "Lock the keys after a time."
-msgstr ""
+msgstr "Bloķēt taustiņus pēc laika."
 
 #: src/screens/groups.rs:388
+#, fuzzy
 msgid "Each key's code, name and press."
-msgstr ""
+msgstr "Katra taustiņa kods, nosaukums un spiediens."
 
 #: src/screens/groups.rs:389
+#, fuzzy
 msgid "What holding each digit on home does."
-msgstr ""
+msgstr "Ko dara cipara turēšana sākumā."
 
 #: src/screens/groups.rs:390
+#, fuzzy
 msgid "Slot B transmits on slot B; Off does nothing."
-msgstr ""
+msgstr "Slots B raida slotā B; Izsl. neko nedara."
 
 #: src/screens/groups.rs:393
+#, fuzzy
 msgid "The Bluetooth link to Ferrite Console."
-msgstr ""
+msgstr "Bluetooth saite ar Ferrite Console."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:393
+#, fuzzy
 msgctxt "rm08"
 msgid "The Bluetooth module on or off (also 0 3 9 1)."
-msgstr ""
+msgstr "Bluetooth modulis ieslēgts vai izsl. (arī 0 3 9 1)."
 
 #: src/screens/groups.rs:394
+#, fuzzy
 msgid "Cable and Bluetooth now."
-msgstr ""
+msgstr "Kabelis un Bluetooth tagad."
 
 #: src/screens/groups.rs:395
+#, fuzzy
 msgid "Auto, link or terminal; KISS is 0 5 8."
-msgstr ""
+msgstr "Auto, saite vai terminālis; KISS ir 0 5 8."
 
 #: src/screens/groups.rs:398
+#, fuzzy
 msgid "Ask for the PIN at power on, or unlock too."
-msgstr ""
+msgstr "Prasīt PIN ieslēdzot vai arī atbloķējot."
 
 #: src/screens/groups.rs:399
+#, fuzzy
 msgid "Hide VFO and editing."
-msgstr ""
+msgstr "Slēpt VFO un rediģēšanu."
 
 #: src/screens/groups.rs:400
+#, fuzzy
 msgid "Type a new PIN; the old one first."
-msgstr ""
+msgstr "Ievadiet jaunu PIN; vispirms veco."
 
 #: src/screens/groups.rs:403
+#, fuzzy
 msgid "The first-boot questions."
-msgstr ""
+msgstr "Pirmās palaišanas jautājumi."
 
 #: src/screens/groups.rs:404
+#, fuzzy
 msgid "Everything but calibration."
-msgstr ""
+msgstr "Viss, izņemot kalibrēšanu."
 
 #: src/screens/groups.rs:407
+#, fuzzy
 msgid "Thresholds per band."
-msgstr ""
+msgstr "Sliekšņi katrai joslai."
 
 #: src/screens/groups.rs:408
+#, fuzzy
 msgid "The factory calibration, read only."
-msgstr ""
+msgstr "Rūpnīcas kalibrēšana, tikai lasāma."
 
 #: src/screens/groups.rs:409
+#, fuzzy
 msgid "Fast only while needed, or always."
-msgstr ""
+msgstr "Ātrs tikai, kad vajag, vai vienmēr."
 
 #: src/screens/groups.rs:515
+#, fuzzy
 msgid "KISS waits. Bluetooth is off: 0 9 2 1."
-msgstr ""
+msgstr "KISS gaida. Bluetooth izsl.: 0 9 2 1."
 
 #: src/screens/groups.rs:1787
+#, fuzzy
 msgid "with that number"
-msgstr ""
+msgstr "ar šo numuru"
 
 #: src/screens/hf.rs:620
+#, fuzzy
 msgid "AM below 18 MHz only"
-msgstr ""
+msgstr "AM tikai zem 18 MHz"
 
 #: src/screens/hf.rs:714
+#, fuzzy
 msgid "Knob step: AM 1-10 kHz."
-msgstr ""
+msgstr "Regulatora solis: AM 1-10 kHz."
 
 #: src/screens/hf.rs:715
+#, fuzzy
 msgid "The receiver's filter."
-msgstr ""
+msgstr "Uztvērēja filtrs."
 
 #: src/screens/hf.rs:717
+#, fuzzy
 msgid "The last 10 frequencies. # clears."
-msgstr ""
+msgstr "Pēdējās 10 frekvences. # notīra."
 
 #: src/screens/home/mod.rs:437
+#, fuzzy
 msgid "APRS, watch on"
-msgstr ""
+msgstr "APRS, uzraudzība"
 
 #: src/screens/home/mod.rs:439
+#, fuzzy
 msgid "# pauses it"
-msgstr ""
+msgstr "# pauzē"
 
 #: src/screens/home/mod.rs:760
+#, fuzzy
 msgid "V/M: channel"
-msgstr ""
+msgstr "V/M: kanāls"
 
 #: src/ui/rm08/info.rs:82
+#, fuzzy
 msgid "Live: CPU is the share of the last 10 s the MCU was awake; RAM is the statics and the stack's peak since power-on; Clock is the MCU's speed now and its switches."
-msgstr ""
+msgstr "Tiešraidē: CPU ir daļa no pēdējām 10 s, kad MCU bija nomodā; RAM ir statiskie dati un steka maksimums kopš ieslēgšanas; Clock ir MCU ātrums tagad un tā pārslēgumi."
 
 #: src/ui/rm08/info.rs:88
+#, fuzzy
 msgid "A failed check never stops receive. Transmit needs the MCU and calibration checks to pass."
-msgstr ""
+msgstr "Neizdevusies pārbaude nekad neaptur uztveršanu. Raidīšanai jāiztur MCU un kalibrēšanas pārbaudes."
 
 #: src/ui/rm08/info.rs:107
+#, fuzzy
 msgid "Read only: Ferrite never writes the factory calibration. A failed check locks transmit on every band."
-msgstr ""
+msgstr "Tikai lasāma: Ferrite nekad neraksta rūpnīcas kalibrēšanu. Neizdevusies pārbaude bloķē raidīšanu visās joslās."
 
 #: src/ui/rm08/info.rs:113
+#, fuzzy
 msgid "Noise open, ceiling, RSSI open, glitch and hysteresis per band come from the calibration. Editing comes later."
-msgstr ""
+msgstr "Trokšņa atvēršana, griesti, RSSI atvēršana, traucējumi un histerēze katrai joslai nāk no kalibrēšanas. Rediģēšana vēlāk."
 
 #: src/ui/rm08/info.rs:119
+#, fuzzy
 msgid "Add it with Ferrite Console, from your stock backup or Radtel's update file. Without it HF mode has AM only."
-msgstr ""
+msgstr "Pievienojiet ar Ferrite Console no rūpnīcas kopijas vai Radtel atjauninājuma faila. Bez tā HF režīmā tikai AM."
 
 #: src/ui/rm08/info.rs:133
+#, fuzzy
 msgid "Callers connect to your callsign-SSID at 1200 baud to leave and read mail. Settings come with the packet station."
-msgstr ""
+msgstr "Zvanītāji savienojas ar jūsu izsaukumu-SSID ar 1200 bodiem, lai atstātu un lasītu pastu. Iestatījumi kopā ar paketes staciju."
 
 #: src/ui/rt950/info.rs:106
+#, fuzzy
 msgid "Import it from your own stock firmware with the flasher (--ssb-from) or Ferrite Console. Without it HF mode has AM only."
-msgstr ""
+msgstr "Importējiet no savas rūpnīcas programmatūras ar zibinātāju (--ssb-from) vai Ferrite Console. Bez tā HF režīmā tikai AM."
 
 #: src/ui/rt950xl/info.rs:75
+#, fuzzy
 msgid "CPU: the last 10 s. RAM: the most since power-on. Clock: its speed now, its switches."
-msgstr ""
+msgstr "CPU: pēdējās 10 s. RAM: maksimums kopš ieslēgšanas. Clock: ātrums tagad, pārslēgumi."
 
 #: src/screens/link.rs:159
+#, fuzzy
 msgid "Ferrite Console connects by cable or Bluetooth."
-msgstr ""
+msgstr "Ferrite Console savienojas ar kabeli vai Bluetooth."
 
 #: src/screens/map.rs:372
+#, fuzzy
 msgid "not while transmitting"
-msgstr ""
+msgstr "ne raidot"
 
 #: src/screens/map.rs:412
+#, fuzzy
 msgid "Slot A or B?"
-msgstr ""
+msgstr "Slots A vai B?"
 
 #: src/screens/msgs.rs:174
+#, fuzzy
 msgid "MENU 0 8 6 1"
-msgstr ""
+msgstr "MENU 0 8 6 1"
 
 #: src/screens/msgs.rs:177
+#, fuzzy
 msgid "4 messages sending"
-msgstr ""
+msgstr "sūta 4 ziņas"
 
 #: src/screens/msgs.rs:183
+#, fuzzy
 msgid "try again"
-msgstr ""
+msgstr "mēģiniet vēlreiz"
 
 #: src/screens/msgs.rs:982
+#, fuzzy
 msgid "the comment limit"
-msgstr ""
+msgstr "komentāra limits"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/msgs.rs:982
+#, fuzzy
 msgctxt "rm08"
 msgid "comment limit"
-msgstr ""
+msgstr "komentāra limits"
 
 #: src/screens/msgs.rs:984
+#, fuzzy
 msgid "the reply limit"
-msgstr ""
+msgstr "atbildes limits"
 
 #: src/screens/msgs.rs:986
+#, fuzzy
 msgid "the APRS limit"
-msgstr ""
+msgstr "APRS limits"
 
 #: src/screens/msgs.rs:1003
+#, fuzzy
 msgid "# to spell it"
-msgstr ""
+msgstr "# lai uzrakstītu"
 
 #: src/screens/msgs.rs:1175
+#, fuzzy
 msgid "no APRS"
-msgstr ""
+msgstr "nav APRS"
 
 #: src/screens/msgs.rs:1179
+#, fuzzy
 msgid "add a recipient"
-msgstr ""
+msgstr "pievienojiet saņēmēju"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/msgs.rs:1179
+#, fuzzy
 msgctxt "rm08"
 msgid "add a callsign"
-msgstr ""
+msgstr "pievienojiet izsaukumu"
 
 #: src/screens/msgs.rs:1179
+#, fuzzy
 msgid "write a message"
-msgstr ""
+msgstr "uzrakstiet ziņu"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/msgs.rs:1179
+#, fuzzy
 msgctxt "rm08"
 msgid "type a message"
-msgstr ""
+msgstr "ievadiet ziņu"
 
 #: src/screens/msgs.rs:1358
+#, fuzzy
 msgid "kept"
-msgstr ""
+msgstr "paturēts"
 
 #: src/screens/nav.rs:659
+#, fuzzy
 msgid "channel editor"
-msgstr ""
+msgstr "kanāla redaktors"
 
 #: src/screens/opts.rs:112
+#, fuzzy
 msgid "Clears the log's new count"
-msgstr ""
+msgstr "Notīra žurnāla jauno skaitu"
 
 #: src/screens/opts.rs:113
+#, fuzzy
 msgid "All events, unread ones too"
-msgstr ""
+msgstr "Visi notikumi, arī nelasītie"
 
 #: src/screens/opts.rs:114
+#, fuzzy
 msgid "Pagers, DTMF, popups, weather"
-msgstr ""
+msgstr "Peidžeri, DTMF, uznirstošie, laiks"
 
 #: src/screens/opts.rs:117
+#, fuzzy
 msgid "Recipient, then the text"
-msgstr ""
+msgstr "Saņēmējs, tad teksts"
 
 #: src/screens/opts.rs:118
+#, fuzzy
 msgid "The nine shown on an empty message"
-msgstr ""
+msgstr "Deviņas, kas redzamas tukšā ziņā"
 
 #: src/screens/opts.rs:119
+#, fuzzy
 msgid "Saved stations and their names"
-msgstr ""
+msgstr "Saglabātās stacijas un to nosaukumi"
 
 #: src/screens/opts.rs:120
+#, fuzzy
 msgid "Clears the unread count"
-msgstr ""
+msgstr "Notīra nelasīto skaitu"
 
 #: src/screens/opts.rs:121
+#, fuzzy
 msgid "Inbox and sent, unread too"
-msgstr ""
+msgstr "Saņemtās un sūtītās, arī nelasītās"
 
 #: src/screens/opts.rs:122
+#, fuzzy
 msgid "Ringer, path, beacons"
-msgstr ""
+msgstr "Zvans, ceļš, bākas"
 
 #: src/screens/opts.rs:124
+#, fuzzy
 msgid "Tries after the first, until an ack"
-msgstr ""
+msgstr "Mēģinājumi pēc pirmā, līdz apstiprinājumam"
 
 #: src/screens/opts.rs:127
+#, fuzzy
 msgid "This one only, either way"
-msgstr ""
+msgstr "Tikai šo, jebkurā virzienā"
 
 #: src/screens/opts.rs:128
+#, fuzzy
 msgid "All with this station"
-msgstr ""
+msgstr "Visas ar šo staciju"
 
 #: src/screens/opts.rs:134
+#, fuzzy
 msgid "No more tries; it stays, cancelled"
-msgstr ""
+msgstr "Vairs nemēģina; paliek atcelta"
 
 #: src/screens/opts.rs:143
+#, fuzzy
 msgid "As a new message, tried afresh"
-msgstr ""
+msgstr "Kā jauna ziņa, mēģina no jauna"
 
 #: src/screens/opts.rs:153
+#, fuzzy
 msgid "A waypoint at this fix"
-msgstr ""
+msgstr "Ceļa punkts šajā fiksācijā"
 
 #: src/screens/opts.rs:154
+#, fuzzy
 msgid "Distance and bearing to each"
-msgstr ""
+msgstr "Attālums un azimuts līdz katram"
 
 #: src/screens/opts.rs:155
+#, fuzzy
 msgid "On or off, format, units, time zone"
-msgstr ""
+msgstr "Iesl./izsl., formāts, vienības, laika josla"
 
 #: src/screens/opts.rs:157
+#, fuzzy
 msgid "Bars, step, speed, trigger, waterfall"
-msgstr ""
+msgstr "Stabiņi, solis, ātrums, trigeris, ūdenskritums"
 
 #: src/screens/opts.rs:164
+#, fuzzy
 msgid "Inbox, sent and compose"
-msgstr ""
+msgstr "Saņemtās, sūtītās un rakstīt"
 
 #: src/screens/opts.rs:165
+#, fuzzy
 msgid "Stations heard, newest first"
-msgstr ""
+msgstr "Dzirdētās stacijas, jaunākās vispirms"
 
 #: src/screens/opts.rs:166
+#, fuzzy
 msgid "Your beacons and who repeated them"
-msgstr ""
+msgstr "Jūsu bākas un kas tās atkārtoja"
 
 #: src/screens/opts.rs:167
+#, fuzzy
 msgid "Sends your position once (needs a callsign)"
-msgstr ""
+msgstr "Sūta pozīciju vienreiz (vajag izsaukumu)"
 
 #: src/screens/opts.rs:168
+#, fuzzy
 msgid "Everything decoded and logged"
-msgstr ""
+msgstr "Viss dekodētais un reģistrētais"
 
 #: src/screens/opts.rs:169
+#, fuzzy
 msgid "Stations return when heard"
-msgstr ""
+msgstr "Stacijas atgriežas, kad dzirdētas"
 
 #: src/screens/opts.rs:170
+#, fuzzy
 msgid "Beacon, path, symbol, frequency"
-msgstr ""
+msgstr "Bāka, ceļš, simbols, frekvence"
 
 #: src/screens/opts.rs:172
+#, fuzzy
 msgid "Every packet heard lately, newest first"
-msgstr ""
+msgstr "Visas nesen dzirdētās paketes, jaunākās vispirms"
 
 #: src/screens/opts.rs:173
+#, fuzzy
 msgid "Stations and channels around you"
-msgstr ""
+msgstr "Stacijas un kanāli ap jums"
 
 #: src/screens/opts.rs:177
+#, fuzzy
 msgid "Pages heard, newest first"
-msgstr ""
+msgstr "Dzirdētās lapas, jaunākās vispirms"
 
 #: src/screens/opts.rs:179
+#, fuzzy
 msgid "Only this capcode; # in it clears"
-msgstr ""
+msgstr "Tikai šis capcode; # tajā notīra"
 
 #: src/screens/opts.rs:180
+#, fuzzy
 msgid "Decode, frequency, capcode"
-msgstr ""
+msgstr "Dekodēšana, frekvence, capcode"
 
 #: src/screens/opts.rs:182
+#, fuzzy
 msgid "Hidden channels stay reachable by number"
-msgstr ""
+msgstr "Paslēptie kanāli pieejami pēc numura"
 
 #: src/screens/opts.rs:185
+#, fuzzy
 msgid "A waypoint at a square's centre: FN31pr"
-msgstr ""
+msgstr "Ceļa punkts kvadrāta centrā: FN31pr"
 
 #: src/screens/opts.rs:186
+#, fuzzy
 msgid "Off, 50 m to 1 km from the one you go to"
-msgstr ""
+msgstr "Izsl., 50 m–1 km no tā, uz kuru ejat"
 
 #: src/screens/opts.rs:187
+#, fuzzy
 msgid "This waypoint, used when there's no fix"
-msgstr ""
+msgstr "Šis punkts, lieto bez fiksācijas"
 
 #: src/screens/opts.rs:188
+#, fuzzy
 msgid "Fix, satellites, grid square"
-msgstr ""
+msgstr "Fiksācija, satelīti, lokators"
 
 #: src/screens/opts.rs:189
+#, fuzzy
 msgid "This one; the rest move up"
-msgstr ""
+msgstr "Šo; pārējie pārvietojas augšup"
 
 #: src/screens/opts.rs:192
+#, fuzzy
 msgid "Write this station a message"
-msgstr ""
+msgstr "Rakstīt šai stacijai ziņu"
 
 #: src/screens/opts.rs:193
+#, fuzzy
 msgid "Its callsign and a name; renames a saved one"
-msgstr ""
+msgstr "Tās izsaukums un nosaukums; pārdēvē saglabāto"
 
 #: src/screens/opts.rs:194
+#, fuzzy
 msgid "Its last position, named with its callsign"
-msgstr ""
+msgstr "Tās pēdējā pozīcija ar izsaukumu kā nosaukumu"
 
 #: src/screens/opts.rs:197
+#, fuzzy
 msgid "Up to 12 characters"
-msgstr ""
+msgstr "Līdz 12 rakstzīmēm"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/opts.rs:197
+#, fuzzy
 msgctxt "rm08"
 msgid "Up to 12 letters"
-msgstr ""
+msgstr "Līdz 12 burtiem"
 
 #: src/screens/opts.rs:198
+#, fuzzy
 msgid "Contact goes; messages stay"
-msgstr ""
+msgstr "Kontakts tiek dzēsts; ziņas paliek"
 
 #: src/screens/opts.rs:199
+#, fuzzy
 msgid "Its page, when it is in the heard list"
-msgstr ""
+msgstr "Tās lapa, kad tā ir dzirdēto sarakstā"
 
 #: src/screens/opts.rs:468
+#, fuzzy
 msgid "waiting for GPS fix"
-msgstr ""
+msgstr "gaida GPS fiksāciju"
 
 #: src/screens/opts.rs:470
+#, fuzzy
 msgid "done"
-msgstr ""
+msgstr "gatavs"
 
 #: src/screens/pin.rs:157
+#, fuzzy
 msgid "4 to 6 digits"
-msgstr ""
+msgstr "4–6 cipari"
 
 #: src/screens/pin.rs:164
+#, fuzzy
 msgid "type it again"
-msgstr ""
+msgstr "ievadiet vēlreiz"
 
 #: src/screens/posentry.rs:247
+#, fuzzy
 msgid "wait for a lock"
-msgstr ""
+msgstr "gaidiet fiksāciju"
 
 #: src/screens/posentry.rs:285
+#, fuzzy
 msgid "none"
-msgstr ""
+msgstr "nav"
 
 #: src/screens/posentry.rs:318
+#, fuzzy
 msgid "OK keeps the current GPS fix as the fixed position."
-msgstr ""
+msgstr "OK saglabā pašreizējo GPS fiksāciju kā fiksēto pozīciju."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/posentry.rs:318
+#, fuzzy
 msgctxt "rm08"
 msgid "Push keeps the GPS fix."
-msgstr ""
+msgstr "Push saglabā GPS fiksāciju."
 
 #: src/screens/posentry.rs:320
+#, fuzzy
 msgid "OK types a grid square: its centre is used. # clears it."
-msgstr ""
+msgstr "OK ievada lokatora kvadrātu: lieto tā centru. # notīra."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/posentry.rs:320
+#, fuzzy
 msgctxt "rm08"
 msgid "Push types a grid square."
-msgstr ""
+msgstr "Push ievada lokatora kvadrātu."
 
 #: src/screens/posentry.rs:322
+#, fuzzy
 msgid "Used when there is no GPS fix (APRS, Nearby). # clears it."
-msgstr ""
+msgstr "Lieto bez GPS fiksācijas (APRS, Tuvumā). # notīra."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/posentry.rs:322
+#, fuzzy
 msgctxt "rm08"
 msgid "Used if no GPS fix. # clears"
-msgstr ""
+msgstr "Ja nav GPS fiksācijas. # notīra"
 
 #: src/ui/rm08/quick.rs:156
+#, fuzzy
 msgid "Your broadcast channels: OK plays one."
-msgstr ""
+msgstr "Jūsu raidījumu kanāli: OK atskaņo vienu."
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/quick.rs:156
+#, fuzzy
 msgctxt "rm08"
 msgid "Your broadcast channels: Push or MENU plays one."
-msgstr ""
+msgstr "Jūsu raidījumu kanāli: Push vai MENU atskaņo vienu."
 
 #: src/ui/rm08/quick.rs:157
+#, fuzzy
 msgid "Every setting, by group."
-msgstr ""
+msgstr "Visi iestatījumi pa grupām."
 
 #: src/screens/samecodes.rs:99
+#, fuzzy
 msgid "six digits, not all 0"
-msgstr ""
+msgstr "seši cipari, ne visi 0"
 
 #: src/ui/rm08/samecodes.rs:50
+#, fuzzy
 msgid "None set: every warning shows. Six digits each."
-msgstr ""
+msgstr "Nav iestatīts: rāda visus brīdinājumus. Katrs seši cipari."
 
 #: src/ui/rm08/samecodes.rs:52
+#, fuzzy
 msgid "A warning shows when one of its areas is here."
-msgstr ""
+msgstr "Brīdinājums redzams, ja kāds tā apgabals ir šeit."
 
 #: src/screens/sat.rs:599
+#, fuzzy
 msgid "Both sides, or the 70 cm side only"
-msgstr ""
+msgstr "Abas puses vai tikai 70 cm puse"
 
 #: src/screens/sat.rs:600
+#, fuzzy
 msgid "Low to start: a Yagi needs little"
-msgstr ""
+msgstr "Sākumā zema: Yagi vajag maz"
 
 #: src/screens/sat.rs:601
+#, fuzzy
 msgid "Half mutes the downlink while you talk"
-msgstr ""
+msgstr "Half apklusina downlink, kamēr runājat"
 
 #: src/screens/sat.rs:602
+#, fuzzy
 msgid "Which mode PTT and the page use"
-msgstr ""
+msgstr "Kuru režīmu lieto PTT un lapa"
 
 #: src/screens/sat.rs:603
+#, fuzzy
 msgid "Downlink fine tune; OK sets it to 0"
-msgstr ""
+msgstr "Downlink precīza skaņošana; OK iestata 0"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/sat.rs:603
+#, fuzzy
 msgctxt "rm08"
 msgid "Downlink fine tune; Push or MENU sets it to 0"
-msgstr ""
+msgstr "Downlink precīza skaņošana; Push vai MENU iestata 0"
 
 #: src/screens/sat.rs:604
+#, fuzzy
 msgid "Every satellite: passes peaking lower aren't listed"
-msgstr ""
+msgstr "Visi satelīti: zemāki pārlidojumi nav sarakstā"
 
 #: src/screens/save.rs:274
+#, fuzzy
 msgid "zone full (256)"
-msgstr ""
+msgstr "zona pilna (256)"
 
 #: src/ui/rm08/save.rs:76
+#, fuzzy
 msgid "OK: type the name. It can stay empty."
-msgstr ""
+msgstr "OK: ievadiet nosaukumu. Var palikt tukšs."
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/save.rs:76
+#, fuzzy
 msgctxt "rm08"
 msgid "Push or MENU: type the name. It can stay empty."
-msgstr ""
+msgstr "Push vai MENU: ievadiet nosaukumu. Var palikt tukšs."
 
 #: src/ui/rm08/save.rs:77
+#, fuzzy
 msgid "OK: type it. The shift follows the band."
-msgstr ""
+msgstr "OK: ievadiet. Nobīde seko joslai."
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/save.rs:77
+#, fuzzy
 msgctxt "rm08"
 msgid "Push or MENU: type it. Shift follows the band."
-msgstr ""
+msgstr "Push vai MENU: ievadiet. Nobīde seko joslai."
 
 #: src/ui/rm08/save.rs:78
+#, fuzzy
 msgid "Knob: the next free number."
-msgstr ""
+msgstr "Regulators: nākamais brīvais numurs."
 
 #: src/ui/rm08/save.rs:79
+#, fuzzy
 msgid "Knob: another zone, or none."
-msgstr ""
+msgstr "Regulators: cita zona vai neviena."
 
 #: src/ui/rm08/save.rs:80
+#, fuzzy
 msgid "Knob: change it. #: back to the usual one."
-msgstr ""
+msgstr "Regulators: mainīt. #: atpakaļ uz parasto."
 
 #: src/ui/rm08/save.rs:81
+#, fuzzy
 msgid "OK saves it."
-msgstr ""
+msgstr "OK saglabā."
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/save.rs:81
+#, fuzzy
 msgctxt "rm08"
 msgid "Push or MENU saves it."
-msgstr ""
+msgstr "Push vai MENU saglabā."
 
 #: src/screens/scan.rs:260
+#, fuzzy
 msgid "48 per preset"
-msgstr ""
+msgstr "48 profilam"
 
 #: src/screens/scan.rs:545
+#, fuzzy
 msgid "OK goes to that channel."
-msgstr ""
+msgstr "OK pāriet uz to kanālu."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/scan.rs:545
+#, fuzzy
 msgctxt "rm08"
 msgid "Push or MENU: go there."
-msgstr ""
+msgstr "Push vai MENU: doties."
 
 #: src/screens/scan.rs:545
+#, fuzzy
 msgid "OK tunes the VFO there; hold 9 saves it."
-msgstr ""
+msgstr "OK noskaņo VFO tur; turiet 9: saglabāt."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/scan.rs:545
+#, fuzzy
 msgctxt "rm08"
 msgid "Push: VFO; hold 9 saves it."
-msgstr ""
+msgstr "Push: VFO; turiet 9: saglabāt."
 
 #: src/screens/scan.rs:562
+#, fuzzy
 msgid "* skips it once"
-msgstr ""
+msgstr "* izlaiž vienreiz"
 
 #: src/screens/scan.rs:607
+#, fuzzy
 msgid "for this scan"
-msgstr ""
+msgstr "šai skenēšanai"
 
 #: src/screens/scanlists.rs:50
+#, fuzzy
 msgid "Knob 100 kHz, left and right 1 MHz"
-msgstr ""
+msgstr "Regulators 100 kHz, pa kreisi/labi 1 MHz"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/scanlists.rs:50
+#, fuzzy
 msgctxt "rm08"
 msgid "Knob 100 kHz, BAND 1 MHz up"
-msgstr ""
+msgstr "Regulators 100 kHz, BAND 1 MHz"
 
 #: src/screens/scanlists.rs:52
+#, fuzzy
 msgid "The scan's step through the range"
-msgstr ""
+msgstr "Skenēšanas solis diapazonā"
 
 #: src/screens/scanlists.rs:53
+#, fuzzy
 msgid "FM wide, NFM narrow or AM (VFO-20)"
-msgstr ""
+msgstr "FM plats, NFM šaurs vai AM (VFO-20)"
 
 #: src/screens/scanlists.rs:54
+#, fuzzy
 msgid "Global follows MENU 0 1 2; or this range's own"
-msgstr ""
+msgstr "Global seko MENU 0 1 2; vai šī diapazona savs"
 
 #: src/screens/scanlists.rs:55
+#, fuzzy
 msgid "Never stopped on (up to 48); * on a hit adds"
-msgstr ""
+msgstr "Nekad neapstājas (līdz 48); * trāpījumā pievieno"
 
 #: src/ui/rm08/scanlists.rs:88
+#, fuzzy
 msgid "Crosses 64 MHz: a scan of it is refused (SCAN-14)"
-msgstr ""
+msgstr "Šķērso 64 MHz: skenēšana atteikta (SCAN-14)"
 
 #: src/ui/rm08/scanlists.rs:90
+#, fuzzy
 msgid "Spans more than one band"
-msgstr ""
+msgstr "Aptver vairāk nekā vienu joslu"
 
 #: src/screens/scope.rs:404
+#, fuzzy
 msgid "SIDE1 at the marker"
-msgstr ""
+msgstr "SIDE1 pie marķiera"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/scope.rs:404
+#, fuzzy
 msgctxt "rm08"
 msgid "P1 at the marker"
-msgstr ""
+msgstr "P1 pie marķiera"
 
 #: src/screens/setup.rs:45
+#, fuzzy
 msgid "A few questions, one per page. Each has a default, so OK on every page gives a working radio. OK goes on, BACK goes back, # skips the rest (where you type, # changes the letters)."
-msgstr ""
+msgstr "Daži jautājumi, pa vienam lapā. Katram ir noklusējums, tāpēc OK katrā lapā dod strādājošu rāciju. OK – tālāk, BACK – atpakaļ, # izlaiž pārējo (kur rakstāt, # maina burtus)."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/setup.rs:45
+#, fuzzy
 msgctxt "rm08"
 msgid "A few questions, one per page. Each has a default, so Push or MENU on every page gives a working radio. Push or MENU goes on, EXIT goes back, # skips the rest (where you type, # changes the letters)."
-msgstr ""
+msgstr "Daži jautājumi, pa vienam lapā. Katram ir noklusējums, tāpēc Push vai MENU katrā lapā dod strādājošu rāciju. Push vai MENU – tālāk, EXIT – atpakaļ, # izlaiž pārējo (kur rakstāt, # maina burtus)."
 
 #: src/screens/setup.rs:50
+#, fuzzy
 msgid "For APRS, CW ID and the power-on message. May be left empty (MENU 0 8 6 1)."
-msgstr ""
+msgstr "APRS, CW ID un ieslēgšanas ziņai. Var palikt tukšs (MENU 0 8 6 1)."
 
 #: src/screens/setup.rs:53
+#, fuzzy
 msgid "Where you may transmit, and defaults like weather alerts."
-msgstr ""
+msgstr "Kur drīkstat raidīt, un noklusējumi, piem. laika brīdinājumi."
 
 #: src/screens/setup.rs:56
+#, fuzzy
 msgid "Optional. Boot screen (MENU 0 7 3 3) can show it; later, edit it in Ferrite Console."
-msgstr ""
+msgstr "Neobligāti. Sāknēšanas ekrāns (MENU 0 7 3 3) var to rādīt; vēlāk labojiet Ferrite Console."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/setup.rs:56
+#, fuzzy
 msgctxt "xl"
 msgid "Optional: the boot screen can show it (MENU 0 7 3 3); edit in Ferrite Console."
-msgstr ""
+msgstr "Neobligāti: rāda sāknēšanas ekrāns (MENU 0 7 3 3); labot Ferrite Console."
 
 #: src/screens/setup.rs:59
+#, fuzzy
 msgid "Time zone, clock and units. The GPS sets the time once it has a fix."
-msgstr ""
+msgstr "Laika josla, pulkstenis un vienības. GPS iestata laiku, kad ir fiksācija."
 
 #: src/screens/setup.rs:60
+#, fuzzy
 msgid "What home shows, and the colours."
-msgstr ""
+msgstr "Ko rāda sākums, un krāsas."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/setup.rs:60
+#, fuzzy
 msgctxt "rm08"
 msgid "Home's layout and colours."
-msgstr ""
+msgstr "Sākuma izkārtojums un krāsas."
 
 #: src/screens/setup.rs:63
+#, fuzzy
 msgid "The receivers sleep between checks: deeper lasts longer, but hears a call later."
-msgstr ""
+msgstr "Uztvērēji guļ starp pārbaudēm: dziļāk – ilgāk darbojas, bet dzird vēlāk."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/setup.rs:63
+#, fuzzy
 msgctxt "xl"
 msgid "The receivers sleep: deeper lasts longer, hears later."
-msgstr ""
+msgstr "Uztvērēji guļ: dziļāk – ilgāk, dzird vēlāk."
 
 #: src/screens/setup.rs:84
+#, fuzzy
 msgid "Receivers always on: hears everything, shortest battery life."
-msgstr ""
+msgstr "Uztvērēji vienmēr iesl.: dzird visu, īsākais baterijas laiks."
 
 #: src/screens/setup.rs:85
+#, fuzzy
 msgid "On 300 ms, off 500 ms: a signal can be heard up to 0.5 s late."
-msgstr ""
+msgstr "Iesl. 300 ms, izsl. 500 ms: signālu var dzirdēt līdz 0,5 s vēlāk."
 
 #: src/screens/setup.rs:86
+#, fuzzy
 msgid "On 180 ms, off 700 ms: a signal can be heard up to 0.7 s late."
-msgstr ""
+msgstr "Iesl. 180 ms, izsl. 700 ms: signālu var dzirdēt līdz 0,7 s vēlāk."
 
 #: src/screens/setup.rs:87
+#, fuzzy
 msgid "On 180 ms, off 800 ms: a signal can be heard up to 0.8 s late."
-msgstr ""
+msgstr "Iesl. 180 ms, izsl. 800 ms: signālu var dzirdēt līdz 0,8 s vēlāk."
 
 #: src/screens/setup.rs:419
+#, fuzzy
 msgid "No callsign: automatic transmissions stay off. "
-msgstr ""
+msgstr "Nav izsaukuma: automātiskā raidīšana izsl. "
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/setup.rs:419
+#, fuzzy
 msgctxt "xl"
 msgid "No callsign: no automatic TX. "
-msgstr ""
+msgstr "Nav izsaukuma: bez auto TX. "
 
 #: src/screens/setup.rs:421
+#, fuzzy
 msgid "Add channels with hold 9 on a VFO, or load them with Ferrite Console. Run setup again: MENU 0 9 7 1."
-msgstr ""
+msgstr "Pievienojiet kanālus, turot 9 VFO, vai ielādējiet ar Ferrite Console. Iestatīšana no jauna: MENU 0 9 7 1."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/setup.rs:421
+#, fuzzy
 msgctxt "rm08"
 msgid "Add channels: hold 9 on a VFO, or Ferrite Console."
-msgstr ""
+msgstr "Kanāli: turiet 9 VFO vai Ferrite Console."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/setup.rs:421
+#, fuzzy
 msgctxt "xl"
 msgid "Add channels: hold 9 on a VFO, or Ferrite Console. Setup again: MENU 0 9 7 1."
-msgstr ""
+msgstr "Kanāli: turiet 9 VFO vai Ferrite Console. Iestatīšana: MENU 0 9 7 1."
 
 #: src/ui/rm08/setup.rs:104
+#, fuzzy
 msgid "On: transmit outside the amateur bands too. Warns first."
-msgstr ""
+msgstr "Iesl.: raidīt arī ārpus amatieru joslām. Vispirms brīdina."
 
 #: src/ui/rm08/smartbeacon.rs:39
+#, fuzzy
 msgid "Slow rate under the slow speed, fast rate from the fast speed; a turn beacons sooner."
-msgstr ""
+msgstr "Lēnais biežums zem lēnā ātruma, ātrais no ātrā; pagrieziens bāko ātrāk."
 
 #: src/ui/rm08/smartbeacon.rs:41
+#, fuzzy
 msgid "Used when the beacon mode is Smart."
-msgstr ""
+msgstr "Lieto, ja bākas režīms ir Smart."
 
 #: src/screens/text.rs:402
+#, fuzzy
 msgid "up to 2097151"
-msgstr ""
+msgstr "līdz 2097151"
 
 #: src/screens/text.rs:409
+#, fuzzy
 msgid "like 202610081430"
-msgstr ""
+msgstr "piem. 202610081430"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/text.rs:409
+#, fuzzy
 msgctxt "rm08"
 msgid "as 202610081430"
-msgstr ""
+msgstr "kā 202610081430"
 
 #: src/screens/text.rs:414
+#, fuzzy
 msgid "set"
-msgstr ""
+msgstr "iestatīts"
 
 #: src/screens/text.rs:423
+#, fuzzy
 msgid "like WIDE1-1,WIDE2-1"
-msgstr ""
+msgstr "piem. WIDE1-1,WIDE2-1"
 
 #: src/screens/text.rs:430
+#, fuzzy
 msgid "like FN31 or FN31PR"
-msgstr ""
+msgstr "piem. FN31 vai FN31PR"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/text.rs:430
+#, fuzzy
 msgctxt "rm08"
 msgid "like FN31PR"
-msgstr ""
+msgstr "piem. FN31PR"
 
 #: src/screens/text.rs:440
+#, fuzzy
 msgid "no room"
-msgstr ""
+msgstr "nav vietas"
 
 #: src/ui/rm08/text.rs:53
+#, fuzzy
 msgid "Year, month, day, hour, minute: 202610081430. Local time."
-msgstr ""
+msgstr "Gads, mēnesis, diena, stunda, minūte: 202610081430. Vietējais laiks."
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/text.rs:53
+#, fuzzy
 msgctxt "rm08"
 msgid "Local year, month, day, hour, minute: 202610081430."
-msgstr ""
+msgstr "Vietējais gads, mēn., diena, st., min.: 202610081430."
 
 #: src/ui/rm08/text.rs:55
+#, fuzzy
 msgid "The capcode's digits. Empty keeps every capcode."
-msgstr ""
+msgstr "Capcode cipari. Tukšs patur visus capcode."
 
 #: src/ui/rm08/text.rs:57
+#, fuzzy
 msgid "* alone: everyone. VE7*: every call starting VE7. Else one callsign-SSID."
-msgstr ""
+msgstr "Tikai *: visi. VE7*: visi izsaukumi no VE7. Citādi viens izsaukums-SSID."
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/text.rs:57
+#, fuzzy
 msgctxt "rm08"
 msgid "* is everyone; VE7* every VE7 call; or one callsign-SSID."
-msgstr ""
+msgstr "* ir visi; VE7* visi VE7; vai viens izsaukums-SSID."
 
 #: src/ui/rm08/text.rs:59
+#, fuzzy
 msgid "Like WIDE1-1,WIDE2-1: up to 2 entries, * between."
-msgstr ""
+msgstr "Piem. WIDE1-1,WIDE2-1: līdz 2 ierakstiem, * starp."
 
 #: src/ui/rm08/text.rs:61
+#, fuzzy
 msgid "Tap a key again for its next letter. Capitals only."
-msgstr ""
+msgstr "Spiediet taustiņu vēlreiz nākamajam burtam. Tikai lielie."
 
 #: src/ui/rm08/text.rs:63
+#, fuzzy
 msgid "Tap a key again for its next letter; # changes case, * is a space."
-msgstr ""
+msgstr "Spiediet taustiņu vēlreiz nākamajam burtam; # maina reģistru, * ir atstarpe."
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/text.rs:63
+#, fuzzy
 msgctxt "rm08"
 msgid "Tap again for the next letter; # changes case, * is a space."
-msgstr ""
+msgstr "Spiediet vēlreiz nākamajam burtam; # reģistrs, * atstarpe."
 
 #: src/ui/rm08/tones.rs:79
+#, fuzzy
 msgid "Below: end tone and tail."
-msgstr ""
+msgstr "Zemāk: beigu tonis un aste."
 
 #: src/ui/rm08/tones.rs:79
+#, fuzzy
 msgid "RX and TX are set apart."
-msgstr ""
+msgstr "RX un TX iestatīti atsevišķi."
 
 #: src/ui/rm08/tones.rs:150
+#, fuzzy
 msgid "This channel's end tone and tail removal."
-msgstr ""
+msgstr "Šī kanāla beigu tonis un astes noņemšana."
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/tones.rs:150
+#, fuzzy
 msgctxt "rm08"
 msgid "Its end tone and tail."
-msgstr ""
+msgstr "Tā beigu tonis un aste."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/ui/rm08/tones.rs:150
+#, fuzzy
 msgctxt "xl"
 msgid "This channel's end tone and tail."
-msgstr ""
+msgstr "Kanāla beigu tonis un aste."
 
 #: src/ui/rt950/tones.rs:72
+#, fuzzy
 msgid "RX and TX apart; further down, end tone and tail."
-msgstr ""
+msgstr "RX un TX atsevišķi; zemāk beigu tonis un aste."
 
 #: src/ui/rt950/tones.rs:72
+#, fuzzy
 msgid "RX and TX are set apart: any cross mode is a pair."
-msgstr ""
+msgstr "RX un TX atsevišķi: jebkurš krusta režīms ir pāris."
 
 #: src/screens/transmit.rs:630
+#, fuzzy
 msgid "Region isn't set. To set it:"
-msgstr ""
+msgstr "Reģions nav iestatīts. Lai iestatītu:"
 
 #: src/screens/transmit.rs:632
+#, fuzzy
 msgid "To allow any band the radio is calibrated for:"
-msgstr ""
+msgstr "Lai atļautu jebkuru joslu, kurai rācija kalibrēta:"
 
 #: src/screens/transmit.rs:634
+#, fuzzy
 msgid "{} MHz is outside the {} band in {} ({}-{})."
-msgstr ""
+msgstr "{} MHz ir ārpus joslas {} reģionā {} ({}-{})."
 
 #: src/screens/transmit.rs:636
+#, fuzzy
 msgid "{} MHz is outside every band the radio is calibrated for."
-msgstr ""
+msgstr "{} MHz ir ārpus visām joslām, kurām rācija kalibrēta."
 
 #: src/screens/transmit.rs:636
+#, fuzzy
 msgid "The calibration, read only:"
-msgstr ""
+msgstr "Kalibrēšana, tikai lasāma:"
 
 #: src/screens/transmit.rs:637
+#, fuzzy
 msgid "This channel is receive only."
-msgstr ""
+msgstr "Šis kanāls ir tikai uztveršanai."
 
 #: src/screens/transmit.rs:640
+#, fuzzy
 msgid "Busy lockout: the channel is in use."
-msgstr ""
+msgstr "Aizņemtības bloķēšana: kanāls aizņemts."
 
 #: src/screens/transmit.rs:641
+#, fuzzy
 msgid "The battery is below the transmit cut-off."
-msgstr ""
+msgstr "Baterija zem raidīšanas sliekšņa."
 
 #: src/screens/transmit.rs:641
+#, fuzzy
 msgid "Charge it or fit a fresh one. Its level:"
-msgstr ""
+msgstr "Uzlādējiet vai ielieciet jaunu. Līmenis:"
 
 #: src/screens/transmit.rs:647
+#, fuzzy
 msgid "Transmit is locked: the MCU isn't the one this radio has."
-msgstr ""
+msgstr "Raidīšana bloķēta: MCU nav tā, kas ir šai rācijai."
 
 #: src/screens/transmit.rs:647
+#, fuzzy
 msgid "The check:"
-msgstr ""
+msgstr "Pārbaude:"
 
 #: src/screens/transmit.rs:648
+#, fuzzy
 msgid "Transmit is locked: the calibration is blank."
-msgstr ""
+msgstr "Raidīšana bloķēta: kalibrēšana ir tukša."
 
 #: src/screens/transmit.rs:652
+#, fuzzy
 msgid "Transmit is locked on this band: its calibration failed a check ({})."
-msgstr ""
+msgstr "Raidīšana šajā joslā bloķēta: kalibrēšana neizturēja pārbaudi ({})."
 
 #: src/screens/transmit.rs:652
+#, fuzzy
 msgid "The other bands transmit. The check:"
-msgstr ""
+msgstr "Pārējās joslas raida. Pārbaude:"
 
 #: src/screens/transmit.rs:657
+#, fuzzy
 msgid "Transmit is locked: a calibration value failed its check ({})."
-msgstr ""
+msgstr "Raidīšana bloķēta: kalibrēšanas vērtība neizturēja pārbaudi ({})."
 
 #: src/screens/transmit.rs:660
+#, fuzzy
 msgid "Transmit is locked: the calibration couldn't be checked (the store isn't ready)."
-msgstr ""
+msgstr "Raidīšana bloķēta: kalibrēšanu nevarēja pārbaudīt (krātuve nav gatava)."
 
 #: src/screens/transmit.rs:660
+#, fuzzy
 msgid "Turn the radio off and on. The check:"
-msgstr ""
+msgstr "Izslēdziet un ieslēdziet rāciju. Pārbaude:"
 
 #: src/screens/transmit.rs:663
+#, fuzzy
 msgid "Transmit is locked: the calibration changed since Ferrite first read it."
-msgstr ""
+msgstr "Raidīšana bloķēta: kalibrēšana mainījusies kopš Ferrite pirmās nolasīšanas."
 
 #: src/screens/transmit.rs:663
+#, fuzzy
 msgid "OK on About uses it as it is, if it checks out:"
-msgstr ""
+msgstr "OK lapā Par lieto to, kā ir, ja pārbaude izdodas:"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/transmit.rs:663
+#, fuzzy
 msgctxt "rm08"
 msgid "Push or MENU on About uses it if it checks out:"
-msgstr ""
+msgstr "Push vai MENU lapā Par lieto to, ja pārbaude izdodas:"
 
 #: src/screens/transmit.rs:665
+#, fuzzy
 msgid "Transmit is locked: a calibration or hardware check failed."
-msgstr ""
+msgstr "Raidīšana bloķēta: kalibrēšanas vai aparatūras pārbaude neizdevās."
 
 #: src/screens/transmit.rs:665
+#, fuzzy
 msgid "Which check failed:"
-msgstr ""
+msgstr "Kura pārbaude neizdevās:"
 
 #: src/screens/transmit.rs:668
+#, fuzzy
 msgid "Another transmission is in progress."
-msgstr ""
+msgstr "Notiek cita raidīšana."
 
 #: src/screens/transmit.rs:669
+#, fuzzy
 msgid "Automatic transmit needs a callsign."
-msgstr ""
+msgstr "Automātiskai raidīšanai vajag izsaukumu."
 
 #: src/screens/transmit.rs:669
+#, fuzzy
 msgid "OK sets it, on its own page:"
-msgstr ""
+msgstr "OK iestata savā lapā:"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/transmit.rs:669
+#, fuzzy
 msgctxt "rm08"
 msgid "Push or MENU sets it, on its own page:"
-msgstr ""
+msgstr "Push vai MENU iestata savā lapā:"
 
 #: src/screens/transmit.rs:670
+#, fuzzy
 msgid "This build of Ferrite has no transmit code."
-msgstr ""
+msgstr "Šai Ferrite versijai nav raidīšanas koda."
 
 #: src/screens/transmit.rs:670
+#, fuzzy
 msgid "Flash a transmit build. The version:"
-msgstr ""
+msgstr "Ielādējiet raidīšanas versiju. Versija:"
 
 #: src/screens/transmit.rs:671
+#, fuzzy
 msgid "Receive only here: below 18 MHz, USB, LSB and CW are on the SI4732."
-msgstr ""
+msgstr "Šeit tikai uztveršana: zem 18 MHz USB, LSB un CW ir SI4732."
 
 #: src/screens/transmit.rs:672
+#, fuzzy
 msgid "The crossband repeater is running. Any key on its screen stops it."
-msgstr ""
+msgstr "Darbojas krosbenda retranslators. Jebkurš taustiņš tā ekrānā to aptur."
 
 #: src/screens/transmit.rs:674
+#, fuzzy
 msgid "Split TX needs the HF relay: not allowed with this RX frequency."
-msgstr ""
+msgstr "Split TX vajag HF releju: ar šo RX frekvenci nav atļauts."
 
 #: src/screens/transmit.rs:674
+#, fuzzy
 msgid "Keep RX and TX on the same side of 64 MHz."
-msgstr ""
+msgstr "Turiet RX un TX vienā 64 MHz pusē."
 
 #: src/screens/transmit.rs:676
+#, fuzzy
 msgid "AM is receive only: the radio has no AM modulator."
-msgstr ""
+msgstr "AM ir tikai uztveršanai: rācijai nav AM modulatora."
 
 #: src/screens/transmit.rs:677
+#, fuzzy
 msgid "WFM is broadcast FM, receive only. For 25 kHz two-way FM pick FM, for 12.5 kHz NFM."
-msgstr ""
+msgstr "WFM ir apraides FM, tikai uztveršanai. 25 kHz divvirzienu FM izvēlieties FM, 12,5 kHz – NFM."
 
 #: src/screens/transmit.rs:678
+#, fuzzy
 msgid "An emergency frequency: only a person pressing PTT twice transmits here."
-msgstr ""
+msgstr "Avārijas frekvence: šeit raida tikai cilvēks, divreiz nospiežot PTT."
 
 #: src/screens/transmit.rs:679
+#, fuzzy
 msgid "The timeout ended the last transmission. Release PTT, then press it again."
-msgstr ""
+msgstr "Taimauts beidza pēdējo raidījumu. Atlaidiet PTT, tad spiediet vēlreiz."
 
 #: src/screens/transmit.rs:680
+#, fuzzy
 msgid "The broadcast receiver was still playing at key-up. Release PTT, then press it again. (TX-24)"
-msgstr ""
+msgstr "Apraides uztvērējs vēl skanēja, sākot raidīt. Atlaidiet PTT, tad spiediet vēlreiz. (TX-24)"
 
 #: src/screens/transmit.rs:681
+#, fuzzy
 msgid "Console is connected over the cable: PTT is off until it disconnects. (TX-52)"
-msgstr ""
+msgstr "Console pievienota ar kabeli: PTT izsl., līdz atvienojas. (TX-52)"
 
 #: src/screens/transmit.rs:682
+#, fuzzy
 msgid "PTT was held at power-on. Release every PTT, then press it again. (SAFE-14)"
-msgstr ""
+msgstr "PTT bija nospiests ieslēdzot. Atlaidiet visus PTT, tad spiediet vēlreiz. (SAFE-14)"
 
 #: src/screens/transmit.rs:683
+#, fuzzy
 msgid "The transmitter is cooling after a long time keyed."
-msgstr ""
+msgstr "Raidītājs atdziest pēc ilgas raidīšanas."
 
 #: src/screens/transmit.rs:683
+#, fuzzy
 msgid "It transmits again in a few minutes. (TX-31)"
-msgstr ""
+msgstr "Atkal raidīs pēc dažām minūtēm. (TX-31)"
 
 #: src/screens/zones.rs:626
+#, fuzzy
 msgid "In the set \"zones in scan all\" scans"
-msgstr ""
+msgstr "Kopā, ko skenē \"zonas skenēt visu\""
 
 #: src/screens/zones.rs:627
+#, fuzzy
 msgid "Home's left and right stop on it (CHAN-11)"
-msgstr ""
+msgstr "Sākuma pa kreisi/labi apstājas pie tā (CHAN-11)"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/zones.rs:627
+#, fuzzy
 msgctxt "rm08"
 msgid "Home's BAND key stops on it"
-msgstr ""
+msgstr "Sākuma BAND taustiņš apstājas pie tā"
 
 #: src/screens/zones.rs:628
+#, fuzzy
 msgid "Nearest channel first, with a GPS fix"
-msgstr ""
+msgstr "Tuvākais kanāls vispirms, ar GPS fiksāciju"
 
 #: src/screens/zones.rs:629
+#, fuzzy
 msgid "After a hit; the radio's rule unless set"
-msgstr ""
+msgstr "Pēc trāpījuma; rācijas likums, ja nav iestatīts"
 
 #: src/screens/zones.rs:630
+#, fuzzy
 msgid "Wait before resuming"
-msgstr ""
+msgstr "Gaidīt pirms turpināšanas"
 
 #: src/screens/zones.rs:631
+#, fuzzy
 msgid "Checked during scans (SCAN-12)"
-msgstr ""
+msgstr "Pārbauda skenēšanas laikā (SCAN-12)"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/zones.rs:631
+#, fuzzy
 msgctxt "rm08"
 msgid "Checked during scans"
-msgstr ""
+msgstr "Pārbauda skenēšanas laikā"
 
 #: src/screens/zones.rs:925
+#, fuzzy
 msgid "in this zone"
-msgstr ""
+msgstr "šajā zonā"
 
 #: src/screens/zones.rs:927
+#, fuzzy
 msgid "<18 MHz or hidden"
-msgstr ""
+msgstr "<18 MHz vai paslēpts"
 
 #: src/slot.rs:501
+#, fuzzy
 msgid "Audio opens above this level. Home: SIDE1 + knob."
-msgstr ""
+msgstr "Audio atveras virs šī līmeņa. Sākumā: SIDE1 + regulators."
 
 #. the RM-08's wording (its own key names)
 #: src/slot.rs:501
+#, fuzzy
 msgctxt "rm08"
 msgid "Audio opens above this level. Home: P1 + knob."
-msgstr ""
+msgstr "Audio atveras virs šī līmeņa. Sākumā: P1 + regulators."
 
 #: src/slot.rs:502
+#, fuzzy
 msgid "Transmit power on this slot. Home: hold 2."
-msgstr ""
+msgstr "Raidīšanas jauda šajā slotā. Sākumā: turiet 2."
 
 #: src/slot.rs:503
+#, fuzzy
 msgid "The tone that opens squelch. Off: any carrier."
-msgstr ""
+msgstr "Tonis, kas atver slāpētāju. Izsl.: jebkurš nesējs."
 
 #: src/slot.rs:504
+#, fuzzy
 msgid "CTCSS or DCS sent with TX. OK: RX and TX apart."
-msgstr ""
+msgstr "CTCSS vai DCS sūta ar TX. OK: RX un TX atsevišķi."
 
 #. the RM-08's wording (its own key names)
 #: src/slot.rs:504
+#, fuzzy
 msgctxt "rm08"
 msgid "CTCSS/DCS with TX. Push or MENU: RX, TX apart."
-msgstr ""
+msgstr "CTCSS/DCS ar TX. Push vai MENU: RX, TX atsevišķi."
 
 #: src/slot.rs:505
+#, fuzzy
 msgid "Simplex, + or -, or Split: a TX freq. Hold 7."
-msgstr ""
+msgstr "Simplekss, + vai -, vai Split: TX frekv. Turiet 7."
 
 #: src/slot.rs:506
+#, fuzzy
 msgid "How far a VFO tunes. Home: hold 6."
-msgstr ""
+msgstr "Cik tālu skaņo VFO. Sākumā: turiet 6."
 
 #: src/slot.rs:507
+#, fuzzy
 msgid "Listen on two or three slots. Home: hold 4."
-msgstr ""
+msgstr "Klausīties divus vai trīs slotus. Sākumā: turiet 4."
 
 #: src/slot.rs:508
+#, fuzzy
 msgid "Save this VFO as a channel. Home: hold 9."
-msgstr ""
+msgstr "Saglabāt šo VFO kā kanālu. Sākumā: turiet 9."
 
 #: src/slot.rs:509
+#, fuzzy
 msgid "Edit this channel: name, zone, number, flags."
-msgstr ""
+msgstr "Rediģēt kanālu: nosaukums, zona, numurs, karogi."
 
 #: src/slot.rs:510
+#, fuzzy
 msgid "Receiver sleep: deeper saves more, hears later."
-msgstr ""
+msgstr "Uztvērēja miegs: dziļāk taupa vairāk, dzird vēlāk."
 
 #: src/slot.rs:511
+#, fuzzy
 msgid "Everything else, in nine groups."
-msgstr ""
+msgstr "Viss pārējais, deviņās grupās."
 
 #: src/slot.rs:512
+#, fuzzy
 msgid "FM, NFM, AM, NAM (8.33 kHz). WFM: broadcast RX."
-msgstr ""
+msgstr "FM, NFM, AM, NAM (8,33 kHz). WFM: apraides RX."
 
 #: src/slot.rs:513
+#, fuzzy
 msgid "Refuse transmit while the channel is busy."
-msgstr ""
+msgstr "Atteikt raidīšanu, kamēr kanāls aizņemts."
 
 #: src/slot.rs:514
+#, fuzzy
 msgid "Listen on the repeater's input. Hold *, PTT A."
-msgstr ""
+msgstr "Klausīties retranslatora ieeju. Turiet *, PTT A."
 
 #. the RM-08's wording (its own key names)
 #: src/slot.rs:514
+#, fuzzy
 msgctxt "rm08"
 msgid "Listen on the repeater's input. Hold *, then PTT."
-msgstr ""
+msgstr "Klausīties retranslatora ieeju. Turiet *, tad PTT."
 
 #: src/term/cmd.rs:374
+#, fuzzy
 msgid "{}: on or off"
-msgstr ""
+msgstr "{}: on vai off"
 
 #: src/term/cmd.rs:390
+#, fuzzy
 msgid "{}: letters, digits and punctuation only"
-msgstr ""
+msgstr "{}: tikai burti, cipari un pieturzīmes"
 
 #: src/term/cmd.rs:393
+#, fuzzy
 msgid "{}: {} characters at most"
-msgstr ""
+msgstr "{}: ne vairāk kā {} rakstzīmes"
 
 #: src/term/cmd.rs:425
+#, fuzzy
 msgid "{}: a number from 1 to {}"
-msgstr ""
+msgstr "{}: skaitlis no 1 līdz {}"
 
 #: src/term/cmd.rs:433
+#, fuzzy
 msgid "{}: MHz from 0.15 to 1300, e.g. 146.52"
-msgstr ""
+msgstr "{}: MHz no 0.15 līdz 1300, piem. 146.52"
 
 #: src/term/cmd.rs:488
+#, fuzzy
 msgid "{}: lat,lon in degrees (45.42,-75.69), a grid square, or none"
-msgstr ""
+msgstr "{}: plat.,gar. grādos (45.42,-75.69), lokators vai none"
 
 #: src/term/cmd.rs:543
+#, fuzzy
 msgid "{}: off, a CTCSS tone (100.0) or a DCS code (D023N, D023I)"
-msgstr ""
+msgstr "{}: off, CTCSS tonis (100.0) vai DCS kods (D023N, D023I)"
 
 #: src/term/cmd.rs:565
+#, fuzzy
 msgid "{}: {}.{} Hz is outside 60.0 to 260.0 Hz"
-msgstr ""
+msgstr "{}: {}.{} Hz ir ārpus 60.0–260.0 Hz"
 
 #: src/term/cmd.rs:574
+#, fuzzy
 msgid "{}{}"
-msgstr ""
+msgstr "{}{}"
 
 #: src/term/cmd.rs:577
+#, fuzzy
 msgid "{}: {} takes {}"
-msgstr ""
+msgstr "{}: {} pieņem {}"
 
 #: src/term/cmd.rs:626
+#, fuzzy
 msgid "offset: simplex, or MHz with a sign, e.g. +5 or -0.6"
-msgstr ""
+msgstr "offset: simplex vai MHz ar zīmi, piem. +5 vai -0.6"
 
 #: src/term/cmd.rs:638
+#, fuzzy
 msgid "step: one of the radio's steps, e.g. 12.5kHz or 25kHz"
-msgstr ""
+msgstr "step: viens no rācijas soļiem, piem. 12.5kHz vai 25kHz"
 
 #: src/term/cmd.rs:731
+#, fuzzy
 msgid "{}: no such field; help lists them"
-msgstr ""
+msgstr "{}: tāda lauka nav; help tos uzskaita"
 
 #: src/term/cmd.rs:753
+#, fuzzy
 msgid "reverse: on or off"
-msgstr ""
+msgstr "reverse: on vai off"
 
 #: src/term/cmd.rs:771
+#, fuzzy
 msgid "{}: needs a value, e.g. {}=..."
-msgstr ""
+msgstr "{}: vajag vērtību, piem. {}=..."
 
 #: src/term/cmd.rs:813
+#, fuzzy
 msgid "zone: zone {} doesn't exist; the radio has {}"
-msgstr ""
+msgstr "zone: zonas {} nav; rācijā ir {}"
 
 #: src/term/cmd.rs:822
+#, fuzzy
 msgid "squelch: global, or 0 to 9"
-msgstr ""
+msgstr "squelch: global vai 0–9"
 
 #: src/term/cmd.rs:888
+#, fuzzy
 msgid "ch {}: no such channel"
-msgstr ""
+msgstr "ch {}: tāda kanāla nav"
 
 #: src/term/cmd.rs:890
+#, fuzzy
 msgid "Channel {} is open in the radio's editor"
-msgstr ""
+msgstr "Kanāls {} atvērts rācijas redaktorā"
 
 #: src/term/cmd.rs:902
+#, fuzzy
 msgid "ch: a name in quotes goes right after the number"
-msgstr ""
+msgstr "ch: nosaukums pēdiņās nāk tūlīt pēc numura"
 
 #: src/term/cmd.rs:929
+#, fuzzy
 msgid "pos: latitude,longitude, a grid square, or none"
-msgstr ""
+msgstr "pos: platums,garums, lokators vai none"
 
 #: src/term/cmd.rs:932
+#, fuzzy
 msgid "ch: one field at a time"
-msgstr ""
+msgstr "ch: pa vienam laukam"
 
 #: src/term/cmd.rs:968
+#, fuzzy
 msgid "resume: radio, 1s to 10s, carrier or stop"
-msgstr ""
+msgstr "resume: radio, 1s–10s, carrier vai stop"
 
 #: src/term/cmd.rs:975
+#, fuzzy
 msgid "{}: radio, or 1s to {}s"
-msgstr ""
+msgstr "{}: radio vai 1s–{}s"
 
 #: src/term/cmd.rs:1011
+#, fuzzy
 msgid "{}: one name per {}"
-msgstr ""
+msgstr "{}: viens nosaukums {}"
 
 #: src/term/cmd.rs:1013
+#, fuzzy
 msgid "{}: fields are key=value, e.g. {}"
-msgstr ""
+msgstr "{}: lauki ir key=value, piem. {}"
 
 #: src/term/cmd.rs:1022
+#, fuzzy
 msgid "{} {}: {}s are made in order; the radio has {}, so the next is {} {}"
-msgstr ""
+msgstr "{} {}: {} veido pēc kārtas; rācijā ir {}, tāpēc nākamais ir {} {}"
 
 #: src/term/cmd.rs:1033
+#, fuzzy
 msgid "{} {}: the radio is full or busy; try again"
-msgstr ""
+msgstr "{} {}: rācija pilna vai aizņemta; mēģiniet vēlreiz"
 
 #: src/term/cmd.rs:1045
+#, fuzzy
 msgid "zone {}: its name in quotes, e.g. zone {} \"Repeaters\""
-msgstr ""
+msgstr "zone {}: nosaukums pēdiņās, piem. zone {} \"Repeaters\""
 
 #: src/term/cmd.rs:1051
+#, fuzzy
 msgid "zone: no field {}; they are scan, shown, distance, resume, dwell, pri1, pri2"
-msgstr ""
+msgstr "zone: lauka {} nav; lauki: scan, shown, distance, resume, dwell, pri1, pri2"
 
 #: src/term/cmd.rs:1084
+#, fuzzy
 msgid "preset: its name in quotes, then start and end in MHz"
-msgstr ""
+msgstr "preset: nosaukums pēdiņās, tad sākums un beigas MHz"
 
 #: src/term/cmd.rs:1089
+#, fuzzy
 msgid "preset: the end must be above the start"
-msgstr ""
+msgstr "preset: beigām jābūt virs sākuma"
 
 #: src/term/cmd.rs:1109
+#, fuzzy
 msgid "preset: no field {}; they are step, mode, bw, resume"
-msgstr ""
+msgstr "preset: lauka {} nav; lauki: step, mode, bw, resume"
 
 #: src/term/cmd.rs:1138
+#, fuzzy
 msgid "quick: APRS can't carry {}"
-msgstr ""
+msgstr "quick: APRS nevar pārraidīt {}"
 
 #: src/term/cmd.rs:1236
+#, fuzzy
 msgid "Dry TX goes off only on the radio"
-msgstr ""
+msgstr "Dry TX izslēdz tikai rācijā"
 
 #: src/term/cmd.rs:1247
+#, fuzzy
 msgid "Line commands: not in this build."
-msgstr ""
+msgstr "Rindas komandas: nav šajā versijā."
 
 #: src/term/cmd.rs:1265
+#, fuzzy
 msgid "{} changes only on the radio"
-msgstr ""
+msgstr "{} maina tikai rācijā"
 
 #: src/term/cmd.rs:1269
+#, fuzzy
 msgid "{} is open on the radio's menu"
-msgstr ""
+msgstr "{} atvērts rācijas izvēlnē"
 
 #: src/term/cmd.rs:1272
+#, fuzzy
 msgid "{}: {}"
-msgstr ""
+msgstr "{}: {}"
 
 #: src/term/cmd.rs:1294
+#, fuzzy
 msgid "{} can't be set yet"
-msgstr ""
+msgstr "{} vēl nevar iestatīt"
 
 #: src/term/cmd.rs:1298
+#, fuzzy
 msgid "set needs a value, e.g. set 0 7 1 Dark"
-msgstr ""
+msgstr "set vajag vērtību, piem. set 0 7 1 Dark"
 
 #: src/term/cmd.rs:1311
+#, fuzzy
 msgid "{}: a capcode up to 2097151, or None"
-msgstr ""
+msgstr "{}: capcode līdz 2097151 vai None"
 
 #: src/term/cmd.rs:1319
+#, fuzzy
 msgid "{}: up to 40 characters (no #), or None"
-msgstr ""
+msgstr "{}: līdz 40 rakstzīmēm (bez #) vai None"
 
 #: src/term/cmd.rs:1326
+#, fuzzy
 msgid "{}: a frequency in MHz, e.g. 145.495"
-msgstr ""
+msgstr "{}: frekvence MHz, piem. 145.495"
 
 #: src/term/cmd.rs:1341
+#, fuzzy
 msgid "{}: one or two entries like WIDE1-1,WIDE2-1 (16 characters at most), or None"
-msgstr ""
+msgstr "{}: viens vai divi ieraksti kā WIDE1-1,WIDE2-1 (ne vairāk kā 16 rakstzīmes) vai None"
 
 #: src/term/cmd.rs:1364
+#, fuzzy
 msgid "{}: no picture stored, {}"
-msgstr ""
+msgstr "{}: attēls nav saglabāts, {}"
 
 #: src/term/cmd.rs:1374
+#, fuzzy
 msgid "{}: not changed"
-msgstr ""
+msgstr "{}: nav mainīts"
 
 #: src/term/cmd.rs:1481
+#, fuzzy
 msgid "{}: not a setting changed from here"
-msgstr ""
+msgstr "{}: šo iestatījumu šeit nemaina"
 
 #: src/term/cmd.rs:1567
+#, fuzzy
 msgid "sat add can't be in a load"
-msgstr ""
+msgstr "sat add nevar būt ielādē"
 
 #: src/term/cmd.rs:1570
+#, fuzzy
 msgid "sat del N: N as sat lists it, 1-32"
-msgstr ""
+msgstr "sat del N: N kā sat rāda, 1-32"
 
 #: src/term/cmd.rs:1572
+#, fuzzy
 msgid "No satellite at {}"
-msgstr ""
+msgstr "Satelīta {} nav"
 
 #: src/term/cmd.rs:1576
+#, fuzzy
 msgid "busy: try again"
-msgstr ""
+msgstr "aizņemts: vēlreiz"
 
 #: src/term/cmd.rs:1643
+#, fuzzy
 msgid "not a TLE: catalogue number"
-msgstr ""
+msgstr "nav TLE: kataloga numurs"
 
 #: src/term/cmd.rs:1643
+#, fuzzy
 msgid "not a TLE: line 1"
-msgstr ""
+msgstr "nav TLE: 1. rinda"
 
 #: src/term/cmd.rs:1646
+#, fuzzy
 msgid "not a TLE: line 1, then line 2"
-msgstr ""
+msgstr "nav TLE: 1. rinda, tad 2. rinda"
 
 #: src/term/cmd.rs:1651
+#, fuzzy
 msgid "not OMM CSV: CelesTrak's columns, NAME,ID,EPOCH,..."
-msgstr ""
+msgstr "nav OMM CSV: CelesTrak kolonnas, NAME,ID,EPOCH,..."
 
 #: src/term/cmd.rs:1662
+#, fuzzy
 msgid "32 satellites held: sat del N first"
-msgstr ""
+msgstr "saglabāti 32 satelīti: vispirms sat del N"
 
 #: src/term/cmd.rs:1677
+#, fuzzy
 msgid "elements out of range"
-msgstr ""
+msgstr "elementi ārpus robežām"
 
 #: src/term/cmd.rs:1680
+#, fuzzy
 msgid "busy: paste it again"
-msgstr ""
+msgstr "aizņemts: ielīmējiet vēlreiz"
 
 #: src/term/cmd.rs:1836
+#, fuzzy
 msgid "{} can't be in a load"
-msgstr ""
+msgstr "{} nevar būt ielādē"
 
 #: src/term/cmd.rs:1842
+#, fuzzy
 msgid "{}: not in this build: a bench-extra build has it"
-msgstr ""
+msgstr "{}: nav šajā versijā: ir bench-extra versijā"
 
 #: src/term/cmd.rs:1843
+#, fuzzy
 msgid "{}: no such command; help lists them"
-msgstr ""
+msgstr "{}: tādas komandas nav; help tās uzskaita"
 
 #: src/term/cmd.rs:1922
+#, fuzzy
 msgid "home: channel {} doesn't exist"
-msgstr ""
+msgstr "home: kanāla {} nav"
 
 #: src/term/cmd.rs:1941
+#, fuzzy
 msgid "This deletes all {} channels. To go ahead, type: clear channels {}"
-msgstr ""
+msgstr "Tas dzēsīs visus {} kanālus. Lai turpinātu, ievadiet: clear channels {}"
 
 #: src/term/cmd.rs:1952
+#, fuzzy
 msgid "{}: no such key; ui keys lists them"
-msgstr ""
+msgstr "{}: tāda taustiņa nav; ui keys tos uzskaita"
 
 #: src/term/cmd.rs:1964
+#, fuzzy
 msgid "key: {}"
-msgstr ""
+msgstr "key: {}"
 
 #: src/term/cmd.rs:1981
+#, fuzzy
 msgid "knob: {}"
-msgstr ""
+msgstr "knob: {}"
 
 #: src/term/cmd.rs:2023
+#, fuzzy
 msgid "xb start: already running; xb stop stops it"
-msgstr ""
+msgstr "xb start: jau darbojas; xb stop to aptur"
 
 #: src/term/cmd.rs:2026
+#, fuzzy
 msgid "xb start: transmitting: send it after the unkey"
-msgstr ""
+msgstr "xb start: raida: sūtiet pēc raidīšanas beigām"
 
 #: src/term/cmd.rs:2029
+#, fuzzy
 msgid "xb start: not now: the radio shows {}"
-msgstr ""
+msgstr "xb start: ne tagad: rācija rāda {}"
 
 #: src/term/cmd.rs:2032
+#, fuzzy
 msgid "xb start: channel-only mode (PIN-5): no repeater"
-msgstr ""
+msgstr "xb start: tikai kanālu režīms (PIN-5): bez retranslatora"
 
 #: src/term/cmd.rs:2040
+#, fuzzy
 msgid "xb start: can't start: {}"
-msgstr ""
+msgstr "xb start: nevar sākt: {}"
 
 #: src/term/cmd.rs:2045
+#, fuzzy
 msgid "xb stop: the repeater isn't running"
-msgstr ""
+msgstr "xb stop: retranslators nedarbojas"
 
 #: src/term/cmd.rs:2050
+#, fuzzy
 msgid "xb, xb start or xb stop: the crossband repeater"
-msgstr ""
+msgstr "xb, xb start vai xb stop: krosbenda retranslators"
 
 #: src/term/cmd.rs:2115
+#, fuzzy
 msgid "{}: not in this build: a bench build has it"
-msgstr ""
+msgstr "{}: nav šajā versijā: ir bench versijā"
 
 #: src/term/cmd.rs:2178
+#, fuzzy
 msgid "refused: {}"
-msgstr ""
+msgstr "atteikts: {}"
 
 #: src/term/cmd.rs:2704
+#, fuzzy
 msgid "gps {}: not in this build: a bench build has it"
-msgstr ""
+msgstr "gps {}: nav šajā versijā: ir bench versijā"
 
 #: src/term/cmd.rs:2705
+#, fuzzy
 msgid "gps alone: query, nmea and standby need a bench build"
-msgstr ""
+msgstr "tikai gps: query, nmea un standby vajag bench versiju"
 
 #: src/term/cmd.rs:2861
+#, fuzzy
 msgid "reply: 1 to 16 bytes"
-msgstr ""
+msgstr "reply: 1–16 baiti"
 
 #: src/term/cmd.rs:2865
+#, fuzzy
 msgid "si: at most 8 command bytes"
-msgstr ""
+msgstr "si: ne vairāk kā 8 komandas baiti"
 
 #: src/term/cmd.rs:3171
+#, fuzzy
 msgid "{}: not a slot word; {}"
-msgstr ""
+msgstr "{}: nav slota vārds; {}"
 
 #: src/term/cmd.rs:3175
+#, fuzzy
 msgid "slot {}: {}"
-msgstr ""
+msgstr "slot {}: {}"
 
 #: src/term/cmd.rs:309
+#, fuzzy
 msgid "a name has no closing quote"
-msgstr ""
+msgstr "nosaukumam nav aizverošās pēdiņas"
 
 #: src/term/cmd.rs:573
+#, fuzzy
 msgid ": off, 100.0, D023N, or a mode and value (ctcss 100.0, dcs-n 023, dcs-i 023)"
-msgstr ""
+msgstr ": off, 100.0, D023N vai režīms un vērtība (ctcss 100.0, dcs-n 023, dcs-i 023)"
 
 #: src/term/cmd.rs:853
+#, fuzzy
 msgid "zone: full (256 channels at most)"
-msgstr ""
+msgstr "zone: pilna (ne vairāk kā 256 kanāli)"
 
 #: src/term/cmd.rs:886
+#, fuzzy
 msgid "ch: which channel, e.g. ch 12"
-msgstr ""
+msgstr "ch: kurš kanāls, piem. ch 12"
 
 #: src/term/cmd.rs:897
+#, fuzzy
 msgid "ch: the RX MHz after the name"
-msgstr ""
+msgstr "ch: RX MHz pēc nosaukuma"
 
 #: src/term/cmd.rs:1041
+#, fuzzy
 msgid "zone: which zone, e.g. zone 2 \"Repeaters\""
-msgstr ""
+msgstr "zone: kura zona, piem. zone 2 \"Repeaters\""
 
 #: src/term/cmd.rs:1082
+#, fuzzy
 msgid "preset: which one, e.g. preset 1 \"2 m\" 144 148"
-msgstr ""
+msgstr "preset: kurš, piem. preset 1 \"2 m\" 144 148"
 
 #: src/term/cmd.rs:1086
+#, fuzzy
 msgid "preset: the start in MHz after the name"
-msgstr ""
+msgstr "preset: sākums MHz pēc nosaukuma"
 
 #: src/term/cmd.rs:1087
+#, fuzzy
 msgid "preset: the end in MHz after the start"
-msgstr ""
+msgstr "preset: beigas MHz pēc sākuma"
 
 #: src/term/cmd.rs:1119
+#, fuzzy
 msgid "quick 3 \"On my way\", quick 3 factory, or quick 3 to show it"
-msgstr ""
+msgstr "quick 3 \"On my way\", quick 3 factory vai quick 3, lai parādītu"
 
 #: src/term/cmd.rs:1154
+#, fuzzy
 msgid "a menu number from MENU, e.g. 0 7 1 (Theme)"
-msgstr ""
+msgstr "izvēlnes numurs no MENU, piem. 0 7 1 (Tēma)"
 
 #: src/term/cmd.rs:1478
+#, fuzzy
 msgid "choices: a menu number alone, e.g. choices 0 7 1"
-msgstr ""
+msgstr "choices: tikai izvēlnes numurs, piem. choices 0 7 1"
 
 #: src/term/cmd.rs:1564
+#, fuzzy
 msgid "sat lists them; sat add pastes a TLE or OMM CSV; sat del N deletes one"
-msgstr ""
+msgstr "sat uzskaita; sat add ielīmē TLE vai OMM CSV; sat del N dzēš vienu"
 
 #: src/term/cmd.rs:1831
+#, fuzzy
 msgid "a command first; help lists them"
-msgstr ""
+msgstr "vispirms komanda; help tās uzskaita"
 
 #: src/term/cmd.rs:1860
+#, fuzzy
 msgid "ui, ui keys, ui status or ui radio"
-msgstr ""
+msgstr "ui, ui keys, ui status vai ui radio"
 
 #: src/term/cmd.rs:1915
+#, fuzzy
 msgid "home: a channel number, or none"
-msgstr ""
+msgstr "home: kanāla numurs vai none"
 
 #: src/term/cmd.rs:1930
+#, fuzzy
 msgid "clear channels N: deletes every channel"
-msgstr ""
+msgstr "clear channels N: dzēš visus kanālus"
 
 #: src/term/cmd.rs:1940
+#, fuzzy
 msgid "There are no channels to delete"
-msgstr ""
+msgstr "Nav kanālu, ko dzēst"
 
 #: src/term/cmd.rs:1950
+#, fuzzy
 msgid "key NAME [long|down|up]: ui keys lists the names"
-msgstr ""
+msgstr "key NAME [long|down|up]: ui keys uzskaita nosaukumus"
 
 #: src/term/cmd.rs:1970
+#, fuzzy
 msgid "knob +N or -N: 1 to 20 steps, + clockwise"
-msgstr ""
+msgstr "knob +N vai -N: 1–20 soļi, + pulksteņrādītāja virzienā"
 
 #: src/term/cmd.rs:2075
+#, fuzzy
 msgid "acars, acars feed [N] (the first N sample frames), acars clear, acars tune FREQ|off"
-msgstr ""
+msgstr "acars, acars feed [N] (pirmie N parauga kadri), acars clear, acars tune FREQ|off"
 
 #: src/term/cmd.rs:2076
+#, fuzzy
 msgid "acars: no ACARS list here"
-msgstr ""
+msgstr "acars: šeit nav ACARS saraksta"
 
 #: src/term/cmd.rs:2135
+#, fuzzy
 msgid "mem32 ADDR [WORDS]: hex address, word-aligned; up to 256 words"
-msgstr ""
+msgstr "mem32 ADDR [WORDS]: heksadecimāla adrese, izlīdzināta pa vārdu; līdz 256 vārdiem"
 
 #: src/term/cmd.rs:2135
+#, fuzzy
 msgid "mem ADDR [LEN]: hex address, up to 1024 bytes"
-msgstr ""
+msgstr "mem ADDR [LEN]: heksadecimāla adrese, līdz 1024 baitiem"
 
 #: src/term/cmd.rs:2154
+#, fuzzy
 msgid "bk CHIP REG [VALUE] (hex; 0 VHF, 1 UHF/HF), bk CHIP dump, bk settle|save|turns|spi|rxaf|rxif|hold"
-msgstr ""
+msgstr "bk CHIP REG [VALUE] (hex; 0 VHF, 1 UHF/HF), bk CHIP dump, bk settle|save|turns|spi|rxaf|rxif|hold"
 
 #: src/term/cmd.rs:2192
+#, fuzzy
 msgid "bk rxaf [HEX|off]: REG_2B 10:8 after FM tunes (400 HPF, 200 LPF, 100 de-emph off); 9xxx: route 9"
-msgstr ""
+msgstr "bk rxaf [HEX|off]: REG_2B 10:8 pēc FM skaņošanas (400 HPF, 200 LPF, 100 de-emph izsl.); 9xxx: maršruts 9"
 
 #: src/term/cmd.rs:2210
+#, fuzzy
 msgid "bk rxif [HEX|off]: REG_43 after FM tunes (14:12 IF width, 11:9 weak, 5:4 BW; 5A20: 25 kHz data)"
-msgstr ""
+msgstr "bk rxif [HEX|off]: REG_43 pēc FM skaņošanas (14:12 IF platums, 11:9 vājš, 5:4 BW; 5A20: 25 kHz dati)"
 
 #: src/term/cmd.rs:2228
+#, fuzzy
 msgid "bk swap [A|B|C|off]: the slot on the other band's chip, a bench test"
-msgstr ""
+msgstr "bk swap [A|B|C|off]: slots otras joslas mikroshēmā, stenda tests"
 
 #: src/term/cmd.rs:2246
+#, fuzzy
 msgid "bk hold [REG VALUE|off]: hex register (not 00) and value, both chips after FM tunes; up to four"
-msgstr ""
+msgstr "bk hold [REG VALUE|off]: hex reģistrs (ne 00) un vērtība, abas mikroshēmas pēc FM skaņošanas; līdz četriem"
 
 #: src/term/cmd.rs:2274
+#, fuzzy
 msgid "pin pa15|pc12|pc9|pb8|pe1|pe4 0|1|u|d (u, d: an input with a pull), until the next path step"
-msgstr ""
+msgstr "pin pa15|pc12|pc9|pb8|pe1|pe4 0|1|u|d (u, d: ieeja ar pievilkšanu), līdz nākamajam ceļa solim"
 
 #: src/term/cmd.rs:2296
+#, fuzzy
 msgid "dac HZ [LEVEL] (HZ 100-5000, LEVEL 1-11), or dac off"
-msgstr ""
+msgstr "dac HZ [LEVEL] (HZ 100-5000, LEVEL 1-11) vai dac off"
 
 #: src/term/cmd.rs:2323
+#, fuzzy
 msgid "synthfsk cal MS SHIFT DEV, or synthfsk MS SUB SHIFT DEV G0 G1 G2 G3: while keyed, Dry TX only"
-msgstr ""
+msgstr "synthfsk cal MS SHIFT DEV vai synthfsk MS SUB SHIFT DEV G0 G1 G2 G3: raidot, tikai Dry TX"
 
 #: src/term/cmd.rs:2356
+#, fuzzy
 msgid "meter [on|off]: receive audio levels, 50 Hz-12.5 kHz from ADC1 at 48 kHz, loudest 100 ms"
-msgstr ""
+msgstr "meter [on|off]: uztvertā audio līmeņi, 50 Hz-12,5 kHz no ADC1 ar 48 kHz, skaļākās 100 ms"
 
 #: src/term/cmd.rs:2378
+#, fuzzy
 msgid "fsk [off], fsk rx|tx SPEED [N] [nocrc] [sync=HEX pre=N ptype=N inv scr base=fsk|ffsk]: SPEED 300-9600, ffsk1800, ffsk2400 or acars; tx N 1-999"
-msgstr ""
+msgstr "fsk [off], fsk rx|tx SPEED [N] [nocrc] [sync=HEX pre=N ptype=N inv scr base=fsk|ffsk]: SPEED 300-9600, ffsk1800, ffsk2400 vai acars; tx N 1-999"
 
 #: src/term/cmd.rs:2425
+#, fuzzy
 msgid "txtest 4fsk|sweep|afsk[-bk]|fsk|gmsk B|g3ruh|suite|off [voice|flat|data] [bypass] [eq|eq8] [%]"
-msgstr ""
+msgstr "txtest 4fsk|sweep|afsk[-bk]|fsk|gmsk B|g3ruh|suite|off [voice|flat|data] [bypass] [eq|eq8] [%]"
 
 #: src/term/cmd.rs:2482
+#, fuzzy
 msgid "bk save [lp|normal|ON_MS OFF_MS [HOLD_S [RECENT_S]]]: on/off 10-5000 ms, hold/recent 0-3600 s"
-msgstr ""
+msgstr "bk save [lp|normal|ON_MS OFF_MS [HOLD_S [RECENT_S]]]: on/off 10-5000 ms, hold/recent 0-3600 s"
 
 #: src/term/cmd.rs:2526
+#, fuzzy
 msgid "lcd [idle|partial|sleep on|off] [fps 0-20] [bl|keys 0-100|normal] [hz 2000-60000|normal] [dither 0-50|normal] [paint old|new] [bus] [reset]"
-msgstr ""
+msgstr "lcd [idle|partial|sleep on|off] [fps 0-20] [bl|keys 0-100|normal] [hz 2000-60000|normal] [dither 0-50|normal] [paint old|new] [bus] [reset]"
 
 #: src/term/cmd.rs:2590
+#, fuzzy
 msgid "bk turns [reset]: each slot's turns on a chip and their ms"
-msgstr ""
+msgstr "bk turns [reset]: katra slota kārtas mikroshēmā un to ms"
 
 #: src/term/cmd.rs:2619
+#, fuzzy
 msgid "bk spi [HALF [READS]] | bk spi use RD WR: the BK4829 bus's half SCK period, 1-5 us in tenths (2.5; 5 is stock's): a test of READS rounds, or the read and write speeds set"
-msgstr ""
+msgstr "bk spi [HALF [READS]] | bk spi use RD WR: BK4829 kopnes puse SCK perioda, 1-5 us desmitdaļās (2.5; 5 ir rūpnīcas): READS ciklu tests vai lasīšanas un rakstīšanas ātrumu iestatīšana"
 
 #: src/term/cmd.rs:2650
+#, fuzzy
 msgid "bk settle [WAKE [SLEEP]]: ms, 0 to 20 (0 is stock's, no wait); bk settle alone shows them"
-msgstr ""
+msgstr "bk settle [WAKE [SLEEP]]: ms, 0–20 (0 ir rūpnīcas, bez gaidīšanas); tikai bk settle tos rāda"
 
 #: src/term/cmd.rs:2670
+#, fuzzy
 msgid "rx both, rx one, or rx to ask: both band receive selects held on (a bench test)"
-msgstr ""
+msgstr "rx both, rx one vai rx, lai jautātu: abu joslu uztveršanas izvēles turētas iesl. (stenda tests)"
 
 #: src/term/cmd.rs:2687
+#, fuzzy
 msgid "crash fault or crash hang: the radio restarts (a bench test of SAFE-8.1)"
-msgstr ""
+msgstr "crash fault vai crash hang: rācija pārstartējas (SAFE-8.1 stenda tests)"
 
 #: src/term/cmd.rs:2715
+#, fuzzy
 msgid "gps, gps query [0|1|2|4|6] (CAS06), gps nmea off|on (CAS03), gps standby N [quiet] (1-65535 s)"
-msgstr ""
+msgstr "gps, gps query [0|1|2|4|6] (CAS06), gps nmea off|on (CAS03), gps standby N [quiet] (1-65535 s)"
 
 #: src/term/cmd.rs:2798
+#, fuzzy
 msgid "bt AT, bt AT+HELP or bt AT+WORD? (queries only); bt stat; bt baud 9600; bt pace 20 50"
-msgstr ""
+msgstr "bt AT, bt AT+HELP vai bt AT+WORD? (tikai vaicājumi); bt stat; bt baud 9600; bt pace 20 50"
 
 #: src/term/cmd.rs:2841
+#, fuzzy
 msgid "si BYTES... [reply N], si prop P [V]: hex; the reply starts with the status byte"
-msgstr ""
+msgstr "si BYTES... [reply N], si prop P [V]: hex; atbilde sākas ar statusa baitu"
 
 #: src/term/cmd.rs:3044
+#, fuzzy
 msgid "Commands: type : then one of these, and Enter. A dump is made of the same lines."
-msgstr ""
+msgstr "Komandas: ievadiet : un vienu no tām, tad Enter. Dump sastāv no tām pašām rindām."
 
 #: src/term/cmd.rs:3046
+#, fuzzy
 msgid "  set 0 7 1 Dark         a setting, by its number in the radio's menu"
-msgstr ""
+msgstr "  set 0 7 1 Dark         iestatījums pēc numura rācijas izvēlnē"
 
 #: src/term/cmd.rs:3047
+#, fuzzy
 msgid "  get 0 7 1   get        one setting; every setting not at its default"
-msgstr ""
+msgstr "  get 0 7 1   get        viens iestatījums; visi ne noklusētie"
 
 #: src/term/cmd.rs:3048
+#, fuzzy
 msgid "  choices 0 7 1          what a setting can be, one value a line; changes nothing"
-msgstr ""
+msgstr "  choices 0 7 1          iespējamās vērtības, pa vienai rindā; neko nemaina"
 
 #: src/term/cmd.rs:3049
+#, fuzzy
 msgid "  ch 12                  channel 12, as its ch line"
-msgstr ""
+msgstr "  ch 12                  kanāls 12 kā tā ch rinda"
 
 #: src/term/cmd.rs:3050
+#, fuzzy
 msgid "  slot, slot A           the slots now; slot A 146.52 nfm high tone 100.0, slot A vfo,"
-msgstr ""
+msgstr "  slot, slot A           sloti tagad; slot A 146.52 nfm high tone 100.0, slot A vfo,"
 
 #: src/term/cmd.rs:3051
+#, fuzzy
 msgid "                         slot B active, slot A offset off|-0.6, slot A split 446.0:"
-msgstr ""
+msgstr "                         slot B active, slot A offset off|-0.6, slot A split 446.0:"
 
 #: src/term/cmd.rs:3052
+#, fuzzy
 msgid "                         as the keys would (a channel slot: add vfo)"
-msgstr ""
+msgstr "                         kā taustiņi (kanāla slots: pievienojiet vfo)"
 
 #: src/term/cmd.rs:3053
+#, fuzzy
 msgid "                         slot A sql 4, slot A step 12.5kHz: its squelch, its VFO's step"
-msgstr ""
+msgstr "                         slot A sql 4, slot A step 12.5kHz: slāpētājs, VFO solis"
 
 #: src/term/cmd.rs:3054
+#, fuzzy
 msgid "  ch 12 power high       one field: name rx offset tx mode bw tone rxtone txtone"
-msgstr ""
+msgstr "  ch 12 power high       viens lauks: name rx offset tx mode bw tone rxtone txtone"
 
 #: src/term/cmd.rs:3055
+#, fuzzy
 msgid "                         power zone step squelch busy reverse skip aprs rxonly hidden priority"
-msgstr ""
+msgstr "                         power zone step squelch busy reverse skip aprs rxonly hidden priority"
 
 #: src/term/cmd.rs:3056
+#, fuzzy
 msgid "  ch 12 \"Name\" 146.52 offset=+0.6 tone=100.0 ...   a whole channel"
-msgstr ""
+msgstr "  ch 12 \"Name\" 146.52 offset=+0.6 tone=100.0 ...   viss kanāls"
 
 #: src/term/cmd.rs:3057
+#, fuzzy
 msgid "  ch 12 delete           delete channel 12"
-msgstr ""
+msgstr "  ch 12 delete           dzēst kanālu 12"
 
 #: src/term/cmd.rs:3058
+#, fuzzy
 msgid "  zone 2 \"Repeaters\"     a zone (made in order); fields scan shown resume ..."
-msgstr ""
+msgstr "  zone 2 \"Repeaters\"     zona (veido pēc kārtas); lauki scan shown resume ..."
 
 #: src/term/cmd.rs:3059
+#, fuzzy
 msgid "  preset 1 \"2 m\" 144 148 a range preset; fields step mode bw"
-msgstr ""
+msgstr "  preset 1 \"2 m\" 144 148 diapazona profils; lauki step mode bw"
 
 #: src/term/cmd.rs:3060
+#, fuzzy
 msgid "  home 12   home none    the home channel"
-msgstr ""
+msgstr "  home 12   home none    mājas kanāls"
 
 #: src/term/cmd.rs:3061
+#, fuzzy
 msgid "  quick 3 \"On my way\"   quick message 3; quick 3 shows it, quick 3 factory resets it"
-msgstr ""
+msgstr "  quick 3 \"On my way\"   ātrā ziņa 3; quick 3 rāda, quick 3 factory atiestata"
 
 #: src/term/cmd.rs:3062
+#, fuzzy
 msgid "  dump                   everything, as these lines; save it with your terminal's log"
-msgstr ""
+msgstr "  dump                   viss šādās rindās; saglabājiet ar termināļa žurnālu"
 
 #: src/term/cmd.rs:3063
+#, fuzzy
 msgid "  load                   read a dump back: send the file, it ends at the line end"
-msgstr ""
+msgstr "  load                   ielādēt dump: sūtiet failu, beidzas rindas beigās"
 
 #: src/term/cmd.rs:3064
+#, fuzzy
 msgid "  sat                    the satellites; sat add pastes a TLE or OMM CSV, sat del N"
-msgstr ""
+msgstr "  sat                    satelīti; sat add ielīmē TLE vai OMM CSV, sat del N"
 
 #: src/term/cmd.rs:3065
+#, fuzzy
 msgid "  clear channels N       delete every channel (N: how many there are)"
-msgstr ""
+msgstr "  clear channels N       dzēst visus kanālus (N: cik to ir)"
 
 #: src/term/cmd.rs:3066
+#, fuzzy
 msgid "  gps                    the GPS module's last GGA sentence, its age and heights"
-msgstr ""
+msgstr "  gps                    GPS pēdējais GGA teikums, tā vecums un augstumi"
 
 #: src/term/cmd.rs:3067
+#, fuzzy
 msgid "  xb   xb start  xb stop the crossband repeater: its state; start it as its # does; stop it"
-msgstr ""
+msgstr "  xb   xb start  xb stop krosbenda retranslators: statuss; sākt kā ar #; apturēt"
 
 #: src/term/cmd.rs:3073
+#, fuzzy
 msgid "Bench builds only (bring-up, tx-bench; hex addresses, registers and values; Esc stops):"
-msgstr ""
+msgstr "Tikai bench versijas (bring-up, tx-bench; hex adreses, reģistri un vērtības; Esc aptur):"
 
 #: src/term/cmd.rs:3074
+#, fuzzy
 msgid "  mem 20000000 64        bytes of MCU memory (flash, RAM)"
-msgstr ""
+msgstr "  mem 20000000 64        MCU atmiņas baiti (flash, RAM)"
 
 #: src/term/cmd.rs:3075
+#, fuzzy
 msgid "  mem32 40010808 4       32-bit words: use this for peripheral registers"
-msgstr ""
+msgstr "  mem32 40010808 4       32 bitu vārdi: perifērijas reģistriem"
 
 #: src/term/cmd.rs:3076
+#, fuzzy
 msgid "  gpio                   ports A to E: input and output bits, 15 to 0"
-msgstr ""
+msgstr "  gpio                   porti A–E: ieejas un izejas biti, 15–0"
 
 #: src/term/cmd.rs:3077
+#, fuzzy
 msgid "  bk 0 30   bk 0 dump    a BK4829 register, or all of them (0 VHF, 1 UHF/HF)"
-msgstr ""
+msgstr "  bk 0 30   bk 0 dump    BK4829 reģistrs vai visi (0 VHF, 1 UHF/HF)"
 
 #: src/term/cmd.rs:3078
+#, fuzzy
 msgid "  bk 1 47 6142           write one, then read it back (no TX/PA bits, no GPIO)"
-msgstr ""
+msgstr "  bk 1 47 6142           ierakstīt vienu un nolasīt (bez TX/PA bitiem, bez GPIO)"
 
 #: src/term/cmd.rs:3079
+#, fuzzy
 msgid "  si 10 00   si prop 4001 [0003]   an SI4732 command; get or set a property"
-msgstr ""
+msgstr "  si 10 00   si prop 4001 [0003]   SI4732 komanda; nolasīt vai iestatīt īpašību"
 
 #: src/term/cmd.rs:3080
+#, fuzzy
 msgid "  bt AT+VERS?            ask the Bluetooth module (AT, AT+HELP, AT+WORD? only)"
-msgstr ""
+msgstr "  bt AT+VERS?            jautāt Bluetooth modulim (tikai AT, AT+HELP, AT+WORD?)"
 
 #. the RM-08's wording (its own key names)
 #: src/term/cmd.rs:3080
+#, fuzzy
 msgctxt "rm08"
 msgid "  bt   bt list   bt ver  the Bluetooth module: its state, devices found, version"
-msgstr ""
+msgstr "  bt   bt list   bt ver  Bluetooth modulis: statuss, atrastās ierīces, versija"
 
 #: src/term/cmd.rs:3081
+#, fuzzy
 msgid "  bt stat, bt baud N     USART1's byte and error counts; its rate (the MCU's side)"
-msgstr ""
+msgstr "  bt stat, bt baud N     USART1 baitu un kļūdu skaits; ātrums (MCU puse)"
 
 #. the RM-08's wording (its own key names)
 #: src/term/cmd.rs:3081
+#, fuzzy
 msgctxt "rm08"
 msgid "  bt search   bt stop   search for devices (30 s); stop searching"
-msgstr ""
+msgstr "  bt search   bt stop   meklēt ierīces (30 s); beigt meklēt"
 
 #: src/term/cmd.rs:3082
+#, fuzzy
 msgid "  bt pace B G            Bluetooth sends B-byte bursts G ms apart (RAM only)"
-msgstr ""
+msgstr "  bt pace B G            Bluetooth sūta B baitu paketes ik pēc G ms (tikai RAM)"
 
 #. the RM-08's wording (its own key names)
 #: src/term/cmd.rs:3082
+#, fuzzy
 msgctxt "rm08"
 msgid "  bt conn N   bt disc   bt role emitter|receiver   connect, disconnect, role"
-msgstr ""
+msgstr "  bt conn N   bt disc   bt role emitter|receiver   savienot, atvienot, loma"
 
 #: src/term/cmd.rs:3083
+#, fuzzy
 msgid "  rx both   rx one       bench test: VHF and UHF receive selects both on, or one"
-msgstr ""
+msgstr "  rx both   rx one       stenda tests: VHF un UHF uztveršana abas iesl. vai viena"
 
 #: src/term/cmd.rs:3084
+#, fuzzy
 msgid "  crash fault|hang       bench test: the radio restarts and says so (SAFE-8.1)"
-msgstr ""
+msgstr "  crash fault|hang       stenda tests: rācija pārstartējas un to paziņo (SAFE-8.1)"
 
 #: src/term/cmd.rs:3085
+#, fuzzy
 msgid "  bk settle 2 1          bench test: BK4829 wake and sleep waits, ms (0 stock's)"
-msgstr ""
+msgstr "  bk settle 2 1          stenda tests: BK4829 pamošanās un miega gaidīšana, ms (0 rūpn.)"
 
 #: src/term/cmd.rs:3086
+#, fuzzy
 msgid "  gps query [0|1|2|4|6]  ask the GPS module (CAS06: 0 firmware, 1 hardware, 6 chip)"
-msgstr ""
+msgstr "  gps query [0|1|2|4|6]  jautāt GPS modulim (CAS06: 0 programmat., 1 aparatūra, 6 čips)"
 
 #: src/term/cmd.rs:3087
+#, fuzzy
 msgid "  gps nmea off   on      bench test: CAS03, all NMEA off (RAM only); on: Ferrite's set"
-msgstr ""
+msgstr "  gps nmea off   on      stenda tests: CAS03, visi NMEA izsl. (tikai RAM); on: Ferrite kopa"
 
 #: src/term/cmd.rs:3088
+#, fuzzy
 msgid "  gps standby 60         bench test: CAS12, the module asleep 60 s (cable log)"
-msgstr ""
+msgstr "  gps standby 60         stenda tests: CAS12, modulis guļ 60 s (kabeļa žurnāls)"
 
 #: src/term/cmd.rs:3089
+#, fuzzy
 msgid "  gps standby 60 quiet   bench test: NMEA off, CAS12; NMEA on after the wake or 63 s"
-msgstr ""
+msgstr "  gps standby 60 quiet   stenda tests: NMEA izsl., CAS12; NMEA iesl. pēc pamošanās vai 63 s"
 
 #: src/term/cmd.rs:3090
+#, fuzzy
 msgid "  mic                    bench test: 32 ms of the mic tap (PA0) at 8 kHz, summed up"
-msgstr ""
+msgstr "  mic                    stenda tests: 32 ms mikrofona signāla (PA0) ar 8 kHz, kopsavilkums"
 
 #: src/term/cmd.rs:3091
+#, fuzzy
 msgid "  txtest 4fsk|sweep|afsk [voice|flat|data] [10-150]   bench test: that signal"
-msgstr ""
+msgstr "  txtest 4fsk|sweep|afsk [voice|flat|data] [10-150]   stenda tests: tas signāls"
 
 #: src/term/cmd.rs:3092
+#, fuzzy
 msgid "                         at that % on the next PTT key-up until release (tx builds)"
-msgstr ""
+msgstr "                         ar to % nākamajā PTT nospiešanā līdz atlaišanai (tx versijas)"
 
 #: src/term/cmd.rs:3093
+#, fuzzy
 msgid "  txtest afsk-bk [10-150]  the same AFSK flags from the BK4829's tone generator"
-msgstr ""
+msgstr "  txtest afsk-bk [10-150]  tie paši AFSK karogi no BK4829 toņu ģeneratora"
 
 #: src/term/cmd.rs:3094
+#, fuzzy
 msgid "  txtest fsk 2400 [rc]   PRBS9 NRZ at 300-9600 Bd, +-3 kHz; gmsk 4800: BT 0.5, h 0.5"
-msgstr ""
+msgstr "  txtest fsk 2400 [rc]   PRBS9 NRZ ar 300-9600 Bd, +-3 kHz; gmsk 4800: BT 0.5, h 0.5"
 
 #: src/term/cmd.rs:3095
+#, fuzzy
 msgid "  txtest g3ruh           9600 Bd packet's scrambled NRZ (txdata.py counts the errors)"
-msgstr ""
+msgstr "  txtest g3ruh           9600 Bd paketes skremblēts NRZ (txdata.py skaita kļūdas)"
 
 #: src/term/cmd.rs:3096
+#, fuzzy
 msgid "  txtest sweep data bypass eq   REG_47 bypass, limiter off; eq flat to 5 kHz, eq8 8 kHz"
-msgstr ""
+msgstr "  txtest sweep data bypass eq   REG_47 apvads, ierobežotājs izsl.; eq līdzens līdz 5 kHz, eq8 8 kHz"
 
 #: src/term/cmd.rs:3097
+#, fuzzy
 msgid "  txtest suite           every transmit test in one key-up, 60 s (sdrsuite.py)"
-msgstr ""
+msgstr "  txtest suite           visi raidīšanas testi vienā raidījumā, 60 s (sdrsuite.py)"
 
 #: src/term/cmd.rs:3098
+#, fuzzy
 msgid "  bk rxaf 700   bk rxaf off   bench test: REG_2B 10:8 after every FM tune (RX filters)"
-msgstr ""
+msgstr "  bk rxaf 700   bk rxaf off   stenda tests: REG_2B 10:8 pēc katras FM skaņošanas (RX filtri)"
 
 #: src/term/cmd.rs:3099
+#, fuzzy
 msgid "  bk rxif 5A20  bk rxif off   bench test: REG_43 after every FM tune (RX IF width)"
-msgstr ""
+msgstr "  bk rxif 5A20  bk rxif off   stenda tests: REG_43 pēc katras FM skaņošanas (RX IF platums)"
 
 #: src/term/cmd.rs:3100
+#, fuzzy
 msgid "  bk hold 73 4692   bk hold off   bench test: up to 4 registers after every FM tune"
-msgstr ""
+msgstr "  bk hold 73 4692   bk hold off   stenda tests: līdz 4 reģistriem pēc katras FM skaņošanas"
 
 #: src/term/cmd.rs:3101
+#, fuzzy
 msgid "  meter on       meter        bench test: RX audio levels 50 Hz-12.5 kHz at 48 kHz"
-msgstr ""
+msgstr "  meter on       meter        stenda tests: RX audio līmeņi 50 Hz-12,5 kHz ar 48 kHz"
 
 #: src/term/cmd.rs:3102
+#, fuzzy
 msgid "  acars feed [N]         the ACARS list: N sample messages heard now; acars clear; acars"
-msgstr ""
+msgstr "  acars feed [N]         ACARS saraksts: N parauga ziņas tagad; acars clear; acars"
 
 #: src/term/cmd.rs:3107
+#, fuzzy
 msgid "  synthfsk 3000 4 2400 1290 10 40 70 100   bench test while keyed: 4FSK from tone 1's gain"
-msgstr ""
+msgstr "  synthfsk 3000 4 2400 1290 10 40 70 100   stenda tests raidot: 4FSK no toņa 1 pastiprinājuma"
 
 #: src/term/cmd.rs:3108
+#, fuzzy
 msgid "  fsk rx 2400 [nocrc]    bench test: the BK4829's FSK modem on the active slot; fsk, fsk off"
-msgstr ""
+msgstr "  fsk rx 2400 [nocrc]    stenda tests: BK4829 FSK modems aktīvajā slotā; fsk, fsk off"
 
 #: src/term/cmd.rs:3109
+#, fuzzy
 msgid "  fsk tx 2400 20         20 test frames at the next PTT key-up (Dry TX only; ffsk1800 ...)"
-msgstr ""
+msgstr "  fsk tx 2400 20         20 testa kadri nākamajā PTT nospiešanā (tikai Dry TX; ffsk1800 ...)"
 
 #: src/term/cmd.rs:3114
+#, fuzzy
 msgid "  The radio's own logic may rewrite a register you set (a tune, Battery Save)."
-msgstr ""
+msgstr "  Rācijas loģika var pārrakstīt jūsu iestatīto reģistru (skaņošana, Baterijas taupīšana)."
 
 #: src/term/cmd.rs:3120
+#, fuzzy
 msgid "Bench commands: mem mem32 gpio bk si bt rx mic txtest fsk, gps query|nmea|standby:"
-msgstr ""
+msgstr "Stenda komandas: mem mem32 gpio bk si bt rx mic txtest fsk, gps query|nmea|standby:"
 
 #: src/term/cmd.rs:3121
+#, fuzzy
 msgid "  not in this build; a bench build (bring-up, tx-bench) has them."
-msgstr ""
+msgstr "  nav šajā versijā; tās ir bench versijā (bring-up, tx-bench)."
 
 #: src/term/cmd.rs:3130
+#, fuzzy
 msgid "slot A|B|C [vfo] [FREQ] [MODE] [POWER] [tone T] [offset N] [split TX] [sql N] [step S] [active]"
-msgstr ""
+msgstr "slot A|B|C [vfo] [FREQ] [MODE] [POWER] [tone T] [offset N] [split TX] [sql N] [step S] [active]"
 
 #: src/term/cmd.rs:3155
+#, fuzzy
 msgid "offset: off, or MHz with a sign, e.g. -0.6"
-msgstr ""
+msgstr "offset: off vai MHz ar zīmi, piem. -0.6"
 
 #: src/term/cmd.rs:3158
+#, fuzzy
 msgid "sql: 0 to 9"
-msgstr ""
+msgstr "sql: 0–9"
 
 #: src/term/cmd.rs:3164
+#, fuzzy
 msgid "step: one of the radio's steps, e.g. 12.5kHz"
-msgstr ""
+msgstr "step: viens no rācijas soļiem, piem. 12.5kHz"
 
 #: src/term/cmd.rs:3167
+#, fuzzy
 msgid "split: the TX frequency in MHz"
-msgstr ""
+msgstr "split: TX frekvence MHz"
 
 #: src/term/line.rs:508
 msgid "Paste satellites: a TLE (name, line 1, line 2) or OMM CSV lines. One with a catalogue number\r\nheld gets the new elements; another is added. It ends at \"end\" or Ctrl-D; Ctrl-C stops.\r\n\r\n"
@@ -3405,46 +4090,55 @@ msgstr ""
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:21
+#, fuzzy
 msgid "Headsets and speakers: search, connect, volume."
-msgstr ""
+msgstr "Austiņas un skaļruņi: meklēt, savienot, skaļums."
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:28
+#, fuzzy
 msgid "The Bluetooth module on or off (also 0 9 2 1)."
-msgstr ""
+msgstr "Bluetooth modulis iesl. vai izsl. (arī 0 9 2 1)."
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:29
+#, fuzzy
 msgid "Search, then Push on a device to connect."
-msgstr ""
+msgstr "Meklējiet, tad Push uz ierīces, lai savienotu."
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:30
+#, fuzzy
 msgid "Devices connected before: connect or forget."
-msgstr ""
+msgstr "Agrāk savienotās ierīces: savienot vai aizmirst."
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:31
+#, fuzzy
 msgid "Drop the connected headset or speaker."
-msgstr ""
+msgstr "Atvienot pievienotās austiņas vai skaļruni."
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:32
+#, fuzzy
 msgid "The headset's level: 1 to 5."
-msgstr ""
+msgstr "Austiņu līmenis: 1–5."
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:33
+#, fuzzy
 msgid "The headset mic's level: 1 to 6."
-msgstr ""
+msgstr "Austiņu mikrofona līmenis: 1–6."
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:34
+#, fuzzy
 msgid "One at a time: a phone or PC app, or a headset or speaker."
-msgstr ""
+msgstr "Pa vienam: tālruņa vai PC lietotne, vai austiņas vai skaļrunis."
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:35
+#, fuzzy
 msgid "On: a connected headset's PTT button transmits."
-msgstr ""
+msgstr "Iesl.: pievienoto austiņu PTT poga raida."
 

@@ -47,7 +47,7 @@ msgstr "nimi: ainult prinditavad ASCII"
 #: src/link.rs:2212
 #, fuzzy
 msgid "zone: no such zone"
-msgstr "tsoon: sellist tsooni pole"
+msgstr "tsoon: sellist pole"
 
 #: src/link.rs:2222
 #, fuzzy
@@ -67,7 +67,7 @@ msgstr "nimi: 1–16 prinditavat märki"
 #: src/link.rs:2271
 #, fuzzy
 msgid "resume out of range"
-msgstr "jätkamine vahemikust väljas"
+msgstr "jätkamine piiridest väljas"
 
 #: src/link.rs:2275
 #, fuzzy
@@ -322,7 +322,7 @@ msgstr "vahemikus kanaleid pole"
 #: src/screens/advanced.rs:46
 #, fuzzy
 msgid "Watch, resume, priority, ranges, skips."
-msgstr "Jälgimine, jätkamine, eelistus, vahemikud, vahelejätud."
+msgstr "Jälgimine, jätkamine, eelistus, vahemikud, välja jätta."
 
 #: src/screens/advanced.rs:47
 #, fuzzy
@@ -423,7 +423,7 @@ msgstr "Aktiivne pesa läheb sellele"
 #: src/screens/browse.rs:54
 #, fuzzy
 msgid "Left out of every scan"
-msgstr "Jäetakse kõigist skaneeringutest välja"
+msgstr "Skaneerimisel vahele jäetud"
 
 #: src/screens/browse.rs:55
 #, fuzzy
@@ -450,7 +450,7 @@ msgstr "taas skaneeringus"
 #: src/screens/browse.rs:332
 #, fuzzy
 msgid "skipped in scans"
-msgstr "skaneerimisel vahele jäetud"
+msgstr "skaneerimisel vahel"
 
 #: src/screens/browse.rs:339
 #, fuzzy
@@ -524,2876 +524,3561 @@ msgid "Every channel on this band"
 msgstr "Kõik selle riba kanalid"
 
 #: src/ui/rm08/browse.rs:196
+#, fuzzy
 msgid "Knob picks the zone; OK moves it"
-msgstr ""
+msgstr "Nupp valib tsooni; OK liigutab"
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/browse.rs:196
+#, fuzzy
 msgctxt "rm08"
 msgid "Knob picks the zone; Push or MENU moves it"
-msgstr ""
+msgstr "Nupp valib tsooni; Push või MENU liigutab"
 
 #: src/ui/rm08/browse.rs:197
+#, fuzzy
 msgid "Knob steps 1, left and right 10; OK sets it"
-msgstr ""
+msgstr "Nupp 1 kaupa, vasak/parem 10; OK seab"
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/browse.rs:197
+#, fuzzy
 msgctxt "rm08"
 msgid "Knob steps 1, BAND 10 up; Push or MENU sets it"
-msgstr ""
+msgstr "Nupp 1 kaupa, BAND 10; Push või MENU seab"
 
 #: src/screens/confirm.rs:83
+#, fuzzy
 msgid "Every setting and the PIN, channels, zones, range presets, the home channel, messages, the event log, waypoints. Setup runs again."
-msgstr ""
+msgstr "Kõik seaded ja PIN, kanalid, tsoonid, vahemike eelseaded, kodukanal, sõnumid, sündmuste logi, teekonnapunktid. Seadistus algab uuesti."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/confirm.rs:83
+#, fuzzy
 msgctxt "rm08"
 msgid "Settings, PIN, channels, zones, ranges, messages, event log, home channel, waypoints. Setup runs again."
-msgstr ""
+msgstr "Seaded, PIN, kanalid, tsoonid, vahemikud, sõnumid, logi, kodukanal, punktid. Seadistus uuesti."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/confirm.rs:83
+#, fuzzy
 msgctxt "xl"
 msgid "Every setting and the PIN, channels, zones, ranges, home channel, messages, event log, waypoints. Setup runs again."
-msgstr ""
+msgstr "Seaded, PIN, kanalid, tsoonid, vahemikud, kodukanal, sõnumid, logi, punktid. Seadistus uuesti."
 
 #: src/screens/confirm.rs:84
+#, fuzzy
 msgid "Calibration, the SSB patch, the bootloader."
-msgstr ""
+msgstr "Kalibreering, SSB paik, alglaadur."
 
 #: src/screens/confirm.rs:87
+#, fuzzy
 msgid "Every other channel, and the zone it was in."
-msgstr ""
+msgstr "Kõik teised kanalid ja nende tsoon."
 
 #: src/screens/confirm.rs:88
+#, fuzzy
 msgid "Its channels: they move to no zone and stay in All."
-msgstr ""
+msgstr "Selle kanalid: jäävad tsoonita ja loendisse Kõik."
 
 #: src/screens/confirm.rs:89
+#, fuzzy
 msgid "Its skipped frequencies too."
-msgstr ""
+msgstr "Ka selle vahelejäetud sagedused."
 
 #: src/screens/confirm.rs:89
+#, fuzzy
 msgid "Every other range preset, and the channels."
-msgstr ""
+msgstr "Kõik teised vahemike eelseaded ja kanalid."
 
 #: src/screens/confirm.rs:90
+#, fuzzy
 msgid "The channels and frequencies themselves, and the range presets."
-msgstr ""
+msgstr "Kanalid ja sagedused ise ning vahemike eelseaded."
 
 #: src/screens/confirm.rs:91
+#, fuzzy
 msgid "The HF VFOs and your channels."
-msgstr ""
+msgstr "HF VFO-d ja sinu kanalid."
 
 #: src/screens/confirm.rs:92
+#, fuzzy
 msgid "The RX tone is already set. BACK leaves TX as it is."
-msgstr ""
+msgstr "RX toon on juba seatud. BACK jätab TX nagu on."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/confirm.rs:92
+#, fuzzy
 msgctxt "rm08"
 msgid "The RX tone is already set. EXIT leaves TX as it is."
-msgstr ""
+msgstr "RX toon on juba seatud. EXIT jätab TX nagu on."
 
 #: src/screens/confirm.rs:95
+#, fuzzy
 msgid "Ferrite's record of it. It changed since Ferrite first read it: another firmware may have written it."
-msgstr ""
+msgstr "Ferrite'i kirje sellest. Muutunud pärast esimest lugemist: võib-olla kirjutas teine püsivara."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/confirm.rs:95
+#, fuzzy
 msgctxt "xl"
 msgid "Ferrite's record of it: another firmware may have changed it since."
-msgstr ""
+msgstr "Ferrite'i kirje: võib-olla muutis teine püsivara."
 
 #: src/screens/confirm.rs:96
+#, fuzzy
 msgid "The calibration, read only. Each value is checked first: it is used only if all of them pass."
-msgstr ""
+msgstr "Kalibreering, ainult lugemiseks. Iga väärtust kontrollitakse: kasutatakse vaid siis, kui kõik sobivad."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/confirm.rs:96
+#, fuzzy
 msgctxt "rm08"
 msgid "The calibration, read only, used only if all checks pass."
-msgstr ""
+msgstr "Kalibreering, ainult lugeda, kasutusel, kui kõik kontrollid sobivad."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/confirm.rs:96
+#, fuzzy
 msgctxt "xl"
 msgid "The calibration, read only, used only if every value passes its check."
-msgstr ""
+msgstr "Kalibreering, ainult lugeda, kasutusel, kui kõik väärtused sobivad."
 
 #: src/screens/confirm.rs:101
+#, fuzzy
 msgid "The VFO's frequency and settings: the channel's take their place."
-msgstr ""
+msgstr "VFO sagedus ja seaded: kanali omad asendavad need."
 
 #: src/screens/confirm.rs:102
+#, fuzzy
 msgid "The channel, untouched: V/M goes back to it."
-msgstr ""
+msgstr "Kanal puutumata: V/M läheb tagasi."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/confirm.rs:102
+#, fuzzy
 msgctxt "rm08"
 msgid "The channel; V/M: back to it."
-msgstr ""
+msgstr "Kanal; V/M: tagasi."
 
 #: src/screens/confirm.rs:172
+#, fuzzy
 msgid "cleared"
-msgstr ""
+msgstr "tühjendatud"
 
 #: src/screens/confirm.rs:212
+#, fuzzy
 msgid "in the channel"
-msgstr ""
+msgstr "kanalis"
 
 #: src/screens/contacts.rs:294
+#, fuzzy
 msgid "none selected"
-msgstr ""
+msgstr "midagi pole valitud"
 
 #: src/screens/contacts.rs:305
+#, fuzzy
 msgid "deleted"
-msgstr ""
+msgstr "kustutatud"
 
 #: src/screens/contacts.rs:305
+#, fuzzy
 msgid "not deleted"
-msgstr ""
+msgstr "pole kustutatud"
 
 #: src/screens/contacts.rs:307
+#, fuzzy
 msgid "nothing selected"
-msgstr ""
+msgstr "midagi pole valitud"
 
 #: src/screens/contacts.rs:331
+#, fuzzy
 msgid "like VE3KPW-9"
-msgstr ""
+msgstr "nt VE3KPW-9"
 
 #: src/screens/contacts.rs:342
+#, fuzzy
 msgid "delete one first"
-msgstr ""
+msgstr "kustuta enne üks"
 
 #: src/screens/dtmf.rs:55
+#, fuzzy
 msgid "type digits first"
-msgstr ""
+msgstr "enne numbrid"
 
 #: src/screens/dtmf.rs:76
+#, fuzzy
 msgid "all 16 are used"
-msgstr ""
+msgstr "kõik 16 on kasutusel"
 
 #: src/screens/dtmf.rs:182
+#, fuzzy
 msgid "OK opens one; # names it; * clears it."
-msgstr ""
+msgstr "OK avab; # nimetab; * tühjendab."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/dtmf.rs:182
+#, fuzzy
 msgctxt "rm08"
 msgid "Push: open, # name, * clear"
-msgstr ""
+msgstr "Push: ava, # nimi, * tühjenda"
 
 #: src/screens/dtmf.rs:218
+#, fuzzy
 msgid "Hold 1-4 for A-D. Hold MENU keeps it as a memory."
-msgstr ""
+msgstr "Hoia 1-4: A-D. Hoia MENU: salvesta mällu."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/dtmf.rs:218
+#, fuzzy
 msgctxt "rm08"
 msgid "Hold 1-4 for A-D. Hold Push or MENU: save it."
-msgstr ""
+msgstr "Hoia 1-4: A-D. Hoia Push või MENU: salvesta."
 
 #: src/screens/entry.rs:569
+#, fuzzy
 msgid "0.15 to 64 MHz"
-msgstr ""
+msgstr "0,15–64 MHz"
 
 #: src/screens/entry.rs:590
+#, fuzzy
 msgid "10 kHz to 100 MHz"
-msgstr ""
+msgstr "10 kHz–100 MHz"
 
 #: src/screens/entry.rs:752
+#, fuzzy
 msgid "The point comes after 3 digits; * types it, * again enters (52*525*)."
-msgstr ""
+msgstr "Punkt tuleb 3 numbri järel; * sisestab, uuesti * kinnitab (52*525*)."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/entry.rs:752
+#, fuzzy
 msgctxt "xl"
 msgid "The point comes by itself; * types it, * again enters."
-msgstr ""
+msgstr "Punkt tuleb ise; * sisestab, uuesti * kinnitab."
 
 #: src/screens/entry.rs:753
+#, fuzzy
 msgid "Type the channel number, then OK."
-msgstr ""
+msgstr "Sisesta kanali number, siis OK."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/entry.rs:753
+#, fuzzy
 msgctxt "rm08"
 msgid "Type the channel number, then Push or MENU."
-msgstr ""
+msgstr "Sisesta kanali number, siis Push või MENU."
 
 #: src/screens/entry.rs:754
+#, fuzzy
 msgid "The repeater offset in MHz: 7*6 is 7.6. Up makes it +, Down -; OK keeps it."
-msgstr ""
+msgstr "Repiiteri nihe MHz: 7*6 on 7,6. Up teeb +, Down -; OK jätab."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/entry.rs:754
+#, fuzzy
 msgctxt "rm08"
 msgid "The repeater offset in MHz: 7*6 is 7.6. Up makes it +, Down -; Push or MENU keeps it."
-msgstr ""
+msgstr "Repiiteri nihe MHz: 7*6 on 7,6. Up teeb +, Down -; Push või MENU jätab."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/entry.rs:754
+#, fuzzy
 msgctxt "xl"
 msgid "In MHz: 7*6 is 7.6. Up makes it +, Down -; OK keeps it."
-msgstr ""
+msgstr "MHz: 7*6 on 7,6. Up +, Down -; OK jätab."
 
 #: src/screens/entry.rs:755
+#, fuzzy
 msgid "Transmit here whatever RX is on. OK or * keeps it; BACK keeps the old shift."
-msgstr ""
+msgstr "Saada siin, mis tahes RX. OK või * jätab; BACK jätab vana nihke."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/entry.rs:755
+#, fuzzy
 msgctxt "rm08"
 msgid "Transmit here whatever RX is on. Push, MENU or * keeps it; EXIT keeps the old shift."
-msgstr ""
+msgstr "Saada siin, mis tahes RX. Push, MENU või * jätab; EXIT jätab vana nihke."
 
 #: src/screens/entry.rs:756
+#, fuzzy
 msgid "* is the point, then * or OK keeps it. BACK deletes."
-msgstr ""
+msgstr "* on punkt, siis * või OK jätab. BACK kustutab."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/entry.rs:756
+#, fuzzy
 msgctxt "rm08"
 msgid "* is the point, then *, Push or MENU keeps it. EXIT deletes."
-msgstr ""
+msgstr "* on punkt, siis *, Push või MENU jätab. EXIT kustutab."
 
 #: src/screens/fm.rs:12
+#, fuzzy
 msgid "Tuning step: 50, 100 or 200 kHz."
-msgstr ""
+msgstr "Häälestussamm: 50, 100 või 200 kHz."
 
 #: src/screens/fm.rs:13
+#, fuzzy
 msgid "Automatic gain, or a fixed gain."
-msgstr ""
+msgstr "Automaatne või fikseeritud võimendus."
 
 #: src/screens/fm.rs:14
+#, fuzzy
 msgid "Slots keep watching; one opening interrupts."
-msgstr ""
+msgstr "Pesad jälgivad edasi; avanemine katkestab."
 
 #: src/screens/fm.rs:15
+#, fuzzy
 msgid "End the broadcast after a time."
-msgstr ""
+msgstr "Lõpeta saade aja möödudes."
 
 #: src/screens/gps.rs:110
+#, fuzzy
 msgid "here"
-msgstr ""
+msgstr "siin"
 
 #: src/screens/gps.rs:114
+#, fuzzy
 msgid "can't mark here"
-msgstr ""
+msgstr "siia ei saa märkida"
 
 #: src/screens/groups.rs:86
+#, fuzzy
 msgid "Plain log on the cable at power on."
-msgstr ""
+msgstr "Lihtne logi kaablis sisselülitamisel."
 
 #: src/screens/groups.rs:153
+#, fuzzy
 msgid "Which slots are heard besides the active one."
-msgstr ""
+msgstr "Millised pesad on kuulda peale aktiivse."
 
 #: src/screens/groups.rs:154
+#, fuzzy
 msgid "When a stopped scan moves on."
-msgstr ""
+msgstr "Millal peatunud skaneerimine jätkub."
 
 #: src/screens/groups.rs:155
+#, fuzzy
 msgid "Look at the priority channels."
-msgstr ""
+msgstr "Vaata eelistuskanaleid."
 
 #: src/screens/groups.rs:156
+#, fuzzy
 msgid "Named ranges to scan."
-msgstr ""
+msgstr "Nimega skaneerimisvahemikud."
 
 #: src/screens/groups.rs:157
+#, fuzzy
 msgid "Frequencies * skipped in this scan."
-msgstr ""
+msgstr "Selles skaneeringus *-ga vahele jäetud."
 
 #: src/screens/groups.rs:158
+#, fuzzy
 msgid "VHF and UHF at once. Pauses Watch; more battery."
-msgstr ""
+msgstr "VHF ja UHF korraga. Peatab jälgimise; rohkem akut."
 
 #: src/screens/groups.rs:159
+#, fuzzy
 msgid "Pause time, direction, scan inputs, return to."
-msgstr ""
+msgstr "Paus, suund, skaneerimise allikad, tagasi kuhu."
 
 #: src/screens/groups.rs:162
+#, fuzzy
 msgid "Zones, all channels, nearby, recent."
-msgstr ""
+msgstr "Tsoonid, kõik kanalid, lähedal, hiljutised."
 
 #: src/screens/groups.rs:163
+#, fuzzy
 msgid "Frequency, shift, tone, name."
-msgstr ""
+msgstr "Sagedus, nihe, toon, nimi."
 
 #: src/screens/groups.rs:164
+#, fuzzy
 msgid "Name, scan options, priority channels."
-msgstr ""
+msgstr "Nimi, skaneerimise valikud, eelistuskanalid."
 
 #: src/screens/groups.rs:165
+#, fuzzy
 msgid "Name, number or frequency on home."
-msgstr ""
+msgstr "Nimi, number või sagedus avalehel."
 
 #: src/screens/groups.rs:166
+#, fuzzy
 msgid "Channels this near to you, nearest first (GPS or 0 6 9)."
-msgstr ""
+msgstr "Nii lähedal kanalid, lähim enne (GPS või 0 6 9)."
 
 #: src/screens/groups.rs:167
+#, fuzzy
 msgid "Step, AGC, radio monitor, sleep timer."
-msgstr ""
+msgstr "Samm, AGC, raadio jälgimine, unetaimer."
 
 #: src/screens/groups.rs:170
+#, fuzzy
 msgid "Bars, step, speed, trigger, waterfall."
-msgstr ""
+msgstr "Tulbad, samm, kiirus, päästik, kosk."
 
 #: src/screens/groups.rs:171
+#, fuzzy
 msgid "Find a nearby transmitter's frequency."
-msgstr ""
+msgstr "Leia lähedase saatja sagedus."
 
 #: src/screens/groups.rs:172
+#, fuzzy
 msgid "Below 64 MHz. Everything else pauses."
-msgstr ""
+msgstr "Alla 64 MHz. Kõik muu peatub."
 
 #: src/screens/groups.rs:173
+#, fuzzy
 msgid "Repeat one slot's band on another's."
-msgstr ""
+msgstr "Korda ühe pesa riba teisel."
 
 #: src/screens/groups.rs:174
+#, fuzzy
 msgid "Find the CTCSS or DCS in use."
-msgstr ""
+msgstr "Leia kasutusel CTCSS või DCS."
 
 #: src/screens/groups.rs:175
+#, fuzzy
 msgid "Passes, pointing and Doppler for FM satellites."
-msgstr ""
+msgstr "Ülelennud, suunamine ja Doppler FM-satelliitidele."
 
 #: src/screens/groups.rs:176
+#, fuzzy
 msgid "Receive and send pictures."
-msgstr ""
+msgstr "Võta vastu ja saada pilte."
 
 #: src/screens/groups.rs:177
+#, fuzzy
 msgid "Aircraft data messages (on trial)."
-msgstr ""
+msgstr "Lennukite andmesõnumid (katsetusel)."
 
 #: src/screens/groups.rs:181
+#, fuzzy
 msgid "Every decode and alert."
-msgstr ""
+msgstr "Iga dekodeering ja hoiatus."
 
 #: src/screens/groups.rs:182
+#, fuzzy
 msgid "Pager frequency and capcode filter."
-msgstr ""
+msgstr "Piipari sagedus ja capcode filter."
 
 #: src/screens/groups.rs:183
+#, fuzzy
 msgid "DTMF digits heard, on the slot's card."
-msgstr ""
+msgstr "Kuuldud DTMF-numbrid pesa kaardil."
 
 #: src/screens/groups.rs:184
+#, fuzzy
 msgid "A 3 s toast for each decode."
-msgstr ""
+msgstr "3 s teade iga dekodeeringu kohta."
 
 #: src/screens/groups.rs:185
+#, fuzzy
 msgid "SAME and your location codes."
-msgstr ""
+msgstr "SAME ja sinu asukoha koodid."
 
 #: src/screens/groups.rs:186
+#, fuzzy
 msgid "A repeater's Morse ID on the card. Uses more battery."
-msgstr ""
+msgstr "Repiiteri morse-ID kaardil. Kulutab rohkem akut."
 
 #: src/screens/groups.rs:187
+#, fuzzy
 msgid "The signal level, big, with its peak and history."
-msgstr ""
+msgstr "Signaali tase, suurelt, tipu ja ajalooga."
 
 #: src/screens/groups.rs:188
+#, fuzzy
 msgid "APRS messages to you: a card over home, or a 3 s toast."
-msgstr ""
+msgstr "APRS-sõnumid sulle: kaart avalehel või 3 s teade."
 
 #: src/screens/groups.rs:191
+#, fuzzy
 msgid "Stations heard, newest first."
-msgstr ""
+msgstr "Kuuldud jaamad, uusim enne."
 
 #: src/screens/groups.rs:192
+#, fuzzy
 msgid "Messages sent to you and by you."
-msgstr ""
+msgstr "Sulle ja sinu saadetud sõnumid."
 
 #: src/screens/groups.rs:193
+#, fuzzy
 msgid "Off, Tracker (beacons only), On, KISS or Pager."
-msgstr ""
+msgstr "Off, Tracker (ainult majakad), On, KISS või Pager."
 
 #: src/screens/groups.rs:194
+#, fuzzy
 msgid "OK types it; # the region's."
-msgstr ""
+msgstr "OK sisestab; # piirkonna oma."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:194
+#, fuzzy
 msgctxt "rm08"
 msgid "Push or MENU types it; # the region's."
-msgstr ""
+msgstr "Push või MENU sisestab; # piirkonna oma."
 
 #: src/screens/groups.rs:195
+#, fuzzy
 msgid "SSID, symbol, comment, position."
-msgstr ""
+msgstr "SSID, sümbol, kommentaar, asukoht."
 
 #: src/screens/groups.rs:196
+#, fuzzy
 msgid "When to beacon: manual, timed, smart."
-msgstr ""
+msgstr "Millal majakat saata: käsitsi, ajastatud, nutikalt."
 
 #: src/screens/groups.rs:197
+#, fuzzy
 msgid "Relay others' packets."
-msgstr ""
+msgstr "Edasta teiste pakette."
 
 #: src/screens/groups.rs:199
+#, fuzzy
 msgid "Where 0 5 3's KISS goes: cable or Bluetooth."
-msgstr ""
+msgstr "Kuhu läheb 0 5 3 KISS: kaabel või Bluetooth."
 
 #: src/screens/groups.rs:200
+#, fuzzy
 msgid "Path, TX delay and level, FX.25."
-msgstr ""
+msgstr "Tee, TX viide ja tase, FX.25."
 
 #: src/screens/groups.rs:203
+#, fuzzy
 msgid "Off, Auto (when needed) or On."
-msgstr ""
+msgstr "Off, Auto (vajadusel) või On."
 
 #: src/screens/groups.rs:204
+#, fuzzy
 msgid "Fix, satellites, position, grid."
-msgstr ""
+msgstr "Fiks, satelliidid, asukoht, lokaator."
 
 #: src/screens/groups.rs:205
+#, fuzzy
 msgid "Decimal, DDM, DMS or grid square."
-msgstr ""
+msgstr "Kümnend, DDM, DMS või lokaatoriruut."
 
 #: src/screens/groups.rs:206
+#, fuzzy
 msgid "Distance, altitude and speed units."
-msgstr ""
+msgstr "Kauguse, kõrguse ja kiiruse ühikud."
 
 #: src/screens/groups.rs:207
+#, fuzzy
 msgid "The clock's offset from UTC."
-msgstr ""
+msgstr "Kella nihe UTC suhtes."
 
 #: src/screens/groups.rs:208
+#, fuzzy
 msgid "12 or 24 h, from GPS; OK sets it by hand."
-msgstr ""
+msgstr "12 või 24 h, GPS-ist; OK seab käsitsi."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:208
+#, fuzzy
 msgctxt "rm08"
 msgid "12 or 24 h, from GPS; Push or MENU sets it by hand."
-msgstr ""
+msgstr "12 või 24 h, GPS-ist; Push või MENU seab käsitsi."
 
 #: src/screens/groups.rs:209
+#, fuzzy
 msgid "Marked places; go to one."
-msgstr ""
+msgstr "Märgitud kohad; mine ühte."
 
 #: src/screens/groups.rs:210
+#, fuzzy
 msgid "GPS off while receiving, transmitting or both."
-msgstr ""
+msgstr "GPS väljas vastuvõtul, saatel või mõlemal."
 
 #: src/screens/groups.rs:211
+#, fuzzy
 msgid "Used when there is no fix."
-msgstr ""
+msgstr "Kasutatakse, kui fiksi pole."
 
 #: src/screens/groups.rs:214
+#, fuzzy
 msgid "Dark, daylight, night red, cyberpunk or colour."
-msgstr ""
+msgstr "Tume, päeva, öine punane, cyberpunk või värviline."
 
 #: src/screens/groups.rs:215
+#, fuzzy
 msgid "What home shows."
-msgstr ""
+msgstr "Mida avaleht näitab."
 
 #: src/screens/groups.rs:216
+#, fuzzy
 msgid "S-meter, power-on message, boot screen, airband 8.33 kHz names."
-msgstr ""
+msgstr "S-meeter, käivitussõnum, alglaadimisekraan, lennuriba 8,33 kHz nimed."
 
 #: src/screens/groups.rs:217
+#, fuzzy
 msgid "Timeout, brightness, wake, dim."
-msgstr ""
+msgstr "Ajalimiit, heledus, äratus, hämardus."
 
 #: src/screens/groups.rs:218
+#, fuzzy
 msgid "Key beep, volume, alert tones."
-msgstr ""
+msgstr "Klahvipiiks, helitugevus, hoiatustoonid."
 
 #: src/screens/groups.rs:219
+#, fuzzy
 msgid "And a flash while the screen is dark."
-msgstr ""
+msgstr "Ja välgatus, kui ekraan on tume."
 
 #: src/screens/groups.rs:220
+#, fuzzy
 msgid "Battery Save, Low Power Mode."
-msgstr ""
+msgstr "Akusääst, Säästurežiim."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:220
+#, fuzzy
 msgctxt "rm08"
 msgid "None here: it runs on its supply."
-msgstr ""
+msgstr "Siin pole: töötab toiteallikast."
 
 #: src/screens/groups.rs:221
+#, fuzzy
 msgid "Off after a time without key or signal."
-msgstr ""
+msgstr "Lülitub välja, kui pole klahvi ega signaali."
 
 #: src/screens/groups.rs:222
+#, fuzzy
 msgid "An idle menu returns home."
-msgstr ""
+msgstr "Jõude menüü läheb avalehele."
 
 #: src/screens/groups.rs:225
+#, fuzzy
 msgid "Transmit stops after this; a beep says so."
-msgstr ""
+msgstr "Pärast seda saade peatub; piiks annab teada."
 
 #: src/screens/groups.rs:226
+#, fuzzy
 msgid "Voice-operated transmit."
-msgstr ""
+msgstr "Häälega juhitav saade."
 
 #: src/screens/groups.rs:227
+#, fuzzy
 msgid "The radio's mic and a speaker mic, each its own."
-msgstr ""
+msgstr "Raadio mikker ja kõlarmikker, kumbki oma."
 
 #: src/screens/groups.rs:228
+#, fuzzy
 msgid "A short tone as you let go of PTT."
-msgstr ""
+msgstr "Lühike toon PTT vabastamisel."
 
 #: src/screens/groups.rs:229
+#, fuzzy
 msgid "Dialer, memories, timing."
-msgstr ""
+msgstr "Valija, mälud, ajastus."
 
 #: src/screens/groups.rs:230
+#, fuzzy
 msgid "Your callsign, and CW ID."
-msgstr ""
+msgstr "Sinu kutsung ja CW ID."
 
 #: src/screens/groups.rs:231
+#, fuzzy
 msgid "For new channels and the VFO."
-msgstr ""
+msgstr "Uutele kanalitele ja VFO-le."
 
 #: src/screens/groups.rs:232
+#, fuzzy
 msgid "Subtone level, tail, Extend TX, Dry TX, audio filters."
-msgstr ""
+msgstr "Alamtooni tase, saba, Extend TX, Dry TX, helifiltrid."
 
 #: src/screens/groups.rs:235
+#, fuzzy
 msgid "Auto lock, key test, shortcuts, PTT B."
-msgstr ""
+msgstr "Autolukk, klahvitest, otseteed, PTT B."
 
 #: src/screens/groups.rs:236
+#, fuzzy
 msgid "Bluetooth, link status, cable port."
-msgstr ""
+msgstr "Bluetooth, ühenduse olek, kaabliport."
 
 #: src/screens/groups.rs:237
+#, fuzzy
 msgid "PIN lock, channel-only mode, PIN."
-msgstr ""
+msgstr "PIN-lukk, ainult kanalite režiim, PIN."
 
 #: src/screens/groups.rs:238
+#, fuzzy
 msgid "Your amateur bands and defaults."
-msgstr ""
+msgstr "Sinu amatöörribad ja vaikesätted."
 
 #: src/screens/groups.rs:239
+#, fuzzy
 msgid "Decided by the chip as stock, or in software."
-msgstr ""
+msgstr "Otsustab kiip nagu tehases või tarkvara."
 
 #: src/screens/groups.rs:240
+#, fuzzy
 msgid "USB, LSB and CW in HF mode."
-msgstr ""
+msgstr "USB, LSB ja CW HF-režiimis."
 
 #: src/screens/groups.rs:241
+#, fuzzy
 msgid "Run setup again, reset settings."
-msgstr ""
+msgstr "Käivita seadistus uuesti, lähtesta seaded."
 
 #: src/screens/groups.rs:242
+#, fuzzy
 msgid "Version, identity, checks, battery."
-msgstr ""
+msgstr "Versioon, identiteet, kontrollid, aku."
 
 #: src/screens/groups.rs:243
+#, fuzzy
 msgid "Squelch, calibration, terminal colour, MCU clock."
-msgstr ""
+msgstr "Müralukk, kalibreering, terminali värv, MCU takt."
 
 #: src/screens/groups.rs:253
+#, fuzzy
 msgid "# on home pauses watch this long."
-msgstr ""
+msgstr "# avalehel peatab jälgimise nii kauaks."
 
 #: src/screens/groups.rs:254
+#, fuzzy
 msgid "Scan up or down."
-msgstr ""
+msgstr "Skaneeri üles või alla."
 
 #: src/screens/groups.rs:255
+#, fuzzy
 msgid "Also a channel's TX frequency."
-msgstr ""
+msgstr "Ka kanali TX-sagedus."
 
 #: src/screens/groups.rs:256
+#, fuzzy
 msgid "Where a stopped scan returns."
-msgstr ""
+msgstr "Kuhu peatunud skaneerimine naaseb."
 
 #: src/screens/groups.rs:259
+#, fuzzy
 msgid "Tuning step."
-msgstr ""
+msgstr "Häälestussamm."
 
 #: src/screens/groups.rs:260
+#, fuzzy
 msgid "Auto, or a fixed gain: 1 the most, 10 the least."
-msgstr ""
+msgstr "Auto või fikseeritud: 1 suurim, 10 väikseim."
 
 #: src/screens/groups.rs:261
+#, fuzzy
 msgid "A slot opening interrupts the broadcast."
-msgstr ""
+msgstr "Pesa avanemine katkestab saate."
 
 #: src/screens/groups.rs:265
+#, fuzzy
 msgid "Bars across; span is bars x step."
-msgstr ""
+msgstr "Tulbad üle; laius = tulbad x samm."
 
 #: src/screens/groups.rs:266
+#, fuzzy
 msgid "Distance between bars."
-msgstr ""
+msgstr "Tulpade vahe."
 
 #: src/screens/groups.rs:267
+#, fuzzy
 msgid "Time on each point."
-msgstr ""
+msgstr "Aeg igas punktis."
 
 #: src/screens/groups.rs:268
+#, fuzzy
 msgid "Over the line: monitor or log."
-msgstr ""
+msgstr "Üle joone: kuula või logi."
 
 #: src/screens/groups.rs:269
+#, fuzzy
 msgid "History under the scope."
-msgstr ""
+msgstr "Ajalugu spektri all."
 
 #: src/screens/groups.rs:270
+#, fuzzy
 msgid "Sweep around the active slot. Home: hold 1."
-msgstr ""
+msgstr "Pühi aktiivse pesa ümber. Avalehel: hoia 1."
 
 #: src/screens/groups.rs:273
+#, fuzzy
 msgid "Pages heard, newest first."
-msgstr ""
+msgstr "Kuuldud piipariteated, uusim enne."
 
 #: src/screens/groups.rs:274
+#, fuzzy
 msgid "Pager mode: takes slot C from APRS."
-msgstr ""
+msgstr "Piiparirežiim: võtab pesa C APRS-ilt."
 
 #: src/screens/groups.rs:275
+#, fuzzy
 msgid "The pager channel, any baud; OK types it."
-msgstr ""
+msgstr "Piiparikanal, mis tahes boodi; OK sisestab."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:275
+#, fuzzy
 msgctxt "rm08"
 msgid "The pager channel, any baud; Push or MENU types it."
-msgstr ""
+msgstr "Piiparikanal, mis tahes boodi; Push või MENU sisestab."
 
 #: src/screens/groups.rs:276
+#, fuzzy
 msgid "Only this capcode: OK types it, # clears it."
-msgstr ""
+msgstr "Ainult see capcode: OK sisestab, # tühjendab."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:276
+#, fuzzy
 msgctxt "rm08"
 msgid "Only this capcode: Push or MENU types it, # clears it."
-msgstr ""
+msgstr "Ainult see capcode: Push või MENU sisestab, # tühjendab."
 
 #: src/screens/groups.rs:277
+#, fuzzy
 msgid "The channel's baud: ham paging is 1200."
-msgstr ""
+msgstr "Kanali boodikiirus: amatööride piipar on 1200."
 
 #: src/screens/groups.rs:278
+#, fuzzy
 msgid "Only pages from capcodes with a name."
-msgstr ""
+msgstr "Ainult nimega capcode'ide teated."
 
 #: src/screens/groups.rs:281
+#, fuzzy
 msgid "Decode weather alerts."
-msgstr ""
+msgstr "Dekodeeri ilmahoiatusi."
 
 #: src/screens/groups.rs:282
+#, fuzzy
 msgid "Up to 8 FIPS or CLC codes."
-msgstr ""
+msgstr "Kuni 8 FIPS- või CLC-koodi."
 
 #: src/screens/groups.rs:285
+#, fuzzy
 msgid "0-15 after your callsign."
-msgstr ""
+msgstr "0-15 pärast sinu kutsungit."
 
 #: src/screens/groups.rs:286
+#, fuzzy
 msgid "Your map symbol."
-msgstr ""
+msgstr "Sinu kaardisümbol."
 
 #: src/screens/groups.rs:287
+#, fuzzy
 msgid "Up to 40 characters."
-msgstr ""
+msgstr "Kuni 40 märki."
 
 #: src/screens/groups.rs:288
+#, fuzzy
 msgid "GPS, or always the fixed position."
-msgstr ""
+msgstr "GPS või alati fikseeritud asukoht."
 
 #: src/screens/groups.rs:289
+#, fuzzy
 msgid "Used without GPS."
-msgstr ""
+msgstr "Kasutatakse ilma GPS-ita."
 
 #: src/screens/groups.rs:290
+#, fuzzy
 msgid "Digits dropped from your position."
-msgstr ""
+msgstr "Asukohast ära jäetud numbrid."
 
 #: src/screens/groups.rs:291
+#, fuzzy
 msgid "Short beacons with a status."
-msgstr ""
+msgstr "Lühikesed majakad olekuga."
 
 #: src/screens/groups.rs:294
+#, fuzzy
 msgid "Manual, timed or smart."
-msgstr ""
+msgstr "Käsitsi, ajastatud või nutikas."
 
 #: src/screens/groups.rs:295
+#, fuzzy
 msgid "Beacon after you talk."
-msgstr ""
+msgstr "Majakas pärast rääkimist."
 
 #: src/screens/groups.rs:296
+#, fuzzy
 msgid "Beacon and message power."
-msgstr ""
+msgstr "Majaka ja sõnumite võimsus."
 
 #: src/screens/groups.rs:297
+#, fuzzy
 msgid "Battery, temperature, power in the comment."
-msgstr ""
+msgstr "Aku, temperatuur, võimsus kommentaaris."
 
 #: src/screens/groups.rs:298
+#, fuzzy
 msgid "How often timed beacons carry your beacon text."
-msgstr ""
+msgstr "Kui tihti ajastatud majakad kannavad sinu teksti."
 
 #: src/screens/groups.rs:299
+#, fuzzy
 msgid "Walking, cycling, driving or your own speeds. OK opens it."
-msgstr ""
+msgstr "Kõnd, ratas, sõit või oma kiirused. OK avab."
 
 #: src/screens/groups.rs:303
+#, fuzzy
 msgid "WIDE1-1, and your call if chosen."
-msgstr ""
+msgstr "WIDE1-1 ja sinu kutsung, kui valitud."
 
 #: src/screens/groups.rs:304
+#, fuzzy
 msgid "Delay before relaying, 0-5 s."
-msgstr ""
+msgstr "Viide enne edastamist, 0-5 s."
 
 #: src/screens/groups.rs:307
+#, fuzzy
 msgid "The digipeater path; most use WIDE1-1,WIDE2-1."
-msgstr ""
+msgstr "Digipeateri tee; enamik kasutab WIDE1-1,WIDE2-1."
 
 #: src/screens/groups.rs:308
+#, fuzzy
 msgid "Your own path, like WIDE2-2: OK types it."
-msgstr ""
+msgstr "Oma tee, nt WIDE2-2: OK sisestab."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:308
+#, fuzzy
 msgctxt "rm08"
 msgid "Your own path, like WIDE2-2: Push or MENU types it."
-msgstr ""
+msgstr "Oma tee, nt WIDE2-2: Push või MENU sisestab."
 
 #: src/screens/groups.rs:309
+#, fuzzy
 msgid "Carrier before data."
-msgstr ""
+msgstr "Kandja enne andmeid."
 
 #: src/screens/groups.rs:310
+#, fuzzy
 msgid "How wide your packets swing; power is 0 5 6 3."
-msgstr ""
+msgstr "Kui laialt paketid kõiguvad; võimsus on 0 5 6 3."
 
 #: src/screens/groups.rs:311
+#, fuzzy
 msgid "Error correction on what you send."
-msgstr ""
+msgstr "Veaparandus saadetavale."
 
 #: src/screens/groups.rs:312
+#, fuzzy
 msgid "Mute packets and pages on the speaker."
-msgstr ""
+msgstr "Vaigista paketid ja teated kõlaris."
 
 #: src/screens/groups.rs:313
+#, fuzzy
 msgid "Who gets more time when A or B shares C's VHF chip."
-msgstr ""
+msgstr "Kes saab rohkem aega, kui A või B jagab C VHF-kiipi."
 
 #: src/screens/groups.rs:314
+#, fuzzy
 msgid "Logs packets that failed to decode, with a likely sender."
-msgstr ""
+msgstr "Logib dekodeerimata paketid tõenäolise saatjaga."
 
 #: src/screens/groups.rs:315
+#, fuzzy
 msgid "Replies while you're away. OK opens it: who, when and what."
-msgstr ""
+msgstr "Vastab, kui oled eemal. OK avab: kellele, millal ja mida."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:315
+#, fuzzy
 msgctxt "rm08"
 msgid "Replies while you're away. Push opens it: who, when and what."
-msgstr ""
+msgstr "Vastab, kui oled eemal. Push avab: kellele, millal ja mida."
 
 #: src/screens/groups.rs:320
+#, fuzzy
 msgid "The Colour theme's colour: Phosphor green, Amber, Ice, Neon and six more."
-msgstr ""
+msgstr "Värvilise teema värv: Phosphor green, Amber, Ice, Neon ja veel kuus."
 
 #: src/screens/groups.rs:323
+#, fuzzy
 msgid "Bars or dBm."
-msgstr ""
+msgstr "Tulbad või dBm."
 
 #: src/screens/groups.rs:324
+#, fuzzy
 msgid "Off, callsign or text."
-msgstr ""
+msgstr "Väljas, kutsung või tekst."
 
 #: src/screens/groups.rs:325
+#, fuzzy
 msgid "Logo, the owner card, or your picture after the logo."
-msgstr ""
+msgstr "Logo, omaniku kaart või sinu pilt logo järel."
 
 #: src/screens/groups.rs:326
+#, fuzzy
 msgid "How long your picture shows; any key skips it."
-msgstr ""
+msgstr "Kui kaua sinu pilti näidatakse; iga klahv jätab vahele."
 
 #: src/screens/groups.rs:327
+#, fuzzy
 msgid "8.33 kHz airband as ICAO name 118.010 or frequency 118.008."
-msgstr ""
+msgstr "8,33 kHz lennuriba ICAO nimena 118.010 või sagedusena 118.008."
 
 #: src/screens/groups.rs:330
+#, fuzzy
 msgid "Backlight off after this."
-msgstr ""
+msgstr "Taustvalgus kustub pärast seda."
 
 #: src/screens/groups.rs:331
+#, fuzzy
 msgid "1-10; night red keeps its own."
-msgstr ""
+msgstr "1-10; öisel punasel oma."
 
 #: src/screens/groups.rs:332
+#, fuzzy
 msgid "Light up while transmitting."
-msgstr ""
+msgstr "Süttib saatmise ajal."
 
 #: src/screens/groups.rs:333
+#, fuzzy
 msgid "What wakes the screen."
-msgstr ""
+msgstr "Mis äratab ekraani."
 
 #: src/screens/groups.rs:334
+#, fuzzy
 msgid "Off, with the screen, on key press, always."
-msgstr ""
+msgstr "Väljas, ekraaniga, klahvivajutusel, alati."
 
 #: src/screens/groups.rs:335
+#, fuzzy
 msgid "At the timeout the screen dims instead of going dark."
-msgstr ""
+msgstr "Ajalimiidil ekraan hämardub, mitte ei kustu."
 
 #: src/screens/groups.rs:336
+#, fuzzy
 msgid "With Dim on: how long dimmed before the screen goes dark."
-msgstr ""
+msgstr "Dim sees: kui kaua hämar enne kustumist."
 
 #: src/screens/groups.rs:339
+#, fuzzy
 msgid "Beep on key presses."
-msgstr ""
+msgstr "Piiks klahvivajutusel."
 
 #: src/screens/groups.rs:340
+#, fuzzy
 msgid "Low, mid, high or max."
-msgstr ""
+msgstr "Madal, kesk, kõrge või maks."
 
 #: src/screens/groups.rs:341
+#, fuzzy
 msgid "Tones for alerts."
-msgstr ""
+msgstr "Hoiatuste toonid."
 
 #: src/screens/groups.rs:342
+#, fuzzy
 msgid "A tone on reaching a waypoint."
-msgstr ""
+msgstr "Toon teekonnapunkti jõudmisel."
 
 #: src/screens/groups.rs:343
+#, fuzzy
 msgid "Sound for a message to you."
-msgstr ""
+msgstr "Heli sulle saabunud sõnumile."
 
 #: src/screens/groups.rs:344
+#, fuzzy
 msgid "How loud the message sound is."
-msgstr ""
+msgstr "Sõnumiheli tugevus."
 
 #: src/screens/groups.rs:345
+#, fuzzy
 msgid "Tones on your speaker as you key up; never sent."
-msgstr ""
+msgstr "Toonid kõlaris saate alguses; ei saadeta."
 
 #: src/screens/groups.rs:346
+#, fuzzy
 msgid "Talk permit, relative to Beep volume, about 6 dB a step."
-msgstr ""
+msgstr "Rääkimisluba, Beep-tugevuse suhtes, u 6 dB samm."
 
 #: src/screens/groups.rs:347
+#, fuzzy
 msgid "Off: received FM isn't gated: less pumping, some more hiss."
-msgstr ""
+msgstr "Väljas: vastuvõetud FM-i ei väravata: vähem pumpamist, rohkem kahinat."
 
 #: src/screens/groups.rs:350
+#, fuzzy
 msgid "Receiver sleep: longer life, slower."
-msgstr ""
+msgstr "Vastuvõtja uni: pikem tööaeg, aeglasem."
 
 #: src/screens/groups.rs:351
+#, fuzzy
 msgid "One VFO, everything else off. SIDE1+SIDE2 hold: leave."
-msgstr ""
+msgstr "Üks VFO, kõik muu väljas. Hoia SIDE1+SIDE2: välju."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:351
+#, fuzzy
 msgctxt "rm08"
 msgid "One VFO, everything else off. P1+P2 hold: leave."
-msgstr ""
+msgstr "Üks VFO, kõik muu väljas. Hoia P1+P2: välju."
 
 #: src/screens/groups.rs:352
+#, fuzzy
 msgid "Auto turns it on below this battery."
-msgstr ""
+msgstr "Auto lülitab sisse alla selle akutaseme."
 
 #: src/screens/groups.rs:355
+#, fuzzy
 msgid "Transmit when you talk."
-msgstr ""
+msgstr "Saada, kui räägid."
 
 #: src/screens/groups.rs:356
+#, fuzzy
 msgid "Higher needs a louder voice: 1 keys easiest."
-msgstr ""
+msgstr "Kõrgem vajab valjemat häält: 1 lülitub kergemini."
 
 #: src/screens/groups.rs:357
+#, fuzzy
 msgid "Hang time after speech."
-msgstr ""
+msgstr "Ooteaeg pärast kõnet."
 
 #: src/screens/groups.rs:361
+#, fuzzy
 msgid "1-12, higher is louder on air (10-12 for quiet mics)."
-msgstr ""
+msgstr "1-12, suurem on eetris valjem (10-12 vaiksetele mikkritele)."
 
 #: src/screens/groups.rs:362
+#, fuzzy
 msgid "A speaker mic's own gain: 1-12, higher is louder."
-msgstr ""
+msgstr "Kõlarmikri võimendus: 1-12, suurem on valjem."
 
 #: src/screens/groups.rs:365
+#, fuzzy
 msgid "Type and send DTMF."
-msgstr ""
+msgstr "Sisesta ja saada DTMF."
 
 #: src/screens/groups.rs:366
+#, fuzzy
 msgid "16 stored sequences."
-msgstr ""
+msgstr "16 salvestatud jada."
 
 #: src/screens/groups.rs:367
+#, fuzzy
 msgid "Each tone and each gap."
-msgstr ""
+msgstr "Iga toon ja vahe."
 
 #: src/screens/groups.rs:368
+#, fuzzy
 msgid "Hear the digits you send."
-msgstr ""
+msgstr "Kuula saadetavaid numbreid."
 
 #: src/screens/groups.rs:369
+#, fuzzy
 msgid "Wait after key-up so a repeater opens."
-msgstr ""
+msgstr "Oota pärast saate algust, et repiiter avaneks."
 
 #: src/screens/groups.rs:372
+#, fuzzy
 msgid "For APRS, CW ID, power-on message."
-msgstr ""
+msgstr "APRS, CW ID, käivitussõnumi jaoks."
 
 #: src/screens/groups.rs:373
+#, fuzzy
 msgid "Send your callsign in CW."
-msgstr ""
+msgstr "Saada kutsung CW-s."
 
 #: src/screens/groups.rs:376
+#, fuzzy
 msgid "CTCSS/DCS strength: raise for a deaf repeater."
-msgstr ""
+msgstr "CTCSS/DCS tugevus: tõsta kurdi repiiteri jaoks."
 
 #: src/screens/groups.rs:377
+#, fuzzy
 msgid "Receive, transmit or both."
-msgstr ""
+msgstr "Vastuvõtt, saade või mõlemad."
 
 #: src/screens/groups.rs:378
+#, fuzzy
 msgid "55 Hz or a phase shift."
-msgstr ""
+msgstr "55 Hz või faasinihe."
 
 #: src/screens/groups.rs:379
+#, fuzzy
 msgid "Transmit beyond the amateur bands."
-msgstr ""
+msgstr "Saada väljaspool amatööribasid."
 
 #: src/screens/groups.rs:380
+#, fuzzy
 msgid "Key with no RF out: bench tests."
-msgstr ""
+msgstr "Saade ilma RF-väljundita: pingitestid."
 
 #: src/screens/groups.rs:381
+#, fuzzy
 msgid "300 Hz cut on transmit. Off: more bass (not with a tone)."
-msgstr ""
+msgstr "300 Hz lõige saatel. Väljas: rohkem bassi (mitte tooniga)."
 
 #: src/screens/groups.rs:382
+#, fuzzy
 msgid "Treble lift on transmit, as FM expects. Off: flatter."
-msgstr ""
+msgstr "Kõrgete tõste saatel, nagu FM ootab. Väljas: tasasem."
 
 #: src/screens/groups.rs:383
+#, fuzzy
 msgid "300 Hz cut on receive. Off: more bass (not with a tone)."
-msgstr ""
+msgstr "300 Hz lõige vastuvõtul. Väljas: rohkem bassi (mitte tooniga)."
 
 #: src/screens/groups.rs:384
+#, fuzzy
 msgid "Treble cut on receive, as FM expects. Off: brighter."
-msgstr ""
+msgstr "Kõrgete lõige vastuvõtul, nagu FM ootab. Väljas: heledam."
 
 #: src/screens/groups.rs:387
+#, fuzzy
 msgid "Lock the keys after a time."
-msgstr ""
+msgstr "Lukusta klahvid aja möödudes."
 
 #: src/screens/groups.rs:388
+#, fuzzy
 msgid "Each key's code, name and press."
-msgstr ""
+msgstr "Iga klahvi kood, nimi ja vajutus."
 
 #: src/screens/groups.rs:389
+#, fuzzy
 msgid "What holding each digit on home does."
-msgstr ""
+msgstr "Mida numbri hoidmine avalehel teeb."
 
 #: src/screens/groups.rs:390
+#, fuzzy
 msgid "Slot B transmits on slot B; Off does nothing."
-msgstr ""
+msgstr "Pesa B saadab pesas B; Väljas ei tee midagi."
 
 #: src/screens/groups.rs:393
+#, fuzzy
 msgid "The Bluetooth link to Ferrite Console."
-msgstr ""
+msgstr "Bluetooth-ühendus Ferrite Console'iga."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:393
+#, fuzzy
 msgctxt "rm08"
 msgid "The Bluetooth module on or off (also 0 3 9 1)."
-msgstr ""
+msgstr "Bluetooth-moodul sees või väljas (ka 0 3 9 1)."
 
 #: src/screens/groups.rs:394
+#, fuzzy
 msgid "Cable and Bluetooth now."
-msgstr ""
+msgstr "Kaabel ja Bluetooth praegu."
 
 #: src/screens/groups.rs:395
+#, fuzzy
 msgid "Auto, link or terminal; KISS is 0 5 8."
-msgstr ""
+msgstr "Auto, ühendus või terminal; KISS on 0 5 8."
 
 #: src/screens/groups.rs:398
+#, fuzzy
 msgid "Ask for the PIN at power on, or unlock too."
-msgstr ""
+msgstr "Küsi PIN-i käivitusel või ka avamisel."
 
 #: src/screens/groups.rs:399
+#, fuzzy
 msgid "Hide VFO and editing."
-msgstr ""
+msgstr "Peida VFO ja muutmine."
 
 #: src/screens/groups.rs:400
+#, fuzzy
 msgid "Type a new PIN; the old one first."
-msgstr ""
+msgstr "Sisesta uus PIN; enne vana."
 
 #: src/screens/groups.rs:403
+#, fuzzy
 msgid "The first-boot questions."
-msgstr ""
+msgstr "Esmakäivituse küsimused."
 
 #: src/screens/groups.rs:404
+#, fuzzy
 msgid "Everything but calibration."
-msgstr ""
+msgstr "Kõik peale kalibreeringu."
 
 #: src/screens/groups.rs:407
+#, fuzzy
 msgid "Thresholds per band."
-msgstr ""
+msgstr "Lävendid riba kaupa."
 
 #: src/screens/groups.rs:408
+#, fuzzy
 msgid "The factory calibration, read only."
-msgstr ""
+msgstr "Tehase kalibreering, ainult lugeda."
 
 #: src/screens/groups.rs:409
+#, fuzzy
 msgid "Fast only while needed, or always."
-msgstr ""
+msgstr "Kiire ainult vajadusel või alati."
 
 #: src/screens/groups.rs:515
+#, fuzzy
 msgid "KISS waits. Bluetooth is off: 0 9 2 1."
-msgstr ""
+msgstr "KISS ootab. Bluetooth väljas: 0 9 2 1."
 
 #: src/screens/groups.rs:1787
+#, fuzzy
 msgid "with that number"
-msgstr ""
+msgstr "selle numbriga"
 
 #: src/screens/hf.rs:620
+#, fuzzy
 msgid "AM below 18 MHz only"
-msgstr ""
+msgstr "AM ainult alla 18 MHz"
 
 #: src/screens/hf.rs:714
+#, fuzzy
 msgid "Knob step: AM 1-10 kHz."
-msgstr ""
+msgstr "Nupu samm: AM 1-10 kHz."
 
 #: src/screens/hf.rs:715
+#, fuzzy
 msgid "The receiver's filter."
-msgstr ""
+msgstr "Vastuvõtja filter."
 
 #: src/screens/hf.rs:717
+#, fuzzy
 msgid "The last 10 frequencies. # clears."
-msgstr ""
+msgstr "Viimased 10 sagedust. # tühjendab."
 
 #: src/screens/home/mod.rs:437
+#, fuzzy
 msgid "APRS, watch on"
-msgstr ""
+msgstr "APRS, jälgimine"
 
 #: src/screens/home/mod.rs:439
+#, fuzzy
 msgid "# pauses it"
-msgstr ""
+msgstr "# peatab"
 
 #: src/screens/home/mod.rs:760
+#, fuzzy
 msgid "V/M: channel"
-msgstr ""
+msgstr "V/M: kanal"
 
 #: src/ui/rm08/info.rs:82
+#, fuzzy
 msgid "Live: CPU is the share of the last 10 s the MCU was awake; RAM is the statics and the stack's peak since power-on; Clock is the MCU's speed now and its switches."
-msgstr ""
+msgstr "Otse: CPU on osa viimasest 10 s, mil MCU oli ärkvel; RAM on staatilised andmed ja magasini tipp alates käivitusest; Clock on MCU praegune kiirus ja selle vahetused."
 
 #: src/ui/rm08/info.rs:88
+#, fuzzy
 msgid "A failed check never stops receive. Transmit needs the MCU and calibration checks to pass."
-msgstr ""
+msgstr "Ebaõnnestunud kontroll ei peata kunagi vastuvõttu. Saateks peavad MCU ja kalibreeringu kontrollid läbima."
 
 #: src/ui/rm08/info.rs:107
+#, fuzzy
 msgid "Read only: Ferrite never writes the factory calibration. A failed check locks transmit on every band."
-msgstr ""
+msgstr "Ainult lugeda: Ferrite ei kirjuta kunagi tehase kalibreeringut. Ebaõnnestunud kontroll lukustab saate kõigil ribadel."
 
 #: src/ui/rm08/info.rs:113
+#, fuzzy
 msgid "Noise open, ceiling, RSSI open, glitch and hysteresis per band come from the calibration. Editing comes later."
-msgstr ""
+msgstr "Müra avanemine, lagi, RSSI avanemine, häire ja hüsterees riba kaupa tulevad kalibreeringust. Muutmine hiljem."
 
 #: src/ui/rm08/info.rs:119
+#, fuzzy
 msgid "Add it with Ferrite Console, from your stock backup or Radtel's update file. Without it HF mode has AM only."
-msgstr ""
+msgstr "Lisa Ferrite Console'iga tehase varukoopiast või Radteli uuendusfailist. Ilma selleta on HF-režiimis ainult AM."
 
 #: src/ui/rm08/info.rs:133
+#, fuzzy
 msgid "Callers connect to your callsign-SSID at 1200 baud to leave and read mail. Settings come with the packet station."
-msgstr ""
+msgstr "Helistajad ühenduvad sinu kutsung-SSID-ga 1200 boodiga, et posti jätta ja lugeda. Seaded koos pakettjaamaga."
 
 #: src/ui/rt950/info.rs:106
+#, fuzzy
 msgid "Import it from your own stock firmware with the flasher (--ssb-from) or Ferrite Console. Without it HF mode has AM only."
-msgstr ""
+msgstr "Impordi oma tehase püsivarast välgutiga (--ssb-from) või Ferrite Console'iga. Ilma selleta on HF-režiimis ainult AM."
 
 #: src/ui/rt950xl/info.rs:75
+#, fuzzy
 msgid "CPU: the last 10 s. RAM: the most since power-on. Clock: its speed now, its switches."
-msgstr ""
+msgstr "CPU: viimased 10 s. RAM: suurim alates käivitusest. Clock: kiirus praegu, vahetused."
 
 #: src/screens/link.rs:159
+#, fuzzy
 msgid "Ferrite Console connects by cable or Bluetooth."
-msgstr ""
+msgstr "Ferrite Console ühendub kaabli või Bluetoothiga."
 
 #: src/screens/map.rs:372
+#, fuzzy
 msgid "not while transmitting"
-msgstr ""
+msgstr "mitte saate ajal"
 
 #: src/screens/map.rs:412
+#, fuzzy
 msgid "Slot A or B?"
-msgstr ""
+msgstr "Pesa A või B?"
 
 #: src/screens/msgs.rs:174
+#, fuzzy
 msgid "MENU 0 8 6 1"
-msgstr ""
+msgstr "MENU 0 8 6 1"
 
 #: src/screens/msgs.rs:177
+#, fuzzy
 msgid "4 messages sending"
-msgstr ""
+msgstr "saadetakse 4 sõnumit"
 
 #: src/screens/msgs.rs:183
+#, fuzzy
 msgid "try again"
-msgstr ""
+msgstr "proovi uuesti"
 
 #: src/screens/msgs.rs:982
+#, fuzzy
 msgid "the comment limit"
-msgstr ""
+msgstr "kommentaari piir"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/msgs.rs:982
+#, fuzzy
 msgctxt "rm08"
 msgid "comment limit"
-msgstr ""
+msgstr "kommentaari piir"
 
 #: src/screens/msgs.rs:984
+#, fuzzy
 msgid "the reply limit"
-msgstr ""
+msgstr "vastuse piir"
 
 #: src/screens/msgs.rs:986
+#, fuzzy
 msgid "the APRS limit"
-msgstr ""
+msgstr "APRS-i piir"
 
 #: src/screens/msgs.rs:1003
+#, fuzzy
 msgid "# to spell it"
-msgstr ""
+msgstr "# kirjutamiseks"
 
 #: src/screens/msgs.rs:1175
+#, fuzzy
 msgid "no APRS"
-msgstr ""
+msgstr "APRS puudub"
 
 #: src/screens/msgs.rs:1179
+#, fuzzy
 msgid "add a recipient"
-msgstr ""
+msgstr "lisa saaja"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/msgs.rs:1179
+#, fuzzy
 msgctxt "rm08"
 msgid "add a callsign"
-msgstr ""
+msgstr "lisa kutsung"
 
 #: src/screens/msgs.rs:1179
+#, fuzzy
 msgid "write a message"
-msgstr ""
+msgstr "kirjuta sõnum"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/msgs.rs:1179
+#, fuzzy
 msgctxt "rm08"
 msgid "type a message"
-msgstr ""
+msgstr "sisesta sõnum"
 
 #: src/screens/msgs.rs:1358
+#, fuzzy
 msgid "kept"
-msgstr ""
+msgstr "alles"
 
 #: src/screens/nav.rs:659
+#, fuzzy
 msgid "channel editor"
-msgstr ""
+msgstr "kanaliredaktor"
 
 #: src/screens/opts.rs:112
+#, fuzzy
 msgid "Clears the log's new count"
-msgstr ""
+msgstr "Tühjendab logi uute arvu"
 
 #: src/screens/opts.rs:113
+#, fuzzy
 msgid "All events, unread ones too"
-msgstr ""
+msgstr "Kõik sündmused, ka lugemata"
 
 #: src/screens/opts.rs:114
+#, fuzzy
 msgid "Pagers, DTMF, popups, weather"
-msgstr ""
+msgstr "Piiparid, DTMF, hüpikud, ilm"
 
 #: src/screens/opts.rs:117
+#, fuzzy
 msgid "Recipient, then the text"
-msgstr ""
+msgstr "Saaja, siis tekst"
 
 #: src/screens/opts.rs:118
+#, fuzzy
 msgid "The nine shown on an empty message"
-msgstr ""
+msgstr "Üheksa, mis tühjas sõnumis näha"
 
 #: src/screens/opts.rs:119
+#, fuzzy
 msgid "Saved stations and their names"
-msgstr ""
+msgstr "Salvestatud jaamad ja nende nimed"
 
 #: src/screens/opts.rs:120
+#, fuzzy
 msgid "Clears the unread count"
-msgstr ""
+msgstr "Tühjendab lugemata arvu"
 
 #: src/screens/opts.rs:121
+#, fuzzy
 msgid "Inbox and sent, unread too"
-msgstr ""
+msgstr "Saabunud ja saadetud, ka lugemata"
 
 #: src/screens/opts.rs:122
+#, fuzzy
 msgid "Ringer, path, beacons"
-msgstr ""
+msgstr "Helin, tee, majakad"
 
 #: src/screens/opts.rs:124
+#, fuzzy
 msgid "Tries after the first, until an ack"
-msgstr ""
+msgstr "Katsed pärast esimest, kuni kinnituseni"
 
 #: src/screens/opts.rs:127
+#, fuzzy
 msgid "This one only, either way"
-msgstr ""
+msgstr "Ainult see, kummaski suunas"
 
 #: src/screens/opts.rs:128
+#, fuzzy
 msgid "All with this station"
-msgstr ""
+msgstr "Kõik selle jaamaga"
 
 #: src/screens/opts.rs:134
+#, fuzzy
 msgid "No more tries; it stays, cancelled"
-msgstr ""
+msgstr "Rohkem katseid pole; jääb tühistatuna"
 
 #: src/screens/opts.rs:143
+#, fuzzy
 msgid "As a new message, tried afresh"
-msgstr ""
+msgstr "Uue sõnumina, proovitakse uuesti"
 
 #: src/screens/opts.rs:153
+#, fuzzy
 msgid "A waypoint at this fix"
-msgstr ""
+msgstr "Teekonnapunkt selles fiksis"
 
 #: src/screens/opts.rs:154
+#, fuzzy
 msgid "Distance and bearing to each"
-msgstr ""
+msgstr "Kaugus ja suund igaüheni"
 
 #: src/screens/opts.rs:155
+#, fuzzy
 msgid "On or off, format, units, time zone"
-msgstr ""
+msgstr "Sees/väljas, vorming, ühikud, ajavöönd"
 
 #: src/screens/opts.rs:157
+#, fuzzy
 msgid "Bars, step, speed, trigger, waterfall"
-msgstr ""
+msgstr "Tulbad, samm, kiirus, päästik, kosk"
 
 #: src/screens/opts.rs:164
+#, fuzzy
 msgid "Inbox, sent and compose"
-msgstr ""
+msgstr "Saabunud, saadetud ja koosta"
 
 #: src/screens/opts.rs:165
+#, fuzzy
 msgid "Stations heard, newest first"
-msgstr ""
+msgstr "Kuuldud jaamad, uusim enne"
 
 #: src/screens/opts.rs:166
+#, fuzzy
 msgid "Your beacons and who repeated them"
-msgstr ""
+msgstr "Sinu majakad ja kes neid kordas"
 
 #: src/screens/opts.rs:167
+#, fuzzy
 msgid "Sends your position once (needs a callsign)"
-msgstr ""
+msgstr "Saadab asukoha korra (vajab kutsungit)"
 
 #: src/screens/opts.rs:168
+#, fuzzy
 msgid "Everything decoded and logged"
-msgstr ""
+msgstr "Kõik dekodeeritud ja logitud"
 
 #: src/screens/opts.rs:169
+#, fuzzy
 msgid "Stations return when heard"
-msgstr ""
+msgstr "Jaamad naasevad, kui kuuldakse"
 
 #: src/screens/opts.rs:170
+#, fuzzy
 msgid "Beacon, path, symbol, frequency"
-msgstr ""
+msgstr "Majakas, tee, sümbol, sagedus"
 
 #: src/screens/opts.rs:172
+#, fuzzy
 msgid "Every packet heard lately, newest first"
-msgstr ""
+msgstr "Kõik hiljuti kuuldud paketid, uusim enne"
 
 #: src/screens/opts.rs:173
+#, fuzzy
 msgid "Stations and channels around you"
-msgstr ""
+msgstr "Jaamad ja kanalid sinu ümber"
 
 #: src/screens/opts.rs:177
+#, fuzzy
 msgid "Pages heard, newest first"
-msgstr ""
+msgstr "Kuuldud piipariteated, uusim enne"
 
 #: src/screens/opts.rs:179
+#, fuzzy
 msgid "Only this capcode; # in it clears"
-msgstr ""
+msgstr "Ainult see capcode; # selles tühjendab"
 
 #: src/screens/opts.rs:180
+#, fuzzy
 msgid "Decode, frequency, capcode"
-msgstr ""
+msgstr "Dekodeering, sagedus, capcode"
 
 #: src/screens/opts.rs:182
+#, fuzzy
 msgid "Hidden channels stay reachable by number"
-msgstr ""
+msgstr "Peidetud kanalid on numbriga kättesaadavad"
 
 #: src/screens/opts.rs:185
+#, fuzzy
 msgid "A waypoint at a square's centre: FN31pr"
-msgstr ""
+msgstr "Teekonnapunkt ruudu keskel: FN31pr"
 
 #: src/screens/opts.rs:186
+#, fuzzy
 msgid "Off, 50 m to 1 km from the one you go to"
-msgstr ""
+msgstr "Väljas, 50 m–1 km sihtpunktist"
 
 #: src/screens/opts.rs:187
+#, fuzzy
 msgid "This waypoint, used when there's no fix"
-msgstr ""
+msgstr "See punkt, kasutusel, kui fiksi pole"
 
 #: src/screens/opts.rs:188
+#, fuzzy
 msgid "Fix, satellites, grid square"
-msgstr ""
+msgstr "Fiks, satelliidid, lokaator"
 
 #: src/screens/opts.rs:189
+#, fuzzy
 msgid "This one; the rest move up"
-msgstr ""
+msgstr "See; ülejäänud liiguvad üles"
 
 #: src/screens/opts.rs:192
+#, fuzzy
 msgid "Write this station a message"
-msgstr ""
+msgstr "Kirjuta sellele jaamale sõnum"
 
 #: src/screens/opts.rs:193
+#, fuzzy
 msgid "Its callsign and a name; renames a saved one"
-msgstr ""
+msgstr "Kutsung ja nimi; nimetab salvestatu ümber"
 
 #: src/screens/opts.rs:194
+#, fuzzy
 msgid "Its last position, named with its callsign"
-msgstr ""
+msgstr "Viimane asukoht, kutsungiga nimetatud"
 
 #: src/screens/opts.rs:197
+#, fuzzy
 msgid "Up to 12 characters"
-msgstr ""
+msgstr "Kuni 12 märki"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/opts.rs:197
+#, fuzzy
 msgctxt "rm08"
 msgid "Up to 12 letters"
-msgstr ""
+msgstr "Kuni 12 tähte"
 
 #: src/screens/opts.rs:198
+#, fuzzy
 msgid "Contact goes; messages stay"
-msgstr ""
+msgstr "Kontakt läheb; sõnumid jäävad"
 
 #: src/screens/opts.rs:199
+#, fuzzy
 msgid "Its page, when it is in the heard list"
-msgstr ""
+msgstr "Selle leht, kui see on kuuldute loendis"
 
 #: src/screens/opts.rs:468
+#, fuzzy
 msgid "waiting for GPS fix"
-msgstr ""
+msgstr "ootan GPS-i fiksi"
 
 #: src/screens/opts.rs:470
+#, fuzzy
 msgid "done"
-msgstr ""
+msgstr "valmis"
 
 #: src/screens/pin.rs:157
+#, fuzzy
 msgid "4 to 6 digits"
-msgstr ""
+msgstr "4–6 numbrit"
 
 #: src/screens/pin.rs:164
+#, fuzzy
 msgid "type it again"
-msgstr ""
+msgstr "sisesta uuesti"
 
 #: src/screens/posentry.rs:247
+#, fuzzy
 msgid "wait for a lock"
-msgstr ""
+msgstr "oota fiksi"
 
 #: src/screens/posentry.rs:285
+#, fuzzy
 msgid "none"
-msgstr ""
+msgstr "pole"
 
 #: src/screens/posentry.rs:318
+#, fuzzy
 msgid "OK keeps the current GPS fix as the fixed position."
-msgstr ""
+msgstr "OK jätab praeguse GPS-fiksi fikseeritud asukohaks."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/posentry.rs:318
+#, fuzzy
 msgctxt "rm08"
 msgid "Push keeps the GPS fix."
-msgstr ""
+msgstr "Push jätab GPS-fiksi."
 
 #: src/screens/posentry.rs:320
+#, fuzzy
 msgid "OK types a grid square: its centre is used. # clears it."
-msgstr ""
+msgstr "OK sisestab lokaatoriruudu: kasutatakse keset. # tühjendab."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/posentry.rs:320
+#, fuzzy
 msgctxt "rm08"
 msgid "Push types a grid square."
-msgstr ""
+msgstr "Push sisestab lokaatoriruudu."
 
 #: src/screens/posentry.rs:322
+#, fuzzy
 msgid "Used when there is no GPS fix (APRS, Nearby). # clears it."
-msgstr ""
+msgstr "Kasutusel, kui GPS-fiksi pole (APRS, Lähedal). # tühjendab."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/posentry.rs:322
+#, fuzzy
 msgctxt "rm08"
 msgid "Used if no GPS fix. # clears"
-msgstr ""
+msgstr "Kui GPS-fiksi pole. # tühjendab"
 
 #: src/ui/rm08/quick.rs:156
+#, fuzzy
 msgid "Your broadcast channels: OK plays one."
-msgstr ""
+msgstr "Sinu ringhäälingukanalid: OK mängib ühte."
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/quick.rs:156
+#, fuzzy
 msgctxt "rm08"
 msgid "Your broadcast channels: Push or MENU plays one."
-msgstr ""
+msgstr "Sinu ringhäälingukanalid: Push või MENU mängib ühte."
 
 #: src/ui/rm08/quick.rs:157
+#, fuzzy
 msgid "Every setting, by group."
-msgstr ""
+msgstr "Kõik seaded rühmade kaupa."
 
 #: src/screens/samecodes.rs:99
+#, fuzzy
 msgid "six digits, not all 0"
-msgstr ""
+msgstr "kuus numbrit, mitte kõik 0"
 
 #: src/ui/rm08/samecodes.rs:50
+#, fuzzy
 msgid "None set: every warning shows. Six digits each."
-msgstr ""
+msgstr "Seadmata: kõik hoiatused näha. Igaüks kuus numbrit."
 
 #: src/ui/rm08/samecodes.rs:52
+#, fuzzy
 msgid "A warning shows when one of its areas is here."
-msgstr ""
+msgstr "Hoiatus kuvatakse, kui üks selle aladest on siin."
 
 #: src/screens/sat.rs:599
+#, fuzzy
 msgid "Both sides, or the 70 cm side only"
-msgstr ""
+msgstr "Mõlemad pooled või ainult 70 cm pool"
 
 #: src/screens/sat.rs:600
+#, fuzzy
 msgid "Low to start: a Yagi needs little"
-msgstr ""
+msgstr "Alusta madalalt: Yagi vajab vähe"
 
 #: src/screens/sat.rs:601
+#, fuzzy
 msgid "Half mutes the downlink while you talk"
-msgstr ""
+msgstr "Half vaigistab downlinki, kui räägid"
 
 #: src/screens/sat.rs:602
+#, fuzzy
 msgid "Which mode PTT and the page use"
-msgstr ""
+msgstr "Millist režiimi PTT ja leht kasutavad"
 
 #: src/screens/sat.rs:603
+#, fuzzy
 msgid "Downlink fine tune; OK sets it to 0"
-msgstr ""
+msgstr "Downlinki peenhäälestus; OK seab 0"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/sat.rs:603
+#, fuzzy
 msgctxt "rm08"
 msgid "Downlink fine tune; Push or MENU sets it to 0"
-msgstr ""
+msgstr "Downlinki peenhäälestus; Push või MENU seab 0"
 
 #: src/screens/sat.rs:604
+#, fuzzy
 msgid "Every satellite: passes peaking lower aren't listed"
-msgstr ""
+msgstr "Kõik satelliidid: madalamad ülelennud pole loendis"
 
 #: src/screens/save.rs:274
+#, fuzzy
 msgid "zone full (256)"
-msgstr ""
+msgstr "tsoon täis (256)"
 
 #: src/ui/rm08/save.rs:76
+#, fuzzy
 msgid "OK: type the name. It can stay empty."
-msgstr ""
+msgstr "OK: sisesta nimi. Võib jääda tühjaks."
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/save.rs:76
+#, fuzzy
 msgctxt "rm08"
 msgid "Push or MENU: type the name. It can stay empty."
-msgstr ""
+msgstr "Push või MENU: sisesta nimi. Võib jääda tühjaks."
 
 #: src/ui/rm08/save.rs:77
+#, fuzzy
 msgid "OK: type it. The shift follows the band."
-msgstr ""
+msgstr "OK: sisesta. Nihe järgib riba."
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/save.rs:77
+#, fuzzy
 msgctxt "rm08"
 msgid "Push or MENU: type it. Shift follows the band."
-msgstr ""
+msgstr "Push või MENU: sisesta. Nihe järgib riba."
 
 #: src/ui/rm08/save.rs:78
+#, fuzzy
 msgid "Knob: the next free number."
-msgstr ""
+msgstr "Nupp: järgmine vaba number."
 
 #: src/ui/rm08/save.rs:79
+#, fuzzy
 msgid "Knob: another zone, or none."
-msgstr ""
+msgstr "Nupp: teine tsoon või mitte ükski."
 
 #: src/ui/rm08/save.rs:80
+#, fuzzy
 msgid "Knob: change it. #: back to the usual one."
-msgstr ""
+msgstr "Nupp: muuda. #: tagasi tavalisele."
 
 #: src/ui/rm08/save.rs:81
+#, fuzzy
 msgid "OK saves it."
-msgstr ""
+msgstr "OK salvestab."
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/save.rs:81
+#, fuzzy
 msgctxt "rm08"
 msgid "Push or MENU saves it."
-msgstr ""
+msgstr "Push või MENU salvestab."
 
 #: src/screens/scan.rs:260
+#, fuzzy
 msgid "48 per preset"
-msgstr ""
+msgstr "48 eelseade kohta"
 
 #: src/screens/scan.rs:545
+#, fuzzy
 msgid "OK goes to that channel."
-msgstr ""
+msgstr "OK läheb sellele kanalile."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/scan.rs:545
+#, fuzzy
 msgctxt "rm08"
 msgid "Push or MENU: go there."
-msgstr ""
+msgstr "Push või MENU: mine sinna."
 
 #: src/screens/scan.rs:545
+#, fuzzy
 msgid "OK tunes the VFO there; hold 9 saves it."
-msgstr ""
+msgstr "OK häälestab VFO sinna; hoia 9: salvesta."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/scan.rs:545
+#, fuzzy
 msgctxt "rm08"
 msgid "Push: VFO; hold 9 saves it."
-msgstr ""
+msgstr "Push: VFO; hoia 9: salvesta."
 
 #: src/screens/scan.rs:562
+#, fuzzy
 msgid "* skips it once"
-msgstr ""
+msgstr "* jätab korra vahele"
 
 #: src/screens/scan.rs:607
+#, fuzzy
 msgid "for this scan"
-msgstr ""
+msgstr "selles skaneeringus"
 
 #: src/screens/scanlists.rs:50
+#, fuzzy
 msgid "Knob 100 kHz, left and right 1 MHz"
-msgstr ""
+msgstr "Nupp 100 kHz, vasak/parem 1 MHz"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/scanlists.rs:50
+#, fuzzy
 msgctxt "rm08"
 msgid "Knob 100 kHz, BAND 1 MHz up"
-msgstr ""
+msgstr "Nupp 100 kHz, BAND 1 MHz"
 
 #: src/screens/scanlists.rs:52
+#, fuzzy
 msgid "The scan's step through the range"
-msgstr ""
+msgstr "Skaneerimise samm vahemikus"
 
 #: src/screens/scanlists.rs:53
+#, fuzzy
 msgid "FM wide, NFM narrow or AM (VFO-20)"
-msgstr ""
+msgstr "FM lai, NFM kitsas või AM (VFO-20)"
 
 #: src/screens/scanlists.rs:54
+#, fuzzy
 msgid "Global follows MENU 0 1 2; or this range's own"
-msgstr ""
+msgstr "Global järgib MENU 0 1 2; või vahemiku oma"
 
 #: src/screens/scanlists.rs:55
+#, fuzzy
 msgid "Never stopped on (up to 48); * on a hit adds"
-msgstr ""
+msgstr "Kunagi ei peatu (kuni 48); * tabamusel lisab"
 
 #: src/ui/rm08/scanlists.rs:88
+#, fuzzy
 msgid "Crosses 64 MHz: a scan of it is refused (SCAN-14)"
-msgstr ""
+msgstr "Ületab 64 MHz: skaneerimine keelatud (SCAN-14)"
 
 #: src/ui/rm08/scanlists.rs:90
+#, fuzzy
 msgid "Spans more than one band"
-msgstr ""
+msgstr "Hõlmab mitut riba"
 
 #: src/screens/scope.rs:404
+#, fuzzy
 msgid "SIDE1 at the marker"
-msgstr ""
+msgstr "SIDE1 markeril"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/scope.rs:404
+#, fuzzy
 msgctxt "rm08"
 msgid "P1 at the marker"
-msgstr ""
+msgstr "P1 markeril"
 
 #: src/screens/setup.rs:45
+#, fuzzy
 msgid "A few questions, one per page. Each has a default, so OK on every page gives a working radio. OK goes on, BACK goes back, # skips the rest (where you type, # changes the letters)."
-msgstr ""
+msgstr "Mõned küsimused, üks lehel. Igal on vaikimisi vastus, nii et OK igal lehel annab töötava raadio. OK edasi, BACK tagasi, # jätab ülejäänu vahele (kirjutades muudab # tähti)."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/setup.rs:45
+#, fuzzy
 msgctxt "rm08"
 msgid "A few questions, one per page. Each has a default, so Push or MENU on every page gives a working radio. Push or MENU goes on, EXIT goes back, # skips the rest (where you type, # changes the letters)."
-msgstr ""
+msgstr "Mõned küsimused, üks lehel. Igal on vaikimisi vastus, nii et Push või MENU igal lehel annab töötava raadio. Push või MENU edasi, EXIT tagasi, # jätab ülejäänu vahele (kirjutades muudab # tähti)."
 
 #: src/screens/setup.rs:50
+#, fuzzy
 msgid "For APRS, CW ID and the power-on message. May be left empty (MENU 0 8 6 1)."
-msgstr ""
+msgstr "APRS-i, CW ID ja käivitussõnumi jaoks. Võib jääda tühjaks (MENU 0 8 6 1)."
 
 #: src/screens/setup.rs:53
+#, fuzzy
 msgid "Where you may transmit, and defaults like weather alerts."
-msgstr ""
+msgstr "Kus tohid saata, ja vaikesätted nagu ilmahoiatused."
 
 #: src/screens/setup.rs:56
+#, fuzzy
 msgid "Optional. Boot screen (MENU 0 7 3 3) can show it; later, edit it in Ferrite Console."
-msgstr ""
+msgstr "Valikuline. Alglaadimisekraan (MENU 0 7 3 3) võib seda näidata; hiljem muuda Ferrite Console'is."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/setup.rs:56
+#, fuzzy
 msgctxt "xl"
 msgid "Optional: the boot screen can show it (MENU 0 7 3 3); edit in Ferrite Console."
-msgstr ""
+msgstr "Valikuline: alglaadimisekraanil (MENU 0 7 3 3); muuda Ferrite Console'is."
 
 #: src/screens/setup.rs:59
+#, fuzzy
 msgid "Time zone, clock and units. The GPS sets the time once it has a fix."
-msgstr ""
+msgstr "Ajavöönd, kell ja ühikud. GPS seab aja, kui fiks on olemas."
 
 #: src/screens/setup.rs:60
+#, fuzzy
 msgid "What home shows, and the colours."
-msgstr ""
+msgstr "Mida avaleht näitab, ja värvid."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/setup.rs:60
+#, fuzzy
 msgctxt "rm08"
 msgid "Home's layout and colours."
-msgstr ""
+msgstr "Avalehe paigutus ja värvid."
 
 #: src/screens/setup.rs:63
+#, fuzzy
 msgid "The receivers sleep between checks: deeper lasts longer, but hears a call later."
-msgstr ""
+msgstr "Vastuvõtjad magavad kontrollide vahel: sügavam kestab kauem, kuid kuuleb hiljem."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/setup.rs:63
+#, fuzzy
 msgctxt "xl"
 msgid "The receivers sleep: deeper lasts longer, hears later."
-msgstr ""
+msgstr "Vastuvõtjad magavad: sügavam kauem, kuuleb hiljem."
 
 #: src/screens/setup.rs:84
+#, fuzzy
 msgid "Receivers always on: hears everything, shortest battery life."
-msgstr ""
+msgstr "Vastuvõtjad alati sees: kuuleb kõike, lühim akuaeg."
 
 #: src/screens/setup.rs:85
+#, fuzzy
 msgid "On 300 ms, off 500 ms: a signal can be heard up to 0.5 s late."
-msgstr ""
+msgstr "Sees 300 ms, väljas 500 ms: signaal võib kostuda kuni 0,5 s hiljem."
 
 #: src/screens/setup.rs:86
+#, fuzzy
 msgid "On 180 ms, off 700 ms: a signal can be heard up to 0.7 s late."
-msgstr ""
+msgstr "Sees 180 ms, väljas 700 ms: signaal võib kostuda kuni 0,7 s hiljem."
 
 #: src/screens/setup.rs:87
+#, fuzzy
 msgid "On 180 ms, off 800 ms: a signal can be heard up to 0.8 s late."
-msgstr ""
+msgstr "Sees 180 ms, väljas 800 ms: signaal võib kostuda kuni 0,8 s hiljem."
 
 #: src/screens/setup.rs:419
+#, fuzzy
 msgid "No callsign: automatic transmissions stay off. "
-msgstr ""
+msgstr "Kutsung puudub: automaatsaated väljas. "
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/setup.rs:419
+#, fuzzy
 msgctxt "xl"
 msgid "No callsign: no automatic TX. "
-msgstr ""
+msgstr "Kutsungita: auto-TX pole. "
 
 #: src/screens/setup.rs:421
+#, fuzzy
 msgid "Add channels with hold 9 on a VFO, or load them with Ferrite Console. Run setup again: MENU 0 9 7 1."
-msgstr ""
+msgstr "Lisa kanaleid, hoides VFO-l 9, või laadi Ferrite Console'iga. Seadistus uuesti: MENU 0 9 7 1."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/setup.rs:421
+#, fuzzy
 msgctxt "rm08"
 msgid "Add channels: hold 9 on a VFO, or Ferrite Console."
-msgstr ""
+msgstr "Kanalid: hoia VFO-l 9 või Ferrite Console."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/setup.rs:421
+#, fuzzy
 msgctxt "xl"
 msgid "Add channels: hold 9 on a VFO, or Ferrite Console. Setup again: MENU 0 9 7 1."
-msgstr ""
+msgstr "Kanalid: hoia VFO-l 9 või Ferrite Console. Seadistus: MENU 0 9 7 1."
 
 #: src/ui/rm08/setup.rs:104
+#, fuzzy
 msgid "On: transmit outside the amateur bands too. Warns first."
-msgstr ""
+msgstr "Sees: saada ka väljaspool amatööribasid. Hoiatab enne."
 
 #: src/ui/rm08/smartbeacon.rs:39
+#, fuzzy
 msgid "Slow rate under the slow speed, fast rate from the fast speed; a turn beacons sooner."
-msgstr ""
+msgstr "Aeglane sagedus alla aeglase kiiruse, kiire alates kiirest; pööre saadab majaka varem."
 
 #: src/ui/rm08/smartbeacon.rs:41
+#, fuzzy
 msgid "Used when the beacon mode is Smart."
-msgstr ""
+msgstr "Kasutusel, kui majaka režiim on Smart."
 
 #: src/screens/text.rs:402
+#, fuzzy
 msgid "up to 2097151"
-msgstr ""
+msgstr "kuni 2097151"
 
 #: src/screens/text.rs:409
+#, fuzzy
 msgid "like 202610081430"
-msgstr ""
+msgstr "nt 202610081430"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/text.rs:409
+#, fuzzy
 msgctxt "rm08"
 msgid "as 202610081430"
-msgstr ""
+msgstr "nagu 202610081430"
 
 #: src/screens/text.rs:414
+#, fuzzy
 msgid "set"
-msgstr ""
+msgstr "seatud"
 
 #: src/screens/text.rs:423
+#, fuzzy
 msgid "like WIDE1-1,WIDE2-1"
-msgstr ""
+msgstr "nt WIDE1-1,WIDE2-1"
 
 #: src/screens/text.rs:430
+#, fuzzy
 msgid "like FN31 or FN31PR"
-msgstr ""
+msgstr "nt FN31 või FN31PR"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/text.rs:430
+#, fuzzy
 msgctxt "rm08"
 msgid "like FN31PR"
-msgstr ""
+msgstr "nt FN31PR"
 
 #: src/screens/text.rs:440
+#, fuzzy
 msgid "no room"
-msgstr ""
+msgstr "ruumi pole"
 
 #: src/ui/rm08/text.rs:53
+#, fuzzy
 msgid "Year, month, day, hour, minute: 202610081430. Local time."
-msgstr ""
+msgstr "Aasta, kuu, päev, tund, minut: 202610081430. Kohalik aeg."
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/text.rs:53
+#, fuzzy
 msgctxt "rm08"
 msgid "Local year, month, day, hour, minute: 202610081430."
-msgstr ""
+msgstr "Kohalik aasta, kuu, päev, tund, minut: 202610081430."
 
 #: src/ui/rm08/text.rs:55
+#, fuzzy
 msgid "The capcode's digits. Empty keeps every capcode."
-msgstr ""
+msgstr "Capcode'i numbrid. Tühi jätab kõik capcode'id."
 
 #: src/ui/rm08/text.rs:57
+#, fuzzy
 msgid "* alone: everyone. VE7*: every call starting VE7. Else one callsign-SSID."
-msgstr ""
+msgstr "Ainult *: kõik. VE7*: kõik VE7-ga algavad. Muidu üks kutsung-SSID."
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/text.rs:57
+#, fuzzy
 msgctxt "rm08"
 msgid "* is everyone; VE7* every VE7 call; or one callsign-SSID."
-msgstr ""
+msgstr "* on kõik; VE7* kõik VE7; või üks kutsung-SSID."
 
 #: src/ui/rm08/text.rs:59
+#, fuzzy
 msgid "Like WIDE1-1,WIDE2-1: up to 2 entries, * between."
-msgstr ""
+msgstr "Nt WIDE1-1,WIDE2-1: kuni 2 kirjet, * vahel."
 
 #: src/ui/rm08/text.rs:61
+#, fuzzy
 msgid "Tap a key again for its next letter. Capitals only."
-msgstr ""
+msgstr "Vajuta klahvi uuesti järgmise tähe jaoks. Ainult suurtähed."
 
 #: src/ui/rm08/text.rs:63
+#, fuzzy
 msgid "Tap a key again for its next letter; # changes case, * is a space."
-msgstr ""
+msgstr "Vajuta klahvi uuesti järgmise tähe jaoks; # muudab suurust, * on tühik."
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/text.rs:63
+#, fuzzy
 msgctxt "rm08"
 msgid "Tap again for the next letter; # changes case, * is a space."
-msgstr ""
+msgstr "Vajuta uuesti järgmise tähe jaoks; # suurus, * tühik."
 
 #: src/ui/rm08/tones.rs:79
+#, fuzzy
 msgid "Below: end tone and tail."
-msgstr ""
+msgstr "All: lõputoon ja saba."
 
 #: src/ui/rm08/tones.rs:79
+#, fuzzy
 msgid "RX and TX are set apart."
-msgstr ""
+msgstr "RX ja TX on eraldi seatud."
 
 #: src/ui/rm08/tones.rs:150
+#, fuzzy
 msgid "This channel's end tone and tail removal."
-msgstr ""
+msgstr "Selle kanali lõputoon ja saba eemaldus."
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/tones.rs:150
+#, fuzzy
 msgctxt "rm08"
 msgid "Its end tone and tail."
-msgstr ""
+msgstr "Lõputoon ja saba."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/ui/rm08/tones.rs:150
+#, fuzzy
 msgctxt "xl"
 msgid "This channel's end tone and tail."
-msgstr ""
+msgstr "Kanali lõputoon ja saba."
 
 #: src/ui/rt950/tones.rs:72
+#, fuzzy
 msgid "RX and TX apart; further down, end tone and tail."
-msgstr ""
+msgstr "RX ja TX eraldi; allpool lõputoon ja saba."
 
 #: src/ui/rt950/tones.rs:72
+#, fuzzy
 msgid "RX and TX are set apart: any cross mode is a pair."
-msgstr ""
+msgstr "RX ja TX eraldi: iga ristrežiim on paar."
 
 #: src/screens/transmit.rs:630
+#, fuzzy
 msgid "Region isn't set. To set it:"
-msgstr ""
+msgstr "Piirkond seadmata. Seadmiseks:"
 
 #: src/screens/transmit.rs:632
+#, fuzzy
 msgid "To allow any band the radio is calibrated for:"
-msgstr ""
+msgstr "Et lubada iga riba, milleks raadio on kalibreeritud:"
 
 #: src/screens/transmit.rs:634
+#, fuzzy
 msgid "{} MHz is outside the {} band in {} ({}-{})."
-msgstr ""
+msgstr "{} MHz on väljas ribast {}, piirkond {} ({}-{})."
 
 #: src/screens/transmit.rs:636
+#, fuzzy
 msgid "{} MHz is outside every band the radio is calibrated for."
-msgstr ""
+msgstr "{} MHz on väljas kõigist ribadest, milleks raadio on kalibreeritud."
 
 #: src/screens/transmit.rs:636
+#, fuzzy
 msgid "The calibration, read only:"
-msgstr ""
+msgstr "Kalibreering, ainult lugeda:"
 
 #: src/screens/transmit.rs:637
+#, fuzzy
 msgid "This channel is receive only."
-msgstr ""
+msgstr "See kanal on ainult vastuvõtuks."
 
 #: src/screens/transmit.rs:640
+#, fuzzy
 msgid "Busy lockout: the channel is in use."
-msgstr ""
+msgstr "Hõivatuse lukk: kanal on kasutusel."
 
 #: src/screens/transmit.rs:641
+#, fuzzy
 msgid "The battery is below the transmit cut-off."
-msgstr ""
+msgstr "Aku on alla saatepiiri."
 
 #: src/screens/transmit.rs:641
+#, fuzzy
 msgid "Charge it or fit a fresh one. Its level:"
-msgstr ""
+msgstr "Lae või pane uus. Tase:"
 
 #: src/screens/transmit.rs:647
+#, fuzzy
 msgid "Transmit is locked: the MCU isn't the one this radio has."
-msgstr ""
+msgstr "Saade lukus: MCU pole see, mis selles raadios on."
 
 #: src/screens/transmit.rs:647
+#, fuzzy
 msgid "The check:"
-msgstr ""
+msgstr "Kontroll:"
 
 #: src/screens/transmit.rs:648
+#, fuzzy
 msgid "Transmit is locked: the calibration is blank."
-msgstr ""
+msgstr "Saade lukus: kalibreering on tühi."
 
 #: src/screens/transmit.rs:652
+#, fuzzy
 msgid "Transmit is locked on this band: its calibration failed a check ({})."
-msgstr ""
+msgstr "Saade sellel ribal lukus: kalibreering ei läbinud kontrolli ({})."
 
 #: src/screens/transmit.rs:652
+#, fuzzy
 msgid "The other bands transmit. The check:"
-msgstr ""
+msgstr "Teised ribad saadavad. Kontroll:"
 
 #: src/screens/transmit.rs:657
+#, fuzzy
 msgid "Transmit is locked: a calibration value failed its check ({})."
-msgstr ""
+msgstr "Saade lukus: kalibreeringu väärtus ei läbinud kontrolli ({})."
 
 #: src/screens/transmit.rs:660
+#, fuzzy
 msgid "Transmit is locked: the calibration couldn't be checked (the store isn't ready)."
-msgstr ""
+msgstr "Saade lukus: kalibreeringut ei saanud kontrollida (salvesti pole valmis)."
 
 #: src/screens/transmit.rs:660
+#, fuzzy
 msgid "Turn the radio off and on. The check:"
-msgstr ""
+msgstr "Lülita raadio välja ja sisse. Kontroll:"
 
 #: src/screens/transmit.rs:663
+#, fuzzy
 msgid "Transmit is locked: the calibration changed since Ferrite first read it."
-msgstr ""
+msgstr "Saade lukus: kalibreering muutus pärast Ferrite'i esimest lugemist."
 
 #: src/screens/transmit.rs:663
+#, fuzzy
 msgid "OK on About uses it as it is, if it checks out:"
-msgstr ""
+msgstr "OK lehel Teave kasutab seda nagu on, kui kontroll läbib:"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/transmit.rs:663
+#, fuzzy
 msgctxt "rm08"
 msgid "Push or MENU on About uses it if it checks out:"
-msgstr ""
+msgstr "Push või MENU lehel Teave kasutab, kui kontroll läbib:"
 
 #: src/screens/transmit.rs:665
+#, fuzzy
 msgid "Transmit is locked: a calibration or hardware check failed."
-msgstr ""
+msgstr "Saade lukus: kalibreeringu või riistvara kontroll ebaõnnestus."
 
 #: src/screens/transmit.rs:665
+#, fuzzy
 msgid "Which check failed:"
-msgstr ""
+msgstr "Milline kontroll ebaõnnestus:"
 
 #: src/screens/transmit.rs:668
+#, fuzzy
 msgid "Another transmission is in progress."
-msgstr ""
+msgstr "Teine saade on käimas."
 
 #: src/screens/transmit.rs:669
+#, fuzzy
 msgid "Automatic transmit needs a callsign."
-msgstr ""
+msgstr "Automaatsaade vajab kutsungit."
 
 #: src/screens/transmit.rs:669
+#, fuzzy
 msgid "OK sets it, on its own page:"
-msgstr ""
+msgstr "OK seab selle oma lehel:"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/transmit.rs:669
+#, fuzzy
 msgctxt "rm08"
 msgid "Push or MENU sets it, on its own page:"
-msgstr ""
+msgstr "Push või MENU seab selle oma lehel:"
 
 #: src/screens/transmit.rs:670
+#, fuzzy
 msgid "This build of Ferrite has no transmit code."
-msgstr ""
+msgstr "Selles Ferrite'i versioonis pole saatekoodi."
 
 #: src/screens/transmit.rs:670
+#, fuzzy
 msgid "Flash a transmit build. The version:"
-msgstr ""
+msgstr "Välguta saateversioon. Versioon:"
 
 #: src/screens/transmit.rs:671
+#, fuzzy
 msgid "Receive only here: below 18 MHz, USB, LSB and CW are on the SI4732."
-msgstr ""
+msgstr "Siin ainult vastuvõtt: alla 18 MHz on USB, LSB ja CW SI4732-l."
 
 #: src/screens/transmit.rs:672
+#, fuzzy
 msgid "The crossband repeater is running. Any key on its screen stops it."
-msgstr ""
+msgstr "Ristriba-repiiter töötab. Iga klahv selle ekraanil peatab selle."
 
 #: src/screens/transmit.rs:674
+#, fuzzy
 msgid "Split TX needs the HF relay: not allowed with this RX frequency."
-msgstr ""
+msgstr "Split TX vajab HF-releed: selle RX-sagedusega pole lubatud."
 
 #: src/screens/transmit.rs:674
+#, fuzzy
 msgid "Keep RX and TX on the same side of 64 MHz."
-msgstr ""
+msgstr "Hoia RX ja TX 64 MHz samal poolel."
 
 #: src/screens/transmit.rs:676
+#, fuzzy
 msgid "AM is receive only: the radio has no AM modulator."
-msgstr ""
+msgstr "AM on ainult vastuvõtuks: raadiol pole AM-modulaatorit."
 
 #: src/screens/transmit.rs:677
+#, fuzzy
 msgid "WFM is broadcast FM, receive only. For 25 kHz two-way FM pick FM, for 12.5 kHz NFM."
-msgstr ""
+msgstr "WFM on ringhäälingu FM, ainult vastuvõtuks. 25 kHz kahesuunaliseks FM-iks vali FM, 12,5 kHz jaoks NFM."
 
 #: src/screens/transmit.rs:678
+#, fuzzy
 msgid "An emergency frequency: only a person pressing PTT twice transmits here."
-msgstr ""
+msgstr "Hädaabisagedus: siin saadab ainult inimene, kes vajutab PTT kaks korda."
 
 #: src/screens/transmit.rs:679
+#, fuzzy
 msgid "The timeout ended the last transmission. Release PTT, then press it again."
-msgstr ""
+msgstr "Ajalimiit lõpetas viimase saate. Vabasta PTT, siis vajuta uuesti."
 
 #: src/screens/transmit.rs:680
+#, fuzzy
 msgid "The broadcast receiver was still playing at key-up. Release PTT, then press it again. (TX-24)"
-msgstr ""
+msgstr "Ringhäälingu vastuvõtja mängis veel saate alguses. Vabasta PTT, siis vajuta uuesti. (TX-24)"
 
 #: src/screens/transmit.rs:681
+#, fuzzy
 msgid "Console is connected over the cable: PTT is off until it disconnects. (TX-52)"
-msgstr ""
+msgstr "Console on kaabliga ühendatud: PTT väljas, kuni see lahkub. (TX-52)"
 
 #: src/screens/transmit.rs:682
+#, fuzzy
 msgid "PTT was held at power-on. Release every PTT, then press it again. (SAFE-14)"
-msgstr ""
+msgstr "PTT oli käivitusel all. Vabasta kõik PTT-d, siis vajuta uuesti. (SAFE-14)"
 
 #: src/screens/transmit.rs:683
+#, fuzzy
 msgid "The transmitter is cooling after a long time keyed."
-msgstr ""
+msgstr "Saatja jahtub pärast pikka saadet."
 
 #: src/screens/transmit.rs:683
+#, fuzzy
 msgid "It transmits again in a few minutes. (TX-31)"
-msgstr ""
+msgstr "Saadab uuesti mõne minuti pärast. (TX-31)"
 
 #: src/screens/zones.rs:626
+#, fuzzy
 msgid "In the set \"zones in scan all\" scans"
-msgstr ""
+msgstr "Hulgas, mida \"tsoonid skaneeri kõik\" skaneerib"
 
 #: src/screens/zones.rs:627
+#, fuzzy
 msgid "Home's left and right stop on it (CHAN-11)"
-msgstr ""
+msgstr "Avalehe vasak ja parem peatuvad sellel (CHAN-11)"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/zones.rs:627
+#, fuzzy
 msgctxt "rm08"
 msgid "Home's BAND key stops on it"
-msgstr ""
+msgstr "Avalehe BAND-klahv peatub sellel"
 
 #: src/screens/zones.rs:628
+#, fuzzy
 msgid "Nearest channel first, with a GPS fix"
-msgstr ""
+msgstr "Lähim kanal enne, GPS-fiksiga"
 
 #: src/screens/zones.rs:629
+#, fuzzy
 msgid "After a hit; the radio's rule unless set"
-msgstr ""
+msgstr "Pärast tabamust; raadio reegel, kui seadmata"
 
 #: src/screens/zones.rs:630
+#, fuzzy
 msgid "Wait before resuming"
-msgstr ""
+msgstr "Oota enne jätkamist"
 
 #: src/screens/zones.rs:631
+#, fuzzy
 msgid "Checked during scans (SCAN-12)"
-msgstr ""
+msgstr "Kontrollitakse skaneerimisel (SCAN-12)"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/zones.rs:631
+#, fuzzy
 msgctxt "rm08"
 msgid "Checked during scans"
-msgstr ""
+msgstr "Kontrollitakse skaneerimisel"
 
 #: src/screens/zones.rs:925
+#, fuzzy
 msgid "in this zone"
-msgstr ""
+msgstr "selles tsoonis"
 
 #: src/screens/zones.rs:927
+#, fuzzy
 msgid "<18 MHz or hidden"
-msgstr ""
+msgstr "<18 MHz või peidetud"
 
 #: src/slot.rs:501
+#, fuzzy
 msgid "Audio opens above this level. Home: SIDE1 + knob."
-msgstr ""
+msgstr "Heli avaneb üle selle taseme. Avaleht: SIDE1 + nupp."
 
 #. the RM-08's wording (its own key names)
 #: src/slot.rs:501
+#, fuzzy
 msgctxt "rm08"
 msgid "Audio opens above this level. Home: P1 + knob."
-msgstr ""
+msgstr "Heli avaneb üle selle taseme. Avaleht: P1 + nupp."
 
 #: src/slot.rs:502
+#, fuzzy
 msgid "Transmit power on this slot. Home: hold 2."
-msgstr ""
+msgstr "Saatevõimsus selles pesas. Avaleht: hoia 2."
 
 #: src/slot.rs:503
+#, fuzzy
 msgid "The tone that opens squelch. Off: any carrier."
-msgstr ""
+msgstr "Toon, mis avab müraluku. Väljas: iga kandja."
 
 #: src/slot.rs:504
+#, fuzzy
 msgid "CTCSS or DCS sent with TX. OK: RX and TX apart."
-msgstr ""
+msgstr "CTCSS või DCS saadetakse TX-iga. OK: RX ja TX eraldi."
 
 #. the RM-08's wording (its own key names)
 #: src/slot.rs:504
+#, fuzzy
 msgctxt "rm08"
 msgid "CTCSS/DCS with TX. Push or MENU: RX, TX apart."
-msgstr ""
+msgstr "CTCSS/DCS TX-iga. Push või MENU: RX, TX eraldi."
 
 #: src/slot.rs:505
+#, fuzzy
 msgid "Simplex, + or -, or Split: a TX freq. Hold 7."
-msgstr ""
+msgstr "Simpleks, + või -, või Split: TX-sagedus. Hoia 7."
 
 #: src/slot.rs:506
+#, fuzzy
 msgid "How far a VFO tunes. Home: hold 6."
-msgstr ""
+msgstr "Kui kaugele VFO häälestab. Avaleht: hoia 6."
 
 #: src/slot.rs:507
+#, fuzzy
 msgid "Listen on two or three slots. Home: hold 4."
-msgstr ""
+msgstr "Kuula kahte või kolme pesa. Avaleht: hoia 4."
 
 #: src/slot.rs:508
+#, fuzzy
 msgid "Save this VFO as a channel. Home: hold 9."
-msgstr ""
+msgstr "Salvesta see VFO kanaliks. Avaleht: hoia 9."
 
 #: src/slot.rs:509
+#, fuzzy
 msgid "Edit this channel: name, zone, number, flags."
-msgstr ""
+msgstr "Muuda kanalit: nimi, tsoon, number, lipud."
 
 #: src/slot.rs:510
+#, fuzzy
 msgid "Receiver sleep: deeper saves more, hears later."
-msgstr ""
+msgstr "Vastuvõtja uni: sügavam säästab rohkem, kuuleb hiljem."
 
 #: src/slot.rs:511
+#, fuzzy
 msgid "Everything else, in nine groups."
-msgstr ""
+msgstr "Kõik muu, üheksas rühmas."
 
 #: src/slot.rs:512
+#, fuzzy
 msgid "FM, NFM, AM, NAM (8.33 kHz). WFM: broadcast RX."
-msgstr ""
+msgstr "FM, NFM, AM, NAM (8,33 kHz). WFM: ringhäälingu RX."
 
 #: src/slot.rs:513
+#, fuzzy
 msgid "Refuse transmit while the channel is busy."
-msgstr ""
+msgstr "Keela saade, kui kanal on hõivatud."
 
 #: src/slot.rs:514
+#, fuzzy
 msgid "Listen on the repeater's input. Hold *, PTT A."
-msgstr ""
+msgstr "Kuula repiiteri sisendit. Hoia *, PTT A."
 
 #. the RM-08's wording (its own key names)
 #: src/slot.rs:514
+#, fuzzy
 msgctxt "rm08"
 msgid "Listen on the repeater's input. Hold *, then PTT."
-msgstr ""
+msgstr "Kuula repiiteri sisendit. Hoia *, siis PTT."
 
 #: src/term/cmd.rs:374
+#, fuzzy
 msgid "{}: on or off"
-msgstr ""
+msgstr "{}: on või off"
 
 #: src/term/cmd.rs:390
+#, fuzzy
 msgid "{}: letters, digits and punctuation only"
-msgstr ""
+msgstr "{}: ainult tähed, numbrid ja kirjavahemärgid"
 
 #: src/term/cmd.rs:393
+#, fuzzy
 msgid "{}: {} characters at most"
-msgstr ""
+msgstr "{}: kuni {} märki"
 
 #: src/term/cmd.rs:425
+#, fuzzy
 msgid "{}: a number from 1 to {}"
-msgstr ""
+msgstr "{}: arv 1 kuni {}"
 
 #: src/term/cmd.rs:433
+#, fuzzy
 msgid "{}: MHz from 0.15 to 1300, e.g. 146.52"
-msgstr ""
+msgstr "{}: MHz 0.15 kuni 1300, nt 146.52"
 
 #: src/term/cmd.rs:488
+#, fuzzy
 msgid "{}: lat,lon in degrees (45.42,-75.69), a grid square, or none"
-msgstr ""
+msgstr "{}: laius,pikkus kraadides (45.42,-75.69), lokaator või none"
 
 #: src/term/cmd.rs:543
+#, fuzzy
 msgid "{}: off, a CTCSS tone (100.0) or a DCS code (D023N, D023I)"
-msgstr ""
+msgstr "{}: off, CTCSS-toon (100.0) või DCS-kood (D023N, D023I)"
 
 #: src/term/cmd.rs:565
+#, fuzzy
 msgid "{}: {}.{} Hz is outside 60.0 to 260.0 Hz"
-msgstr ""
+msgstr "{}: {}.{} Hz on väljaspool 60.0–260.0 Hz"
 
 #: src/term/cmd.rs:574
+#, fuzzy
 msgid "{}{}"
-msgstr ""
+msgstr "{}{}"
 
 #: src/term/cmd.rs:577
+#, fuzzy
 msgid "{}: {} takes {}"
-msgstr ""
+msgstr "{}: {} võtab {}"
 
 #: src/term/cmd.rs:626
+#, fuzzy
 msgid "offset: simplex, or MHz with a sign, e.g. +5 or -0.6"
-msgstr ""
+msgstr "offset: simplex või MHz märgiga, nt +5 või -0.6"
 
 #: src/term/cmd.rs:638
+#, fuzzy
 msgid "step: one of the radio's steps, e.g. 12.5kHz or 25kHz"
-msgstr ""
+msgstr "step: üks raadio sammudest, nt 12.5kHz või 25kHz"
 
 #: src/term/cmd.rs:731
+#, fuzzy
 msgid "{}: no such field; help lists them"
-msgstr ""
+msgstr "{}: sellist välja pole; help loetleb need"
 
 #: src/term/cmd.rs:753
+#, fuzzy
 msgid "reverse: on or off"
-msgstr ""
+msgstr "reverse: on või off"
 
 #: src/term/cmd.rs:771
+#, fuzzy
 msgid "{}: needs a value, e.g. {}=..."
-msgstr ""
+msgstr "{}: vajab väärtust, nt {}=..."
 
 #: src/term/cmd.rs:813
+#, fuzzy
 msgid "zone: zone {} doesn't exist; the radio has {}"
-msgstr ""
+msgstr "zone: tsooni {} pole; raadios on {}"
 
 #: src/term/cmd.rs:822
+#, fuzzy
 msgid "squelch: global, or 0 to 9"
-msgstr ""
+msgstr "squelch: global või 0–9"
 
 #: src/term/cmd.rs:888
+#, fuzzy
 msgid "ch {}: no such channel"
-msgstr ""
+msgstr "ch {}: sellist kanalit pole"
 
 #: src/term/cmd.rs:890
+#, fuzzy
 msgid "Channel {} is open in the radio's editor"
-msgstr ""
+msgstr "Kanal {} on raadio redaktoris avatud"
 
 #: src/term/cmd.rs:902
+#, fuzzy
 msgid "ch: a name in quotes goes right after the number"
-msgstr ""
+msgstr "ch: jutumärkides nimi tuleb kohe numbri järel"
 
 #: src/term/cmd.rs:929
+#, fuzzy
 msgid "pos: latitude,longitude, a grid square, or none"
-msgstr ""
+msgstr "pos: laius,pikkus, lokaator või none"
 
 #: src/term/cmd.rs:932
+#, fuzzy
 msgid "ch: one field at a time"
-msgstr ""
+msgstr "ch: üks väli korraga"
 
 #: src/term/cmd.rs:968
+#, fuzzy
 msgid "resume: radio, 1s to 10s, carrier or stop"
-msgstr ""
+msgstr "resume: radio, 1s–10s, carrier või stop"
 
 #: src/term/cmd.rs:975
+#, fuzzy
 msgid "{}: radio, or 1s to {}s"
-msgstr ""
+msgstr "{}: radio või 1s–{}s"
 
 #: src/term/cmd.rs:1011
+#, fuzzy
 msgid "{}: one name per {}"
-msgstr ""
+msgstr "{}: üks nimi iga {} kohta"
 
 #: src/term/cmd.rs:1013
+#, fuzzy
 msgid "{}: fields are key=value, e.g. {}"
-msgstr ""
+msgstr "{}: väljad on key=value, nt {}"
 
 #: src/term/cmd.rs:1022
+#, fuzzy
 msgid "{} {}: {}s are made in order; the radio has {}, so the next is {} {}"
-msgstr ""
+msgstr "{} {}: {} luuakse järjest; raadios on {}, järgmine on {} {}"
 
 #: src/term/cmd.rs:1033
+#, fuzzy
 msgid "{} {}: the radio is full or busy; try again"
-msgstr ""
+msgstr "{} {}: raadio on täis või hõivatud; proovi uuesti"
 
 #: src/term/cmd.rs:1045
+#, fuzzy
 msgid "zone {}: its name in quotes, e.g. zone {} \"Repeaters\""
-msgstr ""
+msgstr "zone {}: nimi jutumärkides, nt zone {} \"Repeaters\""
 
 #: src/term/cmd.rs:1051
+#, fuzzy
 msgid "zone: no field {}; they are scan, shown, distance, resume, dwell, pri1, pri2"
-msgstr ""
+msgstr "zone: välja {} pole; väljad: scan, shown, distance, resume, dwell, pri1, pri2"
 
 #: src/term/cmd.rs:1084
+#, fuzzy
 msgid "preset: its name in quotes, then start and end in MHz"
-msgstr ""
+msgstr "preset: nimi jutumärkides, siis algus ja lõpp MHz"
 
 #: src/term/cmd.rs:1089
+#, fuzzy
 msgid "preset: the end must be above the start"
-msgstr ""
+msgstr "preset: lõpp peab olema üle alguse"
 
 #: src/term/cmd.rs:1109
+#, fuzzy
 msgid "preset: no field {}; they are step, mode, bw, resume"
-msgstr ""
+msgstr "preset: välja {} pole; väljad: step, mode, bw, resume"
 
 #: src/term/cmd.rs:1138
+#, fuzzy
 msgid "quick: APRS can't carry {}"
-msgstr ""
+msgstr "quick: APRS ei kanna {}"
 
 #: src/term/cmd.rs:1236
+#, fuzzy
 msgid "Dry TX goes off only on the radio"
-msgstr ""
+msgstr "Dry TX lülitub välja ainult raadios"
 
 #: src/term/cmd.rs:1247
+#, fuzzy
 msgid "Line commands: not in this build."
-msgstr ""
+msgstr "Reakäsud: selles versioonis pole."
 
 #: src/term/cmd.rs:1265
+#, fuzzy
 msgid "{} changes only on the radio"
-msgstr ""
+msgstr "{} muutub ainult raadios"
 
 #: src/term/cmd.rs:1269
+#, fuzzy
 msgid "{} is open on the radio's menu"
-msgstr ""
+msgstr "{} on raadio menüüs avatud"
 
 #: src/term/cmd.rs:1272
+#, fuzzy
 msgid "{}: {}"
-msgstr ""
+msgstr "{}: {}"
 
 #: src/term/cmd.rs:1294
+#, fuzzy
 msgid "{} can't be set yet"
-msgstr ""
+msgstr "{} ei saa veel seada"
 
 #: src/term/cmd.rs:1298
+#, fuzzy
 msgid "set needs a value, e.g. set 0 7 1 Dark"
-msgstr ""
+msgstr "set vajab väärtust, nt set 0 7 1 Dark"
 
 #: src/term/cmd.rs:1311
+#, fuzzy
 msgid "{}: a capcode up to 2097151, or None"
-msgstr ""
+msgstr "{}: capcode kuni 2097151 või None"
 
 #: src/term/cmd.rs:1319
+#, fuzzy
 msgid "{}: up to 40 characters (no #), or None"
-msgstr ""
+msgstr "{}: kuni 40 märki (ilma #) või None"
 
 #: src/term/cmd.rs:1326
+#, fuzzy
 msgid "{}: a frequency in MHz, e.g. 145.495"
-msgstr ""
+msgstr "{}: sagedus MHz, nt 145.495"
 
 #: src/term/cmd.rs:1341
+#, fuzzy
 msgid "{}: one or two entries like WIDE1-1,WIDE2-1 (16 characters at most), or None"
-msgstr ""
+msgstr "{}: üks või kaks kirjet nagu WIDE1-1,WIDE2-1 (kuni 16 märki) või None"
 
 #: src/term/cmd.rs:1364
+#, fuzzy
 msgid "{}: no picture stored, {}"
-msgstr ""
+msgstr "{}: pilti pole salvestatud, {}"
 
 #: src/term/cmd.rs:1374
+#, fuzzy
 msgid "{}: not changed"
-msgstr ""
+msgstr "{}: muutmata"
 
 #: src/term/cmd.rs:1481
+#, fuzzy
 msgid "{}: not a setting changed from here"
-msgstr ""
+msgstr "{}: seda seadet siit ei muudeta"
 
 #: src/term/cmd.rs:1567
+#, fuzzy
 msgid "sat add can't be in a load"
-msgstr ""
+msgstr "sat add ei saa laadimises olla"
 
 #: src/term/cmd.rs:1570
+#, fuzzy
 msgid "sat del N: N as sat lists it, 1-32"
-msgstr ""
+msgstr "sat del N: N nagu sat näitab, 1-32"
 
 #: src/term/cmd.rs:1572
+#, fuzzy
 msgid "No satellite at {}"
-msgstr ""
+msgstr "Satelliiti {} pole"
 
 #: src/term/cmd.rs:1576
+#, fuzzy
 msgid "busy: try again"
-msgstr ""
+msgstr "hõivatud: proovi uuesti"
 
 #: src/term/cmd.rs:1643
+#, fuzzy
 msgid "not a TLE: catalogue number"
-msgstr ""
+msgstr "pole TLE: katalooginumber"
 
 #: src/term/cmd.rs:1643
+#, fuzzy
 msgid "not a TLE: line 1"
-msgstr ""
+msgstr "pole TLE: rida 1"
 
 #: src/term/cmd.rs:1646
+#, fuzzy
 msgid "not a TLE: line 1, then line 2"
-msgstr ""
+msgstr "pole TLE: rida 1, siis rida 2"
 
 #: src/term/cmd.rs:1651
+#, fuzzy
 msgid "not OMM CSV: CelesTrak's columns, NAME,ID,EPOCH,..."
-msgstr ""
+msgstr "pole OMM CSV: CelesTraki veerud, NAME,ID,EPOCH,..."
 
 #: src/term/cmd.rs:1662
+#, fuzzy
 msgid "32 satellites held: sat del N first"
-msgstr ""
+msgstr "32 satelliiti hoitud: enne sat del N"
 
 #: src/term/cmd.rs:1677
+#, fuzzy
 msgid "elements out of range"
-msgstr ""
+msgstr "elemendid vahemikust väljas"
 
 #: src/term/cmd.rs:1680
+#, fuzzy
 msgid "busy: paste it again"
-msgstr ""
+msgstr "hõivatud: kleebi uuesti"
 
 #: src/term/cmd.rs:1836
+#, fuzzy
 msgid "{} can't be in a load"
-msgstr ""
+msgstr "{} ei saa laadimises olla"
 
 #: src/term/cmd.rs:1842
+#, fuzzy
 msgid "{}: not in this build: a bench-extra build has it"
-msgstr ""
+msgstr "{}: selles versioonis pole: bench-extra versioonis on"
 
 #: src/term/cmd.rs:1843
+#, fuzzy
 msgid "{}: no such command; help lists them"
-msgstr ""
+msgstr "{}: sellist käsku pole; help loetleb need"
 
 #: src/term/cmd.rs:1922
+#, fuzzy
 msgid "home: channel {} doesn't exist"
-msgstr ""
+msgstr "home: kanalit {} pole"
 
 #: src/term/cmd.rs:1941
+#, fuzzy
 msgid "This deletes all {} channels. To go ahead, type: clear channels {}"
-msgstr ""
+msgstr "See kustutab kõik {} kanalit. Jätkamiseks sisesta: clear channels {}"
 
 #: src/term/cmd.rs:1952
+#, fuzzy
 msgid "{}: no such key; ui keys lists them"
-msgstr ""
+msgstr "{}: sellist klahvi pole; ui keys loetleb need"
 
 #: src/term/cmd.rs:1964
+#, fuzzy
 msgid "key: {}"
-msgstr ""
+msgstr "key: {}"
 
 #: src/term/cmd.rs:1981
+#, fuzzy
 msgid "knob: {}"
-msgstr ""
+msgstr "knob: {}"
 
 #: src/term/cmd.rs:2023
+#, fuzzy
 msgid "xb start: already running; xb stop stops it"
-msgstr ""
+msgstr "xb start: juba töötab; xb stop peatab"
 
 #: src/term/cmd.rs:2026
+#, fuzzy
 msgid "xb start: transmitting: send it after the unkey"
-msgstr ""
+msgstr "xb start: saade käib: saada pärast saate lõppu"
 
 #: src/term/cmd.rs:2029
+#, fuzzy
 msgid "xb start: not now: the radio shows {}"
-msgstr ""
+msgstr "xb start: mitte praegu: raadio näitab {}"
 
 #: src/term/cmd.rs:2032
+#, fuzzy
 msgid "xb start: channel-only mode (PIN-5): no repeater"
-msgstr ""
+msgstr "xb start: ainult kanalite režiim (PIN-5): repiiterit pole"
 
 #: src/term/cmd.rs:2040
+#, fuzzy
 msgid "xb start: can't start: {}"
-msgstr ""
+msgstr "xb start: ei saa alustada: {}"
 
 #: src/term/cmd.rs:2045
+#, fuzzy
 msgid "xb stop: the repeater isn't running"
-msgstr ""
+msgstr "xb stop: repiiter ei tööta"
 
 #: src/term/cmd.rs:2050
+#, fuzzy
 msgid "xb, xb start or xb stop: the crossband repeater"
-msgstr ""
+msgstr "xb, xb start või xb stop: ristriba-repiiter"
 
 #: src/term/cmd.rs:2115
+#, fuzzy
 msgid "{}: not in this build: a bench build has it"
-msgstr ""
+msgstr "{}: selles versioonis pole: bench-versioonis on"
 
 #: src/term/cmd.rs:2178
+#, fuzzy
 msgid "refused: {}"
-msgstr ""
+msgstr "keelatud: {}"
 
 #: src/term/cmd.rs:2704
+#, fuzzy
 msgid "gps {}: not in this build: a bench build has it"
-msgstr ""
+msgstr "gps {}: selles versioonis pole: bench-versioonis on"
 
 #: src/term/cmd.rs:2705
+#, fuzzy
 msgid "gps alone: query, nmea and standby need a bench build"
-msgstr ""
+msgstr "ainult gps: query, nmea ja standby vajavad bench-versiooni"
 
 #: src/term/cmd.rs:2861
+#, fuzzy
 msgid "reply: 1 to 16 bytes"
-msgstr ""
+msgstr "reply: 1–16 baiti"
 
 #: src/term/cmd.rs:2865
+#, fuzzy
 msgid "si: at most 8 command bytes"
-msgstr ""
+msgstr "si: kuni 8 käsubaiti"
 
 #: src/term/cmd.rs:3171
+#, fuzzy
 msgid "{}: not a slot word; {}"
-msgstr ""
+msgstr "{}: pole pesa sõna; {}"
 
 #: src/term/cmd.rs:3175
+#, fuzzy
 msgid "slot {}: {}"
-msgstr ""
+msgstr "slot {}: {}"
 
 #: src/term/cmd.rs:309
+#, fuzzy
 msgid "a name has no closing quote"
-msgstr ""
+msgstr "nimel puudub lõpujutumärk"
 
 #: src/term/cmd.rs:573
+#, fuzzy
 msgid ": off, 100.0, D023N, or a mode and value (ctcss 100.0, dcs-n 023, dcs-i 023)"
-msgstr ""
+msgstr ": off, 100.0, D023N või režiim ja väärtus (ctcss 100.0, dcs-n 023, dcs-i 023)"
 
 #: src/term/cmd.rs:853
+#, fuzzy
 msgid "zone: full (256 channels at most)"
-msgstr ""
+msgstr "zone: täis (kuni 256 kanalit)"
 
 #: src/term/cmd.rs:886
+#, fuzzy
 msgid "ch: which channel, e.g. ch 12"
-msgstr ""
+msgstr "ch: milline kanal, nt ch 12"
 
 #: src/term/cmd.rs:897
+#, fuzzy
 msgid "ch: the RX MHz after the name"
-msgstr ""
+msgstr "ch: RX MHz nime järel"
 
 #: src/term/cmd.rs:1041
+#, fuzzy
 msgid "zone: which zone, e.g. zone 2 \"Repeaters\""
-msgstr ""
+msgstr "zone: milline tsoon, nt zone 2 \"Repeaters\""
 
 #: src/term/cmd.rs:1082
+#, fuzzy
 msgid "preset: which one, e.g. preset 1 \"2 m\" 144 148"
-msgstr ""
+msgstr "preset: milline, nt preset 1 \"2 m\" 144 148"
 
 #: src/term/cmd.rs:1086
+#, fuzzy
 msgid "preset: the start in MHz after the name"
-msgstr ""
+msgstr "preset: algus MHz nime järel"
 
 #: src/term/cmd.rs:1087
+#, fuzzy
 msgid "preset: the end in MHz after the start"
-msgstr ""
+msgstr "preset: lõpp MHz alguse järel"
 
 #: src/term/cmd.rs:1119
+#, fuzzy
 msgid "quick 3 \"On my way\", quick 3 factory, or quick 3 to show it"
-msgstr ""
+msgstr "quick 3 \"On my way\", quick 3 factory või quick 3 näitamiseks"
 
 #: src/term/cmd.rs:1154
+#, fuzzy
 msgid "a menu number from MENU, e.g. 0 7 1 (Theme)"
-msgstr ""
+msgstr "menüünumber MENU-st, nt 0 7 1 (Teema)"
 
 #: src/term/cmd.rs:1478
+#, fuzzy
 msgid "choices: a menu number alone, e.g. choices 0 7 1"
-msgstr ""
+msgstr "choices: ainult menüünumber, nt choices 0 7 1"
 
 #: src/term/cmd.rs:1564
+#, fuzzy
 msgid "sat lists them; sat add pastes a TLE or OMM CSV; sat del N deletes one"
-msgstr ""
+msgstr "sat loetleb; sat add kleebib TLE või OMM CSV; sat del N kustutab ühe"
 
 #: src/term/cmd.rs:1831
+#, fuzzy
 msgid "a command first; help lists them"
-msgstr ""
+msgstr "enne käsk; help loetleb need"
 
 #: src/term/cmd.rs:1860
+#, fuzzy
 msgid "ui, ui keys, ui status or ui radio"
-msgstr ""
+msgstr "ui, ui keys, ui status või ui radio"
 
 #: src/term/cmd.rs:1915
+#, fuzzy
 msgid "home: a channel number, or none"
-msgstr ""
+msgstr "home: kanali number või none"
 
 #: src/term/cmd.rs:1930
+#, fuzzy
 msgid "clear channels N: deletes every channel"
-msgstr ""
+msgstr "clear channels N: kustutab kõik kanalid"
 
 #: src/term/cmd.rs:1940
+#, fuzzy
 msgid "There are no channels to delete"
-msgstr ""
+msgstr "Kustutatavaid kanaleid pole"
 
 #: src/term/cmd.rs:1950
+#, fuzzy
 msgid "key NAME [long|down|up]: ui keys lists the names"
-msgstr ""
+msgstr "key NAME [long|down|up]: ui keys loetleb nimed"
 
 #: src/term/cmd.rs:1970
+#, fuzzy
 msgid "knob +N or -N: 1 to 20 steps, + clockwise"
-msgstr ""
+msgstr "knob +N või -N: 1–20 sammu, + päripäeva"
 
 #: src/term/cmd.rs:2075
+#, fuzzy
 msgid "acars, acars feed [N] (the first N sample frames), acars clear, acars tune FREQ|off"
-msgstr ""
+msgstr "acars, acars feed [N] (esimesed N näidiskaadrit), acars clear, acars tune FREQ|off"
 
 #: src/term/cmd.rs:2076
+#, fuzzy
 msgid "acars: no ACARS list here"
-msgstr ""
+msgstr "acars: siin pole ACARS-i loendit"
 
 #: src/term/cmd.rs:2135
+#, fuzzy
 msgid "mem32 ADDR [WORDS]: hex address, word-aligned; up to 256 words"
-msgstr ""
+msgstr "mem32 ADDR [WORDS]: kuueteistkümnendaadress, sõnale joondatud; kuni 256 sõna"
 
 #: src/term/cmd.rs:2135
+#, fuzzy
 msgid "mem ADDR [LEN]: hex address, up to 1024 bytes"
-msgstr ""
+msgstr "mem ADDR [LEN]: kuueteistkümnendaadress, kuni 1024 baiti"
 
 #: src/term/cmd.rs:2154
+#, fuzzy
 msgid "bk CHIP REG [VALUE] (hex; 0 VHF, 1 UHF/HF), bk CHIP dump, bk settle|save|turns|spi|rxaf|rxif|hold"
-msgstr ""
+msgstr "bk CHIP REG [VALUE] (hex; 0 VHF, 1 UHF/HF), bk CHIP dump, bk settle|save|turns|spi|rxaf|rxif|hold"
 
 #: src/term/cmd.rs:2192
+#, fuzzy
 msgid "bk rxaf [HEX|off]: REG_2B 10:8 after FM tunes (400 HPF, 200 LPF, 100 de-emph off); 9xxx: route 9"
-msgstr ""
+msgstr "bk rxaf [HEX|off]: REG_2B 10:8 pärast FM-häälestust (400 HPF, 200 LPF, 100 de-emph väljas); 9xxx: marsruut 9"
 
 #: src/term/cmd.rs:2210
+#, fuzzy
 msgid "bk rxif [HEX|off]: REG_43 after FM tunes (14:12 IF width, 11:9 weak, 5:4 BW; 5A20: 25 kHz data)"
-msgstr ""
+msgstr "bk rxif [HEX|off]: REG_43 pärast FM-häälestust (14:12 IF laius, 11:9 nõrk, 5:4 BW; 5A20: 25 kHz andmed)"
 
 #: src/term/cmd.rs:2228
+#, fuzzy
 msgid "bk swap [A|B|C|off]: the slot on the other band's chip, a bench test"
-msgstr ""
+msgstr "bk swap [A|B|C|off]: pesa teise riba kiibil, pingitest"
 
 #: src/term/cmd.rs:2246
+#, fuzzy
 msgid "bk hold [REG VALUE|off]: hex register (not 00) and value, both chips after FM tunes; up to four"
-msgstr ""
+msgstr "bk hold [REG VALUE|off]: hex-register (mitte 00) ja väärtus, mõlemad kiibid pärast FM-häälestust; kuni neli"
 
 #: src/term/cmd.rs:2274
+#, fuzzy
 msgid "pin pa15|pc12|pc9|pb8|pe1|pe4 0|1|u|d (u, d: an input with a pull), until the next path step"
-msgstr ""
+msgstr "pin pa15|pc12|pc9|pb8|pe1|pe4 0|1|u|d (u, d: sisend tõmbega), kuni järgmise tee sammuni"
 
 #: src/term/cmd.rs:2296
+#, fuzzy
 msgid "dac HZ [LEVEL] (HZ 100-5000, LEVEL 1-11), or dac off"
-msgstr ""
+msgstr "dac HZ [LEVEL] (HZ 100-5000, LEVEL 1-11) või dac off"
 
 #: src/term/cmd.rs:2323
+#, fuzzy
 msgid "synthfsk cal MS SHIFT DEV, or synthfsk MS SUB SHIFT DEV G0 G1 G2 G3: while keyed, Dry TX only"
-msgstr ""
+msgstr "synthfsk cal MS SHIFT DEV või synthfsk MS SUB SHIFT DEV G0 G1 G2 G3: saate ajal, ainult Dry TX"
 
 #: src/term/cmd.rs:2356
+#, fuzzy
 msgid "meter [on|off]: receive audio levels, 50 Hz-12.5 kHz from ADC1 at 48 kHz, loudest 100 ms"
-msgstr ""
+msgstr "meter [on|off]: vastuvõetud heli tasemed, 50 Hz-12,5 kHz ADC1-st 48 kHz juures, valjeim 100 ms"
 
 #: src/term/cmd.rs:2378
+#, fuzzy
 msgid "fsk [off], fsk rx|tx SPEED [N] [nocrc] [sync=HEX pre=N ptype=N inv scr base=fsk|ffsk]: SPEED 300-9600, ffsk1800, ffsk2400 or acars; tx N 1-999"
-msgstr ""
+msgstr "fsk [off], fsk rx|tx SPEED [N] [nocrc] [sync=HEX pre=N ptype=N inv scr base=fsk|ffsk]: SPEED 300-9600, ffsk1800, ffsk2400 või acars; tx N 1-999"
 
 #: src/term/cmd.rs:2425
+#, fuzzy
 msgid "txtest 4fsk|sweep|afsk[-bk]|fsk|gmsk B|g3ruh|suite|off [voice|flat|data] [bypass] [eq|eq8] [%]"
-msgstr ""
+msgstr "txtest 4fsk|sweep|afsk[-bk]|fsk|gmsk B|g3ruh|suite|off [voice|flat|data] [bypass] [eq|eq8] [%]"
 
 #: src/term/cmd.rs:2482
+#, fuzzy
 msgid "bk save [lp|normal|ON_MS OFF_MS [HOLD_S [RECENT_S]]]: on/off 10-5000 ms, hold/recent 0-3600 s"
-msgstr ""
+msgstr "bk save [lp|normal|ON_MS OFF_MS [HOLD_S [RECENT_S]]]: on/off 10-5000 ms, hold/recent 0-3600 s"
 
 #: src/term/cmd.rs:2526
+#, fuzzy
 msgid "lcd [idle|partial|sleep on|off] [fps 0-20] [bl|keys 0-100|normal] [hz 2000-60000|normal] [dither 0-50|normal] [paint old|new] [bus] [reset]"
-msgstr ""
+msgstr "lcd [idle|partial|sleep on|off] [fps 0-20] [bl|keys 0-100|normal] [hz 2000-60000|normal] [dither 0-50|normal] [paint old|new] [bus] [reset]"
 
 #: src/term/cmd.rs:2590
+#, fuzzy
 msgid "bk turns [reset]: each slot's turns on a chip and their ms"
-msgstr ""
+msgstr "bk turns [reset]: iga pesa kordad kiibil ja nende ms"
 
 #: src/term/cmd.rs:2619
+#, fuzzy
 msgid "bk spi [HALF [READS]] | bk spi use RD WR: the BK4829 bus's half SCK period, 1-5 us in tenths (2.5; 5 is stock's): a test of READS rounds, or the read and write speeds set"
-msgstr ""
+msgstr "bk spi [HALF [READS]] | bk spi use RD WR: BK4829 siini pool SCK perioodi, 1-5 us kümnendikes (2.5; 5 on tehase oma): READS ringi test või lugemis- ja kirjutuskiiruse seadmine"
 
 #: src/term/cmd.rs:2650
+#, fuzzy
 msgid "bk settle [WAKE [SLEEP]]: ms, 0 to 20 (0 is stock's, no wait); bk settle alone shows them"
-msgstr ""
+msgstr "bk settle [WAKE [SLEEP]]: ms, 0–20 (0 on tehase oma, ootamata); ainult bk settle näitab neid"
 
 #: src/term/cmd.rs:2670
+#, fuzzy
 msgid "rx both, rx one, or rx to ask: both band receive selects held on (a bench test)"
-msgstr ""
+msgstr "rx both, rx one või rx küsimiseks: mõlema riba vastuvõtuvalikud hoitud sees (pingitest)"
 
 #: src/term/cmd.rs:2687
+#, fuzzy
 msgid "crash fault or crash hang: the radio restarts (a bench test of SAFE-8.1)"
-msgstr ""
+msgstr "crash fault või crash hang: raadio taaskäivitub (SAFE-8.1 pingitest)"
 
 #: src/term/cmd.rs:2715
+#, fuzzy
 msgid "gps, gps query [0|1|2|4|6] (CAS06), gps nmea off|on (CAS03), gps standby N [quiet] (1-65535 s)"
-msgstr ""
+msgstr "gps, gps query [0|1|2|4|6] (CAS06), gps nmea off|on (CAS03), gps standby N [quiet] (1-65535 s)"
 
 #: src/term/cmd.rs:2798
+#, fuzzy
 msgid "bt AT, bt AT+HELP or bt AT+WORD? (queries only); bt stat; bt baud 9600; bt pace 20 50"
-msgstr ""
+msgstr "bt AT, bt AT+HELP või bt AT+WORD? (ainult päringud); bt stat; bt baud 9600; bt pace 20 50"
 
 #: src/term/cmd.rs:2841
+#, fuzzy
 msgid "si BYTES... [reply N], si prop P [V]: hex; the reply starts with the status byte"
-msgstr ""
+msgstr "si BYTES... [reply N], si prop P [V]: hex; vastus algab olekubaidiga"
 
 #: src/term/cmd.rs:3044
+#, fuzzy
 msgid "Commands: type : then one of these, and Enter. A dump is made of the same lines."
-msgstr ""
+msgstr "Käsud: sisesta : ja üks neist, siis Enter. Dump koosneb samadest ridadest."
 
 #: src/term/cmd.rs:3046
+#, fuzzy
 msgid "  set 0 7 1 Dark         a setting, by its number in the radio's menu"
-msgstr ""
+msgstr "  set 0 7 1 Dark         seade, numbri järgi raadio menüüs"
 
 #: src/term/cmd.rs:3047
+#, fuzzy
 msgid "  get 0 7 1   get        one setting; every setting not at its default"
-msgstr ""
+msgstr "  get 0 7 1   get        üks seade; kõik mittevaikimisi seaded"
 
 #: src/term/cmd.rs:3048
+#, fuzzy
 msgid "  choices 0 7 1          what a setting can be, one value a line; changes nothing"
-msgstr ""
+msgstr "  choices 0 7 1          seade võimalikud väärtused, üks real; ei muuda midagi"
 
 #: src/term/cmd.rs:3049
+#, fuzzy
 msgid "  ch 12                  channel 12, as its ch line"
-msgstr ""
+msgstr "  ch 12                  kanal 12 selle ch-reana"
 
 #: src/term/cmd.rs:3050
+#, fuzzy
 msgid "  slot, slot A           the slots now; slot A 146.52 nfm high tone 100.0, slot A vfo,"
-msgstr ""
+msgstr "  slot, slot A           pesad praegu; slot A 146.52 nfm high tone 100.0, slot A vfo,"
 
 #: src/term/cmd.rs:3051
+#, fuzzy
 msgid "                         slot B active, slot A offset off|-0.6, slot A split 446.0:"
-msgstr ""
+msgstr "                         slot B active, slot A offset off|-0.6, slot A split 446.0:"
 
 #: src/term/cmd.rs:3052
+#, fuzzy
 msgid "                         as the keys would (a channel slot: add vfo)"
-msgstr ""
+msgstr "                         nagu klahvid (kanalipesa: lisa vfo)"
 
 #: src/term/cmd.rs:3053
+#, fuzzy
 msgid "                         slot A sql 4, slot A step 12.5kHz: its squelch, its VFO's step"
-msgstr ""
+msgstr "                         slot A sql 4, slot A step 12.5kHz: müralukk, VFO samm"
 
 #: src/term/cmd.rs:3054
+#, fuzzy
 msgid "  ch 12 power high       one field: name rx offset tx mode bw tone rxtone txtone"
-msgstr ""
+msgstr "  ch 12 power high       üks väli: name rx offset tx mode bw tone rxtone txtone"
 
 #: src/term/cmd.rs:3055
+#, fuzzy
 msgid "                         power zone step squelch busy reverse skip aprs rxonly hidden priority"
-msgstr ""
+msgstr "                         power zone step squelch busy reverse skip aprs rxonly hidden priority"
 
 #: src/term/cmd.rs:3056
+#, fuzzy
 msgid "  ch 12 \"Name\" 146.52 offset=+0.6 tone=100.0 ...   a whole channel"
-msgstr ""
+msgstr "  ch 12 \"Name\" 146.52 offset=+0.6 tone=100.0 ...   terve kanal"
 
 #: src/term/cmd.rs:3057
+#, fuzzy
 msgid "  ch 12 delete           delete channel 12"
-msgstr ""
+msgstr "  ch 12 delete           kustuta kanal 12"
 
 #: src/term/cmd.rs:3058
+#, fuzzy
 msgid "  zone 2 \"Repeaters\"     a zone (made in order); fields scan shown resume ..."
-msgstr ""
+msgstr "  zone 2 \"Repeaters\"     tsoon (luuakse järjest); väljad scan shown resume ..."
 
 #: src/term/cmd.rs:3059
+#, fuzzy
 msgid "  preset 1 \"2 m\" 144 148 a range preset; fields step mode bw"
-msgstr ""
+msgstr "  preset 1 \"2 m\" 144 148 vahemiku eelseade; väljad step mode bw"
 
 #: src/term/cmd.rs:3060
+#, fuzzy
 msgid "  home 12   home none    the home channel"
-msgstr ""
+msgstr "  home 12   home none    kodukanal"
 
 #: src/term/cmd.rs:3061
+#, fuzzy
 msgid "  quick 3 \"On my way\"   quick message 3; quick 3 shows it, quick 3 factory resets it"
-msgstr ""
+msgstr "  quick 3 \"On my way\"   kiirsõnum 3; quick 3 näitab, quick 3 factory lähtestab"
 
 #: src/term/cmd.rs:3062
+#, fuzzy
 msgid "  dump                   everything, as these lines; save it with your terminal's log"
-msgstr ""
+msgstr "  dump                   kõik nende ridadena; salvesta terminali logiga"
 
 #: src/term/cmd.rs:3063
+#, fuzzy
 msgid "  load                   read a dump back: send the file, it ends at the line end"
-msgstr ""
+msgstr "  load                   loe dump tagasi: saada fail, lõpeb rea lõpus"
 
 #: src/term/cmd.rs:3064
+#, fuzzy
 msgid "  sat                    the satellites; sat add pastes a TLE or OMM CSV, sat del N"
-msgstr ""
+msgstr "  sat                    satelliidid; sat add kleebib TLE või OMM CSV, sat del N"
 
 #: src/term/cmd.rs:3065
+#, fuzzy
 msgid "  clear channels N       delete every channel (N: how many there are)"
-msgstr ""
+msgstr "  clear channels N       kustuta kõik kanalid (N: mitu neid on)"
 
 #: src/term/cmd.rs:3066
+#, fuzzy
 msgid "  gps                    the GPS module's last GGA sentence, its age and heights"
-msgstr ""
+msgstr "  gps                    GPS-i viimane GGA-lause, selle vanus ja kõrgused"
 
 #: src/term/cmd.rs:3067
+#, fuzzy
 msgid "  xb   xb start  xb stop the crossband repeater: its state; start it as its # does; stop it"
-msgstr ""
+msgstr "  xb   xb start  xb stop ristriba-repiiter: olek; käivita nagu #; peata"
 
 #: src/term/cmd.rs:3073
+#, fuzzy
 msgid "Bench builds only (bring-up, tx-bench; hex addresses, registers and values; Esc stops):"
-msgstr ""
+msgstr "Ainult bench-versioonid (bring-up, tx-bench; hex-aadressid, registrid ja väärtused; Esc peatab):"
 
 #: src/term/cmd.rs:3074
+#, fuzzy
 msgid "  mem 20000000 64        bytes of MCU memory (flash, RAM)"
-msgstr ""
+msgstr "  mem 20000000 64        MCU mälu baidid (flash, RAM)"
 
 #: src/term/cmd.rs:3075
+#, fuzzy
 msgid "  mem32 40010808 4       32-bit words: use this for peripheral registers"
-msgstr ""
+msgstr "  mem32 40010808 4       32-bitised sõnad: välisseadmete registritele"
 
 #: src/term/cmd.rs:3076
+#, fuzzy
 msgid "  gpio                   ports A to E: input and output bits, 15 to 0"
-msgstr ""
+msgstr "  gpio                   pordid A–E: sisend- ja väljundbitid, 15–0"
 
 #: src/term/cmd.rs:3077
+#, fuzzy
 msgid "  bk 0 30   bk 0 dump    a BK4829 register, or all of them (0 VHF, 1 UHF/HF)"
-msgstr ""
+msgstr "  bk 0 30   bk 0 dump    BK4829 register või kõik (0 VHF, 1 UHF/HF)"
 
 #: src/term/cmd.rs:3078
+#, fuzzy
 msgid "  bk 1 47 6142           write one, then read it back (no TX/PA bits, no GPIO)"
-msgstr ""
+msgstr "  bk 1 47 6142           kirjuta üks ja loe tagasi (ilma TX/PA bittide, GPIO-ta)"
 
 #: src/term/cmd.rs:3079
+#, fuzzy
 msgid "  si 10 00   si prop 4001 [0003]   an SI4732 command; get or set a property"
-msgstr ""
+msgstr "  si 10 00   si prop 4001 [0003]   SI4732 käsk; loe või sea omadus"
 
 #: src/term/cmd.rs:3080
+#, fuzzy
 msgid "  bt AT+VERS?            ask the Bluetooth module (AT, AT+HELP, AT+WORD? only)"
-msgstr ""
+msgstr "  bt AT+VERS?            küsi Bluetooth-moodulilt (ainult AT, AT+HELP, AT+WORD?)"
 
 #. the RM-08's wording (its own key names)
 #: src/term/cmd.rs:3080
+#, fuzzy
 msgctxt "rm08"
 msgid "  bt   bt list   bt ver  the Bluetooth module: its state, devices found, version"
-msgstr ""
+msgstr "  bt   bt list   bt ver  Bluetooth-moodul: olek, leitud seadmed, versioon"
 
 #: src/term/cmd.rs:3081
+#, fuzzy
 msgid "  bt stat, bt baud N     USART1's byte and error counts; its rate (the MCU's side)"
-msgstr ""
+msgstr "  bt stat, bt baud N     USART1 baitide ja vigade arv; kiirus (MCU pool)"
 
 #. the RM-08's wording (its own key names)
 #: src/term/cmd.rs:3081
+#, fuzzy
 msgctxt "rm08"
 msgid "  bt search   bt stop   search for devices (30 s); stop searching"
-msgstr ""
+msgstr "  bt search   bt stop   otsi seadmeid (30 s); lõpeta otsing"
 
 #: src/term/cmd.rs:3082
+#, fuzzy
 msgid "  bt pace B G            Bluetooth sends B-byte bursts G ms apart (RAM only)"
-msgstr ""
+msgstr "  bt pace B G            Bluetooth saadab B-baidiseid purskeid G ms vahega (ainult RAM)"
 
 #. the RM-08's wording (its own key names)
 #: src/term/cmd.rs:3082
+#, fuzzy
 msgctxt "rm08"
 msgid "  bt conn N   bt disc   bt role emitter|receiver   connect, disconnect, role"
-msgstr ""
+msgstr "  bt conn N   bt disc   bt role emitter|receiver   ühenda, katkesta, roll"
 
 #: src/term/cmd.rs:3083
+#, fuzzy
 msgid "  rx both   rx one       bench test: VHF and UHF receive selects both on, or one"
-msgstr ""
+msgstr "  rx both   rx one       pingitest: VHF ja UHF vastuvõtt mõlemad sees või üks"
 
 #: src/term/cmd.rs:3084
+#, fuzzy
 msgid "  crash fault|hang       bench test: the radio restarts and says so (SAFE-8.1)"
-msgstr ""
+msgstr "  crash fault|hang       pingitest: raadio taaskäivitub ja teatab sellest (SAFE-8.1)"
 
 #: src/term/cmd.rs:3085
+#, fuzzy
 msgid "  bk settle 2 1          bench test: BK4829 wake and sleep waits, ms (0 stock's)"
-msgstr ""
+msgstr "  bk settle 2 1          pingitest: BK4829 ärkamise ja une ooteajad, ms (0 tehase)"
 
 #: src/term/cmd.rs:3086
+#, fuzzy
 msgid "  gps query [0|1|2|4|6]  ask the GPS module (CAS06: 0 firmware, 1 hardware, 6 chip)"
-msgstr ""
+msgstr "  gps query [0|1|2|4|6]  küsi GPS-moodulilt (CAS06: 0 püsivara, 1 riistvara, 6 kiip)"
 
 #: src/term/cmd.rs:3087
+#, fuzzy
 msgid "  gps nmea off   on      bench test: CAS03, all NMEA off (RAM only); on: Ferrite's set"
-msgstr ""
+msgstr "  gps nmea off   on      pingitest: CAS03, kõik NMEA väljas (ainult RAM); on: Ferrite'i komplekt"
 
 #: src/term/cmd.rs:3088
+#, fuzzy
 msgid "  gps standby 60         bench test: CAS12, the module asleep 60 s (cable log)"
-msgstr ""
+msgstr "  gps standby 60         pingitest: CAS12, moodul magab 60 s (kaablilogi)"
 
 #: src/term/cmd.rs:3089
+#, fuzzy
 msgid "  gps standby 60 quiet   bench test: NMEA off, CAS12; NMEA on after the wake or 63 s"
-msgstr ""
+msgstr "  gps standby 60 quiet   pingitest: NMEA väljas, CAS12; NMEA sees pärast ärkamist või 63 s"
 
 #: src/term/cmd.rs:3090
+#, fuzzy
 msgid "  mic                    bench test: 32 ms of the mic tap (PA0) at 8 kHz, summed up"
-msgstr ""
+msgstr "  mic                    pingitest: 32 ms mikri signaali (PA0) 8 kHz juures, kokkuvõttes"
 
 #: src/term/cmd.rs:3091
+#, fuzzy
 msgid "  txtest 4fsk|sweep|afsk [voice|flat|data] [10-150]   bench test: that signal"
-msgstr ""
+msgstr "  txtest 4fsk|sweep|afsk [voice|flat|data] [10-150]   pingitest: see signaal"
 
 #: src/term/cmd.rs:3092
+#, fuzzy
 msgid "                         at that % on the next PTT key-up until release (tx builds)"
-msgstr ""
+msgstr "                         selle %-ga järgmisel PTT-vajutusel kuni vabastamiseni (tx-versioonid)"
 
 #: src/term/cmd.rs:3093
+#, fuzzy
 msgid "  txtest afsk-bk [10-150]  the same AFSK flags from the BK4829's tone generator"
-msgstr ""
+msgstr "  txtest afsk-bk [10-150]  samad AFSK-lipud BK4829 toonigeneraatorist"
 
 #: src/term/cmd.rs:3094
+#, fuzzy
 msgid "  txtest fsk 2400 [rc]   PRBS9 NRZ at 300-9600 Bd, +-3 kHz; gmsk 4800: BT 0.5, h 0.5"
-msgstr ""
+msgstr "  txtest fsk 2400 [rc]   PRBS9 NRZ 300-9600 Bd, +-3 kHz; gmsk 4800: BT 0.5, h 0.5"
 
 #: src/term/cmd.rs:3095
+#, fuzzy
 msgid "  txtest g3ruh           9600 Bd packet's scrambled NRZ (txdata.py counts the errors)"
-msgstr ""
+msgstr "  txtest g3ruh           9600 Bd paketi skrambleeritud NRZ (txdata.py loeb vead)"
 
 #: src/term/cmd.rs:3096
+#, fuzzy
 msgid "  txtest sweep data bypass eq   REG_47 bypass, limiter off; eq flat to 5 kHz, eq8 8 kHz"
-msgstr ""
+msgstr "  txtest sweep data bypass eq   REG_47 möödaviik, piirik väljas; eq tasane 5 kHz-ni, eq8 8 kHz"
 
 #: src/term/cmd.rs:3097
+#, fuzzy
 msgid "  txtest suite           every transmit test in one key-up, 60 s (sdrsuite.py)"
-msgstr ""
+msgstr "  txtest suite           kõik saatetestid ühe saatega, 60 s (sdrsuite.py)"
 
 #: src/term/cmd.rs:3098
+#, fuzzy
 msgid "  bk rxaf 700   bk rxaf off   bench test: REG_2B 10:8 after every FM tune (RX filters)"
-msgstr ""
+msgstr "  bk rxaf 700   bk rxaf off   pingitest: REG_2B 10:8 pärast iga FM-häälestust (RX-filtrid)"
 
 #: src/term/cmd.rs:3099
+#, fuzzy
 msgid "  bk rxif 5A20  bk rxif off   bench test: REG_43 after every FM tune (RX IF width)"
-msgstr ""
+msgstr "  bk rxif 5A20  bk rxif off   pingitest: REG_43 pärast iga FM-häälestust (RX IF laius)"
 
 #: src/term/cmd.rs:3100
+#, fuzzy
 msgid "  bk hold 73 4692   bk hold off   bench test: up to 4 registers after every FM tune"
-msgstr ""
+msgstr "  bk hold 73 4692   bk hold off   pingitest: kuni 4 registrit pärast iga FM-häälestust"
 
 #: src/term/cmd.rs:3101
+#, fuzzy
 msgid "  meter on       meter        bench test: RX audio levels 50 Hz-12.5 kHz at 48 kHz"
-msgstr ""
+msgstr "  meter on       meter        pingitest: RX-heli tasemed 50 Hz-12,5 kHz, 48 kHz"
 
 #: src/term/cmd.rs:3102
+#, fuzzy
 msgid "  acars feed [N]         the ACARS list: N sample messages heard now; acars clear; acars"
-msgstr ""
+msgstr "  acars feed [N]         ACARS-i loend: N näidissõnumit kohe; acars clear; acars"
 
 #: src/term/cmd.rs:3107
+#, fuzzy
 msgid "  synthfsk 3000 4 2400 1290 10 40 70 100   bench test while keyed: 4FSK from tone 1's gain"
-msgstr ""
+msgstr "  synthfsk 3000 4 2400 1290 10 40 70 100   pingitest saate ajal: 4FSK tooni 1 võimendusest"
 
 #: src/term/cmd.rs:3108
+#, fuzzy
 msgid "  fsk rx 2400 [nocrc]    bench test: the BK4829's FSK modem on the active slot; fsk, fsk off"
-msgstr ""
+msgstr "  fsk rx 2400 [nocrc]    pingitest: BK4829 FSK-modem aktiivses pesas; fsk, fsk off"
 
 #: src/term/cmd.rs:3109
+#, fuzzy
 msgid "  fsk tx 2400 20         20 test frames at the next PTT key-up (Dry TX only; ffsk1800 ...)"
-msgstr ""
+msgstr "  fsk tx 2400 20         20 testkaadrit järgmisel PTT-vajutusel (ainult Dry TX; ffsk1800 ...)"
 
 #: src/term/cmd.rs:3114
+#, fuzzy
 msgid "  The radio's own logic may rewrite a register you set (a tune, Battery Save)."
-msgstr ""
+msgstr "  Raadio enda loogika võib seatud registri üle kirjutada (häälestus, Akusääst)."
 
 #: src/term/cmd.rs:3120
+#, fuzzy
 msgid "Bench commands: mem mem32 gpio bk si bt rx mic txtest fsk, gps query|nmea|standby:"
-msgstr ""
+msgstr "Pingikäsud: mem mem32 gpio bk si bt rx mic txtest fsk, gps query|nmea|standby:"
 
 #: src/term/cmd.rs:3121
+#, fuzzy
 msgid "  not in this build; a bench build (bring-up, tx-bench) has them."
-msgstr ""
+msgstr "  selles versioonis pole; bench-versioonis (bring-up, tx-bench) on."
 
 #: src/term/cmd.rs:3130
+#, fuzzy
 msgid "slot A|B|C [vfo] [FREQ] [MODE] [POWER] [tone T] [offset N] [split TX] [sql N] [step S] [active]"
-msgstr ""
+msgstr "slot A|B|C [vfo] [FREQ] [MODE] [POWER] [tone T] [offset N] [split TX] [sql N] [step S] [active]"
 
 #: src/term/cmd.rs:3155
+#, fuzzy
 msgid "offset: off, or MHz with a sign, e.g. -0.6"
-msgstr ""
+msgstr "offset: off või MHz märgiga, nt -0.6"
 
 #: src/term/cmd.rs:3158
+#, fuzzy
 msgid "sql: 0 to 9"
-msgstr ""
+msgstr "sql: 0–9"
 
 #: src/term/cmd.rs:3164
+#, fuzzy
 msgid "step: one of the radio's steps, e.g. 12.5kHz"
-msgstr ""
+msgstr "step: üks raadio sammudest, nt 12.5kHz"
 
 #: src/term/cmd.rs:3167
+#, fuzzy
 msgid "split: the TX frequency in MHz"
-msgstr ""
+msgstr "split: TX-sagedus MHz"
 
 #: src/term/line.rs:508
 msgid "Paste satellites: a TLE (name, line 1, line 2) or OMM CSV lines. One with a catalogue number\r\nheld gets the new elements; another is added. It ends at \"end\" or Ctrl-D; Ctrl-C stops.\r\n\r\n"
@@ -3405,46 +4090,55 @@ msgstr ""
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:21
+#, fuzzy
 msgid "Headsets and speakers: search, connect, volume."
-msgstr ""
+msgstr "Peakomplektid ja kõlarid: otsing, ühendus, helitugevus."
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:28
+#, fuzzy
 msgid "The Bluetooth module on or off (also 0 9 2 1)."
-msgstr ""
+msgstr "Bluetooth-moodul sees või väljas (ka 0 9 2 1)."
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:29
+#, fuzzy
 msgid "Search, then Push on a device to connect."
-msgstr ""
+msgstr "Otsi, siis Push seadmel ühendamiseks."
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:30
+#, fuzzy
 msgid "Devices connected before: connect or forget."
-msgstr ""
+msgstr "Varem ühendatud seadmed: ühenda või unusta."
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:31
+#, fuzzy
 msgid "Drop the connected headset or speaker."
-msgstr ""
+msgstr "Katkesta ühendatud peakomplekt või kõlar."
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:32
+#, fuzzy
 msgid "The headset's level: 1 to 5."
-msgstr ""
+msgstr "Peakomplekti tase: 1–5."
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:33
+#, fuzzy
 msgid "The headset mic's level: 1 to 6."
-msgstr ""
+msgstr "Peakomplekti mikri tase: 1–6."
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:34
+#, fuzzy
 msgid "One at a time: a phone or PC app, or a headset or speaker."
-msgstr ""
+msgstr "Üks korraga: telefoni või arvuti rakendus või peakomplekt või kõlar."
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:35
+#, fuzzy
 msgid "On: a connected headset's PTT button transmits."
-msgstr ""
+msgstr "Sees: ühendatud peakomplekti PTT-nupp saadab."
 

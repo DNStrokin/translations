@@ -75,7 +75,7 @@ document.getElementById('clr').onclick=()=>{if(confirm('Drop your '+Object.keys(
 document.getElementById('send').onclick=async()=>{
  const changes=Object.entries(pend).map(([k,v])=>{const [ctx,en]=JSON.parse(k);return {ctx,en,tr:v.tr,ok:v.ok}});
  const json=JSON.stringify({lang:LANG,changes},null,1);
- const body='Suggestions for '+NAME+' from the translations site.\n\n- [ ] I agree to the contributor agreement (https://github.com/FerriteFW/ferrite/blob/main/CLA.md) for these and later translations.\n\nTick the box above, then press **Submit**. A pull request is made from this issue for you.\n\n```json\n'+json+'\n```\n';
+ const body='Suggestions for '+NAME+' from the translations site.\n\n- [ ] I agree to the contributor agreement (https://github.com/FerriteFW/ferrite/blob/main/CLA.md) for these and later translations.\n\nTick the box above, then press **Submit**. Your changes are prepared for review automatically.\n\n```json\n'+json+'\n```\n';
  const title='Translation suggestions: '+NAME+' ('+changes.length+')';
  let url=REPO+'/issues/new?labels=suggestion&title='+encodeURIComponent(title)+'&body='+encodeURIComponent(body);
  if(url.length>7500){try{await navigator.clipboard.writeText(body)}catch(e){}
@@ -146,7 +146,7 @@ def build():
                 f'<div class="bar"><i class="r" style="width:{pr:.1f}%"></i><i class="d" style="width:{pd:.1f}%"></i></div></header>'
                 f'<main><div class="help"><b>Click any translation to fix it</b>, or press <b>✓ Correct</b> on a draft that reads right. '
                 f'Your changes are kept in this browser; when you are done, press <b>Send</b> at the bottom: it opens one GitHub issue '
-                f'with everything filled in (a free GitHub account is all you need), and a pull request is made from it for you. '
+                f'with everything filled in (a free GitHub account is all you need), and your changes are prepared for review from there. '
                 f'Keep <code>{{}}</code>, key names (MENU, OK, PTT...) and menu paths like <code>MENU 0 7 2</code>. '
                 f'Short is good: the screen is 240 pixels wide.</div>'
                 f'<div class="tools"><button data-f="all" class="on">All</button><button data-f="d">Needs review</button>'

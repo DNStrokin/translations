@@ -1,6 +1,6 @@
 name: suggestions
 # An issue sent from the translations site (title "Translation suggestions: ...", a ```json block) becomes a pull
-# request against radio/<lang>.po, once its contributor-agreement box is ticked. Nothing ships until a maintainer merges.
+# request against the .po it names, once its contributor-agreement box is ticked. Nothing ships until a maintainer merges.
 on:
   issues:
     types: [opened, edited]
@@ -52,7 +52,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -b "suggestion/issue-$N"
-          git add radio/*.po
+          git add radio/*.po console/*.po website/*/*.po
           git commit -m "$TITLE (#$N)" -m "From @$WHO on the translations site: $SUMMARY" -m "Co-authored-by: $WHO <$WHO_ID+$WHO@users.noreply.github.com>"
           git push -f origin "suggestion/issue-$N"
       - name: Link it

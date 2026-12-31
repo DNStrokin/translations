@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Build a browsable site from radio/*.po into site/ (published by GitHub Pages).
+"""Build a browsable site from every part's .po files into site/ (published by GitHub Pages).
 
-  tools/site.py            -> site/index.html and site/<code>.html
+  tools/site.py            -> site/index.html, site/<code>.html (the radio) and site/<part>-<code>.html
 """
 import html, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from check import parse
+from parts import PARTS, po, pot
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 REPO = 'https://github.com/FerriteFW/translations'
@@ -20,12 +21,15 @@ header{padding:28px 24px 8px;max-width:1100px;margin:auto}header h1{margin:0 0 4
 main{max-width:1100px;margin:auto;padding:8px 24px 48px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-top:16px}
 .card{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;color:var(--fg)}
-.card:hover{border-color:var(--acc);text-decoration:none}.card h2{margin:0;font-size:17px}.card .code{color:var(--mut);font-size:13px}
+.card:hover{border-color:var(--acc);text-decoration:none}.card h2{margin:0;font-size:17px;color:var(--fg)}.card .code{color:var(--mut);font-size:13px}
 .bar{display:flex;height:8px;border-radius:4px;overflow:hidden;background:var(--line);margin:10px 0 6px;gap:2px}
 .bar i{display:block}.bar .r{background:var(--ok)}.bar .d{background:var(--draft)}
 .meta{font-size:13px;color:var(--mut)}.want{color:var(--draft);font-weight:600}
 .help{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin-top:18px}
 .help ol{margin:6px 0 0 18px;padding:0}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 4px}.tabs a{border:1px solid var(--line);border-radius:8px;padding:5px 12px;color:var(--fg);background:var(--card)}
+.tabs a.on{border-color:var(--acc);color:var(--acc);font-weight:600}.tabs small{color:var(--mut);margin-left:6px}
+.parts{margin-top:8px;font-size:12px;color:var(--mut);line-height:1.6}
 .tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;position:sticky;top:0;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--line);z-index:2}
 .tools button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:16px;padding:4px 12px;cursor:pointer}
 .tools button.on{border-color:var(--acc);color:var(--acc)}
@@ -49,7 +53,7 @@ main{max-width:1100px;margin:auto;padding:8px 24px 48px}
 JS = r"""
 <div class="bar2" id="bar"><span id="cnt"></span><button id="clr">Clear</button><button class="send" id="send">Send to GitHub</button></div>
 <script>
-const LANG='__LANG__',NAME='__NAME__',REPO='__REPO__',KEY='ferrite-tr-'+LANG;
+const LANG='__LANG__',PART='__PART__',NAME='__NAME__',REPO='__REPO__',KEY='ferrite-tr-'+(PART=='radio'?'':PART+'-')+LANG;
 let f='all',pend=JSON.parse(localStorage.getItem(KEY)||'{}');
 const rows=[...document.querySelectorAll('.row')],q=document.getElementById('q'),n=document.getElementById('n'),bar=document.getElementById('bar');
 function save(){localStorage.setItem(KEY,JSON.stringify(pend));const c=Object.keys(pend).length;bar.classList.toggle('on',c>0);
@@ -74,7 +78,7 @@ document.querySelectorAll('.tools button').forEach(b=>b.onclick=()=>{document.qu
 document.getElementById('clr').onclick=()=>{if(confirm('Drop your '+Object.keys(pend).length+' unsent changes?')){pend={};save();rows.forEach(show)}};
 document.getElementById('send').onclick=async()=>{
  const changes=Object.entries(pend).map(([k,v])=>{const [ctx,en]=JSON.parse(k);return {ctx,en,tr:v.tr,ok:v.ok}});
- const json=JSON.stringify({lang:LANG,changes},null,1);
+ const json=JSON.stringify({part:PART,lang:LANG,changes},null,1);
  const body='Suggestions for '+NAME+' from the translations site.\n\n- [ ] I agree to the contributor agreement (https://github.com/FerriteFW/ferrite/blob/main/CLA.md) for these and later translations.\n\nTick the box above, then press **Submit**. Your changes are prepared for review automatically.\n\n```json\n'+json+'\n```\n';
  const title='Translation suggestions: '+NAME+' ('+changes.length+')';
  let url=REPO+'/issues/new?labels=suggestion&title='+encodeURIComponent(title)+'&body='+encodeURIComponent(body);
@@ -97,8 +101,8 @@ def langs():
         out.append((c, name, script, fonts, maint.strip()))
     return out
 
-def entries(code):
-    path = os.path.join(HERE, f'radio/{code}.po')
+def entries(part, code):
+    path = po(part, code)
     text = open(path, encoding='utf-8').read()
     # line numbers of each msgid, for edit links; source refs from the #: comments
     refs, lines = [], []
@@ -113,63 +117,91 @@ def entries(code):
     refs, lines = refs[1:], lines[1:]
     return list(zip(es, refs, lines))
 
+def lang_page(part, code, name, script, maint, stats, parts, HELP, TITLE, fname):
+    es = entries(part, code)
+    rev, dr, total = stats[part]
+    rows = []
+    for e, (ref, note), ln in es:
+        en, tr = e['msgid'], e.get('msgstr', '')
+        state = 'm' if not tr else ('d' if e.get('fuzzy') else 'r')
+        long_ = bool(tr) and len(tr) > max(12, 1.4 * len(en))
+        ctx = e.get('msgctxt')
+        label = {'r': 'reviewed', 'd': 'AI draft: needs review', 'm': 'not translated'}[state]
+        info = [f'<span class="tag {state}">{label}</span>']
+        if long_: info.append('<span class="tag l">may be too long</span>')
+        if ctx == 'rm08': info.append('<span>RM-08 wording</span>')
+        if ctx == 'xl': info.append('<span>Ferrite XL (big text): keep it short</span>')
+        if note and ctx is None: info.append(f'<span>{html.escape(note)}</span>')
+        if ref: info.append(f'<span>from <code>{html.escape(ref)}</code></span>')
+        key = html.escape(json.dumps([ctx, en], ensure_ascii=False), quote=True)
+        rows.append(f'<div class="row" data-s="{state}" data-l="{int(long_)}" data-k="{key}" data-t="{html.escape(tr, quote=True)}">'
+                    f'<div class="en">{html.escape(en)}</div>'
+                    f'<div class="tr{" missing" if not tr else ""}" title="Click to edit">{html.escape(tr) if tr else "(English shows)"}</div>'
+                    f'<div class="info">{"".join(info)}</div></div>')
+    pr, pd = 100 * rev / max(total, 1), 100 * dr / max(total, 1)
+    who = f'Reviewer: <a href="https://github.com/{maint}">@{maint}</a>' if maint else '<span class="want">Native speaker wanted</span>'
+    later = ' · ships once its fonts are in' if part == 'radio' and script != 'Latin' else ''
+    tabs = ''.join(f'<a href="{fname(p, code)}"{" class=on" if p == part else ""}>{TITLE[p]}'
+                   f'<small>{100 * (stats[p][0] + stats[p][1]) // max(stats[p][2], 1)}%</small></a>' for p in parts)
+    body = (f'<header><p><a href="index.html">← All languages</a></p><h1>{html.escape(name)} <span class="count">{code}</span></h1>'
+            f'<nav class="tabs">{tabs}</nav>'
+            f'<p>{TITLE[part]}: {rev} reviewed · {dr} AI drafts to review · {total - rev - dr} not translated · {who}{later}</p>'
+            f'<div class="bar"><i class="r" style="width:{pr:.1f}%"></i><i class="d" style="width:{pd:.1f}%"></i></div></header>'
+            f'<main><div class="help"><b>Click any translation to fix it</b>, or press <b>✓ Correct</b> on a draft that reads right. '
+            f'Your changes are kept in this browser; when you are done, press <b>Send</b> at the bottom: it opens one GitHub issue '
+            f'with everything filled in (a free GitHub account is all you need), and your changes are prepared for review from there. '
+            f'{HELP[part]}</div>'
+            f'<div class="tools"><button data-f="all" class="on">All</button><button data-f="d">Needs review</button>'
+            f'<button data-f="r">Reviewed</button><button data-f="m">Not translated</button><button data-f="l">Too long?</button>'
+            f'<input id="q" type="search" placeholder="Search English or {html.escape(name)}"><span class="count" id="n"></span></div>'
+            f'{"".join(rows)}</main>')
+    label = name if part == 'radio' else f'{name}, {TITLE[part]}'
+    js = JS.replace('__LANG__', code).replace('__PART__', part).replace('__NAME__', html.escape(label)).replace('__REPO__', REPO)
+    return page(f'Ferrite in {label}', body, js)
+
 def build():
     os.makedirs(OUT, exist_ok=True)
     cards = []
+    HELP = {
+        'radio': 'Keep <code>{}</code>, key names (MENU, OK, PTT...) and menu paths like <code>MENU 0 7 2</code>. Short is good: the screen is 240 pixels wide.',
+        'console': 'Keep <code>{}</code> (a number or name goes there), key names and menu paths. Buttons and labels sit in tight spaces: keep them short.',
+        'site': 'Keep the HTML tags (<code>&lt;a href=...&gt;</code>, <code>&lt;b&gt;</code>...) and <code>{{ ... }}</code> as they are; translate the words around them.',
+        'guide': 'Keep the HTML tags, and key tokens like <code>⟦MENU 0 7 2⟧</code> exactly as written: they become key caps. Use the same words as the radio\'s texts.',
+    }
+    TITLE = {'radio': 'Radio', 'console': 'Console', 'site': 'Website', 'guide': 'User guide'}
+    fname = lambda part, code: f'{code}.html' if part == 'radio' else f'{part}-{code}.html'
+    parts = [p for p in PARTS if os.path.exists(pot(p))]
     for code, name, script, fonts, maint in langs():
-        es = entries(code)
-        total = len(es)
-        rows, rev, dr = [], 0, 0
-        for e, (ref, note), ln in es:
-            en, tr = e['msgid'], e.get('msgstr', '')
-            state = 'm' if not tr else ('d' if e.get('fuzzy') else 'r')
-            rev += state == 'r'; dr += state == 'd'
-            long_ = bool(tr) and len(tr) > max(12, 1.4 * len(en))
-            ctx = e.get('msgctxt')
-            label = {'r': 'reviewed', 'd': 'AI draft: needs review', 'm': 'not translated'}[state]
-            info = [f'<span class="tag {state}">{label}</span>']
-            if long_: info.append('<span class="tag l">may be too long</span>')
-            if ctx == 'rm08': info.append('<span>RM-08 wording</span>')
-            if ctx == 'xl': info.append('<span>Ferrite XL (big text): keep it short</span>')
-            if note and ctx is None: info.append(f'<span>{html.escape(note)}</span>')
-            info.append(f'<span>shows from <code>{html.escape(ref)}</code></span>')
-            key = html.escape(json.dumps([ctx, en], ensure_ascii=False), quote=True)
-            rows.append(f'<div class="row" data-s="{state}" data-l="{int(long_)}" data-k="{key}" data-t="{html.escape(tr, quote=True)}">'
-                        f'<div class="en">{html.escape(en)}</div>'
-                        f'<div class="tr{" missing" if not tr else ""}" title="Click to edit">{html.escape(tr) if tr else "(English shows)"}</div>'
-                        f'<div class="info">{"".join(info)}</div></div>')
+        stats = {}
+        for part in parts:
+            es = entries(part, code)
+            n = len(es); r = sum(1 for e, _, _ in es if e.get('msgstr') and not e.get('fuzzy'))
+            d = sum(1 for e, _, _ in es if e.get('msgstr') and e.get('fuzzy'))
+            stats[part] = (r, d, n)
+        for part in parts:
+            stats_line = stats[part]
+            page_html = lang_page(part, code, name, script, maint, stats, parts, HELP, TITLE, fname)
+            open(os.path.join(OUT, fname(part, code)), 'w', encoding='utf-8').write(page_html)
+        rev, dr, total = stats['radio']
         pr, pd = 100 * rev / total, 100 * dr / total
-        who = f'Reviewer: <a href="https://github.com/{maint}">@{maint}</a>' if maint else '<span class="want">Native speaker wanted</span>'
-        later = '' if script == 'Latin' else ' · ships once its fonts are in'
-        body = (f'<header><p><a href="index.html">← All languages</a></p><h1>{html.escape(name)} <span class="count">{code}</span></h1>'
-                f'<p>{rev} reviewed · {dr} AI drafts to review · {total - rev - dr} not translated · {who}{later}</p>'
-                f'<div class="bar"><i class="r" style="width:{pr:.1f}%"></i><i class="d" style="width:{pd:.1f}%"></i></div></header>'
-                f'<main><div class="help"><b>Click any translation to fix it</b>, or press <b>✓ Correct</b> on a draft that reads right. '
-                f'Your changes are kept in this browser; when you are done, press <b>Send</b> at the bottom: it opens one GitHub issue '
-                f'with everything filled in (a free GitHub account is all you need), and your changes are prepared for review from there. '
-                f'Keep <code>{{}}</code>, key names (MENU, OK, PTT...) and menu paths like <code>MENU 0 7 2</code>. '
-                f'Short is good: the screen is 240 pixels wide.</div>'
-                f'<div class="tools"><button data-f="all" class="on">All</button><button data-f="d">Needs review</button>'
-                f'<button data-f="r">Reviewed</button><button data-f="m">Not translated</button><button data-f="l">Too long?</button>'
-                f'<input id="q" type="search" placeholder="Search English or {html.escape(name)}"><span class="count" id="n"></span></div>'
-                f'{"".join(rows)}</main>')
-        js = JS.replace('__LANG__', code).replace('__NAME__', html.escape(name)).replace('__REPO__', REPO)
-        open(os.path.join(OUT, f'{code}.html'), 'w', encoding='utf-8').write(page(f'Ferrite in {name}', body, js))
-        cards.append(f'<a class="card" href="{code}.html"><h2>{html.escape(name)}</h2><span class="code">{code} · {html.escape(script)}</span>'
+        other = ' · '.join(f'<a href="{fname(p, code)}">{TITLE[p]}</a> {100 * (stats[p][0] + stats[p][1]) // max(stats[p][2], 1)}%'
+                           for p in parts if p != 'radio')
+        cards.append(f'<div class="card"><a href="{code}.html"><h2>{html.escape(name)}</h2></a><span class="code">{code} · {html.escape(script)}</span>'
                      f'<div class="bar"><i class="r" style="width:{pr:.1f}%"></i><i class="d" style="width:{pd:.1f}%"></i></div>'
-                     f'<div class="meta">{rev} reviewed · {dr} drafts · {total} texts</div>'
-                     f'<div class="meta">{"@" + html.escape(maint) if maint else "<span class=want>Native speaker wanted</span>"}</div></a>')
-    body = (f'<header><h1>Ferrite translations</h1><p>The texts of Ferrite, the free firmware for the Radtel RT-950 Pro and RM-08, in your language.</p>'
+                     f'<div class="meta"><a href="{code}.html">Radio</a>: {rev} reviewed · {dr} drafts · {total} texts</div>'
+                     f'<div class="parts">{other}<br>drafted, reviewed or both</div>'
+                     f'<div class="meta">{"@" + html.escape(maint) if maint else "<span class=want>Native speaker wanted</span>"}</div></div>')
+    body = (f'<header><h1>Ferrite translations</h1><p>Ferrite, the free firmware for the Radtel RT-950 Pro and RM-08, in your language: the radio\'s texts, Ferrite Console, the website and the user guide.</p>'
             f'<p>Every language starts as an AI draft. A native speaker checks it, and only checked texts ship. '
             f'<span style="color:var(--ok)">■</span> reviewed <span style="color:var(--draft)">■</span> AI draft</p></header>'
-            f'<main><div class="help"><b>How you can help</b><ol><li>Pick your language below and read the drafts. Fix what reads wrong with each text\'s <b>edit</b> link.</li>'
+            f'<main><div class="help"><b>How you can help</b><ol><li>Pick your language below and read the drafts. Click a text to fix it; <b>Send</b> turns your changes into one GitHub issue.</li>'
             f'<li><a href="{REPO}/issues/new?template=reviewer.yml">Offer to review a language</a>: we list you as its reviewer.</li>'
             f'<li><a href="{REPO}/issues/new?template=wording.yml">Report one bad wording</a>, no GitHub editing needed.</li></ol>'
             f'<p class="meta">Source: <a href="{REPO}">FerriteFW/translations</a> · questions on the <a href="https://discord.gg/fYygBVD2Kx">Discord</a> · '
             f'contributions under the <a href="https://github.com/FerriteFW/ferrite/blob/main/CLA.md">contributor agreement</a></p></div>'
             f'<div class="grid">{"".join(cards)}</div></main>')
     open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8').write(page('Ferrite translations', body))
-    print(f'site/: index and {len(cards)} language pages')
+    print(f'site/: index and {len(cards)} languages x {len(parts)} parts')
 
 if __name__ == '__main__':
     build()

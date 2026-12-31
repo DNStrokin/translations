@@ -9,8 +9,9 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 #: src/manual/index.html:1
+#, fuzzy
 msgid "Ferrite User Guide 0.9.19"
-msgstr ""
+msgstr "Ferrite-gebruikershandleiding 0.9.19"
 
 #: src/manual/index.html:5
 #, fuzzy
@@ -50,7 +51,7 @@ msgstr "<a href=\"#08-display-sound-power\"><span class=\"n\">8</span><span>Sche
 #: src/manual/index.html:12
 #, fuzzy
 msgid "<a href=\"#09-updating-backups\"><span class=\"n\">9</span><span>Updating, backups and reset</span></a>"
-msgstr "<a href=\"#09-updating-backups\"><span class=\"n\">9</span><span>Updaten, back-ups en reset</span></a>"
+msgstr "<a href=\"#09-updating-backups\"><span class=\"n\">9</span><span>Updaten, backups en reset</span></a>"
 
 #: src/manual/index.html:12
 #, fuzzy
@@ -181,7 +182,7 @@ msgstr "Bewaar het bestand met de stock firmware (de <code>.BTF</code>, van de w
 #: src/manual/index.html:65
 #, fuzzy
 msgid "Installing replaces the radio's channels and settings. Console won't install until it has a full backup of the radio and you have saved it. Keep that file safe, off the computer too."
-msgstr "Installeren vervangt de kanalen en instellingen van de radio. Console installeert pas als het een volledige back-up van de radio heeft en jij die hebt opgeslagen. Bewaar dat bestand goed, ook buiten de computer."
+msgstr "Installeren vervangt de kanalen en instellingen van de radio. Console installeert pas als het een volledige backup van de radio heeft en jij die hebt opgeslagen. Bewaar dat bestand goed, ook buiten de computer."
 
 #: src/manual/index.html:67
 #, fuzzy
@@ -201,7 +202,7 @@ msgstr "Sluit de kabel aan en zet de radio aan. Welke firmware erop staat maakt 
 #: src/manual/index.html:69
 #, fuzzy
 msgid "<strong>Connect</strong>, then <strong>Back up the radio</strong> (about 4 minutes) and save the backup file. On a radio still on its stock firmware, the backup also finds the SSB support (USB, LSB and CW in HF mode) by itself."
-msgstr "<strong>Connect</strong>, dan <strong>Back up the radio</strong> (ongeveer 4 minuten) en sla het back-upbestand op. Op een radio die nog op de stock firmware draait, vindt de back-up ook vanzelf de SSB-ondersteuning (USB, LSB en CW in HF-modus)."
+msgstr "<strong>Connect</strong>, dan <strong>Back up the radio</strong> (ongeveer 4 minuten) en sla het backupbestand op. Op een radio die nog op de stock firmware draait, vindt de backup ook vanzelf de SSB-ondersteuning (USB, LSB en CW in HF-modus)."
 
 #: src/manual/index.html:72
 #, fuzzy
@@ -226,7 +227,7 @@ msgstr "Je kalibratie wordt nooit gewist. Er komt niets mee van de oude firmware
 #: src/manual/index.html:80
 #, fuzzy
 msgid "Coming back to Ferrite after stock or other firmware? Use Install, not Update. Install brings back the channels and settings Ferrite had before, from the backup it takes first."
-msgstr "Kom je terug naar Ferrite na stock of andere firmware? Gebruik Install, niet Update. Install zet de kanalen en instellingen terug die Ferrite eerder had, uit de back-up die het eerst maakt."
+msgstr "Kom je terug naar Ferrite na stock of andere firmware? Gebruik Install, niet Update. Install zet de kanalen en instellingen terug die Ferrite eerder had, uit de backup die het eerst maakt."
 
 #: src/manual/index.html:82
 #, fuzzy
@@ -4531,7 +4532,7 @@ msgstr "Draai de volumeknop uit. Het scherm zegt \"Saving…\" terwijl het schri
 #: src/manual/index.html:1419
 #, fuzzy
 msgid "Updating, backups and reset"
-msgstr "Updaten, back-ups en reset"
+msgstr "Updaten, backups en reset"
 
 #: src/manual/index.html:1420
 #, fuzzy
@@ -4551,7 +4552,7 @@ msgstr "<a href=\"#ferrite-xl-larger-text\">Ferrite XL: grotere tekst</a>"
 #: src/manual/index.html:1422
 #, fuzzy
 msgid "<a href=\"#backups\">Backups</a>"
-msgstr "<a href=\"#backups\">Back-ups</a>"
+msgstr "<a href=\"#backups\">Backups</a>"
 
 #: src/manual/index.html:1423
 #, fuzzy
@@ -4721,7 +4722,7 @@ msgstr "<strong>Later wisselen</strong> in Ferrite Console, <strong>Firmware ›
 #: src/manual/index.html:1499
 #, fuzzy
 msgid "<a class=\"self\" href=\"#backups\">Backups</a>"
-msgstr "<a class=\"self\" href=\"#backups\">Back-ups</a>"
+msgstr "<a class=\"self\" href=\"#backups\">Backups</a>"
 
 #: src/manual/index.html:1499
 #, fuzzy
@@ -6855,667 +6856,830 @@ msgid "Covers"
 msgstr "Bereik"
 
 #: src/manual/index.html:2120
+#, fuzzy
 msgid "Chip 0"
-msgstr ""
+msgstr "Chip 0"
 
 #: src/manual/index.html:2120
+#, fuzzy
 msgid "64 to 300 MHz: 2 m, 1.25 m, VHF airband and marine"
-msgstr ""
+msgstr "64 tot 300 MHz: 2 m, 1,25 m, VHF-luchtvaartband en marifoon"
 
 #: src/manual/index.html:2120
+#, fuzzy
 msgid "Chip 1"
-msgstr ""
+msgstr "Chip 1"
 
 #: src/manual/index.html:2120
+#, fuzzy
 msgid "Below 64 MHz, and 300 MHz and up: HF, 6 m, 70 cm, UHF"
-msgstr ""
+msgstr "Onder 64 MHz, en vanaf 300 MHz: HF, 6 m, 70 cm, UHF"
 
 #: src/manual/index.html:2120
+#, fuzzy
 msgid "A third chip handles broadcast FM, AM and shortwave on its own. That's why FM broadcast can play while the radio still watches your slots."
-msgstr ""
+msgstr "Een derde chip verzorgt zelfstandig FM-omroep, AM en kortegolf. Daarom kan FM-omroep spelen terwijl de radio je slots blijft bewaken."
 
 #: src/manual/index.html:2120
+#, fuzzy
 msgid "Which chip a slot uses depends only on its frequency. A slot on 146.520 always uses chip 0. A slot on 446.000 always uses chip 1."
-msgstr ""
+msgstr "Welke chip een slot gebruikt, hangt alleen af van de frequentie. Een slot op 146.520 gebruikt altijd chip 0. Een slot op 446.000 gebruikt altijd chip 1."
 
 #: src/manual/index.html:2121
+#, fuzzy
 msgid "<a class=\"self\" href=\"#one-antenna-one-way-in-at-a-time\">One antenna, one way in at a time</a>"
-msgstr ""
+msgstr "<a class=\"self\" href=\"#one-antenna-one-way-in-at-a-time\">Eén antenne, één ingang tegelijk</a>"
 
 #: src/manual/index.html:2122
+#, fuzzy
 msgid "Both chips share the antenna. A splitter divides the signal by band, and each band has its own small amplifier in front of its chip. The firmware switches on the amplifier for the band it wants to hear."
-msgstr ""
+msgstr "Beide chips delen de antenne. Een splitter verdeelt het signaal per band, en elke band heeft een eigen kleine versterker voor zijn chip. De firmware zet de versterker aan voor de band die hij wil horen."
 
 #: src/manual/index.html:2122
+#, fuzzy
 msgid "The radio is built to have <strong>one receive path on at a time</strong>. So even with both chips awake, only the chip whose path is on is really listening. This is the main limit behind everything below."
-msgstr ""
+msgstr "De radio is gebouwd om <strong>één ontvangstpad tegelijk</strong> aan te hebben. Dus ook met beide chips wakker luistert alleen de chip waarvan het pad aan staat echt. Dit is de belangrijkste beperking achter alles hieronder."
 
 #: src/manual/index.html:2126
+#, fuzzy
 msgid "Transmit is different: the crossband repeater listens on one band while it transmits on the other. Each chip does one job, and both paths are on together."
-msgstr ""
+msgstr "Zenden is anders: de crossband-repeater luistert op de ene band terwijl hij op de andere zendt. Elke chip doet één taak, en beide paden staan tegelijk aan."
 
 #: src/manual/index.html:2133
+#, fuzzy
 msgid "<a class=\"self\" href=\"#how-watch-shares-time\">How watch shares time</a>"
-msgstr ""
+msgstr "<a class=\"self\" href=\"#how-watch-shares-time\">Hoe watch de tijd verdeelt</a>"
 
 #: src/manual/index.html:2135
+#, fuzzy
 msgid "With watch on, the radio takes turns. Each slot gets the receive path for a moment:"
-msgstr ""
+msgstr "Met watch aan wisselt de radio beurten af. Elk slot krijgt het ontvangstpad even:"
 
 #: src/manual/index.html:2135
+#, fuzzy
 msgid "The active slot's turn is 150 ms."
-msgstr ""
+msgstr "De beurt van het actieve slot is 150 ms."
 
 #: src/manual/index.html:2137
+#, fuzzy
 msgid "A watched slot's turn is 70 ms."
-msgstr ""
+msgstr "De beurt van een bewaakt slot is 70 ms."
 
 #: src/manual/index.html:2139
+#, fuzzy
 msgid "A slot that hears a signal keeps the path until the signal ends, and for 2 seconds after it gets a turn after each other slot's, so the reply is caught. The others keep their turns."
-msgstr ""
+msgstr "Een slot dat een signaal hoort, houdt het pad tot het signaal stopt, en krijgt daarna 2 seconden lang een beurt na die van elk ander slot, zodat het antwoord wordt opgevangen. De andere houden hun beurten."
 
 #: src/manual/index.html:2142
+#, fuzzy
 msgid "A slot turned off (⟦* *⟧) takes no turns at all."
-msgstr ""
+msgstr "Een uitgezet slot (⟦* *⟧) neemt helemaal geen beurten."
 
 #: src/manual/index.html:2147
+#, fuzzy
 msgid "Two slots on <strong>different chips</strong> switch fast: each chip stays tuned, and only the path changes. Two slots on the <strong>same chip</strong> take longer: the chip has to retune and settle before it can hear."
-msgstr ""
+msgstr "Twee slots op <strong>verschillende chips</strong> wisselen snel: elke chip blijft afgestemd, en alleen het pad verandert. Twee slots op <strong>dezelfde chip</strong> duren langer: de chip moet opnieuw afstemmen en stabiliseren voordat hij kan horen."
 
 #: src/manual/index.html:2149
+#, fuzzy
 msgid "<strong>Tip:</strong> to watch two frequencies well, put them on different chips, such as one on 2 m and one on 70 cm."
-msgstr ""
+msgstr "<strong>Tip:</strong> om twee frequenties goed te bewaken, zet je ze op verschillende chips, zoals één op 2 m en één op 70 cm."
 
 #: src/manual/index.html:2152
+#, fuzzy
 msgid "<a class=\"self\" href=\"#aprs-mode\">APRS mode</a>"
-msgstr ""
+msgstr "<a class=\"self\" href=\"#aprs-mode\">APRS-modus</a>"
 
 #: src/manual/index.html:2152
+#, fuzzy
 msgid "APRS packets are short, about half a second. A packet that starts while the radio listens elsewhere can be missed. So in APRS mode, slot C comes first:"
-msgstr ""
+msgstr "APRS-pakketten zijn kort, ongeveer een halve seconde. Een pakket dat begint terwijl de radio ergens anders luistert, kan gemist worden. Daarom gaat in APRS-modus slot C voor:"
 
 #: src/manual/index.html:2156
+#, fuzzy
 msgid "When C is alone on its chip (A and B on 70 cm, say), C gets the receive path every other turn, for 100 ms, and the active slot's turn drops to 70 ms. The cycle is A, C, B, C: C hears about 60 % of the time and is never deaf for more than 70 ms."
-msgstr ""
+msgstr "Als C alleen op zijn chip zit (A en B bijvoorbeeld op 70 cm), krijgt C om de beurt het ontvangstpad, 100 ms lang, en zakt de beurt van het actieve slot naar 70 ms. De cyclus is A, C, B, C: C hoort ongeveer 60 % van de tijd en is nooit langer dan 70 ms doof."
 
 #: src/manual/index.html:2162
+#, fuzzy
 msgid "When A or B shares C's chip (both on 2 m), the chip has to retune for each turn. With <strong>APRS first</strong> (⟦MENU 0 5 9 7⟧, the default) C gets 400 ms turns and the other slots 100 ms looks: C hears about three quarters of the time. <strong>A·B first</strong> gives A and B their usual turns instead, and C misses more."
-msgstr ""
+msgstr "Als A of B de chip van C deelt (beide op 2 m), moet de chip voor elke beurt opnieuw afstemmen. Met <strong>APRS first</strong> (⟦MENU 0 5 9 7⟧, de standaard) krijgt C beurten van 400 ms en de andere slots blikken van 100 ms: C hoort ongeveer driekwart van de tijd. <strong>A·B first</strong> geeft A en B in plaats daarvan hun gewone beurten, en C mist meer."
 
 #: src/manual/index.html:2168
+#, fuzzy
 msgid "A slot that hears a signal keeps the path until the signal ends, so a voice call on A still holds C off until it's over."
-msgstr ""
+msgstr "Een slot dat een signaal hoort, houdt het pad tot het signaal stopt, dus een spraakgesprek op A houdt C nog steeds tegen tot het voorbij is."
 
 #: src/manual/index.html:2173
+#, fuzzy
 msgid "After the radio sends a beacon or message, C keeps the chip for a second, so the digipeater's repeat or the other station's ack is heard from its start. Data transmissions also drop the carrier at once, with no tail."
-msgstr ""
+msgstr "Nadat de radio een baken of bericht zendt, houdt C de chip een seconde, zodat de herhaling van de digipeater of de bevestiging van het andere station vanaf het begin gehoord wordt. Bij data-uitzendingen valt de draaggolf ook meteen weg, zonder staart."
 
 #: src/manual/index.html:2177
+#, fuzzy
 msgid "After you talk on A or B, watch pauses for 30 seconds, but C keeps listening."
-msgstr ""
+msgstr "Nadat je op A of B praat, pauzeert watch 30 seconden, maar C blijft luisteren."
 
 #: src/manual/index.html:2177
+#, fuzzy
 msgid "C's chip is set up for data, not voice: two of the filters that shape voice are off on the APRS slot, which helps the decoder."
-msgstr ""
+msgstr "De chip van C is ingesteld voor data, niet voor spraak: twee van de filters die spraak vormen, staan uit op het APRS-slot, wat de decoder helpt."
 
 #: src/manual/index.html:2181
+#, fuzzy
 msgid "<strong>Tips for the best APRS reception:</strong>"
-msgstr ""
+msgstr "<strong>Tips voor de beste APRS-ontvangst:</strong>"
 
 #: src/manual/index.html:2181
+#, fuzzy
 msgid "Put C on a different chip from the slots you watch: A and B on 70 cm."
-msgstr ""
+msgstr "Zet C op een andere chip dan de slots die je bewaakt: A en B op 70 cm."
 
 #: src/manual/index.html:2182
+#, fuzzy
 msgid "Turn a slot you don't need off (⟦* *⟧): its turns go to C."
-msgstr ""
+msgstr "Zet een slot dat je niet nodig hebt uit (⟦* *⟧): zijn beurten gaan naar C."
 
 #: src/manual/index.html:2184
+#, fuzzy
 msgid "Keep A and B quiet, or turn watch off, when APRS matters most."
-msgstr ""
+msgstr "Houd A en B stil, of zet watch uit, als APRS het belangrijkst is."
 
 #: src/manual/index.html:2184
+#, fuzzy
 msgid "<strong>What's next:</strong> the hardware may allow both receive paths on at the same time. If it does, C could listen all the time while A and B still take turns. We're testing whether reception stays as good with both on before we turn it on."
-msgstr ""
+msgstr "<strong>Wat komt er:</strong> de hardware staat misschien toe dat beide ontvangstpaden tegelijk aan staan. Zo ja, dan zou C de hele tijd kunnen luisteren terwijl A en B nog beurten nemen. We testen of de ontvangst met beide aan even goed blijft voordat we het aanzetten."
 
 #: src/manual/index.html:2189
+#, fuzzy
 msgid "<a class=\"self\" href=\"#squelch-two-ways-to-decide\">Squelch: two ways to decide</a>"
-msgstr ""
+msgstr "<a class=\"self\" href=\"#squelch-two-ways-to-decide\">Squelch: twee manieren om te beslissen</a>"
 
 #: src/manual/index.html:2189
+#, fuzzy
 msgid "Each chip can decide squelch by itself. Ferrite can also decide from the chip's signal and noise readings."
-msgstr ""
+msgstr "Elke chip kan zelf de squelch bepalen. Ferrite kan ook beslissen op basis van de signaal- en ruismetingen van de chip."
 
 #: src/manual/index.html:2189
+#, fuzzy
 msgid "<strong>Chip</strong> (the default): the chip decides, with a short hold before it closes, so a weak or fluttery signal rides through, and a CTCSS or DCS tone that misses a beat doesn't mute the audio."
-msgstr ""
+msgstr "<strong>Chip</strong> (de standaard): de chip beslist, met een korte nalooptijd voordat hij sluit, zodat een zwak of fladderend signaal erdoor komt, en een CTCSS- of DCS-toon die even wegvalt de audio niet dempt."
 
 #: src/manual/index.html:2189
+#, fuzzy
 msgid "<strong>Software</strong> (⟦MENU 0 9 5⟧): Ferrite decides. It opens a little sooner and shuts the moment a station unkeys, with no tail."
-msgstr ""
+msgstr "<strong>Software</strong> (⟦MENU 0 9 5⟧): Ferrite beslist. Hij gaat iets eerder open en sluit zodra een station loslaat, zonder staart."
 
 #: src/manual/index.html:2192
+#, fuzzy
 msgid "The APRS slot always uses the chip's squelch. It holds through a noisy moment, so a packet reaches the decoder whole instead of losing its end."
-msgstr ""
+msgstr "Het APRS-slot gebruikt altijd de squelch van de chip. Die houdt stand tijdens een ruisig moment, zodat een pakket de decoder heel bereikt in plaats van zijn eind te verliezen."
 
 #: src/manual/index.html:2192
+#, fuzzy
 msgid "APRS and DTMF decoding listen to the same audio as the speaker. When squelch shuts, they stop hearing too. That's why DTMF digits only count while squelch is open: noise can look like a digit."
-msgstr ""
+msgstr "APRS- en DTMF-decodering luisteren naar dezelfde audio als de luidspreker. Als de squelch sluit, horen ze ook niets meer. Daarom tellen DTMF-cijfers alleen zolang de squelch open is: ruis kan op een cijfer lijken."
 
 #: src/manual/index.html:2193
+#, fuzzy
 msgid "<a class=\"self\" href=\"#sleep-and-speed\">Sleep and speed</a>"
-msgstr ""
+msgstr "<a class=\"self\" href=\"#sleep-and-speed\">Slaap en snelheid</a>"
 
 #: src/manual/index.html:2193
+#, fuzzy
 msgid "Most of the time, the radio waits for a signal. Two things save battery while it waits:"
-msgstr ""
+msgstr "Het grootste deel van de tijd wacht de radio op een signaal. Twee dingen sparen batterij tijdens het wachten:"
 
 #: src/manual/index.html:2193
+#, fuzzy
 msgid "<strong>Battery Save</strong> puts the receivers to sleep between short checks (⟦MENU 9⟧). Watched slots follow the same cycle."
-msgstr ""
+msgstr "<strong>Battery Save</strong> laat de ontvangers slapen tussen korte controles (⟦MENU 9⟧). Bewaakte slots volgen dezelfde cyclus."
 
 #: src/manual/index.html:2194
+#, fuzzy
 msgid "<strong>Dynamic clocking</strong> runs the processor slowly while nothing needs speed, and at full speed for keys, APRS, transmit and connections."
-msgstr ""
+msgstr "<strong>Dynamische kloksnelheid</strong> laat de processor langzaam draaien zolang niets snelheid nodig heeft, en op volle snelheid voor toetsen, APRS, zenden en verbindingen."
 
 #: src/manual/index.html:2195
+#, fuzzy
 msgid "APRS mode keeps the decoder and C's chip awake, so it uses more battery than plain receive. With APRS, Pager or KISS mode on C, your active slot's receiver stays awake too, so the start of a call isn't clipped."
-msgstr ""
+msgstr "APRS-modus houdt de decoder en de chip van C wakker, dus die kost meer batterij dan gewoon ontvangen. Met APRS-, Pager- of KISS-modus op C blijft de ontvanger van je actieve slot ook wakker, zodat het begin van een gesprek niet wordt afgekapt."
 
 #: src/manual/index.html:25
+#, fuzzy
 msgid "Ferrite"
-msgstr ""
+msgstr "Ferrite"
 
 #: src/manual/index.html:40 src/manual/index.html:274 src/manual/index.html:308
+#, fuzzy
 msgid "hold ABC"
-msgstr ""
+msgstr "hold ABC"
 
 #: src/manual/index.html:43 src/manual/quick-reference.html:94
+#, fuzzy
 msgid "knob +1"
-msgstr ""
+msgstr "knob +1"
 
 #: src/manual/index.html:48
+#, fuzzy
 msgid "knob -1"
-msgstr ""
+msgstr "knob -1"
 
 #: src/manual/index.html:49 src/manual/quick-reference.html:9
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "SIDE1 + knob"
-msgstr ""
+msgstr "SIDE1 + knob"
 
 #: src/manual/index.html:157 src/manual/index.html:699
 #: src/manual/index.html:1183
+#, fuzzy
 msgid "hold BACK"
-msgstr ""
+msgstr "hold BACK"
 
 #: src/manual/index.html:260 src/manual/index.html:461
 #: src/manual/index.html:768
+#, fuzzy
 msgid "hold MENU"
-msgstr ""
+msgstr "hold MENU"
 
 #: src/manual/index.html:260 src/manual/quick-reference.html:94
+#, fuzzy
 msgid "hold MENU 5 2"
-msgstr ""
+msgstr "hold MENU 5 2"
 
 #: src/manual/index.html:279 src/manual/index.html:714
 #: src/manual/index.html:1271
+#, fuzzy
 msgid "hold *"
-msgstr ""
+msgstr "hold *"
 
 #: src/manual/index.html:281 src/manual/quick-reference.html:94
+#, fuzzy
 msgid "knob"
-msgstr ""
+msgstr "knob"
 
 #: src/manual/index.html:296
+#, fuzzy
 msgid "hold #"
-msgstr ""
+msgstr "hold #"
 
 #: src/manual/index.html:322 src/manual/index.html:358
 #: src/manual/index.html:1180
+#, fuzzy
 msgid "SIDE2 + knob"
-msgstr ""
+msgstr "SIDE2 + knob"
 
 #: src/manual/index.html:324 src/manual/index.html:699
 #: src/manual/index.html:700
+#, fuzzy
 msgid "type 147330"
-msgstr ""
+msgstr "type 147330"
 
 #: src/manual/index.html:324
+#, fuzzy
 msgid "type 118010"
-msgstr ""
+msgstr "type 118010"
 
 #: src/manual/index.html:351
+#, fuzzy
 msgid "hold 6"
-msgstr ""
+msgstr "hold 6"
 
 #: src/manual/index.html:386 src/manual/index.html:870
 #: src/manual/index.html:959
+#, fuzzy
 msgid "hold V/M"
-msgstr ""
+msgstr "hold V/M"
 
 #: src/manual/index.html:395 src/manual/quick-reference.html:70
+#, fuzzy
 msgid "hold 0"
-msgstr ""
+msgstr "hold 0"
 
 #: src/manual/index.html:395 src/manual/index.html:706
 #: src/manual/index.html:722
+#, fuzzy
 msgid "hold 9"
-msgstr ""
+msgstr "hold 9"
 
 #: src/manual/index.html:461 src/manual/index.html:1183
 #: src/manual/quick-reference.html:31
+#, fuzzy
 msgid "hold 1"
-msgstr ""
+msgstr "hold 1"
 
 #: src/manual/index.html:577
+#, fuzzy
 msgid "The ACARS list"
-msgstr ""
+msgstr "De ACARS-lijst"
 
 #: src/manual/index.html:577
+#, fuzzy
 msgid "An ACARS message"
-msgstr ""
+msgstr "Een ACARS-bericht"
 
 #: src/manual/index.html:623 src/manual/index.html:715
 #: src/manual/index.html:768
+#, fuzzy
 msgid "hold 2"
-msgstr ""
+msgstr "hold 2"
 
 #: src/manual/index.html:703 src/manual/index.html:711
 #: src/manual/index.html:1183
+#, fuzzy
 msgid "hold 7"
-msgstr ""
+msgstr "hold 7"
 
 #: src/manual/index.html:704 src/manual/index.html:711
 #: src/manual/index.html:716
+#, fuzzy
 msgid "hold 5"
-msgstr ""
+msgstr "hold 5"
 
 #: src/manual/index.html:704 src/manual/quick-reference.html:39
+#, fuzzy
 msgid "type 885"
-msgstr ""
+msgstr "type 885"
 
 #: src/manual/index.html:707 src/manual/index.html:711
 #: src/manual/index.html:1800
+#, fuzzy
 msgid "hold 8"
-msgstr ""
+msgstr "hold 8"
 
 #: src/manual/index.html:874 src/manual/index.html:1183
 #: src/manual/quick-reference.html:80
+#, fuzzy
 msgid "hold 4"
-msgstr ""
+msgstr "hold 4"
 
 #: src/manual/index.html:1087 src/manual/quick-reference.html:94
+#, fuzzy
 msgid "type 1011"
-msgstr ""
+msgstr "type 1011"
 
 #: src/manual/index.html:1181
+#, fuzzy
 msgid "hold SIDE1"
-msgstr ""
+msgstr "hold SIDE1"
 
 #: src/manual/index.html:1181 src/manual/quick-reference.html:89
+#, fuzzy
 msgid "hold SIDE2"
-msgstr ""
+msgstr "hold SIDE2"
 
 #: src/manual/index.html:1183
+#, fuzzy
 msgid "hold 3"
-msgstr ""
+msgstr "hold 3"
 
 #: src/manual/index.html:1
+#, fuzzy
 msgid "The Ferrite 0.9.19 user guide for the Radtel RT-950 Pro, by task."
-msgstr ""
+msgstr "De Ferrite 0.9.19-gebruikershandleiding voor de Radtel RT-950 Pro, per taak."
 
 #: src/manual/quick-reference.html:1
+#, fuzzy
 msgid "Ferrite Quick Reference 0.9.19"
-msgstr ""
+msgstr "Ferrite beknopt overzicht 0.9.19"
 
 #: src/manual/quick-reference.html:3
+#, fuzzy
 msgid "One double-sided sheet. Print on A4 or Letter."
-msgstr ""
+msgstr "Eén dubbelzijdig vel. Print op A4 of Letter."
 
 #: src/manual/quick-reference.html:7
+#, fuzzy
 msgid "Listen"
-msgstr ""
+msgstr "Luisteren"
 
 #: src/manual/quick-reference.html:7
+#, fuzzy
 msgid "Volume, power"
-msgstr ""
+msgstr "Volume, aan/uit"
 
 #: src/manual/quick-reference.html:8
+#, fuzzy
 msgid "the knob on top"
-msgstr ""
+msgstr "de knop bovenop"
 
 #: src/manual/quick-reference.html:8
+#, fuzzy
 msgid "⟦SIDE1 + knob⟧, or ⟦MENU 1⟧"
-msgstr ""
+msgstr "⟦SIDE1 + knob⟧, of ⟦MENU 1⟧"
 
 #: src/manual/quick-reference.html:10
+#, fuzzy
 msgid "Monitor (open squelch)"
-msgstr ""
+msgstr "Meeluisteren (squelch open)"
 
 #: src/manual/quick-reference.html:10
+#, fuzzy
 msgid "hold ⟦SIDE1⟧; tap to keep open"
-msgstr ""
+msgstr "houd ⟦SIDE1⟧ ingedrukt; tik om open te houden"
 
 #: src/manual/quick-reference.html:12
+#, fuzzy
 msgid "knob or ⟦▲▼⟧; 1 MHz steps: ⟦SIDE2 + knob⟧"
-msgstr ""
+msgstr "knop of ⟦▲▼⟧; stappen van 1 MHz: ⟦SIDE2 + knob⟧"
 
 #: src/manual/quick-reference.html:14
+#, fuzzy
 msgid "⟦type 147330⟧, or ⟦146 * 52 *⟧"
-msgstr ""
+msgstr "⟦type 147330⟧, of ⟦146 * 52 *⟧"
 
 #: src/manual/quick-reference.html:24
+#, fuzzy
 msgid "Zone (channel) or band (VFO)"
-msgstr ""
+msgstr "Zone (kanaal) of band (VFO)"
 
 #: src/manual/quick-reference.html:26
+#, fuzzy
 msgid "Mute the active slot"
-msgstr ""
+msgstr "Het actieve slot dempen"
 
 #: src/manual/quick-reference.html:27
+#, fuzzy
 msgid "Turn the active slot off or on"
-msgstr ""
+msgstr "Het actieve slot uit- of aanzetten"
 
 #: src/manual/quick-reference.html:27
+#, fuzzy
 msgid "⟦* *⟧ (twice quickly), ⟦*⟧"
-msgstr ""
+msgstr "⟦* *⟧ (twee keer snel), ⟦*⟧"
 
 #: src/manual/quick-reference.html:32
+#, fuzzy
 msgid "Talk"
-msgstr ""
+msgstr "Praten"
 
 #: src/manual/quick-reference.html:33
+#, fuzzy
 msgid "Transmit"
-msgstr ""
+msgstr "Zenden"
 
 #: src/manual/quick-reference.html:33
+#, fuzzy
 msgid "⟦PTT A⟧ active slot · ⟦PTT B⟧ slot B"
-msgstr ""
+msgstr "⟦PTT A⟧ actief slot · ⟦PTT B⟧ slot B"
 
 #: src/manual/quick-reference.html:35
+#, fuzzy
 msgid "TX power low, mid, high"
-msgstr ""
+msgstr "Zendvermogen low, mid, high"
 
 #: src/manual/quick-reference.html:37
+#, fuzzy
 msgid "⟦hold 5⟧, then ⟦type 885⟧ for 88.5"
-msgstr ""
+msgstr "⟦hold 5⟧, dan ⟦type 885⟧ voor 88.5"
 
 #: src/manual/quick-reference.html:40
+#, fuzzy
 msgid "Shift: simplex, +, −, split"
-msgstr ""
+msgstr "Shift: simplex, +, −, split"
 
 #: src/manual/quick-reference.html:44
+#, fuzzy
 msgid "Offset amount"
-msgstr ""
+msgstr "Offsetwaarde"
 
 #: src/manual/quick-reference.html:48
+#, fuzzy
 msgid "Add a repeater channel"
-msgstr ""
+msgstr "Een repeaterkanaal toevoegen"
 
 #: src/manual/quick-reference.html:50
+#, fuzzy
 msgid "Reverse"
-msgstr ""
+msgstr "Reverse"
 
 #: src/manual/quick-reference.html:51
+#, fuzzy
 msgid "⟦hold *⟧, then ⟦PTT A⟧"
-msgstr ""
+msgstr "⟦hold *⟧, dan ⟦PTT A⟧"
 
 #: src/manual/quick-reference.html:53
+#, fuzzy
 msgid "hold ⟦PTT⟧, press ⟦SIDE2⟧"
-msgstr ""
+msgstr "houd ⟦PTT⟧ ingedrukt, druk op ⟦SIDE2⟧"
 
 #: src/manual/quick-reference.html:55
+#, fuzzy
 msgid "Find an unknown tone"
-msgstr ""
+msgstr "Een onbekende toon vinden"
 
 #: src/manual/quick-reference.html:58
+#, fuzzy
 msgid "Channels and zones"
-msgstr ""
+msgstr "Kanalen en zones"
 
 #: src/manual/quick-reference.html:62
+#, fuzzy
 msgid "Edit the slot or channel"
-msgstr ""
+msgstr "Het slot of kanaal bewerken"
 
 #: src/manual/quick-reference.html:63
+#, fuzzy
 msgid "Save the VFO as a channel"
-msgstr ""
+msgstr "De VFO als kanaal opslaan"
 
 #: src/manual/quick-reference.html:64
+#, fuzzy
 msgid "⟦hold 9⟧, then ⟦OK⟧"
-msgstr ""
+msgstr "⟦hold 9⟧, dan ⟦OK⟧"
 
 #: src/manual/quick-reference.html:66
+#, fuzzy
 msgid "Zone list"
-msgstr ""
+msgstr "Zonelijst"
 
 #: src/manual/quick-reference.html:68
+#, fuzzy
 msgid "Browse all channels"
-msgstr ""
+msgstr "Door alle kanalen bladeren"
 
 #: src/manual/quick-reference.html:72
+#, fuzzy
 msgid "Scan and watch"
-msgstr ""
+msgstr "Scannen en watch"
 
 #: src/manual/quick-reference.html:74
+#, fuzzy
 msgid "Skip: this scan, always"
-msgstr ""
+msgstr "Overslaan: deze scan, altijd"
 
 #: src/manual/quick-reference.html:74
+#, fuzzy
 msgid "⟦*⟧, ⟦#⟧ (while scanning)"
-msgstr ""
+msgstr "⟦*⟧, ⟦#⟧ (tijdens het scannen)"
 
 #: src/manual/quick-reference.html:81
+#, fuzzy
 msgid "Which slots to watch"
-msgstr ""
+msgstr "Welke slots bewaken"
 
 #: src/manual/quick-reference.html:85
+#, fuzzy
 msgid "Pause watch"
-msgstr ""
+msgstr "Watch pauzeren"
 
 #: src/manual/quick-reference.html:85
+#, fuzzy
 msgid "⟦#⟧ (while a watched slot receives)"
-msgstr ""
+msgstr "⟦#⟧ (zolang een bewaakt slot ontvangt)"
 
 #: src/manual/quick-reference.html:87
+#, fuzzy
 msgid "Frequency counter"
-msgstr ""
+msgstr "Frequentieteller"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "APRS mode: Off, Tracker, On"
-msgstr ""
+msgstr "APRS-modus: Off, Tracker, On"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "⟦MENU 0 5 3⟧, then <code>knob +2</code> for On"
-msgstr ""
+msgstr "⟦MENU 0 5 3⟧, dan <code>knob +2</code> voor On"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "Read messages"
-msgstr ""
+msgstr "Berichten lezen"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "New message"
-msgstr ""
+msgstr "Nieuw bericht"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "⟦MENU 0 5 2⟧, then ⟦#⟧"
-msgstr ""
+msgstr "⟦MENU 0 5 2⟧, dan ⟦#⟧"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "Read messages from slot C"
-msgstr ""
+msgstr "Berichten lezen vanaf slot C"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "slot C: ⟦hold MENU⟧, then ⟦1⟧"
-msgstr ""
+msgstr "slot C: ⟦hold MENU⟧, dan ⟦1⟧"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "Beacon now"
-msgstr ""
+msgstr "Nu een baken"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "slot C: ⟦hold V/M⟧"
-msgstr ""
+msgstr "slot C: ⟦hold V/M⟧"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "Your beacons and who repeated them"
-msgstr ""
+msgstr "Je bakens en wie ze herhaalde"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "slot C: ⟦hold MENU⟧, then ⟦3⟧"
-msgstr ""
+msgstr "slot C: ⟦hold MENU⟧, dan ⟦3⟧"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "Beacon mode and power"
-msgstr ""
+msgstr "Bakenmodus en vermogen"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "Event log"
-msgstr ""
+msgstr "Logboek"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "Tools"
-msgstr ""
+msgstr "Tools"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "FM broadcast on a slot"
-msgstr ""
+msgstr "FM-omroep op een slot"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "on a VFO: ⟦type 1011⟧, then ⟦OK⟧"
-msgstr ""
+msgstr "op een VFO: ⟦type 1011⟧, dan ⟦OK⟧"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "FM broadcast screen"
-msgstr ""
+msgstr "FM-omroepscherm"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "Saved FM stations"
-msgstr ""
+msgstr "Opgeslagen FM-zenders"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "FM screen: ⟦OK⟧"
-msgstr ""
+msgstr "FM-scherm: ⟦OK⟧"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "Where am I (GPS)"
-msgstr ""
+msgstr "Waar ben ik (GPS)"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "GPS on or off"
-msgstr ""
+msgstr "GPS aan of uit"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "⟦hold *⟧, then ⟦SIDE1⟧"
-msgstr ""
+msgstr "⟦hold *⟧, dan ⟦SIDE1⟧"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "⟦hold *⟧, then ⟦SIDE2⟧"
-msgstr ""
+msgstr "⟦hold *⟧, dan ⟦SIDE2⟧"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "Settings"
-msgstr ""
+msgstr "Instellingen"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "Quick settings (this slot)"
-msgstr ""
+msgstr "Snelinstellingen (dit slot)"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "Help: holds, keys, menu numbers"
-msgstr ""
+msgstr "Help: vasthouden, toetsen, menunummers"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "Status page"
-msgstr ""
+msgstr "Statuspagina"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "Lock or unlock the keys"
-msgstr ""
+msgstr "De toetsen vergrendelen of ontgrendelen"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "⟦hold #⟧; then ⟦*⟧ all, ⟦0⟧ all but PTT"
-msgstr ""
+msgstr "⟦hold #⟧; dan ⟦*⟧ alle, ⟦0⟧ alle behalve PTT"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "⟦hold *⟧, then ⟦knob⟧"
-msgstr ""
+msgstr "⟦hold *⟧, dan ⟦knob⟧"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "⟦hold *⟧, then ⟦PTT B⟧"
-msgstr ""
+msgstr "⟦hold *⟧, dan ⟦PTT B⟧"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "hold ⟦SIDE1⟧ + ⟦SIDE2⟧"
-msgstr ""
+msgstr "houd ⟦SIDE1⟧ + ⟦SIDE2⟧ ingedrukt"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "Callsign"
-msgstr ""
+msgstr "Roepnaam"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "Version (About)"
-msgstr ""
+msgstr "Versie (About)"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "⟦MENU 0 1⟧ Watch and scan"
-msgstr ""
+msgstr "⟦MENU 0 1⟧ Watch en scan"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "⟦MENU 0 2⟧ Channels"
-msgstr ""
+msgstr "⟦MENU 0 2⟧ Kanalen"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "⟦MENU 0 3⟧ Tools"
-msgstr ""
+msgstr "⟦MENU 0 3⟧ Tools"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "⟦MENU 0 4⟧ Decoders and alerts"
-msgstr ""
+msgstr "⟦MENU 0 4⟧ Decoders en waarschuwingen"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "⟦MENU 0 6⟧ GPS and time"
-msgstr ""
+msgstr "⟦MENU 0 6⟧ GPS en tijd"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "⟦MENU 0 7⟧ Display, sound, power"
-msgstr ""
+msgstr "⟦MENU 0 7⟧ Scherm, geluid, stroom"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "⟦MENU 0 8⟧ Transmit"
-msgstr ""
+msgstr "⟦MENU 0 8⟧ Zenden"
 
 #: src/manual/quick-reference.html:94
+#, fuzzy
 msgid "⟦MENU 0 9⟧ System"
-msgstr ""
+msgstr "⟦MENU 0 9⟧ Systeem"
 
 #: src/manual/quick-reference.html:1
+#, fuzzy
 msgid "The common Ferrite tasks and their keys, on one sheet."
-msgstr ""
+msgstr "De gewone Ferrite-taken en hun toetsen, op één vel."
 
 #: src/manual/shortcut-card.html:1
+#, fuzzy
 msgid "Ferrite Shortcut Card 0.9.19"
-msgstr ""
+msgstr "Ferrite sneltoetsenkaart 0.9.19"
 
 #: src/manual/shortcut-card.html:3
+#, fuzzy
 msgid "Two cards per page. Print both pages double-sided (flip on the long edge), then cut along the dashed lines."
-msgstr ""
+msgstr "Twee kaarten per pagina. Print beide pagina's dubbelzijdig (omslaan langs de lange kant), en knip dan langs de stippellijnen."
 
 #: src/manual/shortcut-card.html:100 src/manual/shortcut-card.html:104
+#, fuzzy
 msgid "Hold a digit"
-msgstr ""
+msgstr "Een cijfer vasthouden"
 
 #: src/manual/shortcut-card.html:104
+#, fuzzy
 msgid "Quick settings · ⟦MENU⟧"
-msgstr ""
+msgstr "Snelinstellingen · ⟦MENU⟧"
 
 #: src/manual/shortcut-card.html:104
+#, fuzzy
 msgid "Quick menu · ⟦hold *⟧"
-msgstr ""
+msgstr "Snelmenu · ⟦hold *⟧"
 
 #: src/manual/shortcut-card.html:104
+#, fuzzy
 msgid "In lists"
-msgstr ""
+msgstr "In lijsten"
 
 #: src/manual/shortcut-card.html:1
+#, fuzzy
 msgid "The Ferrite key card, to print and cut out."
-msgstr ""
+msgstr "De Ferrite-toetsenkaart, om te printen en uit te knippen."

@@ -9,729 +9,911 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 #: src/_includes/layouts/base.njk:20
+#, fuzzy
 msgid "{% if title and page.url != \"/\" %}{{ title }} · Ferrite{% else %}Ferrite: firmware for the Radtel RT-950 Pro{% endif %}"
-msgstr ""
+msgstr "{% if title and page.url != \"/\" %}{{ title }} · Ferrite{% else %}Ferrite : firmware pour la Radtel RT-950 Pro{% endif %}"
 
 #: src/_includes/layouts/base.njk:88
+#, fuzzy
 msgid "Free radio firmware, with its source public, under the <a href=\"{{ '/licence/' | wwwUrl }}\">{{ site.licence.name }}</a> (<a href=\"{{ site.licence.url }}\">full text</a>). Copyright 2026 {{ site.licence.holder }}."
-msgstr ""
+msgstr "Firmware radio gratuit, au code source public, sous la <a href=\"{{ '/licence/' | wwwUrl }}\">{{ site.licence.name }}</a> (<a href=\"{{ site.licence.url }}\">texte intégral</a>). Copyright 2026 {{ site.licence.holder }}."
 
 #: src/_includes/layouts/base.njk:99
+#, fuzzy
 msgid "<a href=\"{{ site.discord }}\">Discord</a>: help and questions"
-msgstr ""
+msgstr "<a href=\"{{ site.discord }}\">Discord</a> : aide et questions"
 
 #: src/_includes/layouts/base.njk:99
+#, fuzzy
 msgid "<a href=\"{{ site.SOURCE_URL }}\">Source</a>: the code, free and public"
-msgstr ""
+msgstr "<a href=\"{{ site.SOURCE_URL }}\">Source</a> : le code, gratuit et public"
 
 #: src/_includes/layouts/base.njk:100
+#, fuzzy
 msgid "<a href=\"{{ '/dev/' | wwwUrl }}\">Developers</a>: building, the link protocol, file formats"
-msgstr ""
+msgstr "<a href=\"{{ '/dev/' | wwwUrl }}\">Développeurs</a> : compilation, protocole de liaison, formats de fichiers"
 
 #: src/_includes/layouts/base.njk:104
+#, fuzzy
 msgid "<a href=\"{{ '/bench/' | wwwUrl }}\">Bench &amp; support the project</a>"
-msgstr ""
+msgstr "<a href=\"{{ '/bench/' | wwwUrl }}\">Banc d'essai &amp; soutenir le projet</a>"
 
 #: src/_includes/layouts/base.njk:106
+#, fuzzy
 msgid "<a href=\"{{ '/stats/' | wwwUrl }}\">Stats</a>: downloads and community, in numbers"
-msgstr ""
+msgstr "<a href=\"{{ '/stats/' | wwwUrl }}\">Statistiques</a> : téléchargements et communauté, en chiffres"
 
 #: src/_includes/layouts/base.njk:112
+#, fuzzy
 msgid "<a href=\"{{ site.urls.blog }}/feed.xml\">Blog feed</a>"
-msgstr ""
+msgstr "<a href=\"{{ site.urls.blog }}/feed.xml\">Flux du blog</a>"
 
 #: src/_includes/layouts/base.njk:116
+#, fuzzy
 msgid "<a href=\"{{ site.radio }}\" rel=\"sponsored\">Radtel RT-950 Pro</a>: the radio"
-msgstr ""
+msgstr "<a href=\"{{ site.radio }}\" rel=\"sponsored\">Radtel RT-950 Pro</a> : la radio"
 
 #: src/_includes/layouts/base.njk:118
+#, fuzzy
 msgid "An independent project, not made by or affiliated with Radtel. ·{% if site.goatcounter %} Visits are counted with <a href=\"https://www.goatcounter.com\">GoatCounter</a>: no cookies, nothing personal kept. ·{% endif %} <span class=\"ca\"> Made in Canada</span>"
-msgstr ""
+msgstr "Un projet indépendant, ni conçu par Radtel ni affilié à Radtel. ·{% if site.goatcounter %} Les visites sont comptées avec <a href=\"https://www.goatcounter.com\">GoatCounter</a> : aucun cookie, aucune donnée personnelle conservée. ·{% endif %} <span class=\"ca\"> Fait au Canada</span>"
 
 #: src/_includes/layouts/base.njk:52
+#, fuzzy
 msgid "Ferrite blog"
-msgstr ""
+msgstr "Blog Ferrite"
 
 #: src/_includes/layouts/base.njk:73
+#, fuzzy
 msgid "Main"
-msgstr ""
+msgstr "Principal"
 
 #: src/_includes/layouts/base.njk:96 src/bench/index.njk:62
+#, fuzzy
 msgid "Buy me a coffee"
-msgstr ""
+msgstr "Offrez-moi un café"
 
 #: src/_includes/layouts/base.njk:21
+#, fuzzy
 msgid "{{ description or summary or site.description }}"
-msgstr ""
+msgstr "{{ description or summary or site.description }}"
 
 #: src/index.njk:2 src/index.njk:36
+#, fuzzy
 msgid "Ferrite"
-msgstr ""
+msgstr "Ferrite"
 
 #: src/index.njk:3
+#, fuzzy
 msgid "Ferrite is new firmware for the Radtel RT-950 Pro, and radios built on the same hardware, written from scratch. Free, with its source public."
-msgstr ""
+msgstr "Ferrite est un nouveau firmware pour la Radtel RT-950 Pro et les radios bâties sur le même matériel, écrit de zéro. Gratuit, au code source public."
 
 #: src/index.njk:6
+#, fuzzy
 msgid "Three slots, one radio"
-msgstr ""
+msgstr "Trois slots, une radio"
 
 #: src/index.njk:7
+#, fuzzy
 msgid "Talk on the slot in front while the other two keep listening. SLOT brings the next one forward."
-msgstr ""
+msgstr "Parlez sur le slot au premier plan pendant que les deux autres continuent d'écouter. SLOT fait passer le suivant devant."
 
 #: src/index.njk:9
+#, fuzzy
 msgid "The band scope"
-msgstr ""
+msgstr "Le scope de bande"
 
 #: src/index.njk:10
+#, fuzzy
 msgid "Hold 1 to see what's on the air around you. The knob moves the marker, and the strongest signal is named below."
-msgstr ""
+msgstr "Maintenez 1 pour voir ce qui passe sur les ondes autour de vous. Le bouton déplace le curseur, et le signal le plus fort est nommé en dessous."
 
 #: src/index.njk:12
+#, fuzzy
 msgid "APRS on slot C"
-msgstr ""
+msgstr "APRS sur le slot C"
 
 #: src/index.njk:13
+#, fuzzy
 msgid "Slot C decodes APRS in the background while A and B stay yours for voice. Its card shows who was heard, how far away, and new messages."
-msgstr ""
+msgstr "Le slot C décode l'APRS en arrière-plan, tandis que A et B restent à vous pour la phonie. Sa carte montre qui a été entendu, à quelle distance, et les nouveaux messages."
 
 #: src/index.njk:15
+#, fuzzy
 msgid "Crossband repeater"
-msgstr ""
+msgstr "Relais crossband"
 
 #: src/index.njk:16
+#, fuzzy
 msgid "What's heard on one band goes out on the other, and back. Who's passing, the timeout and the last 30 minutes, live."
-msgstr ""
+msgstr "Ce qui est reçu sur une bande repart sur l'autre, et inversement. Qui passe, le délai et les 30 dernières minutes, en direct."
 
 #: src/index.njk:18
+#, fuzzy
 msgid "Shortwave"
-msgstr ""
+msgstr "Ondes courtes"
 
 #: src/index.njk:19
+#, fuzzy
 msgid "The broadcast receiver also tunes shortwave and the HF bands, in AM, on its own screen."
-msgstr ""
+msgstr "Le récepteur de radiodiffusion capte aussi les ondes courtes et les bandes HF, en AM, sur son propre écran."
 
 #: src/index.njk:21
+#, fuzzy
 msgid "Low Power Mode"
-msgstr ""
+msgstr "Mode basse conso"
 
 #: src/index.njk:22
+#, fuzzy
 msgid "One switch keeps only what you need to talk on one frequency. Hold SIDE1 and SIDE2 to get everything back."
-msgstr ""
+msgstr "Un seul réglage ne garde que le nécessaire pour parler sur une fréquence. Maintenez SIDE1 et SIDE2 pour tout récupérer."
 
 #: src/index.njk:37
+#, fuzzy
 msgid "Free firmware for the <a href=\"{{ site.radio }}\" rel=\"sponsored\">Radtel RT-950 Pro</a>, and radios built on the same hardware. Written from scratch, with its source public."
-msgstr ""
+msgstr "Firmware gratuit pour la <a href=\"{{ site.radio }}\" rel=\"sponsored\">Radtel RT-950 Pro</a> et les radios bâties sur le même matériel. Écrit de zéro, au code source public."
 
 #: src/index.njk:52
+#, fuzzy
 msgid "Take your firmware out of the <span class=\"nowrap\">iron age.</span>"
-msgstr ""
+msgstr "Sortez votre firmware de l'<span class=\"nowrap\">âge du fer.</span>"
 
 #: src/index.njk:60
+#, fuzzy
 msgid "<a href=\"/watch/\">Or watch it in action</a>"
-msgstr ""
+msgstr "<a href=\"/watch/\">Ou voyez-le en action</a>"
 
 #: src/features/index.njk:2 src/features/index.njk:11
+#, fuzzy
 msgid "Features"
-msgstr ""
+msgstr "Fonctions"
 
 #: src/features/index.njk:3
+#, fuzzy
 msgid "What Ferrite does on the radio today, and the measurements behind it."
-msgstr ""
+msgstr "Ce que Ferrite fait sur la radio aujourd'hui, et les mesures qui l'appuient."
 
 #: src/features/index.njk:12
+#, fuzzy
 msgid "What Ferrite does on the radio today. Every screen here is the firmware's own, drawn from the same code that runs on the radio."
-msgstr ""
+msgstr "Ce que Ferrite fait sur la radio aujourd'hui. Chaque écran présenté ici est celui du firmware, dessiné par le même code que celui qui tourne sur la radio."
 
 #: src/features/index.njk:18
+#, fuzzy
 msgid "Everyday"
-msgstr ""
+msgstr "Au quotidien"
 
 #: src/features/index.njk:19
+#, fuzzy
 msgid "Three slots, and watch"
-msgstr ""
+msgstr "Trois slots, et la veille"
 
 #: src/features/index.njk:20
+#, fuzzy
 msgid "The radio has three slots, A, B and C. Each one is on a VFO or a channel. The active slot is the big one; the other two are cards, and the radio keeps listening to them too."
-msgstr ""
+msgstr "La radio a trois slots, A, B et C. Chacun est sur un VFO ou un canal. Le slot actif est le grand ; les deux autres sont des cartes, et la radio continue de les écouter aussi."
 
 #: src/features/index.njk:23
+#, fuzzy
 msgid "<b>Watch</b> listens to two or three slots. The active slot is heard first; the radio never changes it by itself."
-msgstr ""
+msgstr "<b>La veille</b> écoute deux ou trois slots. Le slot actif est entendu en premier ; la radio ne le change jamais d'elle-même."
 
 #: src/features/index.njk:25
+#, fuzzy
 msgid "<b>PTT A</b> transmits on the active slot, <b>PTT B</b> always on slot B."
-msgstr ""
+msgstr "<b>PTT A</b> émet sur le slot actif, <b>PTT B</b> toujours sur le slot B."
 
 #: src/features/index.njk:26
+#, fuzzy
 msgid "<b>Mute or turn off</b> a busy slot with <kbd>*</kbd>, without losing it."
-msgstr ""
+msgstr "<b>Coupez le son ou désactivez</b> un slot trop actif avec <kbd>*</kbd>, sans le perdre."
 
 #: src/features/index.njk:27
+#, fuzzy
 msgid "<b>Scan</b> a zone or a band while you listen on another slot."
-msgstr ""
+msgstr "<b>Scannez</b> une zone ou une bande pendant que vous écoutez sur un autre slot."
 
 #: src/features/index.njk:28
+#, fuzzy
 msgid "<b>Channels in zones</b>, like folders: \"Repeaters\", \"Air\", the weather channels. A Nearby list with a GPS fix."
-msgstr ""
+msgstr "<b>Des canaux en zones</b>, comme des dossiers : « Relais », « Aviation », les canaux météo. Une liste Proches avec un fix GPS."
 
 #: src/features/index.njk:37
+#, fuzzy
 msgid "Keys"
-msgstr ""
+msgstr "Touches"
 
 #: src/features/index.njk:38
+#, fuzzy
 msgid "One key layout, learned once"
-msgstr ""
+msgstr "Une seule disposition des touches, apprise une fois"
 
 #: src/features/index.njk:39
+#, fuzzy
 msgid "The keys do the same thing on every screen and in every mode. The bar at the bottom always shows what they do next."
-msgstr ""
+msgstr "Les touches font la même chose sur chaque écran et dans chaque mode. La barre du bas montre toujours ce qu'elles feront ensuite."
 
 #: src/features/index.njk:42
+#, fuzzy
 msgid "<b>Quick settings:</b> <kbd>MENU</kbd>, then a digit: squelch, power, mode, tones, offset, step, watch, save, Battery Save."
-msgstr ""
+msgstr "<b>Réglages rapides :</b> <kbd>MENU</kbd>, puis un chiffre : squelch, puissance, mode, tons, décalage, pas, veille, sauvegarde, Éco batterie."
 
 #: src/features/index.njk:44
+#, fuzzy
 msgid "<b>Hold a digit</b> for a shortcut: the band scope, power, the tone picker, shift."
-msgstr ""
+msgstr "<b>Maintenez un chiffre</b> pour un raccourci : le scope de bande, la puissance, le choix du ton, le décalage."
 
 #: src/features/index.njk:45
+#, fuzzy
 msgid "<b>Edit a slot in place:</b> hold <kbd>SLOT</kbd>, and every setting is on one screen."
-msgstr ""
+msgstr "<b>Modifiez un slot sur place :</b> maintenez <kbd>SLOT</kbd>, et tous les réglages sont sur un seul écran."
 
 #: src/features/index.njk:46
+#, fuzzy
 msgid "<b>The full menu</b> in nine groups, with number paths you can learn: <kbd>MENU</kbd> <kbd>0</kbd> <kbd>5</kbd> <kbd>2</kbd> is always APRS messages."
-msgstr ""
+msgstr "<b>Le menu complet</b> en neuf groupes, avec des chemins numérotés à retenir : <kbd>MENU</kbd> <kbd>0</kbd> <kbd>5</kbd> <kbd>2</kbd>, ce sont toujours les messages APRS."
 
 #: src/features/index.njk:55
+#, fuzzy
 msgid "Transmit"
-msgstr ""
+msgstr "Émission"
 
 #: src/features/index.njk:56
+#, fuzzy
 msgid "Talk, and repeaters"
-msgstr ""
+msgstr "Parler, et les relais"
 
 #: src/features/index.njk:57
+#, fuzzy
 msgid "FM voice on your region's amateur bands: 2 m, 70 cm, 6 m, 1.25 m where it is allowed, and 17 m to 10 m. You pick the region in setup."
-msgstr ""
+msgstr "Phonie FM sur les bandes amateur de votre région : 2 m, 70 cm, 6 m, 1,25 m là où c'est permis, et de 17 m à 10 m. Vous choisissez la région à la configuration."
 
 #: src/features/index.njk:60
+#, fuzzy
 msgid "<b>The Transmit screen</b> shows the frequency, power, your mic level and the time left. If the radio won't transmit, it says why and which setting fixes it."
-msgstr ""
+msgstr "<b>L'écran d'émission</b> affiche la fréquence, la puissance, votre niveau micro et le temps restant. Si la radio refuse d'émettre, il dit pourquoi et quel réglage corrige le problème."
 
 #: src/features/index.njk:62
+#, fuzzy
 msgid "<b>Add a repeater</b> in a few presses: the shift fills in from the band plan."
-msgstr ""
+msgstr "<b>Ajoutez un relais</b> en quelques pressions : le décalage se remplit d'après le plan de bande."
 
 #: src/features/index.njk:63
+#, fuzzy
 msgid "<b>Tones</b> (CTCSS and DCS), a <b>tone search</b> for an unknown one, and the 1750 Hz burst."
-msgstr ""
+msgstr "<b>Des tons</b> (CTCSS et DCS), une <b>recherche de ton</b> pour un ton inconnu, et le burst 1750 Hz."
 
 #: src/features/index.njk:64
+#, fuzzy
 msgid "<b>Crossband repeater</b> between a VHF and a UHF slot."
-msgstr ""
+msgstr "<b>Relais crossband</b> entre un slot VHF et un slot UHF."
 
 #: src/features/index.njk:65
+#, fuzzy
 msgid "VOX, mic gain, DTMF, CW ID, busy lockout and a transmit timeout."
-msgstr ""
+msgstr "VOX, gain micro, DTMF, ID CW, blocage si occupé et délai d'émission."
 
 #: src/features/index.njk:74
+#, fuzzy
 msgid "APRS, on the radio itself"
-msgstr ""
+msgstr "L'APRS, sur la radio elle-même"
 
 #: src/features/index.njk:75
+#, fuzzy
 msgid "APRS mode gives slot C to APRS and decodes it in the background, while A and B stay free for voice."
-msgstr ""
+msgstr "Le mode APRS donne le slot C à l'APRS et le décode en arrière-plan, tandis que A et B restent libres pour la phonie."
 
 #: src/features/index.njk:77
+#, fuzzy
 msgid "<b>Messages</b> with predictive text and quick replies, retried up to 5 times until acknowledged."
-msgstr ""
+msgstr "<b>Des messages</b> avec texte prédictif et réponses rapides, renvoyés jusqu'à 5 fois jusqu'à l'accusé de réception."
 
 #: src/features/index.njk:78
+#, fuzzy
 msgid "<b>Stations heard</b>, with distance, direction and route. Save one as a waypoint."
-msgstr ""
+msgstr "<b>Les stations entendues</b>, avec distance, direction et route. Enregistrez-en une comme point."
 
 #: src/features/index.njk:79
+#, fuzzy
 msgid "<b>Beacons</b> by hand, on a timer, or Smart (following your speed), and a list of which digipeaters repeated yours."
-msgstr ""
+msgstr "<b>Des balises</b> à la main, sur minuterie, ou Smart (selon votre vitesse), et la liste des digipeaters qui ont répété la vôtre."
 
 #: src/features/index.njk:81
+#, fuzzy
 msgid "<b>KISS TNC</b> over the cable or Bluetooth, for apps on your computer or phone."
-msgstr ""
+msgstr "<b>TNC KISS</b> par le câble ou en Bluetooth, pour les applis de votre ordinateur ou téléphone."
 
 #: src/features/index.njk:82
+#, fuzzy
 msgid "FX.25 error correction, digipeating, Mic-E and telemetry."
-msgstr ""
+msgstr "Correction d'erreurs FX.25, digipeating, Mic-E et télémétrie."
 
 #: src/features/index.njk:90
+#, fuzzy
 msgid "Listen"
-msgstr ""
+msgstr "Écoute"
 
 #: src/features/index.njk:91
+#, fuzzy
 msgid "Broadcast FM, shortwave and weather"
-msgstr ""
+msgstr "Radio FM, ondes courtes et météo"
 
 #: src/features/index.njk:92
+#, fuzzy
 msgid "A third receiver chip handles broadcast FM, AM and shortwave on its own."
-msgstr ""
+msgstr "Une troisième puce réceptrice gère seule la radio FM, l'AM et les ondes courtes."
 
 #: src/features/index.njk:94
+#, fuzzy
 msgid "<b>FM broadcast on any slot</b>, with stereo and station text (RDS). Your other slots keep watching; the music goes quiet when one of them receives."
-msgstr ""
+msgstr "<b>La radio FM sur n'importe quel slot</b>, en stéréo avec le texte des stations (RDS). Vos autres slots restent en veille ; la musique se tait quand l'un d'eux reçoit."
 
 #: src/features/index.njk:96
+#, fuzzy
 msgid "<b>HF mode</b> for shortwave and the HF amateur bands: AM everywhere, FM from 18 MHz."
-msgstr ""
+msgstr "<b>Le mode HF</b> pour les ondes courtes et les bandes amateur HF : l'AM partout, la FM à partir de 18 MHz."
 
 #: src/features/index.njk:97
+#, fuzzy
 msgid "<b>The band scope</b> shows activity around your frequency at a glance."
-msgstr ""
+msgstr "<b>Le scope de bande</b> montre d'un coup d'œil l'activité autour de votre fréquence."
 
 #: src/features/index.njk:98
+#, fuzzy
 msgid "<b>Weather radio</b> for the US and Canada, with SAME alerts for your area."
-msgstr ""
+msgstr "<b>La radio météo</b> pour les États-Unis et le Canada, avec les alertes SAME pour votre région."
 
 #: src/features/index.njk:99
+#, fuzzy
 msgid "<b>DTMF digits</b> heard show on the slot's card."
-msgstr ""
+msgstr "<b>Les chiffres DTMF</b> reçus s'affichent sur la carte du slot."
 
 #: src/features/index.njk:107
+#, fuzzy
 msgid "GPS and Bluetooth"
-msgstr ""
+msgstr "GPS et Bluetooth"
 
 #: src/features/index.njk:108
+#, fuzzy
 msgid "Where you are, and a link to your computer"
-msgstr ""
+msgstr "Où vous êtes, et un lien vers votre ordinateur"
 
 #: src/features/index.njk:110
+#, fuzzy
 msgid "<b>GPS</b>: position, grid square, altitude, speed and a sky plot. On Auto, it runs only while something needs your position."
-msgstr ""
+msgstr "<b>GPS</b> : position, locator, altitude, vitesse et carte du ciel. En Auto, il ne fonctionne que lorsque quelque chose a besoin de votre position."
 
 #: src/features/index.njk:112
+#, fuzzy
 msgid "<b>Waypoints</b> with a dial that turns as you move, and an arrival alarm."
-msgstr ""
+msgstr "<b>Des points</b> avec un cadran qui tourne quand vous bougez, et une alarme d'arrivée."
 
 #: src/features/index.njk:113
+#, fuzzy
 msgid "<b>The clock</b> sets itself from the GPS."
-msgstr ""
+msgstr "<b>L'horloge</b> se règle d'elle-même par le GPS."
 
 #: src/features/index.njk:114
+#, fuzzy
 msgid "<b>Bluetooth</b> for Ferrite Console or an APRS app, with an optional PIN."
-msgstr ""
+msgstr "<b>Bluetooth</b> pour Ferrite Console ou une appli APRS, avec un PIN en option."
 
 #: src/features/index.njk:115
+#, fuzzy
 msgid "<b>Ferrite Console</b> in Chrome or Edge: a live view of the screen, channels with CHIRP CSV import, settings, APRS messages and a map, listening on the computer, and updates."
-msgstr ""
+msgstr "<b>Ferrite Console</b> dans Chrome ou Edge : l'écran en direct, les canaux avec import CSV CHIRP, les réglages, les messages APRS et une carte, l'écoute sur l'ordinateur, et les mises à jour."
 
 #: src/features/index.njk:124
+#, fuzzy
 msgid "Power"
-msgstr ""
+msgstr "Alimentation"
 
 #: src/features/index.njk:125
+#, fuzzy
 msgid "A battery that lasts"
-msgstr ""
+msgstr "Une batterie qui dure"
 
 #: src/features/index.njk:127
+#, fuzzy
 msgid "<b>Dynamic clocking:</b> the processor runs at 24 MHz while the radio waits, and at full speed only while something needs it. Nothing to set."
-msgstr ""
+msgstr "<b>Horloge dynamique :</b> le processeur tourne à 24 MHz quand la radio attend, et à pleine vitesse seulement quand il le faut. Rien à régler."
 
 #: src/features/index.njk:129
+#, fuzzy
 msgid "<b>Battery Save</b> lets the receivers sleep between short checks, at three depths."
-msgstr ""
+msgstr "<b>Éco batterie</b> laisse les récepteurs dormir entre de brèves vérifications, à trois niveaux."
 
 #: src/features/index.njk:130
+#, fuzzy
 msgid "<b>Low Power Mode</b> keeps only what you need to talk on one frequency. On Auto, it comes on by itself below 20 %. Tuning, the menus and editing still work."
-msgstr ""
+msgstr "<b>Le mode basse conso</b> ne garde que le nécessaire pour parler sur une fréquence. En Auto, il s'active seul sous 20 %. L'accord, les menus et l'édition fonctionnent toujours."
 
 #: src/features/index.njk:132
+#, fuzzy
 msgid "<b>Night red</b> two presses away, and a high-contrast daylight theme for the sun."
-msgstr ""
+msgstr "<b>Le rouge nuit</b> à deux pressions, et un thème jour à fort contraste pour le soleil."
 
 #: src/features/index.njk:140
+#, fuzzy
 msgid "Why change firmware"
-msgstr ""
+msgstr "Pourquoi changer de firmware"
 
 #: src/features/index.njk:141
+#, fuzzy
 msgid "Why Ferrite instead of stock"
-msgstr ""
+msgstr "Pourquoi Ferrite plutôt que le firmware d'origine"
 
 #: src/features/index.njk:142
+#, fuzzy
 msgid "The radio is good hardware. Ferrite is a different idea of how to use it: one fixed key layout, three slots that listen at once, APRS and the decoders on the radio itself, and a lot of attention to battery life. Some things it keeps exactly as they were:"
-msgstr ""
+msgstr "La radio est un bon matériel. Ferrite propose une autre façon de s'en servir : une disposition des touches fixe, trois slots qui écoutent à la fois, l'APRS et les décodeurs sur la radio elle-même, et beaucoup d'attention à l'autonomie. Certaines choses restent exactement comme avant :"
 
 #: src/features/index.njk:146
+#, fuzzy
 msgid "<b>Your calibration</b> is used as it is and never erased."
-msgstr ""
+msgstr "<b>Votre calibration</b> est utilisée telle quelle et jamais effacée."
 
 #: src/features/index.njk:147
+#, fuzzy
 msgid "<b>The radio's own bootloader</b> installs every image and is never changed, so an update can always be tried again."
-msgstr ""
+msgstr "<b>Le bootloader de la radio</b> installe chaque image et n'est jamais modifié : une mise à jour peut donc toujours être retentée."
 
 #: src/features/index.njk:149
+#, fuzzy
 msgid "<b>Going back</b> is built into Ferrite Console: it writes your old channels and settings back, then the original firmware."
-msgstr ""
+msgstr "<b>Le retour en arrière</b> est intégré à Ferrite Console : il réécrit vos anciens canaux et réglages, puis le firmware d'origine."
 
 #: src/features/index.njk:152
+#, fuzzy
 msgid "The how-to for every feature is in the <a href=\"{{ site.urls.manual }}\">user guide</a>."
-msgstr ""
+msgstr "Le mode d'emploi de chaque fonction est dans le <a href=\"{{ site.urls.manual }}\">guide d'utilisation</a>."
 
 #: src/features/index.njk:32
+#, fuzzy
 msgid "The home screen: slot A on a VFO, B on a repeater, C scanning airband"
-msgstr ""
+msgstr "L'écran d'accueil : slot A sur un VFO, B sur un relais, C en scan de la bande aviation"
 
 #: src/download/index.njk:2
+#, fuzzy
 msgid "Download & install"
-msgstr ""
+msgstr "Téléchargement & installation"
 
 #: src/download/index.njk:3
+#, fuzzy
 msgid "How Ferrite is installed on the Radtel RT-950 Pro (and radios built on the same hardware), and how to check a release's signature."
-msgstr ""
+msgstr "Comment installer Ferrite sur la Radtel RT-950 Pro (et les radios bâties sur le même matériel), et comment vérifier la signature d'une version."
 
 #: src/download/index.njk:8
+#, fuzzy
 msgid "Download"
-msgstr ""
+msgstr "Télécharger"
 
 #: src/download/index.njk:13
+#, fuzzy
 msgid "<b>Coming soon.</b> Follow the <a href=\"{{ site.urls.blog }}/\">blog</a> or the <a href=\"{{ site.discord }}\">Discord</a> to hear when it's ready."
-msgstr ""
+msgstr "<b>Bientôt disponible.</b> Suivez le <a href=\"{{ site.urls.blog }}/\">blog</a> ou le <a href=\"{{ site.discord }}\">Discord</a> pour savoir quand ce sera prêt."
 
 #: src/download/index.njk:19
+#, fuzzy
 msgid "Get Ferrite Console"
-msgstr ""
+msgstr "Obtenir Ferrite Console"
 
 #: src/download/index.njk:20
+#, fuzzy
 msgid "Ferrite Console installs Ferrite, backs up the radio and edits its channels. Ferrite comes inside it, and the app keeps itself and Ferrite up to date."
-msgstr ""
+msgstr "Ferrite Console installe Ferrite, sauvegarde la radio et modifie ses canaux. Ferrite est inclus, et l'appli se tient à jour, elle et Ferrite."
 
 #: src/download/index.njk:23
+#, fuzzy
 msgid "<a href=\"{{ site.consoleReleases }}\"><b>macOS</b></a>: the <code>.dmg</code> (Apple silicon and Intel)."
-msgstr ""
+msgstr "<a href=\"{{ site.consoleReleases }}\"><b>macOS</b></a> : le <code>.dmg</code> (Apple silicon et Intel)."
 
 #: src/download/index.njk:24
+#, fuzzy
 msgid "<a href=\"{{ site.consoleReleases }}\"><b>Linux</b></a>: the <code>.AppImage</code>."
-msgstr ""
+msgstr "<a href=\"{{ site.consoleReleases }}\"><b>Linux</b></a> : l'<code>.AppImage</code>."
 
 #: src/download/index.njk:25
+#, fuzzy
 msgid "<a href=\"{{ site.consoleReleases }}\"><b>Windows</b></a>: the portable <code>.exe</code>, nothing to install."
-msgstr ""
+msgstr "<a href=\"{{ site.consoleReleases }}\"><b>Windows</b></a> : l'<code>.exe</code> portable, rien à installer."
 
 #: src/download/index.njk:28
+#, fuzzy
 msgid "What you need"
-msgstr ""
+msgstr "Ce qu'il vous faut"
 
 #: src/download/index.njk:29
+#, fuzzy
 msgid "A Radtel RT-950 Pro, or a radio built on the same hardware, and its programming cable. Keep the stock firmware file (the <code>.BTF</code>): it's your way back."
-msgstr ""
+msgstr "Une Radtel RT-950 Pro, ou une radio bâtie sur le même matériel, et son câble de programmation. Gardez le fichier du firmware d'origine (le <code>.BTF</code>) : c'est votre chemin de retour."
 
 #: src/download/index.njk:32
+#, fuzzy
 msgid "Installing"
-msgstr ""
+msgstr "Installation"
 
 #: src/download/index.njk:34
+#, fuzzy
 msgid "<b>Connect</b> the cable and turn the radio on."
-msgstr ""
+msgstr "<b>Branchez</b> le câble et allumez la radio."
 
 #: src/download/index.njk:35
+#, fuzzy
 msgid "<b>Back up</b> the whole radio. Console won't install until the backup is saved."
-msgstr ""
+msgstr "<b>Sauvegardez</b> toute la radio. Console n'installe rien tant que la sauvegarde n'est pas enregistrée."
 
 #: src/download/index.njk:36
+#, fuzzy
 msgid "<b>Install.</b> Drop in your stock <code>.BTF</code> for SSB, optional."
-msgstr ""
+msgstr "<b>Installez.</b> Ajoutez votre <code>.BTF</code> d'origine pour la BLU, en option."
 
 #: src/download/index.njk:38
+#, fuzzy
 msgid "Your calibration is never erased. Channels can come back from a CHIRP CSV."
-msgstr ""
+msgstr "Votre calibration n'est jamais effacée. Les canaux peuvent revenir depuis un CSV CHIRP."
 
 #: src/download/index.njk:40
+#, fuzzy
 msgid "Going back to stock"
-msgstr ""
+msgstr "Revenir au firmware d'origine"
 
 #: src/download/index.njk:41
+#, fuzzy
 msgid "The same page in Console writes your backup back, then the original firmware, and the radio is as it was."
-msgstr ""
+msgstr "La même page de Console réécrit votre sauvegarde, puis le firmware d'origine, et la radio redevient comme avant."
 
 #: src/download/index.njk:43
+#, fuzzy
 msgid "Checking a release"
-msgstr ""
+msgstr "Vérifier une version"
 
 #: src/download/index.njk:44
+#, fuzzy
 msgid "Every release is signed with <a href=\"https://jedisct1.github.io/minisign/\">minisign</a>, and Console checks it before installing."
-msgstr ""
+msgstr "Chaque version est signée avec <a href=\"https://jedisct1.github.io/minisign/\">minisign</a>, et Console la vérifie avant l'installation."
 
 #: src/download/index.njk:51
+#, fuzzy
 msgid "Updating"
-msgstr ""
+msgstr "Mise à jour"
 
 #: src/download/index.njk:52
+#, fuzzy
 msgid "Console's Firmware Update keeps your channels and settings; the <a href=\"{{ site.urls.manual }}\">user guide</a> has the steps."
-msgstr ""
+msgstr "La mise à jour du firmware de Console garde vos canaux et réglages ; le <a href=\"{{ site.urls.manual }}\">guide d'utilisation</a> donne les étapes."
 
 #: src/download/index.njk:55
+#, fuzzy
 msgid "Help"
-msgstr ""
+msgstr "Aide"
 
 #: src/download/index.njk:56
+#, fuzzy
 msgid "Stuck, or something not right? Ask on the <a href=\"{{ site.discord }}\">Ferrite Discord</a>."
-msgstr ""
+msgstr "Bloqué, ou quelque chose ne va pas ? Demandez sur le <a href=\"{{ site.discord }}\">Discord Ferrite</a>."
 
 #: src/watch/index.njk:2 src/watch/index.njk:8
+#, fuzzy
 msgid "Watch"
-msgstr ""
+msgstr "Vidéos"
 
 #: src/watch/index.njk:3
+#, fuzzy
 msgid "Short videos of Ferrite on the radio, on the firmware's own screens."
-msgstr ""
+msgstr "Courtes vidéos de Ferrite sur la radio, avec les écrans du firmware lui-même."
 
 #: src/watch/index.njk:9
+#, fuzzy
 msgid "Ferrite on the firmware's own screens."
-msgstr ""
+msgstr "Ferrite sur les écrans du firmware lui-même."
 
 #: src/watch/index.njk:15
+#, fuzzy
 msgid "Play {{ v.title }}"
-msgstr ""
+msgstr "Lire {{ v.title }}"
 
 #: src/bench/index.njk:2 src/bench/index.njk:8
+#, fuzzy
 msgid "Bench & support the project"
-msgstr ""
+msgstr "Banc d'essai & soutenir le projet"
 
 #: src/bench/index.njk:3
+#, fuzzy
 msgid "The gear Ferrite is developed and tested with, what it has cost, and how to help."
-msgstr ""
+msgstr "Le matériel avec lequel Ferrite est développé et testé, ce qu'il a coûté, et comment aider."
 
 #: src/bench/index.njk:9
+#, fuzzy
 msgid "Ferrite is built by a small group: developers, testers running it on their own radios, and, we hope, more contributors to come. This is the gear it is developed and tested with, what that has cost so far, and what would help next. It is here so you can see what goes into the work."
-msgstr ""
+msgstr "Ferrite est conçu par un petit groupe : des développeurs, des testeurs qui l'utilisent sur leurs propres radios et, nous l'espérons, d'autres contributeurs à venir. Voici le matériel avec lequel il est développé et testé, ce que cela a coûté jusqu'ici, et ce qui aiderait ensuite. C'est ici pour que vous voyiez ce que représente ce travail."
 
 #: src/bench/index.njk:15
+#, fuzzy
 msgid "<span>01</span>What it has cost"
-msgstr ""
+msgstr "<span>01</span>Ce que cela a coûté"
 
 #: src/bench/index.njk:24 src/bench/index.njk:42
+#, fuzzy
 msgid "Item"
-msgstr ""
+msgstr "Article"
 
 #: src/bench/index.njk:24
+#, fuzzy
 msgid "Qty"
-msgstr ""
+msgstr "Qté"
 
 #: src/bench/index.njk:24
+#, fuzzy
 msgid "Cost"
-msgstr ""
+msgstr "Coût"
 
 #: src/bench/index.njk:31
+#, fuzzy
 msgid "Total"
-msgstr ""
+msgstr "Total"
 
 #: src/bench/index.njk:34
+#, fuzzy
 msgid "Canadian dollars, including shipping and tax."
-msgstr ""
+msgstr "Dollars canadiens, livraison et taxes comprises."
 
 #: src/bench/index.njk:38
+#, fuzzy
 msgid "<span>02</span>Wish list"
-msgstr ""
+msgstr "<span>02</span>Liste de souhaits"
 
 #: src/bench/index.njk:39
+#, fuzzy
 msgid "What would speed up Ferrite's development and let it be measured better."
-msgstr ""
+msgstr "Ce qui accélérerait le développement de Ferrite et permettrait de mieux le mesurer."
 
 #: src/bench/index.njk:42
+#, fuzzy
 msgid "Why"
-msgstr ""
+msgstr "Pourquoi"
 
 #: src/bench/index.njk:42
+#, fuzzy
 msgid "Estimate"
-msgstr ""
+msgstr "Estimation"
 
 #: src/bench/index.njk:48
+#, fuzzy
 msgid "Estimates in US dollars."
-msgstr ""
+msgstr "Estimations en dollars américains."
 
 #: src/bench/index.njk:52
+#, fuzzy
 msgid "<span>03</span>Support the project"
-msgstr ""
+msgstr "<span>03</span>Soutenir le projet"
 
 #: src/bench/index.njk:53
+#, fuzzy
 msgid "Buying a Radtel RT-950 Pro? Get it through our <a href=\"{{ site.radio }}\" rel=\"sponsored\">affiliate link</a>. It supports Ferrite, and the code <strong>{{ site.radioCoupon.code }}</strong> takes {{ site.radioCoupon.off }} off (or <a href=\"{{ site.radioCoupon.url }}\" rel=\"sponsored\">this link</a> applies it for you)."
-msgstr ""
+msgstr "Vous achetez une Radtel RT-950 Pro ? Passez par notre <a href=\"{{ site.radio }}\" rel=\"sponsored\">lien affilié</a>. Cela soutient Ferrite, et le code <strong>{{ site.radioCoupon.code }}</strong> donne {{ site.radioCoupon.off }} de réduction (ou <a href=\"{{ site.radioCoupon.url }}\" rel=\"sponsored\">ce lien</a> l'applique pour vous)."
 
 #: src/bench/index.njk:58
+#, fuzzy
 msgid "We don't expect donations, and you don't need one to use anything: Ferrite stays free, and nothing is held back for supporters. If you want to buy a coffee anyway, thank you. It goes towards test radios and bench gear."
-msgstr ""
+msgstr "Nous n'attendons pas de dons, et aucun n'est nécessaire pour utiliser quoi que ce soit : Ferrite reste gratuit, et rien n'est réservé aux donateurs. Si vous voulez quand même offrir un café, merci. Il sert à acheter des radios de test et du matériel de banc."
 
 #: src/bench/index.njk:64
+#, fuzzy
 msgid "Testing on your own radio and telling us what you find on the <a href=\"{{ site.discord }}\">Discord</a> helps just as much."
-msgstr ""
+msgstr "Tester sur votre propre radio et nous dire ce que vous trouvez sur le <a href=\"{{ site.discord }}\">Discord</a> aide tout autant."
 
 #: src/bench/index.njk:69
+#, fuzzy
 msgid "<span>04</span>Radio manufacturers"
-msgstr ""
+msgstr "<span>04</span>Fabricants de radios"
 
 #: src/bench/index.njk:70
+#, fuzzy
 msgid "We would be glad to work with radio manufacturers. Hardware documentation, schematics or sample units would let Ferrite support more radios and do it properly, and a manufacturer who wants Ferrite on its radios can <a href=\"/licence/\">license it from us</a>. Either way, Ferrite stays free for the people who own the radios."
-msgstr ""
+msgstr "Nous serions heureux de travailler avec des fabricants de radios. De la documentation matérielle, des schémas ou des exemplaires de test permettraient à Ferrite de prendre en charge plus de radios, et de bien le faire, et un fabricant qui veut Ferrite sur ses radios peut <a href=\"/licence/\">nous en acheter une licence</a>. Dans tous les cas, Ferrite reste gratuit pour les propriétaires des radios."
 
 #: src/bench/index.njk:73
+#, fuzzy
 msgid "And we would love to help spec the next generation of hacker-friendly, open radios: the parts, the pins and the documentation that make a radio easy to build on, from what we've learned on this one."
-msgstr ""
+msgstr "Et nous aimerions beaucoup aider à définir la prochaine génération de radios ouvertes et faciles à bidouiller : les composants, les broches et la documentation qui rendent une radio facile à exploiter, d'après ce que nous avons appris sur celle-ci."
 
 #: src/bench/index.njk:75
+#, fuzzy
 msgid "Get in touch: <a href=\"mailto:{{ site.CONTACT }}\">{{ site.CONTACT }}</a>"
-msgstr ""
+msgstr "Contactez-nous : <a href=\"mailto:{{ site.CONTACT }}\">{{ site.CONTACT }}</a>"
 
 #: src/s/index.njk:4 src/s/index.njk:10
+#, fuzzy
 msgid "Share channels"
-msgstr ""
+msgstr "Partager des canaux"
 
 #: src/s/index.njk:5
+#, fuzzy
 msgid "Channels for Ferrite radios as a QR code or a link: scan it with Ferrite Pocket to add them to your radio."
-msgstr ""
+msgstr "Des canaux pour radios Ferrite sous forme de QR code ou de lien : scannez-le avec Ferrite Pocket pour les ajouter à votre radio."
 
 #: src/s/index.njk:11
+#, fuzzy
 msgid "Channels for Ferrite radios as a QR code or a link. Scan it with <b>Ferrite Pocket</b> on a phone and the channels are added to your radio, at free channel numbers, so nothing you have changes."
-msgstr ""
+msgstr "Des canaux pour radios Ferrite sous forme de QR code ou de lien. Scannez-le avec <b>Ferrite Pocket</b> sur un téléphone et les canaux sont ajoutés à votre radio, à des numéros de canal libres : rien de ce que vous avez ne change."
 
 #: src/s/index.njk:19
+#, fuzzy
 msgid "<a class=\"btn solid\" id=\"view-open\" href=\"ferrite://share\">Open in Ferrite Pocket</a>"
-msgstr ""
+msgstr "<a class=\"btn solid\" id=\"view-open\" href=\"ferrite://share\">Ouvrir dans Ferrite Pocket</a>"
 
 #: src/s/index.njk:24
+#, fuzzy
 msgid "<span>01</span>Make a code"
-msgstr ""
+msgstr "<span>01</span>Créer un code"
 
 #: src/s/index.njk:26
+#, fuzzy
 msgid "For a club net, a hamfest or a conference: type the frequencies, then put the QR code on your website, a slide or a badge. Two or more channels go as a zone, named below."
-msgstr ""
+msgstr "Pour un réseau de club, un salon radioamateur ou une conférence : saisissez les fréquences, puis mettez le QR code sur votre site, une diapositive ou un badge. Deux canaux ou plus forment une zone, nommée ci-dessous."
 
 #: src/s/index.njk:30
+#, fuzzy
 msgid "Zone name <small>(for two or more channels; 16 characters)</small> <input name=\"zone\" maxlength=\"16\" placeholder=\"DEF CON 34\">"
-msgstr ""
+msgstr "Nom de zone <small>(pour deux canaux ou plus ; 16 caractères)</small> <input name=\"zone\" maxlength=\"16\" placeholder=\"DEF CON 34\">"
 
 #: src/s/index.njk:34
+#, fuzzy
 msgid "<button type=\"button\" class=\"btn\" id=\"make-add\">Add a channel</button>"
-msgstr ""
+msgstr "<button type=\"button\" class=\"btn\" id=\"make-add\">Ajouter un canal</button>"
 
 #: src/s/index.njk:41
+#, fuzzy
 msgid "<span>02</span>Use it"
-msgstr ""
+msgstr "<span>02</span>L'utiliser"
 
 #: src/s/index.njk:43
+#, fuzzy
 msgid "<button type=\"button\" class=\"btn solid\" id=\"make-copy\">Copy the link</button> <a class=\"btn\" id=\"make-svg\" download=\"ferrite-channels.svg\">Download SVG</a> <a class=\"btn\" id=\"make-png\" download=\"ferrite-channels.png\">Download PNG</a>"
-msgstr ""
+msgstr "<button type=\"button\" class=\"btn solid\" id=\"make-copy\">Copier le lien</button> <a class=\"btn\" id=\"make-svg\" download=\"ferrite-channels.svg\">Télécharger le SVG</a> <a class=\"btn\" id=\"make-png\" download=\"ferrite-channels.png\">Télécharger le PNG</a>"
 
 #: src/s/index.njk:51
+#, fuzzy
 msgid "Making a code needs JavaScript; it all happens in your browser."
-msgstr ""
+msgstr "Créer un code demande JavaScript ; tout se passe dans votre navigateur."
 
 #: src/s/index.njk:55
+#, fuzzy
 msgid "What's in a code"
-msgstr ""
+msgstr "Ce que contient un code"
 
 #: src/s/index.njk:56
+#, fuzzy
 msgid "Only the channels: names, frequencies, mode, tones, shift and power, any site positions, and the zone's name. No callsign and nothing else from a radio. The code is the part of the link after the <code>#</code>, which a browser never sends to a website: this page reads and makes codes in your browser, and nothing is stored."
-msgstr ""
+msgstr "Seulement les canaux : noms, fréquences, mode, tons, décalage et puissance, les positions des sites éventuelles, et le nom de la zone. Aucun indicatif et rien d'autre provenant d'une radio. Le code est la partie du lien après le <code>#</code>, qu'un navigateur n'envoie jamais à un site : cette page lit et crée les codes dans votre navigateur, et rien n'est conservé."
 
 #: src/s/index.njk:59
+#, fuzzy
 msgid "Each channel goes at the first free number on the radio that adds it; tones and power can be changed there afterwards. The radio refuses anything outside its bands or its region's transmit rules, as it does any channel."
-msgstr ""
+msgstr "Chaque canal prend le premier numéro libre sur la radio qui l'ajoute ; les tons et la puissance peuvent y être modifiés ensuite. La radio refuse tout ce qui sort de ses bandes ou des règles d'émission de sa région, comme pour n'importe quel canal."
 
 #: src/pocket/privacy/index.njk:2 src/pocket/privacy/index.njk:8
+#, fuzzy
 msgid "Ferrite Pocket privacy"
-msgstr ""
+msgstr "Confidentialité de Ferrite Pocket"
 
 #: src/pocket/privacy/index.njk:3
+#, fuzzy
 msgid "What Ferrite Pocket, the phone app for Ferrite radios, does with your data: nothing is collected or tracked."
-msgstr ""
+msgstr "Ce que Ferrite Pocket, l'appli téléphone pour radios Ferrite, fait de vos données : rien n'est collecté ni suivi."
 
 #: src/pocket/privacy/index.njk:9
+#, fuzzy
 msgid "Ferrite Pocket doesn't collect, track or sell anything about you. It has no account, no analytics, no ads and no crash reporting of its own."
-msgstr ""
+msgstr "Ferrite Pocket ne collecte, ne suit et ne vend rien vous concernant. Elle n'a ni compte, ni statistiques d'usage, ni publicité, ni rapport de plantage propre."
 
 #: src/pocket/privacy/index.njk:14
+#, fuzzy
 msgid "Your radio"
-msgstr ""
+msgstr "Votre radio"
 
 #: src/pocket/privacy/index.njk:15
+#, fuzzy
 msgid "Pocket talks to your own radio over Bluetooth. What it reads from the radio (channels, stations heard, messages, waypoints) stays on your phone."
-msgstr ""
+msgstr "Pocket communique avec votre propre radio en Bluetooth. Ce qu'elle lit sur la radio (canaux, stations entendues, messages, points) reste sur votre téléphone."
 
 #: src/pocket/privacy/index.njk:18
+#, fuzzy
 msgid "Your position"
-msgstr ""
+msgstr "Votre position"
 
 #: src/pocket/privacy/index.njk:19
+#, fuzzy
 msgid "Pocket uses your phone's position for the map, distances and satellite passes. While your radio has no GPS fix, Pocket gives it your position over Bluetooth. The radio uses it locally and never sends it out in a beacon. Pocket never sends your position to us or anyone else."
-msgstr ""
+msgstr "Pocket utilise la position de votre téléphone pour la carte, les distances et les passages de satellites. Tant que votre radio n'a pas de fix GPS, Pocket lui donne votre position en Bluetooth. La radio l'utilise localement et ne l'envoie jamais dans une balise. Pocket n'envoie jamais votre position, ni à nous ni à personne."
 
 #: src/pocket/privacy/index.njk:23
+#, fuzzy
 msgid "Nearby repeaters and airports"
-msgstr ""
+msgstr "Relais et aéroports proches"
 
 #: src/pocket/privacy/index.njk:24
+#, fuzzy
 msgid "Pocket downloads the list for the area you're in from data.ferritefw.dev. The area is a 2-character grid square (about 2,000 by 1,000 km), so the request says only that much about where you are. The request carries no identifier for you or your phone, and we don't log or keep these requests, or tie them to anyone."
-msgstr ""
+msgstr "Pocket télécharge la liste de la zone où vous êtes depuis data.ferritefw.dev. La zone est un carré locator de 2 caractères (environ 2 000 sur 1 000 km) : la requête n'en dit donc pas plus sur l'endroit où vous êtes. Elle ne contient aucun identifiant de vous ou de votre téléphone, et nous ne journalisons ni ne gardons ces requêtes, et ne les associons à personne."
 
 #: src/pocket/privacy/index.njk:28
+#, fuzzy
 msgid "Satellite data"
-msgstr ""
+msgstr "Données satellites"
 
 #: src/pocket/privacy/index.njk:29
+#, fuzzy
 msgid "Pocket downloads the same satellite file for everyone, at most once a day."
-msgstr ""
+msgstr "Pocket télécharge le même fichier satellites pour tout le monde, au plus une fois par jour."
 
 #: src/pocket/privacy/index.njk:31
+#, fuzzy
 msgid "New firmware"
-msgstr ""
+msgstr "Nouveau firmware"
 
 #: src/pocket/privacy/index.njk:32
+#, fuzzy
 msgid "While a radio is connected, Pocket asks GitHub for the latest Ferrite release, at most twice a day, to tell you when there's a newer one for your radio. The request is the same for everyone and carries nothing about you or your radio. You can turn it off in More."
-msgstr ""
+msgstr "Quand une radio est connectée, Pocket demande à GitHub la dernière version de Ferrite, au plus deux fois par jour, pour vous dire s'il y en a une plus récente pour votre radio. La requête est la même pour tout le monde et ne contient rien sur vous ni sur votre radio. Vous pouvez la désactiver dans Plus."
 
 #: src/pocket/privacy/index.njk:36
+#, fuzzy
 msgid "Settings lists"
-msgstr ""
+msgstr "Listes de réglages"
 
 #: src/pocket/privacy/index.njk:37
+#, fuzzy
 msgid "To show your radio's settings, Pocket needs the list for its Ferrite version. It ships with the current one; for another version it downloads that release's list from GitHub once and keeps it. The request names only the version."
-msgstr ""
+msgstr "Pour afficher les réglages de votre radio, Pocket a besoin de la liste de sa version de Ferrite. Elle est livrée avec la version actuelle ; pour une autre version, elle télécharge une fois la liste de cette version depuis GitHub et la garde. La requête ne nomme que la version."
 
 #: src/pocket/privacy/index.njk:41
+#, fuzzy
 msgid "Hosting"
-msgstr ""
+msgstr "Hébergement"
 
 #: src/pocket/privacy/index.njk:42
+#, fuzzy
 msgid "data.ferritefw.dev and ferritefw.dev are static sites hosted on GitHub Pages, and Ferrite's releases are on GitHub too. GitHub, not Ferrite, runs those servers, and GitHub logs and stores every visitor's IP address for security (see <a href=\"https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#data-collection\">About GitHub Pages</a>). We have no access to those logs."
-msgstr ""
+msgstr "data.ferritefw.dev et ferritefw.dev sont des sites statiques hébergés sur GitHub Pages, et les versions de Ferrite sont aussi sur GitHub. C'est GitHub, et non Ferrite, qui gère ces serveurs, et GitHub journalise et conserve l'adresse IP de chaque visiteur pour des raisons de sécurité (voir <a href=\"https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages#data-collection\">About GitHub Pages</a>). Nous n'avons pas accès à ces journaux."
 
 #: src/pocket/privacy/index.njk:48
+#, fuzzy
 msgid "Maps"
-msgstr ""
+msgstr "Cartes"
 
 #: src/pocket/privacy/index.njk:49
+#, fuzzy
 msgid "The map is Apple Maps (Google Maps on Android), under Apple's (Google's) own privacy policy."
-msgstr ""
+msgstr "La carte est Apple Plans (Google Maps sur Android), sous la politique de confidentialité d'Apple (de Google)."
 
 #: src/pocket/privacy/index.njk:51
+#, fuzzy
 msgid "Sharing"
-msgstr ""
+msgstr "Partage"
 
 #: src/pocket/privacy/index.njk:52
+#, fuzzy
 msgid "A channel or station you share goes where you send it (Messages, Mail, AirDrop). A share link (<code>ferritefw.dev/s#...</code>) carries the channels after the <code>#</code>, which a browser never sends to the server. With Pocket installed, the link opens Pocket and no web page loads. In a browser, the page is counted like the rest of ferritefw.dev with <a href=\"https://www.goatcounter.com\">GoatCounter</a>: no cookies, nothing personal kept, and only the page's address, never the channels."
-msgstr ""
+msgstr "Un canal ou une station que vous partagez va là où vous l'envoyez (Messages, Mail, AirDrop). Un lien de partage (<code>ferritefw.dev/s#...</code>) porte les canaux après le <code>#</code>, qu'un navigateur n'envoie jamais au serveur. Si Pocket est installée, le lien ouvre Pocket et aucune page web ne se charge. Dans un navigateur, la page est comptée comme le reste de ferritefw.dev avec <a href=\"https://www.goatcounter.com\">GoatCounter</a> : aucun cookie, aucune donnée personnelle conservée, et seulement l'adresse de la page, jamais les canaux."
 
 #: src/pocket/privacy/index.njk:58
+#, fuzzy
 msgid "Questions"
-msgstr ""
+msgstr "Questions"
 
 #: src/pocket/privacy/index.njk:59
+#, fuzzy
 msgid "<a href=\"mailto:privacy@ferritefw.dev\">privacy@ferritefw.dev</a>"
-msgstr ""
+msgstr "<a href=\"mailto:privacy@ferritefw.dev\">privacy@ferritefw.dev</a>"
 
 #: src/404.njk:3 src/404.njk:10
+#, fuzzy
 msgid "Not found"
-msgstr ""
+msgstr "Page introuvable"
 
 #: src/404.njk:11
+#, fuzzy
 msgid "There's nothing at this address. Try the <a href=\"{{ '/' | wwwUrl }}\">home page</a>."
-msgstr ""
+msgstr "Il n'y a rien à cette adresse. Essayez la <a href=\"{{ '/' | wwwUrl }}\">page d'accueil</a>."

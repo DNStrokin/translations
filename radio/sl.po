@@ -1,0 +1,4149 @@
+# Ferrite radio texts: Slovenian.
+# Drafts are marked fuzzy until a native speaker reviews them.
+msgid ""
+msgstr ""
+"Project-Id-Version: Ferrite radio\n"
+"Language: sl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Max-Bytes: 255\n"
+
+#: src/aprs.rs:936
+#, fuzzy
+msgid "slot C restored"
+msgstr "slot C obnovljen"
+
+#: src/aprs.rs:1201
+#, fuzzy
+msgid "restored"
+msgstr "obnovljeno"
+
+#: src/link.rs:1319
+#, fuzzy
+msgid "receive-only build: no transmit"
+msgstr "različica samo za sprejem: brez oddaje"
+
+#: src/link.rs:1323
+#, fuzzy
+msgid "KISS on: one engine at a time"
+msgstr "KISS vklopljen: le en pogon naenkrat"
+
+#: src/link.rs:1326
+#, fuzzy
+msgid "Hybrid mode off: subscribe to frames first"
+msgstr "Hibridni način izklopljen: najprej se naroči na okvirje"
+
+#: src/link.rs:1331
+#, fuzzy
+msgid "Low Power Mode: nothing is sent"
+msgstr "Način nizke porabe: nič se ne odda"
+
+#: src/link.rs:2209
+#, fuzzy
+msgid "name: printable ASCII only"
+msgstr "ime: samo izpisljivi ASCII znaki"
+
+#: src/link.rs:2212
+#, fuzzy
+msgid "zone: no such zone"
+msgstr "cona: ta cona ne obstaja"
+
+#: src/link.rs:2222
+#, fuzzy
+msgid "mode or step out of range"
+msgstr "način ali korak izven obsega"
+
+#: src/link.rs:2245
+#, fuzzy
+msgid "position: latitude -90 to 90, longitude -180 to 180"
+msgstr "položaj: širina -90 do 90, dolžina -180 do 180"
+
+#: src/link.rs:2269
+#, fuzzy
+msgid "name: 1 to 16 printable characters"
+msgstr "ime: 1 do 16 izpisljivih znakov"
+
+#: src/link.rs:2271
+#, fuzzy
+msgid "resume out of range"
+msgstr "nadaljevanje izven obsega"
+
+#: src/link.rs:2275
+#, fuzzy
+msgid "priority channel out of range"
+msgstr "prednostni kanal izven obsega"
+
+#: src/link.rs:2297
+#, fuzzy
+msgid "start and end: 18 to 1300 MHz, end above start"
+msgstr "začetek in konec: 18 do 1300 MHz, konec nad začetkom"
+
+#: src/link.rs:2300
+#, fuzzy
+msgid "step or mode out of range"
+msgstr "korak ali način izven obsega"
+
+#: src/link.rs:2316
+#, fuzzy
+msgid "callsign: capitals, digits and -, 3 to 9"
+msgstr "klicni znak: velike črke, števke in -, 3 do 9"
+
+#: src/link.rs:2330
+#, fuzzy
+msgid "1016 contacts"
+msgstr "1016 stikov"
+
+#: src/link/lists.rs:201
+#, fuzzy
+msgid "quick message: up to 67 printable characters, no | ~ {"
+msgstr "hitro sporočilo: do 67 izpisljivih znakov, brez | ~ {"
+
+#: src/link/lists.rs:222
+#, fuzzy
+msgid "source: 0 marked, 1 APRS, 2 link, 3 grid"
+msgstr "vir: 0 označeno, 1 APRS, 2 povezava, 3 lokator"
+
+#: src/link/lists.rs:225
+#, fuzzy
+msgid "2032 waypoints"
+msgstr "2032 točk poti"
+
+#: src/link/lists.rs:240
+#, fuzzy
+msgid "symbols: 1 to 16 of 0-9 A-D * #"
+msgstr "simboli: 1 do 16 izmed 0-9 A-D * #"
+
+#: src/link/lists.rs:241
+#, fuzzy
+msgid "name: up to 10 printable characters"
+msgstr "ime: do 10 izpisljivih znakov"
+
+#: src/link/lists.rs:267
+#, fuzzy
+msgid "capcode: named already"
+msgstr "capcode: že poimenovan"
+
+#: src/link/lists.rs:283
+#, fuzzy
+msgid "48 skipped frequencies at most"
+msgstr "največ 48 preskočenih frekvenc"
+
+#: src/link/lists.rs:287
+#, fuzzy
+msgid "skip: within the range's start and end"
+msgstr "preskok: med začetkom in koncem obsega"
+
+#: src/link/lists.rs:290
+#, fuzzy
+msgid "skip: each frequency once"
+msgstr "preskok: vsaka frekvenca enkrat"
+
+#: src/link/scope.rs:79
+#, fuzzy
+msgid "the scope is on the other port"
+msgstr "spekter je na drugih vratih"
+
+#: src/link/scope.rs:82
+#, fuzzy
+msgid "transmitting: no scope while keyed"
+msgstr "oddaja: med oddajo brez spektra"
+
+#: src/link/scope.rs:85
+#, fuzzy
+msgid "channel-only mode: no scope (PIN-5)"
+msgstr "način samo kanali: brez spektra (PIN-5)"
+
+#: src/link/scope.rs:90
+#, fuzzy
+msgid "Low Power Mode: no scope (PWR-24.4)"
+msgstr "Način nizke porabe: brez spektra (PWR-24.4)"
+
+#: src/link/scope.rs:93
+#, fuzzy
+msgid "a scan is running: stop the scan first"
+msgstr "skeniranje teče: najprej ga ustavi"
+
+#: src/link/scope.rs:96
+#, fuzzy
+msgid "another mode has the receiver: leave it first"
+msgstr "sprejemnik ima drug način: najprej ga zapusti"
+
+#: src/link/scope.rs:100
+#, fuzzy
+msgid "the radio is in a menu: home first"
+msgstr "radio je v meniju: najprej domov"
+
+#: src/link/scope.rs:103
+#, fuzzy
+msgid "centre: 18-630 or 756-1300 MHz"
+msgstr "sredina: 18-630 ali 756-1300 MHz"
+
+#: src/link/scope.rs:108
+#, fuzzy
+msgid "step: a tuning step from 5 kHz"
+msgstr "korak: korak uglaševanja od 5 kHz"
+
+#: src/link/scope.rs:112
+#, fuzzy
+msgid "bars: 30, 60, 120 or 240"
+msgstr "stolpci: 30, 60, 120 ali 240"
+
+#: src/link/scope.rs:140
+#, fuzzy
+msgid "opened over the link"
+msgstr "odprto prek povezave"
+
+#: src/link/sub.rs:180
+#, fuzzy
+msgid "Hybrid mode is on the other port"
+msgstr "Hibridni način je na drugih vratih"
+
+#: src/link/sub.rs:724
+#, fuzzy
+msgid "No callsign: MENU 0 8 6 1"
+msgstr "Ni klicnega znaka: MENU 0 8 6 1"
+
+#: src/link/sub.rs:727
+#, fuzzy
+msgid "Callsign over 6: APRS can't carry it"
+msgstr "Klicni znak nad 6: APRS ga ne prenese"
+
+#: src/link/sub.rs:734
+#, fuzzy
+msgid "to: 1-9 capitals, digits and -"
+msgstr "za: 1-9 velikih črk, števk in -"
+
+#: src/link/sub.rs:737
+#, fuzzy
+msgid "message: 1-67 printable characters, no | ~ {"
+msgstr "sporočilo: 1-67 izpisljivih znakov, brez | ~ {"
+
+#: src/link/sub.rs:854
+#, fuzzy
+msgid "custom path: one or two entries like WIDE2-2"
+msgstr "lastna pot: en ali dva vnosa, npr. WIDE2-2"
+
+#: src/link/sub.rs:867
+#, fuzzy
+msgid "message sound or symbol out of range"
+msgstr "zvok sporočila ali simbol izven obsega"
+
+#: src/link/sub.rs:870
+#, fuzzy
+msgid "TX delay: 10-100 (in 10 ms); Deviation: 0-2"
+msgstr "TX zakasnitev: 10-100 (po 10 ms); Deviacija: 0-2"
+
+#: src/link/sub.rs:873
+#, fuzzy
+msgid "comment: up to 40 characters"
+msgstr "komentar: do 40 znakov"
+
+#: src/link/sub.rs:876
+#, fuzzy
+msgid "ambiguity, Mic-E or telemetry out of range"
+msgstr "nenatančnost, Mic-E ali telemetrija izven obsega"
+
+#: src/link/sub.rs:887
+#, fuzzy
+msgid "smart beaconing: preset 0-3; each value in range, the slow speed under the fast"
+msgstr "smart beaconing: profil 0-3; vsaka vrednost v obsegu, počasna hitrost pod hitro"
+
+#: src/link/sub.rs:895
+#, fuzzy
+msgid "message retries: 0-4"
+msgstr "ponovitve sporočila: 0-4"
+
+#: src/link/sub.rs:901
+#, fuzzy
+msgid "text rate: 0-3 (all, every 2nd, 4th or 8th)"
+msgstr "pogostost besedila: 0-3 (vsak, vsak 2., 4. ali 8.)"
+
+#: src/link/sub.rs:914
+#, fuzzy
+msgid "auto reply: on/off and a delay of 0-3"
+msgstr "samodejni odgovor: vkl/izkl in zakasnitev 0-3"
+
+#: src/link/sub.rs:917
+#, fuzzy
+msgid "auto reply to: capitals, digits, - and *, up to 9"
+msgstr "samodejni odgovor za: velike črke, števke, - in *, do 9"
+
+#: src/link/sub.rs:920
+#, fuzzy
+msgid "auto reply: up to 45 printable characters"
+msgstr "samodejni odgovor: do 45 izpisljivih znakov"
+
+#: src/link/sub.rs:932
+#, fuzzy
+msgid "frequency: APRS takes 64-300 or 430-440 MHz"
+msgstr "frekvenca: APRS dovoli 64-300 ali 430-440 MHz"
+
+#: src/link/sub.rs:939
+#, fuzzy
+msgid "beacon mode out of range"
+msgstr "način beacona izven obsega"
+
+#: src/link/sub.rs:942
+#, fuzzy
+msgid "power or beacon after voice out of range"
+msgstr "moč ali beacon po govoru izven obsega"
+
+#: src/link/sub.rs:945
+#, fuzzy
+msgid "path: none, WIDE1-1, WIDE1-1,WIDE2-1, APRSAT, ARISS, or custom once set"
+msgstr "pot: brez, WIDE1-1, WIDE1-1,WIDE2-1, APRSAT, ARISS ali lastna, ko je nastavljena"
+
+#: src/link/sub.rs:948
+#, fuzzy
+msgid "digipeater out of range"
+msgstr "digipeater izven obsega"
+
+#: src/link/sub.rs:951
+#, fuzzy
+msgid "SSID: 0-15"
+msgstr "SSID: 0-15"
+
+#: src/link/sub.rs:954
+#, fuzzy
+msgid "FX.25: 0 (off), 16, 32 or 64 check bytes"
+msgstr "FX.25: 0 (izkl), 16, 32 ali 64 kontrolnih bajtov"
+
+#: src/local.rs:213
+#, fuzzy
+msgid "no position"
+msgstr "ni položaja"
+
+#: src/local.rs:215
+#, fuzzy
+msgid "no channels in range"
+msgstr "ni kanalov v obsegu"
+
+#: src/screens/advanced.rs:46
+#, fuzzy
+msgid "Watch, resume, priority, ranges, skips."
+msgstr "Spremljanje, nadaljevanje, prednost, obsegi, preskoki."
+
+#: src/screens/advanced.rs:47
+#, fuzzy
+msgid "Browse channels and zones, add a repeater."
+msgstr "Brskaj po kanalih in conah, dodaj repetitor."
+
+#: src/screens/advanced.rs:48
+#, fuzzy
+msgid "FM, scope, counter, HF, crossband, tones, ACARS."
+msgstr "FM, spekter, števec, HF, crossband, toni, ACARS."
+
+#: src/screens/advanced.rs:49
+#, fuzzy
+msgid "Event log, pagers, DTMF, weather alerts."
+msgstr "Dnevnik, pozivniki, DTMF, vremenska opozorila."
+
+#: src/screens/advanced.rs:50
+#, fuzzy
+msgid "Heard, messages, beacons, your station."
+msgstr "Slišani, sporočila, beaconi, tvoja postaja."
+
+#: src/screens/advanced.rs:51
+#, fuzzy
+msgid "GPS, position, units, time zone, clock."
+msgstr "GPS, položaj, enote, časovni pas, ura."
+
+#: src/screens/advanced.rs:52
+#, fuzzy
+msgid "Theme, layout, backlight, sounds, power."
+msgstr "Tema, postavitev, osvetlitev, zvoki, napajanje."
+
+#: src/screens/advanced.rs:53
+#, fuzzy
+msgid "Timeout, VOX, mic gain, DTMF, callsign, ID."
+msgstr "TOT, VOX, ojačanje mikr., DTMF, klicni znak, ID."
+
+#: src/screens/advanced.rs:54
+#, fuzzy
+msgid "Keys, links, PIN, region, receiver, reset."
+msgstr "Tipke, povezave, PIN, regija, sprejemnik, ponastavitev."
+
+#: src/screens/autoreply.rs:108
+#, fuzzy
+msgid "On, but no message yet: nothing is sent."
+msgstr "Vklopljeno, a brez sporočila: nič se ne odda."
+
+#: src/screens/autoreply.rs:110
+#, fuzzy
+msgid "One reply per station, then none for 30 min."
+msgstr "En odgovor na postajo, nato 30 min nič."
+
+#: src/screens/browse.rs:49
+#, fuzzy
+msgid "Its settings, in place on the active slot"
+msgstr "Njegove nastavitve, na aktivnem slotu"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/browse.rs:49
+#, fuzzy
+msgctxt "rm08"
+msgid "Its settings, on the active slot"
+msgstr "Nastavitve, na aktivnem slotu"
+
+#: src/screens/browse.rs:50
+#, fuzzy
+msgid "Up to 16 characters"
+msgstr "Do 16 znakov"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/browse.rs:50
+#, fuzzy
+msgctxt "rm08"
+msgid "Up to 16 letters"
+msgstr "Do 16 črk"
+
+#: src/screens/browse.rs:51
+#, fuzzy
+msgid "To another zone, or none"
+msgstr "V drugo cono ali nobeno"
+
+#: src/screens/browse.rs:52
+#, fuzzy
+msgid "Changes its place in its zone"
+msgstr "Spremeni mesto v svoji coni"
+
+#: src/screens/browse.rs:53
+#, fuzzy
+msgid "The active slot goes to this channel"
+msgstr "Aktivni slot preklopi na ta kanal"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/browse.rs:53
+#, fuzzy
+msgctxt "rm08"
+msgid "The active slot goes to it"
+msgstr "Aktivni slot gre nanj"
+
+#: src/screens/browse.rs:54
+#, fuzzy
+msgid "Left out of every scan"
+msgstr "Izpuščen iz vseh skeniranj"
+
+#: src/screens/browse.rs:55
+#, fuzzy
+msgid "Out of the lists; still there by number"
+msgstr "Ni na seznamih; dosegljiv po številki"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/browse.rs:55
+#, fuzzy
+msgctxt "rm08"
+msgid "Out of lists; kept by number"
+msgstr "Ni na seznamih; po številki"
+
+#: src/screens/browse.rs:56
+#, fuzzy
+msgid "Asks first"
+msgstr "Najprej vpraša"
+
+#: src/screens/browse.rs:332
+#, fuzzy
+msgid "back in scans"
+msgstr "spet v skeniranju"
+
+#: src/screens/browse.rs:332
+#, fuzzy
+msgid "skipped in scans"
+msgstr "preskočen v skenu"
+
+#: src/screens/browse.rs:339
+#, fuzzy
+msgid "hidden in lists"
+msgstr "skrit na seznamih"
+
+#: src/screens/browse.rs:339
+#, fuzzy
+msgid "shown in lists"
+msgstr "viden na seznamih"
+
+#: src/screens/browse.rs:354
+#, fuzzy
+msgid "256 channels at most"
+msgstr "največ 256 kanalov"
+
+#: src/screens/browse.rs:455
+#, fuzzy
+msgid "pick A or B"
+msgstr "izberi A ali B"
+
+#: src/ui/rm08/browse.rs:170
+#, fuzzy
+msgid "A zone's channels, by number"
+msgstr "Kanali cone, po številki"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/browse.rs:170
+#, fuzzy
+msgctxt "rm08"
+msgid "A zone's channels in order"
+msgstr "Kanali cone po vrsti"
+
+#: src/ui/rm08/browse.rs:172
+#, fuzzy
+msgid "Every channel, zoned or not"
+msgstr "Vsi kanali, v coni ali ne"
+
+#: src/ui/rm08/browse.rs:173
+#, fuzzy
+msgid "Channels heard lately, from the event log"
+msgstr "Nedavno slišani kanali, iz dnevnika"
+
+#: src/ui/rm08/browse.rs:174
+#, fuzzy
+msgid "Channels with a position, nearest first"
+msgstr "Kanali s položajem, najbližji prvi"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/browse.rs:174
+#, fuzzy
+msgctxt "rm08"
+msgid "Channels with a place, nearest first"
+msgstr "Kanali z lokacijo, najbližji prvi"
+
+#: src/ui/rm08/browse.rs:175
+#, fuzzy
+msgid "Saved FM stations: the FM screen's OK"
+msgstr "Shranjene FM postaje: OK na zaslonu FM"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/browse.rs:175
+#, fuzzy
+msgctxt "rm08"
+msgid "FM stations saved with Push or MENU on the FM screen"
+msgstr "FM postaje, shranjene s Push ali MENU na zaslonu FM"
+
+#: src/ui/rm08/browse.rs:176
+#, fuzzy
+msgid "Every channel on this band"
+msgstr "Vsi kanali v tem pasu"
+
+#: src/ui/rm08/browse.rs:196
+#, fuzzy
+msgid "Knob picks the zone; OK moves it"
+msgstr "Gumb izbere cono; OK jo premakne"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/browse.rs:196
+#, fuzzy
+msgctxt "rm08"
+msgid "Knob picks the zone; Push or MENU moves it"
+msgstr "Gumb izbere cono; Push ali MENU jo premakne"
+
+#: src/ui/rm08/browse.rs:197
+#, fuzzy
+msgid "Knob steps 1, left and right 10; OK sets it"
+msgstr "Gumb po 1, levo in desno po 10; OK nastavi"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/browse.rs:197
+#, fuzzy
+msgctxt "rm08"
+msgid "Knob steps 1, BAND 10 up; Push or MENU sets it"
+msgstr "Gumb po 1, BAND 10 gor; Push ali MENU nastavi"
+
+#: src/screens/confirm.rs:83
+#, fuzzy
+msgid "Every setting and the PIN, channels, zones, range presets, the home channel, messages, the event log, waypoints. Setup runs again."
+msgstr "Vse nastavitve in PIN, kanali, cone, profili obsegov, domači kanal, sporočila, dnevnik, točke poti. Nastavitev se zažene znova."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/confirm.rs:83
+#, fuzzy
+msgctxt "rm08"
+msgid "Settings, PIN, channels, zones, ranges, messages, event log, home channel, waypoints. Setup runs again."
+msgstr "Nastavitve, PIN, kanali, cone, obsegi, sporočila, dnevnik, domači kanal, točke poti. Nastavitev znova."
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/confirm.rs:83
+#, fuzzy
+msgctxt "xl"
+msgid "Every setting and the PIN, channels, zones, ranges, home channel, messages, event log, waypoints. Setup runs again."
+msgstr "Vse nastavitve, PIN, kanali, cone, obsegi, domači kanal, sporočila, dnevnik, točke. Nastavitev znova."
+
+#: src/screens/confirm.rs:84
+#, fuzzy
+msgid "Calibration, the SSB patch, the bootloader."
+msgstr "Kalibracija, SSB popravek, zagonski nalagalnik."
+
+#: src/screens/confirm.rs:87
+#, fuzzy
+msgid "Every other channel, and the zone it was in."
+msgstr "Vsi drugi kanali in cona, v kateri je bil."
+
+#: src/screens/confirm.rs:88
+#, fuzzy
+msgid "Its channels: they move to no zone and stay in All."
+msgstr "Njeni kanali: brez cone, ostanejo v Vsi."
+
+#: src/screens/confirm.rs:89
+#, fuzzy
+msgid "Its skipped frequencies too."
+msgstr "Tudi njegove preskočene frekvence."
+
+#: src/screens/confirm.rs:89
+#, fuzzy
+msgid "Every other range preset, and the channels."
+msgstr "Vsi drugi profili obsegov in kanali."
+
+#: src/screens/confirm.rs:90
+#, fuzzy
+msgid "The channels and frequencies themselves, and the range presets."
+msgstr "Sami kanali in frekvence ter profili obsegov."
+
+#: src/screens/confirm.rs:91
+#, fuzzy
+msgid "The HF VFOs and your channels."
+msgstr "HF VFO-ji in tvoji kanali."
+
+#: src/screens/confirm.rs:92
+#, fuzzy
+msgid "The RX tone is already set. BACK leaves TX as it is."
+msgstr "RX ton je že nastavljen. BACK pusti TX, kot je."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/confirm.rs:92
+#, fuzzy
+msgctxt "rm08"
+msgid "The RX tone is already set. EXIT leaves TX as it is."
+msgstr "RX ton je že nastavljen. EXIT pusti TX, kot je."
+
+#: src/screens/confirm.rs:95
+#, fuzzy
+msgid "Ferrite's record of it. It changed since Ferrite first read it: another firmware may have written it."
+msgstr "Ferritov zapis. Od prvega branja se je spremenil: morda ga je zapisal drug firmware."
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/confirm.rs:95
+#, fuzzy
+msgctxt "xl"
+msgid "Ferrite's record of it: another firmware may have changed it since."
+msgstr "Ferritov zapis: morda ga je od tedaj spremenil drug firmware."
+
+#: src/screens/confirm.rs:96
+#, fuzzy
+msgid "The calibration, read only. Each value is checked first: it is used only if all of them pass."
+msgstr "Kalibracija, samo za branje. Vsaka vrednost se najprej preveri: uporabi se le, če vse ustrezajo."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/confirm.rs:96
+#, fuzzy
+msgctxt "rm08"
+msgid "The calibration, read only, used only if all checks pass."
+msgstr "Kalibracija, samo branje; uporabljena le, če vsi preizkusi uspejo."
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/confirm.rs:96
+#, fuzzy
+msgctxt "xl"
+msgid "The calibration, read only, used only if every value passes its check."
+msgstr "Kalibracija, samo branje; rabljena le, če vse vrednosti ustrezajo."
+
+#: src/screens/confirm.rs:101
+#, fuzzy
+msgid "The VFO's frequency and settings: the channel's take their place."
+msgstr "Frekvenca in nastavitve VFO: nadomestijo jih kanalove."
+
+#: src/screens/confirm.rs:102
+#, fuzzy
+msgid "The channel, untouched: V/M goes back to it."
+msgstr "Kanal, nespremenjen: V/M se vrne nanj."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/confirm.rs:102
+#, fuzzy
+msgctxt "rm08"
+msgid "The channel; V/M: back to it."
+msgstr "Kanal; V/M: nazaj nanj."
+
+#: src/screens/confirm.rs:172
+#, fuzzy
+msgid "cleared"
+msgstr "počiščeno"
+
+#: src/screens/confirm.rs:212
+#, fuzzy
+msgid "in the channel"
+msgstr "v kanalu"
+
+#: src/screens/contacts.rs:294
+#, fuzzy
+msgid "none selected"
+msgstr "nič izbrano"
+
+#: src/screens/contacts.rs:305
+#, fuzzy
+msgid "deleted"
+msgstr "izbrisano"
+
+#: src/screens/contacts.rs:305
+#, fuzzy
+msgid "not deleted"
+msgstr "ni izbrisano"
+
+#: src/screens/contacts.rs:307
+#, fuzzy
+msgid "nothing selected"
+msgstr "nič ni izbrano"
+
+#: src/screens/contacts.rs:331
+#, fuzzy
+msgid "like VE3KPW-9"
+msgstr "npr. VE3KPW-9"
+
+#: src/screens/contacts.rs:342
+#, fuzzy
+msgid "delete one first"
+msgstr "najprej enega izbriši"
+
+#: src/screens/dtmf.rs:55
+#, fuzzy
+msgid "type digits first"
+msgstr "najprej vtipkaj števke"
+
+#: src/screens/dtmf.rs:76
+#, fuzzy
+msgid "all 16 are used"
+msgstr "vseh 16 je zasedenih"
+
+#: src/screens/dtmf.rs:182
+#, fuzzy
+msgid "OK opens one; # names it; * clears it."
+msgstr "OK odpre; # poimenuje; * počisti."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/dtmf.rs:182
+#, fuzzy
+msgctxt "rm08"
+msgid "Push: open, # name, * clear"
+msgstr "Push: odpri, # ime, * počisti"
+
+#: src/screens/dtmf.rs:218
+#, fuzzy
+msgid "Hold 1-4 for A-D. Hold MENU keeps it as a memory."
+msgstr "Drži 1-4 za A-D. Drži MENU shrani v pomnilnik."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/dtmf.rs:218
+#, fuzzy
+msgctxt "rm08"
+msgid "Hold 1-4 for A-D. Hold Push or MENU: save it."
+msgstr "Drži 1-4 za A-D. Drži Push ali MENU: shrani."
+
+#: src/screens/entry.rs:569
+#, fuzzy
+msgid "0.15 to 64 MHz"
+msgstr "0.15 do 64 MHz"
+
+#: src/screens/entry.rs:590
+#, fuzzy
+msgid "10 kHz to 100 MHz"
+msgstr "10 kHz do 100 MHz"
+
+#: src/screens/entry.rs:752
+#, fuzzy
+msgid "The point comes after 3 digits; * types it, * again enters (52*525*)."
+msgstr "Pika pride po 3 števkah; * jo vtipka, ponovni * potrdi (52*525*)."
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/entry.rs:752
+#, fuzzy
+msgctxt "xl"
+msgid "The point comes by itself; * types it, * again enters."
+msgstr "Pika pride sama; * jo vnese, še * potrdi."
+
+#: src/screens/entry.rs:753
+#, fuzzy
+msgid "Type the channel number, then OK."
+msgstr "Vtipkaj številko kanala, nato OK."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/entry.rs:753
+#, fuzzy
+msgctxt "rm08"
+msgid "Type the channel number, then Push or MENU."
+msgstr "Vtipkaj številko kanala, nato Push ali MENU."
+
+#: src/screens/entry.rs:754
+#, fuzzy
+msgid "The repeater offset in MHz: 7*6 is 7.6. Up makes it +, Down -; OK keeps it."
+msgstr "Zamik repetitorja v MHz: 7*6 je 7.6. Gor da +, Dol -; OK shrani."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/entry.rs:754
+#, fuzzy
+msgctxt "rm08"
+msgid "The repeater offset in MHz: 7*6 is 7.6. Up makes it +, Down -; Push or MENU keeps it."
+msgstr "Zamik repetitorja v MHz: 7*6 je 7.6. Gor da +, Dol -; Push ali MENU shrani."
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/entry.rs:754
+#, fuzzy
+msgctxt "xl"
+msgid "In MHz: 7*6 is 7.6. Up makes it +, Down -; OK keeps it."
+msgstr "V MHz: 7*6 je 7.6. Gor +, Dol -; OK shrani."
+
+#: src/screens/entry.rs:755
+#, fuzzy
+msgid "Transmit here whatever RX is on. OK or * keeps it; BACK keeps the old shift."
+msgstr "Oddajaj tu, ne glede na RX. OK ali * shrani; BACK obdrži stari zamik."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/entry.rs:755
+#, fuzzy
+msgctxt "rm08"
+msgid "Transmit here whatever RX is on. Push, MENU or * keeps it; EXIT keeps the old shift."
+msgstr "Oddajaj tu, ne glede na RX. Push, MENU ali * shrani; EXIT obdrži stari zamik."
+
+#: src/screens/entry.rs:756
+#, fuzzy
+msgid "* is the point, then * or OK keeps it. BACK deletes."
+msgstr "* je pika, nato * ali OK shrani. BACK briše."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/entry.rs:756
+#, fuzzy
+msgctxt "rm08"
+msgid "* is the point, then *, Push or MENU keeps it. EXIT deletes."
+msgstr "* je pika, nato *, Push ali MENU shrani. EXIT briše."
+
+#: src/screens/fm.rs:12
+#, fuzzy
+msgid "Tuning step: 50, 100 or 200 kHz."
+msgstr "Korak uglaševanja: 50, 100 ali 200 kHz."
+
+#: src/screens/fm.rs:13
+#, fuzzy
+msgid "Automatic gain, or a fixed gain."
+msgstr "Samodejno ali fiksno ojačanje."
+
+#: src/screens/fm.rs:14
+#, fuzzy
+msgid "Slots keep watching; one opening interrupts."
+msgstr "Sloti spremljajo naprej; odprtje enega prekine."
+
+#: src/screens/fm.rs:15
+#, fuzzy
+msgid "End the broadcast after a time."
+msgstr "Ugasni radio po določenem času."
+
+#: src/screens/gps.rs:110
+#, fuzzy
+msgid "here"
+msgstr "tukaj"
+
+#: src/screens/gps.rs:114
+#, fuzzy
+msgid "can't mark here"
+msgstr "tu ni mogoče označiti"
+
+#: src/screens/groups.rs:86
+#, fuzzy
+msgid "Plain log on the cable at power on."
+msgstr "Navaden dnevnik na kablu ob vklopu."
+
+#: src/screens/groups.rs:153
+#, fuzzy
+msgid "Which slots are heard besides the active one."
+msgstr "Kateri sloti se slišijo poleg aktivnega."
+
+#: src/screens/groups.rs:154
+#, fuzzy
+msgid "When a stopped scan moves on."
+msgstr "Kdaj ustavljeno skeniranje nadaljuje."
+
+#: src/screens/groups.rs:155
+#, fuzzy
+msgid "Look at the priority channels."
+msgstr "Preverjaj prednostne kanale."
+
+#: src/screens/groups.rs:156
+#, fuzzy
+msgid "Named ranges to scan."
+msgstr "Imenovani obsegi skena."
+
+#: src/screens/groups.rs:157
+#, fuzzy
+msgid "Frequencies * skipped in this scan."
+msgstr "Frekvence, preskočene s * v tem skeniranju."
+
+#: src/screens/groups.rs:158
+#, fuzzy
+msgid "VHF and UHF at once. Pauses Watch; more battery."
+msgstr "VHF in UHF hkrati. Ustavi spremljanje; večja poraba."
+
+#: src/screens/groups.rs:159
+#, fuzzy
+msgid "Pause time, direction, scan inputs, return to."
+msgstr "Premor, smer, vhodi skeniranja, vrnitev."
+
+#: src/screens/groups.rs:162
+#, fuzzy
+msgid "Zones, all channels, nearby, recent."
+msgstr "Cone, vsi kanali, bližnji, nedavni."
+
+#: src/screens/groups.rs:163
+#, fuzzy
+msgid "Frequency, shift, tone, name."
+msgstr "Frekvenca, zamik, ton, ime."
+
+#: src/screens/groups.rs:164
+#, fuzzy
+msgid "Name, scan options, priority channels."
+msgstr "Ime, možnosti skeniranja, prednostni kanali."
+
+#: src/screens/groups.rs:165
+#, fuzzy
+msgid "Name, number or frequency on home."
+msgstr "Ime, številka ali frekvenca na domačem zaslonu."
+
+#: src/screens/groups.rs:166
+#, fuzzy
+msgid "Channels this near to you, nearest first (GPS or 0 6 9)."
+msgstr "Kanali tako blizu tebe, najbližji prvi (GPS ali 0 6 9)."
+
+#: src/screens/groups.rs:167
+#, fuzzy
+msgid "Step, AGC, radio monitor, sleep timer."
+msgstr "Korak, AGC, nadzor radia, časovnik spanja."
+
+#: src/screens/groups.rs:170
+#, fuzzy
+msgid "Bars, step, speed, trigger, waterfall."
+msgstr "Stolpci, korak, hitrost, prožilec, slap."
+
+#: src/screens/groups.rs:171
+#, fuzzy
+msgid "Find a nearby transmitter's frequency."
+msgstr "Najdi frekvenco bližnjega oddajnika."
+
+#: src/screens/groups.rs:172
+#, fuzzy
+msgid "Below 64 MHz. Everything else pauses."
+msgstr "Pod 64 MHz. Vse drugo se ustavi."
+
+#: src/screens/groups.rs:173
+#, fuzzy
+msgid "Repeat one slot's band on another's."
+msgstr "Ponavljaj pas enega slota na drugem."
+
+#: src/screens/groups.rs:174
+#, fuzzy
+msgid "Find the CTCSS or DCS in use."
+msgstr "Najdi uporabljeni CTCSS ali DCS."
+
+#: src/screens/groups.rs:175
+#, fuzzy
+msgid "Passes, pointing and Doppler for FM satellites."
+msgstr "Preleti, usmerjanje in Doppler za FM satelite."
+
+#: src/screens/groups.rs:176
+#, fuzzy
+msgid "Receive and send pictures."
+msgstr "Sprejem in pošiljanje slik."
+
+#: src/screens/groups.rs:177
+#, fuzzy
+msgid "Aircraft data messages (on trial)."
+msgstr "Podatkovna sporočila letal (preizkus)."
+
+#: src/screens/groups.rs:181
+#, fuzzy
+msgid "Every decode and alert."
+msgstr "Vsa dekodiranja in opozorila."
+
+#: src/screens/groups.rs:182
+#, fuzzy
+msgid "Pager frequency and capcode filter."
+msgstr "Frekvenca pozivnika in filter capcode."
+
+#: src/screens/groups.rs:183
+#, fuzzy
+msgid "DTMF digits heard, on the slot's card."
+msgstr "Slišane DTMF števke, na kartici slota."
+
+#: src/screens/groups.rs:184
+#, fuzzy
+msgid "A 3 s toast for each decode."
+msgstr "3 s obvestilo za vsako dekodiranje."
+
+#: src/screens/groups.rs:185
+#, fuzzy
+msgid "SAME and your location codes."
+msgstr "SAME in kode tvoje lokacije."
+
+#: src/screens/groups.rs:186
+#, fuzzy
+msgid "A repeater's Morse ID on the card. Uses more battery."
+msgstr "Morse ID repetitorja na kartici. Večja poraba."
+
+#: src/screens/groups.rs:187
+#, fuzzy
+msgid "The signal level, big, with its peak and history."
+msgstr "Jakost signala, velika, z vrhom in zgodovino."
+
+#: src/screens/groups.rs:188
+#, fuzzy
+msgid "APRS messages to you: a card over home, or a 3 s toast."
+msgstr "APRS sporočila zate: kartica čez domači zaslon ali 3 s obvestilo."
+
+#: src/screens/groups.rs:191
+#, fuzzy
+msgid "Stations heard, newest first."
+msgstr "Slišane postaje, najnovejše prve."
+
+#: src/screens/groups.rs:192
+#, fuzzy
+msgid "Messages sent to you and by you."
+msgstr "Prejeta in poslana sporočila."
+
+#: src/screens/groups.rs:193
+#, fuzzy
+msgid "Off, Tracker (beacons only), On, KISS or Pager."
+msgstr "Izkl, Tracker (le beaconi), Vkl, KISS ali Pager."
+
+#: src/screens/groups.rs:194
+#, fuzzy
+msgid "OK types it; # the region's."
+msgstr "OK za vnos; # privzeto regije."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:194
+#, fuzzy
+msgctxt "rm08"
+msgid "Push or MENU types it; # the region's."
+msgstr "Push ali MENU za vnos; # privzeto regije."
+
+#: src/screens/groups.rs:195
+#, fuzzy
+msgid "SSID, symbol, comment, position."
+msgstr "SSID, simbol, komentar, položaj."
+
+#: src/screens/groups.rs:196
+#, fuzzy
+msgid "When to beacon: manual, timed, smart."
+msgstr "Kdaj oddati beacon: ročno, časovno, pametno."
+
+#: src/screens/groups.rs:197
+#, fuzzy
+msgid "Relay others' packets."
+msgstr "Posreduj pakete drugih."
+
+#: src/screens/groups.rs:199
+#, fuzzy
+msgid "Where 0 5 3's KISS goes: cable or Bluetooth."
+msgstr "Kam gre KISS iz 0 5 3: kabel ali Bluetooth."
+
+#: src/screens/groups.rs:200
+#, fuzzy
+msgid "Path, TX delay and level, FX.25."
+msgstr "Pot, TX zakasnitev in nivo, FX.25."
+
+#: src/screens/groups.rs:203
+#, fuzzy
+msgid "Off, Auto (when needed) or On."
+msgstr "Izkl, Samodejno (po potrebi) ali Vkl."
+
+#: src/screens/groups.rs:204
+#, fuzzy
+msgid "Fix, satellites, position, grid."
+msgstr "Fix, sateliti, položaj, lokator."
+
+#: src/screens/groups.rs:205
+#, fuzzy
+msgid "Decimal, DDM, DMS or grid square."
+msgstr "Decimalno, DDM, DMS ali lokator."
+
+#: src/screens/groups.rs:206
+#, fuzzy
+msgid "Distance, altitude and speed units."
+msgstr "Enote za razdaljo, višino in hitrost."
+
+#: src/screens/groups.rs:207
+#, fuzzy
+msgid "The clock's offset from UTC."
+msgstr "Zamik ure od UTC."
+
+#: src/screens/groups.rs:208
+#, fuzzy
+msgid "12 or 24 h, from GPS; OK sets it by hand."
+msgstr "12 ali 24 h, iz GPS; OK nastavi ročno."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:208
+#, fuzzy
+msgctxt "rm08"
+msgid "12 or 24 h, from GPS; Push or MENU sets it by hand."
+msgstr "12 ali 24 h, iz GPS; Push ali MENU nastavi ročno."
+
+#: src/screens/groups.rs:209
+#, fuzzy
+msgid "Marked places; go to one."
+msgstr "Označena mesta; pojdi na eno."
+
+#: src/screens/groups.rs:210
+#, fuzzy
+msgid "GPS off while receiving, transmitting or both."
+msgstr "GPS izkl med sprejemom, oddajo ali obojim."
+
+#: src/screens/groups.rs:211
+#, fuzzy
+msgid "Used when there is no fix."
+msgstr "Uporabljen, ko ni fixa."
+
+#: src/screens/groups.rs:214
+#, fuzzy
+msgid "Dark, daylight, night red, cyberpunk or colour."
+msgstr "Temna, dnevna, nočna rdeča, cyberpunk ali barvna."
+
+#: src/screens/groups.rs:215
+#, fuzzy
+msgid "What home shows."
+msgstr "Kaj kaže domači."
+
+#: src/screens/groups.rs:216
+#, fuzzy
+msgid "S-meter, power-on message, boot screen, airband 8.33 kHz names."
+msgstr "S-meter, sporočilo ob vklopu, zagonski zaslon, imena 8.33 kHz letalskega pasu."
+
+#: src/screens/groups.rs:217
+#, fuzzy
+msgid "Timeout, brightness, wake, dim."
+msgstr "TOT, svetlost, bujenje, zatemnitev."
+
+#: src/screens/groups.rs:218
+#, fuzzy
+msgid "Key beep, volume, alert tones."
+msgstr "Pisk tipk, glasnost, opozorilni toni."
+
+#: src/screens/groups.rs:219
+#, fuzzy
+msgid "And a flash while the screen is dark."
+msgstr "In utrip, ko je zaslon temen."
+
+#: src/screens/groups.rs:220
+#, fuzzy
+msgid "Battery Save, Low Power Mode."
+msgstr "Varčevanje baterije, Način nizke porabe."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:220
+#, fuzzy
+msgctxt "rm08"
+msgid "None here: it runs on its supply."
+msgstr "Tu ni: deluje na napajanju."
+
+#: src/screens/groups.rs:221
+#, fuzzy
+msgid "Off after a time without key or signal."
+msgstr "Izklop po času brez tipke ali signala."
+
+#: src/screens/groups.rs:222
+#, fuzzy
+msgid "An idle menu returns home."
+msgstr "Nedejaven meni se vrne domov."
+
+#: src/screens/groups.rs:225
+#, fuzzy
+msgid "Transmit stops after this; a beep says so."
+msgstr "Oddaja se nato ustavi; pisk to sporoči."
+
+#: src/screens/groups.rs:226
+#, fuzzy
+msgid "Voice-operated transmit."
+msgstr "Oddaja, sprožena z glasom."
+
+#: src/screens/groups.rs:227
+#, fuzzy
+msgid "The radio's mic and a speaker mic, each its own."
+msgstr "Mikrofon radia in zvočnik-mikrofon, vsak posebej."
+
+#: src/screens/groups.rs:228
+#, fuzzy
+msgid "A short tone as you let go of PTT."
+msgstr "Kratek ton ob spustu PTT."
+
+#: src/screens/groups.rs:229
+#, fuzzy
+msgid "Dialer, memories, timing."
+msgstr "Klicalnik, pomnilniki, časi."
+
+#: src/screens/groups.rs:230
+#, fuzzy
+msgid "Your callsign, and CW ID."
+msgstr "Tvoj klicni znak in CW ID."
+
+#: src/screens/groups.rs:231
+#, fuzzy
+msgid "For new channels and the VFO."
+msgstr "Za nove kanale in VFO."
+
+#: src/screens/groups.rs:232
+#, fuzzy
+msgid "Subtone level, tail, Extend TX, Dry TX, audio filters."
+msgstr "Nivo podtona, rep, Extend TX, Dry TX, zvočni filtri."
+
+#: src/screens/groups.rs:235
+#, fuzzy
+msgid "Auto lock, key test, shortcuts, PTT B."
+msgstr "Samodejni zaklep, test tipk, bližnjice, PTT B."
+
+#: src/screens/groups.rs:236
+#, fuzzy
+msgid "Bluetooth, link status, cable port."
+msgstr "Bluetooth, stanje povezave, kabelska vrata."
+
+#: src/screens/groups.rs:237
+#, fuzzy
+msgid "PIN lock, channel-only mode, PIN."
+msgstr "PIN zaklep, način samo kanali, PIN."
+
+#: src/screens/groups.rs:238
+#, fuzzy
+msgid "Your amateur bands and defaults."
+msgstr "Tvoji amaterski pasovi in privzeto."
+
+#: src/screens/groups.rs:239
+#, fuzzy
+msgid "Decided by the chip as stock, or in software."
+msgstr "Odloča čip kot v originalu ali programska oprema."
+
+#: src/screens/groups.rs:240
+#, fuzzy
+msgid "USB, LSB and CW in HF mode."
+msgstr "USB, LSB in CW v načinu HF."
+
+#: src/screens/groups.rs:241
+#, fuzzy
+msgid "Run setup again, reset settings."
+msgstr "Nastavitev znova, ponastavitev."
+
+#: src/screens/groups.rs:242
+#, fuzzy
+msgid "Version, identity, checks, battery."
+msgstr "Različica, identiteta, preverbe, baterija."
+
+#: src/screens/groups.rs:243
+#, fuzzy
+msgid "Squelch, calibration, terminal colour, MCU clock."
+msgstr "Squelch, kalibracija, barva terminala, takt MCU."
+
+#: src/screens/groups.rs:253
+#, fuzzy
+msgid "# on home pauses watch this long."
+msgstr "# na domačem toliko ustavi spremljanje."
+
+#: src/screens/groups.rs:254
+#, fuzzy
+msgid "Scan up or down."
+msgstr "Skeniraj gor ali dol."
+
+#: src/screens/groups.rs:255
+#, fuzzy
+msgid "Also a channel's TX frequency."
+msgstr "Tudi TX frekvenca kanala."
+
+#: src/screens/groups.rs:256
+#, fuzzy
+msgid "Where a stopped scan returns."
+msgstr "Kam se vrne ustavljeno skeniranje."
+
+#: src/screens/groups.rs:259
+#, fuzzy
+msgid "Tuning step."
+msgstr "Korak frekv."
+
+#: src/screens/groups.rs:260
+#, fuzzy
+msgid "Auto, or a fixed gain: 1 the most, 10 the least."
+msgstr "Samodejno ali fiksno ojačanje: 1 največ, 10 najmanj."
+
+#: src/screens/groups.rs:261
+#, fuzzy
+msgid "A slot opening interrupts the broadcast."
+msgstr "Odprtje slota prekine radio."
+
+#: src/screens/groups.rs:265
+#, fuzzy
+msgid "Bars across; span is bars x step."
+msgstr "Stolpci v širino; razpon je stolpci x korak."
+
+#: src/screens/groups.rs:266
+#, fuzzy
+msgid "Distance between bars."
+msgstr "Razmik med stolpci."
+
+#: src/screens/groups.rs:267
+#, fuzzy
+msgid "Time on each point."
+msgstr "Čas na vsaki točki."
+
+#: src/screens/groups.rs:268
+#, fuzzy
+msgid "Over the line: monitor or log."
+msgstr "Nad črto: poslušaj ali zapiši."
+
+#: src/screens/groups.rs:269
+#, fuzzy
+msgid "History under the scope."
+msgstr "Zgodovina pod spektrom."
+
+#: src/screens/groups.rs:270
+#, fuzzy
+msgid "Sweep around the active slot. Home: hold 1."
+msgstr "Pregled okoli aktivnega slota. Na domačem: drži 1."
+
+#: src/screens/groups.rs:273
+#, fuzzy
+msgid "Pages heard, newest first."
+msgstr "Slišani pozivi, najnovejši prvi."
+
+#: src/screens/groups.rs:274
+#, fuzzy
+msgid "Pager mode: takes slot C from APRS."
+msgstr "Način pozivnika: vzame slot C od APRS."
+
+#: src/screens/groups.rs:275
+#, fuzzy
+msgid "The pager channel, any baud; OK types it."
+msgstr "Kanal pozivnika, poljuben baud; OK za vnos."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:275
+#, fuzzy
+msgctxt "rm08"
+msgid "The pager channel, any baud; Push or MENU types it."
+msgstr "Kanal pozivnika, poljuben baud; Push ali MENU za vnos."
+
+#: src/screens/groups.rs:276
+#, fuzzy
+msgid "Only this capcode: OK types it, # clears it."
+msgstr "Le ta capcode: OK za vnos, # počisti."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:276
+#, fuzzy
+msgctxt "rm08"
+msgid "Only this capcode: Push or MENU types it, # clears it."
+msgstr "Le ta capcode: Push ali MENU za vnos, # počisti."
+
+#: src/screens/groups.rs:277
+#, fuzzy
+msgid "The channel's baud: ham paging is 1200."
+msgstr "Baud kanala: amaterski pozivi so 1200."
+
+#: src/screens/groups.rs:278
+#, fuzzy
+msgid "Only pages from capcodes with a name."
+msgstr "Le pozivi s poimenovanih capcodov."
+
+#: src/screens/groups.rs:281
+#, fuzzy
+msgid "Decode weather alerts."
+msgstr "Dekodiraj vremenska opozorila."
+
+#: src/screens/groups.rs:282
+#, fuzzy
+msgid "Up to 8 FIPS or CLC codes."
+msgstr "Do 8 FIPS ali CLC kod."
+
+#: src/screens/groups.rs:285
+#, fuzzy
+msgid "0-15 after your callsign."
+msgstr "0-15 za tvojim klicnim znakom."
+
+#: src/screens/groups.rs:286
+#, fuzzy
+msgid "Your map symbol."
+msgstr "Tvoj simbol na karti."
+
+#: src/screens/groups.rs:287
+#, fuzzy
+msgid "Up to 40 characters."
+msgstr "Do 40 znakov."
+
+#: src/screens/groups.rs:288
+#, fuzzy
+msgid "GPS, or always the fixed position."
+msgstr "GPS ali vedno fiksni položaj."
+
+#: src/screens/groups.rs:289
+#, fuzzy
+msgid "Used without GPS."
+msgstr "Uporabljen brez GPS."
+
+#: src/screens/groups.rs:290
+#, fuzzy
+msgid "Digits dropped from your position."
+msgstr "Števke, izpuščene iz položaja."
+
+#: src/screens/groups.rs:291
+#, fuzzy
+msgid "Short beacons with a status."
+msgstr "Kratki beaconi s statusom."
+
+#: src/screens/groups.rs:294
+#, fuzzy
+msgid "Manual, timed or smart."
+msgstr "Ročno, časovno ali pametno."
+
+#: src/screens/groups.rs:295
+#, fuzzy
+msgid "Beacon after you talk."
+msgstr "Beacon po govoru."
+
+#: src/screens/groups.rs:296
+#, fuzzy
+msgid "Beacon and message power."
+msgstr "Moč beaconov in sporočil."
+
+#: src/screens/groups.rs:297
+#, fuzzy
+msgid "Battery, temperature, power in the comment."
+msgstr "Baterija, temperatura, moč v komentarju."
+
+#: src/screens/groups.rs:298
+#, fuzzy
+msgid "How often timed beacons carry your beacon text."
+msgstr "Kako pogosto časovni beaconi nosijo tvoje besedilo."
+
+#: src/screens/groups.rs:299
+#, fuzzy
+msgid "Walking, cycling, driving or your own speeds. OK opens it."
+msgstr "Hoja, kolo, vožnja ali lastne hitrosti. OK odpre."
+
+#: src/screens/groups.rs:303
+#, fuzzy
+msgid "WIDE1-1, and your call if chosen."
+msgstr "WIDE1-1 in tvoj znak, če je izbran."
+
+#: src/screens/groups.rs:304
+#, fuzzy
+msgid "Delay before relaying, 0-5 s."
+msgstr "Zakasnitev pred posredovanjem, 0-5 s."
+
+#: src/screens/groups.rs:307
+#, fuzzy
+msgid "The digipeater path; most use WIDE1-1,WIDE2-1."
+msgstr "Pot prek digipeaterjev; večina uporablja WIDE1-1,WIDE2-1."
+
+#: src/screens/groups.rs:308
+#, fuzzy
+msgid "Your own path, like WIDE2-2: OK types it."
+msgstr "Lastna pot, npr. WIDE2-2: OK za vnos."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:308
+#, fuzzy
+msgctxt "rm08"
+msgid "Your own path, like WIDE2-2: Push or MENU types it."
+msgstr "Lastna pot, npr. WIDE2-2: Push ali MENU za vnos."
+
+#: src/screens/groups.rs:309
+#, fuzzy
+msgid "Carrier before data."
+msgstr "Nosilec pred podatki."
+
+#: src/screens/groups.rs:310
+#, fuzzy
+msgid "How wide your packets swing; power is 0 5 6 3."
+msgstr "Deviacija tvojih paketov; moč je 0 5 6 3."
+
+#: src/screens/groups.rs:311
+#, fuzzy
+msgid "Error correction on what you send."
+msgstr "Popravljanje napak pri oddaji."
+
+#: src/screens/groups.rs:312
+#, fuzzy
+msgid "Mute packets and pages on the speaker."
+msgstr "Utišaj pakete in pozive na zvočniku."
+
+#: src/screens/groups.rs:313
+#, fuzzy
+msgid "Who gets more time when A or B shares C's VHF chip."
+msgstr "Kdo dobi več časa, ko si A ali B deli VHF čip s C."
+
+#: src/screens/groups.rs:314
+#, fuzzy
+msgid "Logs packets that failed to decode, with a likely sender."
+msgstr "Beleži neuspelo dekodirane pakete z verjetnim pošiljateljem."
+
+#: src/screens/groups.rs:315
+#, fuzzy
+msgid "Replies while you're away. OK opens it: who, when and what."
+msgstr "Odgovori v tvoji odsotnosti. OK odpre: komu, kdaj in kaj."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:315
+#, fuzzy
+msgctxt "rm08"
+msgid "Replies while you're away. Push opens it: who, when and what."
+msgstr "Odgovori v tvoji odsotnosti. Push odpre: komu, kdaj in kaj."
+
+#: src/screens/groups.rs:320
+#, fuzzy
+msgid "The Colour theme's colour: Phosphor green, Amber, Ice, Neon and six more."
+msgstr "Barva teme Barvna: fosforno zelena, jantarna, ledena, neon in še šest."
+
+#: src/screens/groups.rs:323
+#, fuzzy
+msgid "Bars or dBm."
+msgstr "Stolpci ali dBm."
+
+#: src/screens/groups.rs:324
+#, fuzzy
+msgid "Off, callsign or text."
+msgstr "Izkl, znak ali besedilo."
+
+#: src/screens/groups.rs:325
+#, fuzzy
+msgid "Logo, the owner card, or your picture after the logo."
+msgstr "Logotip, kartica lastnika ali tvoja slika po logotipu."
+
+#: src/screens/groups.rs:326
+#, fuzzy
+msgid "How long your picture shows; any key skips it."
+msgstr "Kako dolgo je slika prikazana; katera koli tipka preskoči."
+
+#: src/screens/groups.rs:327
+#, fuzzy
+msgid "8.33 kHz airband as ICAO name 118.010 or frequency 118.008."
+msgstr "Letalski pas 8.33 kHz kot ICAO ime 118.010 ali frekvenca 118.008."
+
+#: src/screens/groups.rs:330
+#, fuzzy
+msgid "Backlight off after this."
+msgstr "Osvetlitev se nato izklopi."
+
+#: src/screens/groups.rs:331
+#, fuzzy
+msgid "1-10; night red keeps its own."
+msgstr "1-10; nočna rdeča ima svojo."
+
+#: src/screens/groups.rs:332
+#, fuzzy
+msgid "Light up while transmitting."
+msgstr "Sveti med oddajo."
+
+#: src/screens/groups.rs:333
+#, fuzzy
+msgid "What wakes the screen."
+msgstr "Kaj zbudi zaslon."
+
+#: src/screens/groups.rs:334
+#, fuzzy
+msgid "Off, with the screen, on key press, always."
+msgstr "Izkl, z zaslonom, ob pritisku tipke, vedno."
+
+#: src/screens/groups.rs:335
+#, fuzzy
+msgid "At the timeout the screen dims instead of going dark."
+msgstr "Ob izteku se zaslon zatemni, namesto da ugasne."
+
+#: src/screens/groups.rs:336
+#, fuzzy
+msgid "With Dim on: how long dimmed before the screen goes dark."
+msgstr "Z zatemnitvijo: kako dolgo zatemnjen, preden ugasne."
+
+#: src/screens/groups.rs:339
+#, fuzzy
+msgid "Beep on key presses."
+msgstr "Pisk ob pritisku tipk."
+
+#: src/screens/groups.rs:340
+#, fuzzy
+msgid "Low, mid, high or max."
+msgstr "Nizko, srednje, visoko, maks."
+
+#: src/screens/groups.rs:341
+#, fuzzy
+msgid "Tones for alerts."
+msgstr "Toni za opozorila."
+
+#: src/screens/groups.rs:342
+#, fuzzy
+msgid "A tone on reaching a waypoint."
+msgstr "Ton ob prihodu na točko poti."
+
+#: src/screens/groups.rs:343
+#, fuzzy
+msgid "Sound for a message to you."
+msgstr "Zvok za sporočilo zate."
+
+#: src/screens/groups.rs:344
+#, fuzzy
+msgid "How loud the message sound is."
+msgstr "Glasnost zvoka sporočila."
+
+#: src/screens/groups.rs:345
+#, fuzzy
+msgid "Tones on your speaker as you key up; never sent."
+msgstr "Toni na tvojem zvočniku ob oddaji; nikoli oddani."
+
+#: src/screens/groups.rs:346
+#, fuzzy
+msgid "Talk permit, relative to Beep volume, about 6 dB a step."
+msgstr "Dovoljenje za govor, glede na glasnost piska, okoli 6 dB na korak."
+
+#: src/screens/groups.rs:347
+#, fuzzy
+msgid "Off: received FM isn't gated: less pumping, some more hiss."
+msgstr "Izkl: prejeti FM ni prekinjan: manj nihanja, malo več šuma."
+
+#: src/screens/groups.rs:350
+#, fuzzy
+msgid "Receiver sleep: longer life, slower."
+msgstr "Spanje sprejemnika: daljša baterija, počasneje."
+
+#: src/screens/groups.rs:351
+#, fuzzy
+msgid "One VFO, everything else off. SIDE1+SIDE2 hold: leave."
+msgstr "En VFO, vse drugo izkl. Drži SIDE1+SIDE2: izhod."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:351
+#, fuzzy
+msgctxt "rm08"
+msgid "One VFO, everything else off. P1+P2 hold: leave."
+msgstr "En VFO, vse drugo izkl. Drži P1+P2: izhod."
+
+#: src/screens/groups.rs:352
+#, fuzzy
+msgid "Auto turns it on below this battery."
+msgstr "Samodejno se vklopi pod to baterijo."
+
+#: src/screens/groups.rs:355
+#, fuzzy
+msgid "Transmit when you talk."
+msgstr "Oddaja, ko govoriš."
+
+#: src/screens/groups.rs:356
+#, fuzzy
+msgid "Higher needs a louder voice: 1 keys easiest."
+msgstr "Višje rabi glasnejši glas: 1 sproži najlažje."
+
+#: src/screens/groups.rs:357
+#, fuzzy
+msgid "Hang time after speech."
+msgstr "Čas zadrževanja po govoru."
+
+#: src/screens/groups.rs:361
+#, fuzzy
+msgid "1-12, higher is louder on air (10-12 for quiet mics)."
+msgstr "1-12, višje je glasneje v etru (10-12 za tihe mikrofone)."
+
+#: src/screens/groups.rs:362
+#, fuzzy
+msgid "A speaker mic's own gain: 1-12, higher is louder."
+msgstr "Ojačanje zvočnika-mikrofona: 1-12, višje je glasneje."
+
+#: src/screens/groups.rs:365
+#, fuzzy
+msgid "Type and send DTMF."
+msgstr "Vtipkaj in pošlji DTMF."
+
+#: src/screens/groups.rs:366
+#, fuzzy
+msgid "16 stored sequences."
+msgstr "16 shranjenih zaporedij."
+
+#: src/screens/groups.rs:367
+#, fuzzy
+msgid "Each tone and each gap."
+msgstr "Vsak ton in vsak premor."
+
+#: src/screens/groups.rs:368
+#, fuzzy
+msgid "Hear the digits you send."
+msgstr "Slišiš števke, ki jih pošiljaš."
+
+#: src/screens/groups.rs:369
+#, fuzzy
+msgid "Wait after key-up so a repeater opens."
+msgstr "Čakaj po začetku oddaje, da se repetitor odpre."
+
+#: src/screens/groups.rs:372
+#, fuzzy
+msgid "For APRS, CW ID, power-on message."
+msgstr "Za APRS, CW ID, sporočilo ob vklopu."
+
+#: src/screens/groups.rs:373
+#, fuzzy
+msgid "Send your callsign in CW."
+msgstr "Pošlji klicni znak v CW."
+
+#: src/screens/groups.rs:376
+#, fuzzy
+msgid "CTCSS/DCS strength: raise for a deaf repeater."
+msgstr "Jakost CTCSS/DCS: zvišaj za gluh repetitor."
+
+#: src/screens/groups.rs:377
+#, fuzzy
+msgid "Receive, transmit or both."
+msgstr "Sprejem, oddaja ali oboje."
+
+#: src/screens/groups.rs:378
+#, fuzzy
+msgid "55 Hz or a phase shift."
+msgstr "55 Hz ali fazni zamik."
+
+#: src/screens/groups.rs:379
+#, fuzzy
+msgid "Transmit beyond the amateur bands."
+msgstr "Oddaja izven amaterskih pasov."
+
+#: src/screens/groups.rs:380
+#, fuzzy
+msgid "Key with no RF out: bench tests."
+msgstr "Oddaja brez RF izhoda: testi na mizi."
+
+#: src/screens/groups.rs:381
+#, fuzzy
+msgid "300 Hz cut on transmit. Off: more bass (not with a tone)."
+msgstr "Rez pod 300 Hz pri oddaji. Izkl: več basov (ne s tonom)."
+
+#: src/screens/groups.rs:382
+#, fuzzy
+msgid "Treble lift on transmit, as FM expects. Off: flatter."
+msgstr "Dvig visokih pri oddaji, kot pričakuje FM. Izkl: bolj ravno."
+
+#: src/screens/groups.rs:383
+#, fuzzy
+msgid "300 Hz cut on receive. Off: more bass (not with a tone)."
+msgstr "Rez pod 300 Hz pri sprejemu. Izkl: več basov (ne s tonom)."
+
+#: src/screens/groups.rs:384
+#, fuzzy
+msgid "Treble cut on receive, as FM expects. Off: brighter."
+msgstr "Rez visokih pri sprejemu, kot pričakuje FM. Izkl: svetlejše."
+
+#: src/screens/groups.rs:387
+#, fuzzy
+msgid "Lock the keys after a time."
+msgstr "Zakleni tipke po določenem času."
+
+#: src/screens/groups.rs:388
+#, fuzzy
+msgid "Each key's code, name and press."
+msgstr "Koda, ime in pritisk vsake tipke."
+
+#: src/screens/groups.rs:389
+#, fuzzy
+msgid "What holding each digit on home does."
+msgstr "Kaj naredi držanje števke na domačem."
+
+#: src/screens/groups.rs:390
+#, fuzzy
+msgid "Slot B transmits on slot B; Off does nothing."
+msgstr "Slot B oddaja na slotu B; Izkl ne naredi nič."
+
+#: src/screens/groups.rs:393
+#, fuzzy
+msgid "The Bluetooth link to Ferrite Console."
+msgstr "Bluetooth povezava s Ferrite Console."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:393
+#, fuzzy
+msgctxt "rm08"
+msgid "The Bluetooth module on or off (also 0 3 9 1)."
+msgstr "Bluetooth modul vkl ali izkl (tudi 0 3 9 1)."
+
+#: src/screens/groups.rs:394
+#, fuzzy
+msgid "Cable and Bluetooth now."
+msgstr "Kabel in Bluetooth zdaj."
+
+#: src/screens/groups.rs:395
+#, fuzzy
+msgid "Auto, link or terminal; KISS is 0 5 8."
+msgstr "Samodejno, povezava ali terminal; KISS je 0 5 8."
+
+#: src/screens/groups.rs:398
+#, fuzzy
+msgid "Ask for the PIN at power on, or unlock too."
+msgstr "Zahtevaj PIN ob vklopu ali tudi ob odklepanju."
+
+#: src/screens/groups.rs:399
+#, fuzzy
+msgid "Hide VFO and editing."
+msgstr "Skrij VFO in urejanje."
+
+#: src/screens/groups.rs:400
+#, fuzzy
+msgid "Type a new PIN; the old one first."
+msgstr "Vtipkaj nov PIN; najprej starega."
+
+#: src/screens/groups.rs:403
+#, fuzzy
+msgid "The first-boot questions."
+msgstr "Vprašanja prvega zagona."
+
+#: src/screens/groups.rs:404
+#, fuzzy
+msgid "Everything but calibration."
+msgstr "Vse razen kalibracije."
+
+#: src/screens/groups.rs:407
+#, fuzzy
+msgid "Thresholds per band."
+msgstr "Pragovi po pasovih."
+
+#: src/screens/groups.rs:408
+#, fuzzy
+msgid "The factory calibration, read only."
+msgstr "Tovarniška kalibracija, samo za branje."
+
+#: src/screens/groups.rs:409
+#, fuzzy
+msgid "Fast only while needed, or always."
+msgstr "Hitro le po potrebi ali vedno."
+
+#: src/screens/groups.rs:515
+#, fuzzy
+msgid "KISS waits. Bluetooth is off: 0 9 2 1."
+msgstr "KISS čaka. Bluetooth je izkl: 0 9 2 1."
+
+#: src/screens/groups.rs:1787
+#, fuzzy
+msgid "with that number"
+msgstr "s to številko"
+
+#: src/screens/hf.rs:620
+#, fuzzy
+msgid "AM below 18 MHz only"
+msgstr "AM samo pod 18 MHz"
+
+#: src/screens/hf.rs:714
+#, fuzzy
+msgid "Knob step: AM 1-10 kHz."
+msgstr "Korak gumba: AM 1-10 kHz."
+
+#: src/screens/hf.rs:715
+#, fuzzy
+msgid "The receiver's filter."
+msgstr "Filter sprejemnika."
+
+#: src/screens/hf.rs:717
+#, fuzzy
+msgid "The last 10 frequencies. # clears."
+msgstr "Zadnjih 10 frekvenc. # počisti."
+
+#: src/screens/home/mod.rs:437
+#, fuzzy
+msgid "APRS, watch on"
+msgstr "APRS, spremlj. vkl"
+
+#: src/screens/home/mod.rs:439
+#, fuzzy
+msgid "# pauses it"
+msgstr "# ga ustavi"
+
+#: src/screens/home/mod.rs:760
+#, fuzzy
+msgid "V/M: channel"
+msgstr "V/M: kanal"
+
+#: src/ui/rm08/info.rs:82
+#, fuzzy
+msgid "Live: CPU is the share of the last 10 s the MCU was awake; RAM is the statics and the stack's peak since power-on; Clock is the MCU's speed now and its switches."
+msgstr "V živo: CPU je delež zadnjih 10 s, ko je bil MCU buden; RAM so statični podatki in vrh sklada od vklopa; Takt je trenutna hitrost MCU in preklopi."
+
+#: src/ui/rm08/info.rs:88
+#, fuzzy
+msgid "A failed check never stops receive. Transmit needs the MCU and calibration checks to pass."
+msgstr "Neuspela preverba nikoli ne ustavi sprejema. Za oddajo morata preverbi MCU in kalibracije uspeti."
+
+#: src/ui/rm08/info.rs:107
+#, fuzzy
+msgid "Read only: Ferrite never writes the factory calibration. A failed check locks transmit on every band."
+msgstr "Samo branje: Ferrite nikoli ne piše tovarniške kalibracije. Neuspela preverba zaklene oddajo na vseh pasovih."
+
+#: src/ui/rm08/info.rs:113
+#, fuzzy
+msgid "Noise open, ceiling, RSSI open, glitch and hysteresis per band come from the calibration. Editing comes later."
+msgstr "Odprtje šuma, strop, odprtje RSSI, glitch in histereza po pasovih so iz kalibracije. Urejanje pride pozneje."
+
+#: src/ui/rm08/info.rs:119
+#, fuzzy
+msgid "Add it with Ferrite Console, from your stock backup or Radtel's update file. Without it HF mode has AM only."
+msgstr "Dodaj ga s Ferrite Console, iz varnostne kopije originala ali Radtelove posodobitve. Brez njega ima HF le AM."
+
+#: src/ui/rm08/info.rs:133
+#, fuzzy
+msgid "Callers connect to your callsign-SSID at 1200 baud to leave and read mail. Settings come with the packet station."
+msgstr "Klicatelji se povežejo na tvoj klicni znak-SSID pri 1200 baud, da pustijo in berejo pošto. Nastavitve pridejo s packet postajo."
+
+#: src/ui/rt950/info.rs:106
+#, fuzzy
+msgid "Import it from your own stock firmware with the flasher (--ssb-from) or Ferrite Console. Without it HF mode has AM only."
+msgstr "Uvozi ga iz svojega originalnega firmwara s flasherjem (--ssb-from) ali Ferrite Console. Brez njega ima HF le AM."
+
+#: src/ui/rt950xl/info.rs:75
+#, fuzzy
+msgid "CPU: the last 10 s. RAM: the most since power-on. Clock: its speed now, its switches."
+msgstr "CPU: zadnjih 10 s. RAM: največ od vklopa. Takt: hitrost zdaj, preklopi."
+
+#: src/screens/link.rs:159
+#, fuzzy
+msgid "Ferrite Console connects by cable or Bluetooth."
+msgstr "Ferrite Console se poveže s kablom ali Bluetoothom."
+
+#: src/screens/map.rs:372
+#, fuzzy
+msgid "not while transmitting"
+msgstr "ne med oddajo"
+
+#: src/screens/map.rs:412
+#, fuzzy
+msgid "Slot A or B?"
+msgstr "Slot A ali B?"
+
+#: src/screens/msgs.rs:174
+#, fuzzy
+msgid "MENU 0 8 6 1"
+msgstr "MENU 0 8 6 1"
+
+#: src/screens/msgs.rs:177
+#, fuzzy
+msgid "4 messages sending"
+msgstr "4 sporočila v pošiljanju"
+
+#: src/screens/msgs.rs:183
+#, fuzzy
+msgid "try again"
+msgstr "poskusi spet"
+
+#: src/screens/msgs.rs:982
+#, fuzzy
+msgid "the comment limit"
+msgstr "omejitev komentarja"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/msgs.rs:982
+#, fuzzy
+msgctxt "rm08"
+msgid "comment limit"
+msgstr "meja komentarja"
+
+#: src/screens/msgs.rs:984
+#, fuzzy
+msgid "the reply limit"
+msgstr "omejitev odgovora"
+
+#: src/screens/msgs.rs:986
+#, fuzzy
+msgid "the APRS limit"
+msgstr "omejitev APRS"
+
+#: src/screens/msgs.rs:1003
+#, fuzzy
+msgid "# to spell it"
+msgstr "# za črkovanje"
+
+#: src/screens/msgs.rs:1175
+#, fuzzy
+msgid "no APRS"
+msgstr "brez APRS"
+
+#: src/screens/msgs.rs:1179
+#, fuzzy
+msgid "add a recipient"
+msgstr "dodaj prejemnika"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/msgs.rs:1179
+#, fuzzy
+msgctxt "rm08"
+msgid "add a callsign"
+msgstr "dodaj klicni znak"
+
+#: src/screens/msgs.rs:1179
+#, fuzzy
+msgid "write a message"
+msgstr "napiši sporočilo"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/msgs.rs:1179
+#, fuzzy
+msgctxt "rm08"
+msgid "type a message"
+msgstr "vtipkaj sporočilo"
+
+#: src/screens/msgs.rs:1358
+#, fuzzy
+msgid "kept"
+msgstr "ohranjeno"
+
+#: src/screens/nav.rs:659
+#, fuzzy
+msgid "channel editor"
+msgstr "urejevalnik kanalov"
+
+#: src/screens/opts.rs:112
+#, fuzzy
+msgid "Clears the log's new count"
+msgstr "Počisti števec novih v dnevniku"
+
+#: src/screens/opts.rs:113
+#, fuzzy
+msgid "All events, unread ones too"
+msgstr "Vsi dogodki, tudi neprebrani"
+
+#: src/screens/opts.rs:114
+#, fuzzy
+msgid "Pagers, DTMF, popups, weather"
+msgstr "Pozivniki, DTMF, obvestila, vreme"
+
+#: src/screens/opts.rs:117
+#, fuzzy
+msgid "Recipient, then the text"
+msgstr "Prejemnik, nato besedilo"
+
+#: src/screens/opts.rs:118
+#, fuzzy
+msgid "The nine shown on an empty message"
+msgstr "Devet, prikazanih ob praznem sporočilu"
+
+#: src/screens/opts.rs:119
+#, fuzzy
+msgid "Saved stations and their names"
+msgstr "Shranjene postaje in njihova imena"
+
+#: src/screens/opts.rs:120
+#, fuzzy
+msgid "Clears the unread count"
+msgstr "Počisti števec neprebranih"
+
+#: src/screens/opts.rs:121
+#, fuzzy
+msgid "Inbox and sent, unread too"
+msgstr "Prejeta in poslana, tudi neprebrana"
+
+#: src/screens/opts.rs:122
+#, fuzzy
+msgid "Ringer, path, beacons"
+msgstr "Zvonec, pot, beaconi"
+
+#: src/screens/opts.rs:124
+#, fuzzy
+msgid "Tries after the first, until an ack"
+msgstr "Poskusi po prvem, do potrditve"
+
+#: src/screens/opts.rs:127
+#, fuzzy
+msgid "This one only, either way"
+msgstr "Le to, v obe smeri"
+
+#: src/screens/opts.rs:128
+#, fuzzy
+msgid "All with this station"
+msgstr "Vsa s to postajo"
+
+#: src/screens/opts.rs:134
+#, fuzzy
+msgid "No more tries; it stays, cancelled"
+msgstr "Brez novih poskusov; ostane, preklicano"
+
+#: src/screens/opts.rs:143
+#, fuzzy
+msgid "As a new message, tried afresh"
+msgstr "Kot novo sporočilo, poskusi znova"
+
+#: src/screens/opts.rs:153
+#, fuzzy
+msgid "A waypoint at this fix"
+msgstr "Točka poti na tem fixu"
+
+#: src/screens/opts.rs:154
+#, fuzzy
+msgid "Distance and bearing to each"
+msgstr "Razdalja in smer do vsake"
+
+#: src/screens/opts.rs:155
+#, fuzzy
+msgid "On or off, format, units, time zone"
+msgstr "Vkl ali izkl, oblika, enote, časovni pas"
+
+#: src/screens/opts.rs:157
+#, fuzzy
+msgid "Bars, step, speed, trigger, waterfall"
+msgstr "Stolpci, korak, hitrost, prožilec, slap"
+
+#: src/screens/opts.rs:164
+#, fuzzy
+msgid "Inbox, sent and compose"
+msgstr "Prejeto, poslano in novo"
+
+#: src/screens/opts.rs:165
+#, fuzzy
+msgid "Stations heard, newest first"
+msgstr "Slišane postaje, najnovejše prve"
+
+#: src/screens/opts.rs:166
+#, fuzzy
+msgid "Your beacons and who repeated them"
+msgstr "Tvoji beaconi in kdo jih je ponovil"
+
+#: src/screens/opts.rs:167
+#, fuzzy
+msgid "Sends your position once (needs a callsign)"
+msgstr "Enkrat pošlje položaj (rabi klicni znak)"
+
+#: src/screens/opts.rs:168
+#, fuzzy
+msgid "Everything decoded and logged"
+msgstr "Vse dekodirano in zabeleženo"
+
+#: src/screens/opts.rs:169
+#, fuzzy
+msgid "Stations return when heard"
+msgstr "Postaje se vrnejo, ko jih slišiš"
+
+#: src/screens/opts.rs:170
+#, fuzzy
+msgid "Beacon, path, symbol, frequency"
+msgstr "Beacon, pot, simbol, frekvenca"
+
+#: src/screens/opts.rs:172
+#, fuzzy
+msgid "Every packet heard lately, newest first"
+msgstr "Vsi nedavno slišani paketi, najnovejši prvi"
+
+#: src/screens/opts.rs:173
+#, fuzzy
+msgid "Stations and channels around you"
+msgstr "Postaje in kanali okoli tebe"
+
+#: src/screens/opts.rs:177
+#, fuzzy
+msgid "Pages heard, newest first"
+msgstr "Slišani pozivi, najnovejši prvi"
+
+#: src/screens/opts.rs:179
+#, fuzzy
+msgid "Only this capcode; # in it clears"
+msgstr "Le ta capcode; # v njem počisti"
+
+#: src/screens/opts.rs:180
+#, fuzzy
+msgid "Decode, frequency, capcode"
+msgstr "Dekodiranje, frekvenca, capcode"
+
+#: src/screens/opts.rs:182
+#, fuzzy
+msgid "Hidden channels stay reachable by number"
+msgstr "Skriti kanali ostanejo dosegljivi po številki"
+
+#: src/screens/opts.rs:185
+#, fuzzy
+msgid "A waypoint at a square's centre: FN31pr"
+msgstr "Točka poti v središču kvadrata: FN31pr"
+
+#: src/screens/opts.rs:186
+#, fuzzy
+msgid "Off, 50 m to 1 km from the one you go to"
+msgstr "Izkl, 50 m do 1 km od cilja"
+
+#: src/screens/opts.rs:187
+#, fuzzy
+msgid "This waypoint, used when there's no fix"
+msgstr "Ta točka poti, ko ni fixa"
+
+#: src/screens/opts.rs:188
+#, fuzzy
+msgid "Fix, satellites, grid square"
+msgstr "Fix, sateliti, lokator"
+
+#: src/screens/opts.rs:189
+#, fuzzy
+msgid "This one; the rest move up"
+msgstr "To; ostali se pomaknejo gor"
+
+#: src/screens/opts.rs:192
+#, fuzzy
+msgid "Write this station a message"
+msgstr "Napiši sporočilo tej postaji"
+
+#: src/screens/opts.rs:193
+#, fuzzy
+msgid "Its callsign and a name; renames a saved one"
+msgstr "Klicni znak in ime; preimenuje shranjeno"
+
+#: src/screens/opts.rs:194
+#, fuzzy
+msgid "Its last position, named with its callsign"
+msgstr "Zadnji položaj, poimenovan s klicnim znakom"
+
+#: src/screens/opts.rs:197
+#, fuzzy
+msgid "Up to 12 characters"
+msgstr "Do 12 znakov"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/opts.rs:197
+#, fuzzy
+msgctxt "rm08"
+msgid "Up to 12 letters"
+msgstr "Do 12 črk"
+
+#: src/screens/opts.rs:198
+#, fuzzy
+msgid "Contact goes; messages stay"
+msgstr "Stik gre; sporočila ostanejo"
+
+#: src/screens/opts.rs:199
+#, fuzzy
+msgid "Its page, when it is in the heard list"
+msgstr "Njena stran, ko je na seznamu slišanih"
+
+#: src/screens/opts.rs:468
+#, fuzzy
+msgid "waiting for GPS fix"
+msgstr "čakam na GPS fix"
+
+#: src/screens/opts.rs:470
+#, fuzzy
+msgid "done"
+msgstr "končano"
+
+#: src/screens/pin.rs:157
+#, fuzzy
+msgid "4 to 6 digits"
+msgstr "4 do 6 števk"
+
+#: src/screens/pin.rs:164
+#, fuzzy
+msgid "type it again"
+msgstr "vtipkaj znova"
+
+#: src/screens/posentry.rs:247
+#, fuzzy
+msgid "wait for a lock"
+msgstr "počakaj na fix"
+
+#: src/screens/posentry.rs:285
+#, fuzzy
+msgid "none"
+msgstr "brez"
+
+#: src/screens/posentry.rs:318
+#, fuzzy
+msgid "OK keeps the current GPS fix as the fixed position."
+msgstr "OK shrani trenutni GPS fix kot fiksni položaj."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/posentry.rs:318
+#, fuzzy
+msgctxt "rm08"
+msgid "Push keeps the GPS fix."
+msgstr "Push shrani GPS fix."
+
+#: src/screens/posentry.rs:320
+#, fuzzy
+msgid "OK types a grid square: its centre is used. # clears it."
+msgstr "OK za vnos lokatorja: uporabi se središče. # počisti."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/posentry.rs:320
+#, fuzzy
+msgctxt "rm08"
+msgid "Push types a grid square."
+msgstr "Push za vnos lokatorja."
+
+#: src/screens/posentry.rs:322
+#, fuzzy
+msgid "Used when there is no GPS fix (APRS, Nearby). # clears it."
+msgstr "Uporabljen, ko ni GPS fixa (APRS, Bližnji). # počisti."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/posentry.rs:322
+#, fuzzy
+msgctxt "rm08"
+msgid "Used if no GPS fix. # clears"
+msgstr "Brez GPS fixa. # počisti"
+
+#: src/ui/rm08/quick.rs:156
+#, fuzzy
+msgid "Your broadcast channels: OK plays one."
+msgstr "Tvoje radijske postaje: OK predvaja eno."
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/quick.rs:156
+#, fuzzy
+msgctxt "rm08"
+msgid "Your broadcast channels: Push or MENU plays one."
+msgstr "Tvoje radijske postaje: Push ali MENU predvaja eno."
+
+#: src/ui/rm08/quick.rs:157
+#, fuzzy
+msgid "Every setting, by group."
+msgstr "Vse nastavitve, po skupinah."
+
+#: src/screens/samecodes.rs:99
+#, fuzzy
+msgid "six digits, not all 0"
+msgstr "šest števk, ne vse 0"
+
+#: src/ui/rm08/samecodes.rs:50
+#, fuzzy
+msgid "None set: every warning shows. Six digits each."
+msgstr "Nič nastavljeno: prikažejo se vsa opozorila. Po šest števk."
+
+#: src/ui/rm08/samecodes.rs:52
+#, fuzzy
+msgid "A warning shows when one of its areas is here."
+msgstr "Opozorilo se prikaže, ko je eno njegovih območij tu."
+
+#: src/screens/sat.rs:599
+#, fuzzy
+msgid "Both sides, or the 70 cm side only"
+msgstr "Obe strani ali le stran 70 cm"
+
+#: src/screens/sat.rs:600
+#, fuzzy
+msgid "Low to start: a Yagi needs little"
+msgstr "Za začetek nizko: Yagi rabi malo"
+
+#: src/screens/sat.rs:601
+#, fuzzy
+msgid "Half mutes the downlink while you talk"
+msgstr "Half utiša downlink med govorom"
+
+#: src/screens/sat.rs:602
+#, fuzzy
+msgid "Which mode PTT and the page use"
+msgstr "Kateri način uporabljata PTT in stran"
+
+#: src/screens/sat.rs:603
+#, fuzzy
+msgid "Downlink fine tune; OK sets it to 0"
+msgstr "Fino uglaševanje downlinka; OK nastavi na 0"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/sat.rs:603
+#, fuzzy
+msgctxt "rm08"
+msgid "Downlink fine tune; Push or MENU sets it to 0"
+msgstr "Fino uglaševanje downlinka; Push ali MENU nastavi na 0"
+
+#: src/screens/sat.rs:604
+#, fuzzy
+msgid "Every satellite: passes peaking lower aren't listed"
+msgstr "Vsi sateliti: nižji preleti niso navedeni"
+
+#: src/screens/save.rs:274
+#, fuzzy
+msgid "zone full (256)"
+msgstr "cona polna (256)"
+
+#: src/ui/rm08/save.rs:76
+#, fuzzy
+msgid "OK: type the name. It can stay empty."
+msgstr "OK: vtipkaj ime. Lahko ostane prazno."
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/save.rs:76
+#, fuzzy
+msgctxt "rm08"
+msgid "Push or MENU: type the name. It can stay empty."
+msgstr "Push ali MENU: vtipkaj ime. Lahko ostane prazno."
+
+#: src/ui/rm08/save.rs:77
+#, fuzzy
+msgid "OK: type it. The shift follows the band."
+msgstr "OK: vtipkaj. Zamik sledi pasu."
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/save.rs:77
+#, fuzzy
+msgctxt "rm08"
+msgid "Push or MENU: type it. Shift follows the band."
+msgstr "Push ali MENU: vtipkaj. Zamik sledi pasu."
+
+#: src/ui/rm08/save.rs:78
+#, fuzzy
+msgid "Knob: the next free number."
+msgstr "Gumb: naslednja prosta številka."
+
+#: src/ui/rm08/save.rs:79
+#, fuzzy
+msgid "Knob: another zone, or none."
+msgstr "Gumb: druga cona ali nobena."
+
+#: src/ui/rm08/save.rs:80
+#, fuzzy
+msgid "Knob: change it. #: back to the usual one."
+msgstr "Gumb: spremeni. #: nazaj na običajno."
+
+#: src/ui/rm08/save.rs:81
+#, fuzzy
+msgid "OK saves it."
+msgstr "OK shrani."
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/save.rs:81
+#, fuzzy
+msgctxt "rm08"
+msgid "Push or MENU saves it."
+msgstr "Push ali MENU shrani."
+
+#: src/screens/scan.rs:260
+#, fuzzy
+msgid "48 per preset"
+msgstr "48 na profil"
+
+#: src/screens/scan.rs:545
+#, fuzzy
+msgid "OK goes to that channel."
+msgstr "OK gre na ta kanal."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/scan.rs:545
+#, fuzzy
+msgctxt "rm08"
+msgid "Push or MENU: go there."
+msgstr "Push ali MENU: pojdi tja."
+
+#: src/screens/scan.rs:545
+#, fuzzy
+msgid "OK tunes the VFO there; hold 9 saves it."
+msgstr "OK uglasi VFO tja; drži 9 shrani."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/scan.rs:545
+#, fuzzy
+msgctxt "rm08"
+msgid "Push: VFO; hold 9 saves it."
+msgstr "Push: VFO; drži 9 shrani."
+
+#: src/screens/scan.rs:562
+#, fuzzy
+msgid "* skips it once"
+msgstr "* ga enkrat preskoči"
+
+#: src/screens/scan.rs:607
+#, fuzzy
+msgid "for this scan"
+msgstr "za to skeniranje"
+
+#: src/screens/scanlists.rs:50
+#, fuzzy
+msgid "Knob 100 kHz, left and right 1 MHz"
+msgstr "Gumb 100 kHz, levo in desno 1 MHz"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/scanlists.rs:50
+#, fuzzy
+msgctxt "rm08"
+msgid "Knob 100 kHz, BAND 1 MHz up"
+msgstr "Gumb 100 kHz, BAND 1 MHz gor"
+
+#: src/screens/scanlists.rs:52
+#, fuzzy
+msgid "The scan's step through the range"
+msgstr "Korak skeniranja skozi obseg"
+
+#: src/screens/scanlists.rs:53
+#, fuzzy
+msgid "FM wide, NFM narrow or AM (VFO-20)"
+msgstr "FM širok, NFM ozek ali AM (VFO-20)"
+
+#: src/screens/scanlists.rs:54
+#, fuzzy
+msgid "Global follows MENU 0 1 2; or this range's own"
+msgstr "Globalno sledi MENU 0 1 2; ali lastno za obseg"
+
+#: src/screens/scanlists.rs:55
+#, fuzzy
+msgid "Never stopped on (up to 48); * on a hit adds"
+msgstr "Nikoli ustavljeno (do 48); * ob zadetku doda"
+
+#: src/ui/rm08/scanlists.rs:88
+#, fuzzy
+msgid "Crosses 64 MHz: a scan of it is refused (SCAN-14)"
+msgstr "Prečka 64 MHz: skeniranje zavrnjeno (SCAN-14)"
+
+#: src/ui/rm08/scanlists.rs:90
+#, fuzzy
+msgid "Spans more than one band"
+msgstr "Obsega več kot en pas"
+
+#: src/screens/scope.rs:404
+#, fuzzy
+msgid "SIDE1 at the marker"
+msgstr "SIDE1 pri oznaki"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/scope.rs:404
+#, fuzzy
+msgctxt "rm08"
+msgid "P1 at the marker"
+msgstr "P1 pri oznaki"
+
+#: src/screens/setup.rs:45
+#, fuzzy
+msgid "A few questions, one per page. Each has a default, so OK on every page gives a working radio. OK goes on, BACK goes back, # skips the rest (where you type, # changes the letters)."
+msgstr "Nekaj vprašanj, eno na stran. Vsako ima privzeto vrednost, zato OK na vsaki strani da delujoč radio. OK naprej, BACK nazaj, # preskoči ostalo (pri vnosu # menja črke)."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/setup.rs:45
+#, fuzzy
+msgctxt "rm08"
+msgid "A few questions, one per page. Each has a default, so Push or MENU on every page gives a working radio. Push or MENU goes on, EXIT goes back, # skips the rest (where you type, # changes the letters)."
+msgstr "Nekaj vprašanj, eno na stran. Vsako ima privzeto vrednost, zato Push ali MENU na vsaki strani da delujoč radio. Push ali MENU naprej, EXIT nazaj, # preskoči ostalo (pri vnosu # menja črke)."
+
+#: src/screens/setup.rs:50
+#, fuzzy
+msgid "For APRS, CW ID and the power-on message. May be left empty (MENU 0 8 6 1)."
+msgstr "Za APRS, CW ID in sporočilo ob vklopu. Lahko ostane prazno (MENU 0 8 6 1)."
+
+#: src/screens/setup.rs:53
+#, fuzzy
+msgid "Where you may transmit, and defaults like weather alerts."
+msgstr "Kje smeš oddajati in privzete vrednosti, kot so vremenska opozorila."
+
+#: src/screens/setup.rs:56
+#, fuzzy
+msgid "Optional. Boot screen (MENU 0 7 3 3) can show it; later, edit it in Ferrite Console."
+msgstr "Neobvezno. Zagonski zaslon (MENU 0 7 3 3) ga lahko prikaže; urejaš ga v Ferrite Console."
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/setup.rs:56
+#, fuzzy
+msgctxt "xl"
+msgid "Optional: the boot screen can show it (MENU 0 7 3 3); edit in Ferrite Console."
+msgstr "Neobvezno: zagonski zaslon ga kaže (MENU 0 7 3 3); uredi v Ferrite Console."
+
+#: src/screens/setup.rs:59
+#, fuzzy
+msgid "Time zone, clock and units. The GPS sets the time once it has a fix."
+msgstr "Časovni pas, ura in enote. GPS nastavi čas, ko ima fix."
+
+#: src/screens/setup.rs:60
+#, fuzzy
+msgid "What home shows, and the colours."
+msgstr "Kaj kaže domači zaslon in barve."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/setup.rs:60
+#, fuzzy
+msgctxt "rm08"
+msgid "Home's layout and colours."
+msgstr "Postavitev in barve domačega."
+
+#: src/screens/setup.rs:63
+#, fuzzy
+msgid "The receivers sleep between checks: deeper lasts longer, but hears a call later."
+msgstr "Sprejemniki spijo med preverjanji: globlje traja dlje, a klic sliši pozneje."
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/setup.rs:63
+#, fuzzy
+msgctxt "xl"
+msgid "The receivers sleep: deeper lasts longer, hears later."
+msgstr "Sprejemniki spijo: globlje dlje zdrži, sliši pozneje."
+
+#: src/screens/setup.rs:84
+#, fuzzy
+msgid "Receivers always on: hears everything, shortest battery life."
+msgstr "Sprejemniki vedno vkl: sliši vse, najkrajša baterija."
+
+#: src/screens/setup.rs:85
+#, fuzzy
+msgid "On 300 ms, off 500 ms: a signal can be heard up to 0.5 s late."
+msgstr "Vkl 300 ms, izkl 500 ms: signal se lahko sliši do 0.5 s pozneje."
+
+#: src/screens/setup.rs:86
+#, fuzzy
+msgid "On 180 ms, off 700 ms: a signal can be heard up to 0.7 s late."
+msgstr "Vkl 180 ms, izkl 700 ms: signal se lahko sliši do 0.7 s pozneje."
+
+#: src/screens/setup.rs:87
+#, fuzzy
+msgid "On 180 ms, off 800 ms: a signal can be heard up to 0.8 s late."
+msgstr "Vkl 180 ms, izkl 800 ms: signal se lahko sliši do 0.8 s pozneje."
+
+#: src/screens/setup.rs:419
+#, fuzzy
+msgid "No callsign: automatic transmissions stay off. "
+msgstr "Ni klicnega znaka: samodejne oddaje ostanejo izkl. "
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/setup.rs:419
+#, fuzzy
+msgctxt "xl"
+msgid "No callsign: no automatic TX. "
+msgstr "Ni znaka: brez samod. TX. "
+
+#: src/screens/setup.rs:421
+#, fuzzy
+msgid "Add channels with hold 9 on a VFO, or load them with Ferrite Console. Run setup again: MENU 0 9 7 1."
+msgstr "Dodaj kanale z držanjem 9 na VFO ali jih naloži s Ferrite Console. Nastavitev znova: MENU 0 9 7 1."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/setup.rs:421
+#, fuzzy
+msgctxt "rm08"
+msgid "Add channels: hold 9 on a VFO, or Ferrite Console."
+msgstr "Dodaj kanale: drži 9 na VFO ali Ferrite Console."
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/setup.rs:421
+#, fuzzy
+msgctxt "xl"
+msgid "Add channels: hold 9 on a VFO, or Ferrite Console. Setup again: MENU 0 9 7 1."
+msgstr "Dodaj kanale: drži 9 na VFO ali Ferrite Console. Znova: MENU 0 9 7 1."
+
+#: src/ui/rm08/setup.rs:104
+#, fuzzy
+msgid "On: transmit outside the amateur bands too. Warns first."
+msgstr "Vkl: oddaja tudi izven amaterskih pasov. Najprej opozori."
+
+#: src/ui/rm08/smartbeacon.rs:39
+#, fuzzy
+msgid "Slow rate under the slow speed, fast rate from the fast speed; a turn beacons sooner."
+msgstr "Počasen ritem pod počasno hitrostjo, hiter od hitre hitrosti; zavoj sproži beacon prej."
+
+#: src/ui/rm08/smartbeacon.rs:41
+#, fuzzy
+msgid "Used when the beacon mode is Smart."
+msgstr "Uporabljeno, ko je način beacona Smart."
+
+#: src/screens/text.rs:402
+#, fuzzy
+msgid "up to 2097151"
+msgstr "do 2097151"
+
+#: src/screens/text.rs:409
+#, fuzzy
+msgid "like 202610081430"
+msgstr "npr. 202610081430"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/text.rs:409
+#, fuzzy
+msgctxt "rm08"
+msgid "as 202610081430"
+msgstr "kot 202610081430"
+
+#: src/screens/text.rs:414
+#, fuzzy
+msgid "set"
+msgstr "nastavljeno"
+
+#: src/screens/text.rs:423
+#, fuzzy
+msgid "like WIDE1-1,WIDE2-1"
+msgstr "npr. WIDE1-1,WIDE2-1"
+
+#: src/screens/text.rs:430
+#, fuzzy
+msgid "like FN31 or FN31PR"
+msgstr "npr. FN31 ali FN31PR"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/text.rs:430
+#, fuzzy
+msgctxt "rm08"
+msgid "like FN31PR"
+msgstr "npr. FN31PR"
+
+#: src/screens/text.rs:440
+#, fuzzy
+msgid "no room"
+msgstr "ni prostora"
+
+#: src/ui/rm08/text.rs:53
+#, fuzzy
+msgid "Year, month, day, hour, minute: 202610081430. Local time."
+msgstr "Leto, mesec, dan, ura, minuta: 202610081430. Lokalni čas."
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/text.rs:53
+#, fuzzy
+msgctxt "rm08"
+msgid "Local year, month, day, hour, minute: 202610081430."
+msgstr "Lokalno leto, mesec, dan, ura, minuta: 202610081430."
+
+#: src/ui/rm08/text.rs:55
+#, fuzzy
+msgid "The capcode's digits. Empty keeps every capcode."
+msgstr "Števke capcoda. Prazno sprejme vse capcode."
+
+#: src/ui/rm08/text.rs:57
+#, fuzzy
+msgid "* alone: everyone. VE7*: every call starting VE7. Else one callsign-SSID."
+msgstr "Sam *: vsi. VE7*: vsi znaki, ki se začnejo z VE7. Sicer en klicni znak-SSID."
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/text.rs:57
+#, fuzzy
+msgctxt "rm08"
+msgid "* is everyone; VE7* every VE7 call; or one callsign-SSID."
+msgstr "* so vsi; VE7* vsi znaki VE7; ali en klicni znak-SSID."
+
+#: src/ui/rm08/text.rs:59
+#, fuzzy
+msgid "Like WIDE1-1,WIDE2-1: up to 2 entries, * between."
+msgstr "Npr. WIDE1-1,WIDE2-1: do 2 vnosa, * vmes."
+
+#: src/ui/rm08/text.rs:61
+#, fuzzy
+msgid "Tap a key again for its next letter. Capitals only."
+msgstr "Ponovno pritisni tipko za naslednjo črko. Le velike črke."
+
+#: src/ui/rm08/text.rs:63
+#, fuzzy
+msgid "Tap a key again for its next letter; # changes case, * is a space."
+msgstr "Ponovno pritisni tipko za naslednjo črko; # menja velikost, * je presledek."
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/text.rs:63
+#, fuzzy
+msgctxt "rm08"
+msgid "Tap again for the next letter; # changes case, * is a space."
+msgstr "Ponovno za naslednjo črko; # menja velikost, * je presledek."
+
+#: src/ui/rm08/tones.rs:79
+#, fuzzy
+msgid "Below: end tone and tail."
+msgstr "Spodaj: končni ton in rep."
+
+#: src/ui/rm08/tones.rs:79
+#, fuzzy
+msgid "RX and TX are set apart."
+msgstr "RX in TX sta nastavljena ločeno."
+
+#: src/ui/rm08/tones.rs:150
+#, fuzzy
+msgid "This channel's end tone and tail removal."
+msgstr "Končni ton in odstranitev repa tega kanala."
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/tones.rs:150
+#, fuzzy
+msgctxt "rm08"
+msgid "Its end tone and tail."
+msgstr "Končni ton in rep."
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/ui/rm08/tones.rs:150
+#, fuzzy
+msgctxt "xl"
+msgid "This channel's end tone and tail."
+msgstr "Končni ton in rep kanala."
+
+#: src/ui/rt950/tones.rs:72
+#, fuzzy
+msgid "RX and TX apart; further down, end tone and tail."
+msgstr "RX in TX ločeno; niže končni ton in rep."
+
+#: src/ui/rt950/tones.rs:72
+#, fuzzy
+msgid "RX and TX are set apart: any cross mode is a pair."
+msgstr "RX in TX ločeno: vsak križni način je par."
+
+#: src/screens/transmit.rs:630
+#, fuzzy
+msgid "Region isn't set. To set it:"
+msgstr "Regija ni nastavljena. Nastaviš jo:"
+
+#: src/screens/transmit.rs:632
+#, fuzzy
+msgid "To allow any band the radio is calibrated for:"
+msgstr "Za vse pasove, za katere je radio kalibriran:"
+
+#: src/screens/transmit.rs:634
+#, fuzzy
+msgid "{} MHz is outside the {} band in {} ({}-{})."
+msgstr "{} MHz je izven pasu {}, regija {} ({}-{})."
+
+#: src/screens/transmit.rs:636
+#, fuzzy
+msgid "{} MHz is outside every band the radio is calibrated for."
+msgstr "{} MHz je izven vseh pasov, za katere je radio kalibriran."
+
+#: src/screens/transmit.rs:636
+#, fuzzy
+msgid "The calibration, read only:"
+msgstr "Kalibracija, samo za branje:"
+
+#: src/screens/transmit.rs:637
+#, fuzzy
+msgid "This channel is receive only."
+msgstr "Ta kanal je samo za sprejem."
+
+#: src/screens/transmit.rs:640
+#, fuzzy
+msgid "Busy lockout: the channel is in use."
+msgstr "Zaklep ob zasedenosti: kanal je v uporabi."
+
+#: src/screens/transmit.rs:641
+#, fuzzy
+msgid "The battery is below the transmit cut-off."
+msgstr "Baterija je pod mejo za oddajo."
+
+#: src/screens/transmit.rs:641
+#, fuzzy
+msgid "Charge it or fit a fresh one. Its level:"
+msgstr "Napolni jo ali vstavi novo. Nivo:"
+
+#: src/screens/transmit.rs:647
+#, fuzzy
+msgid "Transmit is locked: the MCU isn't the one this radio has."
+msgstr "Oddaja je zaklenjena: MCU ni tisti iz tega radia."
+
+#: src/screens/transmit.rs:647
+#, fuzzy
+msgid "The check:"
+msgstr "Preverba:"
+
+#: src/screens/transmit.rs:648
+#, fuzzy
+msgid "Transmit is locked: the calibration is blank."
+msgstr "Oddaja je zaklenjena: kalibracija je prazna."
+
+#: src/screens/transmit.rs:652
+#, fuzzy
+msgid "Transmit is locked on this band: its calibration failed a check ({})."
+msgstr "Oddaja je zaklenjena na tem pasu: kalibracija ni prestala preverbe ({})."
+
+#: src/screens/transmit.rs:652
+#, fuzzy
+msgid "The other bands transmit. The check:"
+msgstr "Drugi pasovi oddajajo. Preverba:"
+
+#: src/screens/transmit.rs:657
+#, fuzzy
+msgid "Transmit is locked: a calibration value failed its check ({})."
+msgstr "Oddaja je zaklenjena: vrednost kalibracije ni prestala preverbe ({})."
+
+#: src/screens/transmit.rs:660
+#, fuzzy
+msgid "Transmit is locked: the calibration couldn't be checked (the store isn't ready)."
+msgstr "Oddaja je zaklenjena: kalibracije ni bilo mogoče preveriti (shramba ni pripravljena)."
+
+#: src/screens/transmit.rs:660
+#, fuzzy
+msgid "Turn the radio off and on. The check:"
+msgstr "Izklopi in vklopi radio. Preverba:"
+
+#: src/screens/transmit.rs:663
+#, fuzzy
+msgid "Transmit is locked: the calibration changed since Ferrite first read it."
+msgstr "Oddaja je zaklenjena: kalibracija se je spremenila od prvega branja."
+
+#: src/screens/transmit.rs:663
+#, fuzzy
+msgid "OK on About uses it as it is, if it checks out:"
+msgstr "OK v O napravi jo uporabi, kot je, če prestane preverbo:"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/transmit.rs:663
+#, fuzzy
+msgctxt "rm08"
+msgid "Push or MENU on About uses it if it checks out:"
+msgstr "Push ali MENU v O napravi jo uporabi, če ustreza:"
+
+#: src/screens/transmit.rs:665
+#, fuzzy
+msgid "Transmit is locked: a calibration or hardware check failed."
+msgstr "Oddaja je zaklenjena: preverba kalibracije ali strojne opreme ni uspela."
+
+#: src/screens/transmit.rs:665
+#, fuzzy
+msgid "Which check failed:"
+msgstr "Katera preverba ni uspela:"
+
+#: src/screens/transmit.rs:668
+#, fuzzy
+msgid "Another transmission is in progress."
+msgstr "Poteka druga oddaja."
+
+#: src/screens/transmit.rs:669
+#, fuzzy
+msgid "Automatic transmit needs a callsign."
+msgstr "Samodejna oddaja rabi klicni znak."
+
+#: src/screens/transmit.rs:669
+#, fuzzy
+msgid "OK sets it, on its own page:"
+msgstr "OK ga nastavi, na svoji strani:"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/transmit.rs:669
+#, fuzzy
+msgctxt "rm08"
+msgid "Push or MENU sets it, on its own page:"
+msgstr "Push ali MENU ga nastavi, na svoji strani:"
+
+#: src/screens/transmit.rs:670
+#, fuzzy
+msgid "This build of Ferrite has no transmit code."
+msgstr "Ta različica Ferrite nima kode za oddajo."
+
+#: src/screens/transmit.rs:670
+#, fuzzy
+msgid "Flash a transmit build. The version:"
+msgstr "Naloži različico z oddajo. Različica:"
+
+#: src/screens/transmit.rs:671
+#, fuzzy
+msgid "Receive only here: below 18 MHz, USB, LSB and CW are on the SI4732."
+msgstr "Tu samo sprejem: pod 18 MHz so USB, LSB in CW na SI4732."
+
+#: src/screens/transmit.rs:672
+#, fuzzy
+msgid "The crossband repeater is running. Any key on its screen stops it."
+msgstr "Crossband repetitor deluje. Katera koli tipka na njegovem zaslonu ga ustavi."
+
+#: src/screens/transmit.rs:674
+#, fuzzy
+msgid "Split TX needs the HF relay: not allowed with this RX frequency."
+msgstr "Split TX rabi HF rele: ni dovoljeno s to RX frekvenco."
+
+#: src/screens/transmit.rs:674
+#, fuzzy
+msgid "Keep RX and TX on the same side of 64 MHz."
+msgstr "RX in TX naj bosta na isti strani 64 MHz."
+
+#: src/screens/transmit.rs:676
+#, fuzzy
+msgid "AM is receive only: the radio has no AM modulator."
+msgstr "AM je samo za sprejem: radio nima AM modulatorja."
+
+#: src/screens/transmit.rs:677
+#, fuzzy
+msgid "WFM is broadcast FM, receive only. For 25 kHz two-way FM pick FM, for 12.5 kHz NFM."
+msgstr "WFM je radiodifuzni FM, samo sprejem. Za dvosmerni FM 25 kHz izberi FM, za 12.5 kHz NFM."
+
+#: src/screens/transmit.rs:678
+#, fuzzy
+msgid "An emergency frequency: only a person pressing PTT twice transmits here."
+msgstr "Frekvenca v sili: tu oddaja le človek, ki dvakrat pritisne PTT."
+
+#: src/screens/transmit.rs:679
+#, fuzzy
+msgid "The timeout ended the last transmission. Release PTT, then press it again."
+msgstr "Časovna omejitev je končala zadnjo oddajo. Spusti PTT, nato ga znova pritisni."
+
+#: src/screens/transmit.rs:680
+#, fuzzy
+msgid "The broadcast receiver was still playing at key-up. Release PTT, then press it again. (TX-24)"
+msgstr "Radijski sprejemnik je ob oddaji še igral. Spusti PTT, nato ga znova pritisni. (TX-24)"
+
+#: src/screens/transmit.rs:681
+#, fuzzy
+msgid "Console is connected over the cable: PTT is off until it disconnects. (TX-52)"
+msgstr "Console je povezan s kablom: PTT je izkl, dokler se ne odklopi. (TX-52)"
+
+#: src/screens/transmit.rs:682
+#, fuzzy
+msgid "PTT was held at power-on. Release every PTT, then press it again. (SAFE-14)"
+msgstr "PTT je bil pritisnjen ob vklopu. Spusti vse PTT, nato znova pritisni. (SAFE-14)"
+
+#: src/screens/transmit.rs:683
+#, fuzzy
+msgid "The transmitter is cooling after a long time keyed."
+msgstr "Oddajnik se hladi po dolgi oddaji."
+
+#: src/screens/transmit.rs:683
+#, fuzzy
+msgid "It transmits again in a few minutes. (TX-31)"
+msgstr "Ponovno bo oddajal čez nekaj minut. (TX-31)"
+
+#: src/screens/zones.rs:626
+#, fuzzy
+msgid "In the set \"zones in scan all\" scans"
+msgstr "V skeniranjih nabora \"cone v Skeniraj vse\""
+
+#: src/screens/zones.rs:627
+#, fuzzy
+msgid "Home's left and right stop on it (CHAN-11)"
+msgstr "Levo in desno na domačem se ustavita na njem (CHAN-11)"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/zones.rs:627
+#, fuzzy
+msgctxt "rm08"
+msgid "Home's BAND key stops on it"
+msgstr "BAND na domačem se ustavi na njem"
+
+#: src/screens/zones.rs:628
+#, fuzzy
+msgid "Nearest channel first, with a GPS fix"
+msgstr "Najbližji kanal prvi, z GPS fixom"
+
+#: src/screens/zones.rs:629
+#, fuzzy
+msgid "After a hit; the radio's rule unless set"
+msgstr "Po zadetku; pravilo radia, če ni nastavljeno"
+
+#: src/screens/zones.rs:630
+#, fuzzy
+msgid "Wait before resuming"
+msgstr "Čakaj pred nadaljevanjem"
+
+#: src/screens/zones.rs:631
+#, fuzzy
+msgid "Checked during scans (SCAN-12)"
+msgstr "Preverjan med skeniranjem (SCAN-12)"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/zones.rs:631
+#, fuzzy
+msgctxt "rm08"
+msgid "Checked during scans"
+msgstr "Preverjan med skeniranjem"
+
+#: src/screens/zones.rs:925
+#, fuzzy
+msgid "in this zone"
+msgstr "v tej coni"
+
+#: src/screens/zones.rs:927
+#, fuzzy
+msgid "<18 MHz or hidden"
+msgstr "<18 MHz ali skrit"
+
+#: src/slot.rs:501
+#, fuzzy
+msgid "Audio opens above this level. Home: SIDE1 + knob."
+msgstr "Zvok se odpre nad tem nivojem. Na domačem: SIDE1 + gumb."
+
+#. the RM-08's wording (its own key names)
+#: src/slot.rs:501
+#, fuzzy
+msgctxt "rm08"
+msgid "Audio opens above this level. Home: P1 + knob."
+msgstr "Zvok se odpre nad tem nivojem. Na domačem: P1 + gumb."
+
+#: src/slot.rs:502
+#, fuzzy
+msgid "Transmit power on this slot. Home: hold 2."
+msgstr "Oddajna moč na tem slotu. Na domačem: drži 2."
+
+#: src/slot.rs:503
+#, fuzzy
+msgid "The tone that opens squelch. Off: any carrier."
+msgstr "Ton, ki odpre squelch. Izkl: kateri koli nosilec."
+
+#: src/slot.rs:504
+#, fuzzy
+msgid "CTCSS or DCS sent with TX. OK: RX and TX apart."
+msgstr "CTCSS ali DCS z oddajo. OK: RX in TX ločeno."
+
+#. the RM-08's wording (its own key names)
+#: src/slot.rs:504
+#, fuzzy
+msgctxt "rm08"
+msgid "CTCSS/DCS with TX. Push or MENU: RX, TX apart."
+msgstr "CTCSS/DCS z TX. Push ali MENU: RX, TX ločeno."
+
+#: src/slot.rs:505
+#, fuzzy
+msgid "Simplex, + or -, or Split: a TX freq. Hold 7."
+msgstr "Simpleks, + ali -, ali Split: TX frekv. Drži 7."
+
+#: src/slot.rs:506
+#, fuzzy
+msgid "How far a VFO tunes. Home: hold 6."
+msgstr "Korak VFO. Na domačem: drži 6."
+
+#: src/slot.rs:507
+#, fuzzy
+msgid "Listen on two or three slots. Home: hold 4."
+msgstr "Poslušaj na dveh ali treh slotih. Na domačem: drži 4."
+
+#: src/slot.rs:508
+#, fuzzy
+msgid "Save this VFO as a channel. Home: hold 9."
+msgstr "Shrani ta VFO kot kanal. Na domačem: drži 9."
+
+#: src/slot.rs:509
+#, fuzzy
+msgid "Edit this channel: name, zone, number, flags."
+msgstr "Uredi ta kanal: ime, cona, številka, zastavice."
+
+#: src/slot.rs:510
+#, fuzzy
+msgid "Receiver sleep: deeper saves more, hears later."
+msgstr "Spanje sprejemnika: globlje varčuje bolj, sliši pozneje."
+
+#: src/slot.rs:511
+#, fuzzy
+msgid "Everything else, in nine groups."
+msgstr "Vse drugo, v devetih skupinah."
+
+#: src/slot.rs:512
+#, fuzzy
+msgid "FM, NFM, AM, NAM (8.33 kHz). WFM: broadcast RX."
+msgstr "FM, NFM, AM, NAM (8.33 kHz). WFM: radijski RX."
+
+#: src/slot.rs:513
+#, fuzzy
+msgid "Refuse transmit while the channel is busy."
+msgstr "Zavrni oddajo, ko je kanal zaseden."
+
+#: src/slot.rs:514
+#, fuzzy
+msgid "Listen on the repeater's input. Hold *, PTT A."
+msgstr "Poslušaj na vhodu repetitorja. Drži *, PTT A."
+
+#. the RM-08's wording (its own key names)
+#: src/slot.rs:514
+#, fuzzy
+msgctxt "rm08"
+msgid "Listen on the repeater's input. Hold *, then PTT."
+msgstr "Poslušaj na vhodu repetitorja. Drži *, nato PTT."
+
+#: src/term/cmd.rs:374
+#, fuzzy
+msgid "{}: on or off"
+msgstr "{}: on ali off"
+
+#: src/term/cmd.rs:390
+#, fuzzy
+msgid "{}: letters, digits and punctuation only"
+msgstr "{}: le črke, števke in ločila"
+
+#: src/term/cmd.rs:393
+#, fuzzy
+msgid "{}: {} characters at most"
+msgstr "{}: največ {} znakov"
+
+#: src/term/cmd.rs:425
+#, fuzzy
+msgid "{}: a number from 1 to {}"
+msgstr "{}: število od 1 do {}"
+
+#: src/term/cmd.rs:433
+#, fuzzy
+msgid "{}: MHz from 0.15 to 1300, e.g. 146.52"
+msgstr "{}: MHz od 0.15 do 1300, npr. 146.52"
+
+#: src/term/cmd.rs:488
+#, fuzzy
+msgid "{}: lat,lon in degrees (45.42,-75.69), a grid square, or none"
+msgstr "{}: šir,dolž v stopinjah (45.42,-75.69), lokator ali none"
+
+#: src/term/cmd.rs:543
+#, fuzzy
+msgid "{}: off, a CTCSS tone (100.0) or a DCS code (D023N, D023I)"
+msgstr "{}: off, CTCSS ton (100.0) ali DCS koda (D023N, D023I)"
+
+#: src/term/cmd.rs:565
+#, fuzzy
+msgid "{}: {}.{} Hz is outside 60.0 to 260.0 Hz"
+msgstr "{}: {}.{} Hz je izven 60.0 do 260.0 Hz"
+
+#: src/term/cmd.rs:574
+#, fuzzy
+msgid "{}{}"
+msgstr "{}{}"
+
+#: src/term/cmd.rs:577
+#, fuzzy
+msgid "{}: {} takes {}"
+msgstr "{}: {} sprejme {}"
+
+#: src/term/cmd.rs:626
+#, fuzzy
+msgid "offset: simplex, or MHz with a sign, e.g. +5 or -0.6"
+msgstr "offset: simplex ali MHz s predznakom, npr. +5 ali -0.6"
+
+#: src/term/cmd.rs:638
+#, fuzzy
+msgid "step: one of the radio's steps, e.g. 12.5kHz or 25kHz"
+msgstr "step: eden od korakov radia, npr. 12.5kHz ali 25kHz"
+
+#: src/term/cmd.rs:731
+#, fuzzy
+msgid "{}: no such field; help lists them"
+msgstr "{}: tega polja ni; help jih izpiše"
+
+#: src/term/cmd.rs:753
+#, fuzzy
+msgid "reverse: on or off"
+msgstr "reverse: on ali off"
+
+#: src/term/cmd.rs:771
+#, fuzzy
+msgid "{}: needs a value, e.g. {}=..."
+msgstr "{}: rabi vrednost, npr. {}=..."
+
+#: src/term/cmd.rs:813
+#, fuzzy
+msgid "zone: zone {} doesn't exist; the radio has {}"
+msgstr "zone: cona {} ne obstaja; radio jih ima {}"
+
+#: src/term/cmd.rs:822
+#, fuzzy
+msgid "squelch: global, or 0 to 9"
+msgstr "squelch: global ali 0 do 9"
+
+#: src/term/cmd.rs:888
+#, fuzzy
+msgid "ch {}: no such channel"
+msgstr "ch {}: tega kanala ni"
+
+#: src/term/cmd.rs:890
+#, fuzzy
+msgid "Channel {} is open in the radio's editor"
+msgstr "Kanal {} je odprt v urejevalniku radia"
+
+#: src/term/cmd.rs:902
+#, fuzzy
+msgid "ch: a name in quotes goes right after the number"
+msgstr "ch: ime v narekovajih pride takoj za številko"
+
+#: src/term/cmd.rs:929
+#, fuzzy
+msgid "pos: latitude,longitude, a grid square, or none"
+msgstr "pos: širina,dolžina, lokator ali none"
+
+#: src/term/cmd.rs:932
+#, fuzzy
+msgid "ch: one field at a time"
+msgstr "ch: eno polje naenkrat"
+
+#: src/term/cmd.rs:968
+#, fuzzy
+msgid "resume: radio, 1s to 10s, carrier or stop"
+msgstr "resume: radio, 1s do 10s, carrier ali stop"
+
+#: src/term/cmd.rs:975
+#, fuzzy
+msgid "{}: radio, or 1s to {}s"
+msgstr "{}: radio ali 1s do {}s"
+
+#: src/term/cmd.rs:1011
+#, fuzzy
+msgid "{}: one name per {}"
+msgstr "{}: eno ime na {}"
+
+#: src/term/cmd.rs:1013
+#, fuzzy
+msgid "{}: fields are key=value, e.g. {}"
+msgstr "{}: polja so key=value, npr. {}"
+
+#: src/term/cmd.rs:1022
+#, fuzzy
+msgid "{} {}: {}s are made in order; the radio has {}, so the next is {} {}"
+msgstr "{} {}: {} nastajajo po vrsti; radio jih ima {}, naslednja je {} {}"
+
+#: src/term/cmd.rs:1033
+#, fuzzy
+msgid "{} {}: the radio is full or busy; try again"
+msgstr "{} {}: radio je poln ali zaseden; poskusi znova"
+
+#: src/term/cmd.rs:1045
+#, fuzzy
+msgid "zone {}: its name in quotes, e.g. zone {} \"Repeaters\""
+msgstr "zone {}: ime v narekovajih, npr. zone {} \"Repetitorji\""
+
+#: src/term/cmd.rs:1051
+#, fuzzy
+msgid "zone: no field {}; they are scan, shown, distance, resume, dwell, pri1, pri2"
+msgstr "zone: polja {} ni; polja so scan, shown, distance, resume, dwell, pri1, pri2"
+
+#: src/term/cmd.rs:1084
+#, fuzzy
+msgid "preset: its name in quotes, then start and end in MHz"
+msgstr "preset: ime v narekovajih, nato začetek in konec v MHz"
+
+#: src/term/cmd.rs:1089
+#, fuzzy
+msgid "preset: the end must be above the start"
+msgstr "preset: konec mora biti nad začetkom"
+
+#: src/term/cmd.rs:1109
+#, fuzzy
+msgid "preset: no field {}; they are step, mode, bw, resume"
+msgstr "preset: polja {} ni; polja so step, mode, bw, resume"
+
+#: src/term/cmd.rs:1138
+#, fuzzy
+msgid "quick: APRS can't carry {}"
+msgstr "quick: APRS ne prenese {}"
+
+#: src/term/cmd.rs:1236
+#, fuzzy
+msgid "Dry TX goes off only on the radio"
+msgstr "Dry TX se izklopi le na radiu"
+
+#: src/term/cmd.rs:1247
+#, fuzzy
+msgid "Line commands: not in this build."
+msgstr "Vrstični ukazi: ni v tej različici."
+
+#: src/term/cmd.rs:1265
+#, fuzzy
+msgid "{} changes only on the radio"
+msgstr "{} se spremeni le na radiu"
+
+#: src/term/cmd.rs:1269
+#, fuzzy
+msgid "{} is open on the radio's menu"
+msgstr "{} je odprt v meniju radia"
+
+#: src/term/cmd.rs:1272
+#, fuzzy
+msgid "{}: {}"
+msgstr "{}: {}"
+
+#: src/term/cmd.rs:1294
+#, fuzzy
+msgid "{} can't be set yet"
+msgstr "{} še ni mogoče nastaviti"
+
+#: src/term/cmd.rs:1298
+#, fuzzy
+msgid "set needs a value, e.g. set 0 7 1 Dark"
+msgstr "set rabi vrednost, npr. set 0 7 1 Dark"
+
+#: src/term/cmd.rs:1311
+#, fuzzy
+msgid "{}: a capcode up to 2097151, or None"
+msgstr "{}: capcode do 2097151 ali None"
+
+#: src/term/cmd.rs:1319
+#, fuzzy
+msgid "{}: up to 40 characters (no #), or None"
+msgstr "{}: do 40 znakov (brez #) ali None"
+
+#: src/term/cmd.rs:1326
+#, fuzzy
+msgid "{}: a frequency in MHz, e.g. 145.495"
+msgstr "{}: frekvenca v MHz, npr. 145.495"
+
+#: src/term/cmd.rs:1341
+#, fuzzy
+msgid "{}: one or two entries like WIDE1-1,WIDE2-1 (16 characters at most), or None"
+msgstr "{}: en ali dva vnosa, npr. WIDE1-1,WIDE2-1 (največ 16 znakov), ali None"
+
+#: src/term/cmd.rs:1364
+#, fuzzy
+msgid "{}: no picture stored, {}"
+msgstr "{}: ni shranjene slike, {}"
+
+#: src/term/cmd.rs:1374
+#, fuzzy
+msgid "{}: not changed"
+msgstr "{}: ni spremenjeno"
+
+#: src/term/cmd.rs:1481
+#, fuzzy
+msgid "{}: not a setting changed from here"
+msgstr "{}: te nastavitve ni mogoče spremeniti od tu"
+
+#: src/term/cmd.rs:1567
+#, fuzzy
+msgid "sat add can't be in a load"
+msgstr "sat add ne more biti v load"
+
+#: src/term/cmd.rs:1570
+#, fuzzy
+msgid "sat del N: N as sat lists it, 1-32"
+msgstr "sat del N: N, kot ga izpiše sat, 1-32"
+
+#: src/term/cmd.rs:1572
+#, fuzzy
+msgid "No satellite at {}"
+msgstr "Ni satelita na {}"
+
+#: src/term/cmd.rs:1576
+#, fuzzy
+msgid "busy: try again"
+msgstr "zasedeno: še enkrat"
+
+#: src/term/cmd.rs:1643
+#, fuzzy
+msgid "not a TLE: catalogue number"
+msgstr "ni TLE: kataloška številka"
+
+#: src/term/cmd.rs:1643
+#, fuzzy
+msgid "not a TLE: line 1"
+msgstr "ni TLE: vrstica 1"
+
+#: src/term/cmd.rs:1646
+#, fuzzy
+msgid "not a TLE: line 1, then line 2"
+msgstr "ni TLE: vrstica 1, nato vrstica 2"
+
+#: src/term/cmd.rs:1651
+#, fuzzy
+msgid "not OMM CSV: CelesTrak's columns, NAME,ID,EPOCH,..."
+msgstr "ni OMM CSV: stolpci CelesTrak, NAME,ID,EPOCH,..."
+
+#: src/term/cmd.rs:1662
+#, fuzzy
+msgid "32 satellites held: sat del N first"
+msgstr "32 satelitov shranjenih: najprej sat del N"
+
+#: src/term/cmd.rs:1677
+#, fuzzy
+msgid "elements out of range"
+msgstr "elementi izven obsega"
+
+#: src/term/cmd.rs:1680
+#, fuzzy
+msgid "busy: paste it again"
+msgstr "zasedeno: prilepi znova"
+
+#: src/term/cmd.rs:1836
+#, fuzzy
+msgid "{} can't be in a load"
+msgstr "{} ne more biti v load"
+
+#: src/term/cmd.rs:1842
+#, fuzzy
+msgid "{}: not in this build: a bench-extra build has it"
+msgstr "{}: ni v tej različici: ima ga bench-extra različica"
+
+#: src/term/cmd.rs:1843
+#, fuzzy
+msgid "{}: no such command; help lists them"
+msgstr "{}: tega ukaza ni; help jih izpiše"
+
+#: src/term/cmd.rs:1922
+#, fuzzy
+msgid "home: channel {} doesn't exist"
+msgstr "home: kanal {} ne obstaja"
+
+#: src/term/cmd.rs:1941
+#, fuzzy
+msgid "This deletes all {} channels. To go ahead, type: clear channels {}"
+msgstr "To izbriše vseh {} kanalov. Za nadaljevanje vtipkaj: clear channels {}"
+
+#: src/term/cmd.rs:1952
+#, fuzzy
+msgid "{}: no such key; ui keys lists them"
+msgstr "{}: te tipke ni; ui keys jih izpiše"
+
+#: src/term/cmd.rs:1964
+#, fuzzy
+msgid "key: {}"
+msgstr "key: {}"
+
+#: src/term/cmd.rs:1981
+#, fuzzy
+msgid "knob: {}"
+msgstr "knob: {}"
+
+#: src/term/cmd.rs:2023
+#, fuzzy
+msgid "xb start: already running; xb stop stops it"
+msgstr "xb start: že teče; xb stop ga ustavi"
+
+#: src/term/cmd.rs:2026
+#, fuzzy
+msgid "xb start: transmitting: send it after the unkey"
+msgstr "xb start: oddaja: pošlji po koncu oddaje"
+
+#: src/term/cmd.rs:2029
+#, fuzzy
+msgid "xb start: not now: the radio shows {}"
+msgstr "xb start: ne zdaj: radio kaže {}"
+
+#: src/term/cmd.rs:2032
+#, fuzzy
+msgid "xb start: channel-only mode (PIN-5): no repeater"
+msgstr "xb start: način samo kanali (PIN-5): brez repetitorja"
+
+#: src/term/cmd.rs:2040
+#, fuzzy
+msgid "xb start: can't start: {}"
+msgstr "xb start: ni mogoče zagnati: {}"
+
+#: src/term/cmd.rs:2045
+#, fuzzy
+msgid "xb stop: the repeater isn't running"
+msgstr "xb stop: repetitor ne teče"
+
+#: src/term/cmd.rs:2050
+#, fuzzy
+msgid "xb, xb start or xb stop: the crossband repeater"
+msgstr "xb, xb start ali xb stop: crossband repetitor"
+
+#: src/term/cmd.rs:2115
+#, fuzzy
+msgid "{}: not in this build: a bench build has it"
+msgstr "{}: ni v tej različici: ima ga bench različica"
+
+#: src/term/cmd.rs:2178
+#, fuzzy
+msgid "refused: {}"
+msgstr "zavrnjeno: {}"
+
+#: src/term/cmd.rs:2704
+#, fuzzy
+msgid "gps {}: not in this build: a bench build has it"
+msgstr "gps {}: ni v tej različici: ima ga bench različica"
+
+#: src/term/cmd.rs:2705
+#, fuzzy
+msgid "gps alone: query, nmea and standby need a bench build"
+msgstr "samo gps: query, nmea in standby rabijo bench različico"
+
+#: src/term/cmd.rs:2861
+#, fuzzy
+msgid "reply: 1 to 16 bytes"
+msgstr "reply: 1 do 16 bajtov"
+
+#: src/term/cmd.rs:2865
+#, fuzzy
+msgid "si: at most 8 command bytes"
+msgstr "si: največ 8 bajtov ukaza"
+
+#: src/term/cmd.rs:3171
+#, fuzzy
+msgid "{}: not a slot word; {}"
+msgstr "{}: ni beseda za slot; {}"
+
+#: src/term/cmd.rs:3175
+#, fuzzy
+msgid "slot {}: {}"
+msgstr "slot {}: {}"
+
+#: src/term/cmd.rs:309
+#, fuzzy
+msgid "a name has no closing quote"
+msgstr "ime nima zaključnega narekovaja"
+
+#: src/term/cmd.rs:573
+#, fuzzy
+msgid ": off, 100.0, D023N, or a mode and value (ctcss 100.0, dcs-n 023, dcs-i 023)"
+msgstr ": off, 100.0, D023N ali način in vrednost (ctcss 100.0, dcs-n 023, dcs-i 023)"
+
+#: src/term/cmd.rs:853
+#, fuzzy
+msgid "zone: full (256 channels at most)"
+msgstr "zone: polna (največ 256 kanalov)"
+
+#: src/term/cmd.rs:886
+#, fuzzy
+msgid "ch: which channel, e.g. ch 12"
+msgstr "ch: kateri kanal, npr. ch 12"
+
+#: src/term/cmd.rs:897
+#, fuzzy
+msgid "ch: the RX MHz after the name"
+msgstr "ch: RX MHz za imenom"
+
+#: src/term/cmd.rs:1041
+#, fuzzy
+msgid "zone: which zone, e.g. zone 2 \"Repeaters\""
+msgstr "zone: katera cona, npr. zone 2 \"Repetitorji\""
+
+#: src/term/cmd.rs:1082
+#, fuzzy
+msgid "preset: which one, e.g. preset 1 \"2 m\" 144 148"
+msgstr "preset: kateri, npr. preset 1 \"2 m\" 144 148"
+
+#: src/term/cmd.rs:1086
+#, fuzzy
+msgid "preset: the start in MHz after the name"
+msgstr "preset: začetek v MHz za imenom"
+
+#: src/term/cmd.rs:1087
+#, fuzzy
+msgid "preset: the end in MHz after the start"
+msgstr "preset: konec v MHz za začetkom"
+
+#: src/term/cmd.rs:1119
+#, fuzzy
+msgid "quick 3 \"On my way\", quick 3 factory, or quick 3 to show it"
+msgstr "quick 3 \"Na poti sem\", quick 3 factory ali quick 3 za prikaz"
+
+#: src/term/cmd.rs:1154
+#, fuzzy
+msgid "a menu number from MENU, e.g. 0 7 1 (Theme)"
+msgstr "številka menija iz MENU, npr. 0 7 1 (Tema)"
+
+#: src/term/cmd.rs:1478
+#, fuzzy
+msgid "choices: a menu number alone, e.g. choices 0 7 1"
+msgstr "choices: le številka menija, npr. choices 0 7 1"
+
+#: src/term/cmd.rs:1564
+#, fuzzy
+msgid "sat lists them; sat add pastes a TLE or OMM CSV; sat del N deletes one"
+msgstr "sat jih izpiše; sat add prilepi TLE ali OMM CSV; sat del N izbriše enega"
+
+#: src/term/cmd.rs:1831
+#, fuzzy
+msgid "a command first; help lists them"
+msgstr "najprej ukaz; help jih izpiše"
+
+#: src/term/cmd.rs:1860
+#, fuzzy
+msgid "ui, ui keys, ui status or ui radio"
+msgstr "ui, ui keys, ui status ali ui radio"
+
+#: src/term/cmd.rs:1915
+#, fuzzy
+msgid "home: a channel number, or none"
+msgstr "home: številka kanala ali none"
+
+#: src/term/cmd.rs:1930
+#, fuzzy
+msgid "clear channels N: deletes every channel"
+msgstr "clear channels N: izbriše vse kanale"
+
+#: src/term/cmd.rs:1940
+#, fuzzy
+msgid "There are no channels to delete"
+msgstr "Ni kanalov za brisanje"
+
+#: src/term/cmd.rs:1950
+#, fuzzy
+msgid "key NAME [long|down|up]: ui keys lists the names"
+msgstr "key NAME [long|down|up]: ui keys izpiše imena"
+
+#: src/term/cmd.rs:1970
+#, fuzzy
+msgid "knob +N or -N: 1 to 20 steps, + clockwise"
+msgstr "knob +N ali -N: 1 do 20 korakov, + v smeri ure"
+
+#: src/term/cmd.rs:2075
+#, fuzzy
+msgid "acars, acars feed [N] (the first N sample frames), acars clear, acars tune FREQ|off"
+msgstr "acars, acars feed [N] (prvih N vzorčnih okvirjev), acars clear, acars tune FREQ|off"
+
+#: src/term/cmd.rs:2076
+#, fuzzy
+msgid "acars: no ACARS list here"
+msgstr "acars: tu ni seznama ACARS"
+
+#: src/term/cmd.rs:2135
+#, fuzzy
+msgid "mem32 ADDR [WORDS]: hex address, word-aligned; up to 256 words"
+msgstr "mem32 ADDR [WORDS]: hex naslov, poravnan na besedo; do 256 besed"
+
+#: src/term/cmd.rs:2135
+#, fuzzy
+msgid "mem ADDR [LEN]: hex address, up to 1024 bytes"
+msgstr "mem ADDR [LEN]: hex naslov, do 1024 bajtov"
+
+#: src/term/cmd.rs:2154
+#, fuzzy
+msgid "bk CHIP REG [VALUE] (hex; 0 VHF, 1 UHF/HF), bk CHIP dump, bk settle|save|turns|spi|rxaf|rxif|hold"
+msgstr "bk CHIP REG [VALUE] (hex; 0 VHF, 1 UHF/HF), bk CHIP dump, bk settle|save|turns|spi|rxaf|rxif|hold"
+
+#: src/term/cmd.rs:2192
+#, fuzzy
+msgid "bk rxaf [HEX|off]: REG_2B 10:8 after FM tunes (400 HPF, 200 LPF, 100 de-emph off); 9xxx: route 9"
+msgstr "bk rxaf [HEX|off]: REG_2B 10:8 po FM uglaševanju (400 HPF, 200 LPF, 100 de-emph izkl); 9xxx: pot 9"
+
+#: src/term/cmd.rs:2210
+#, fuzzy
+msgid "bk rxif [HEX|off]: REG_43 after FM tunes (14:12 IF width, 11:9 weak, 5:4 BW; 5A20: 25 kHz data)"
+msgstr "bk rxif [HEX|off]: REG_43 po FM uglaševanju (14:12 širina IF, 11:9 šibko, 5:4 BW; 5A20: 25 kHz podatki)"
+
+#: src/term/cmd.rs:2228
+#, fuzzy
+msgid "bk swap [A|B|C|off]: the slot on the other band's chip, a bench test"
+msgstr "bk swap [A|B|C|off]: slot na čipu drugega pasu, test na mizi"
+
+#: src/term/cmd.rs:2246
+#, fuzzy
+msgid "bk hold [REG VALUE|off]: hex register (not 00) and value, both chips after FM tunes; up to four"
+msgstr "bk hold [REG VALUE|off]: hex register (ne 00) in vrednost, oba čipa po FM uglaševanju; do štiri"
+
+#: src/term/cmd.rs:2274
+#, fuzzy
+msgid "pin pa15|pc12|pc9|pb8|pe1|pe4 0|1|u|d (u, d: an input with a pull), until the next path step"
+msgstr "pin pa15|pc12|pc9|pb8|pe1|pe4 0|1|u|d (u, d: vhod s pull uporom), do naslednjega koraka poti"
+
+#: src/term/cmd.rs:2296
+#, fuzzy
+msgid "dac HZ [LEVEL] (HZ 100-5000, LEVEL 1-11), or dac off"
+msgstr "dac HZ [LEVEL] (HZ 100-5000, LEVEL 1-11) ali dac off"
+
+#: src/term/cmd.rs:2323
+#, fuzzy
+msgid "synthfsk cal MS SHIFT DEV, or synthfsk MS SUB SHIFT DEV G0 G1 G2 G3: while keyed, Dry TX only"
+msgstr "synthfsk cal MS SHIFT DEV ali synthfsk MS SUB SHIFT DEV G0 G1 G2 G3: med oddajo, le Dry TX"
+
+#: src/term/cmd.rs:2356
+#, fuzzy
+msgid "meter [on|off]: receive audio levels, 50 Hz-12.5 kHz from ADC1 at 48 kHz, loudest 100 ms"
+msgstr "meter [on|off]: nivoji sprejetega zvoka, 50 Hz-12.5 kHz iz ADC1 pri 48 kHz, najglasnejših 100 ms"
+
+#: src/term/cmd.rs:2378
+#, fuzzy
+msgid "fsk [off], fsk rx|tx SPEED [N] [nocrc] [sync=HEX pre=N ptype=N inv scr base=fsk|ffsk]: SPEED 300-9600, ffsk1800, ffsk2400 or acars; tx N 1-999"
+msgstr "fsk [off], fsk rx|tx SPEED [N] [nocrc] [sync=HEX pre=N ptype=N inv scr base=fsk|ffsk]: SPEED 300-9600, ffsk1800, ffsk2400 ali acars; tx N 1-999"
+
+#: src/term/cmd.rs:2425
+#, fuzzy
+msgid "txtest 4fsk|sweep|afsk[-bk]|fsk|gmsk B|g3ruh|suite|off [voice|flat|data] [bypass] [eq|eq8] [%]"
+msgstr "txtest 4fsk|sweep|afsk[-bk]|fsk|gmsk B|g3ruh|suite|off [voice|flat|data] [bypass] [eq|eq8] [%]"
+
+#: src/term/cmd.rs:2482
+#, fuzzy
+msgid "bk save [lp|normal|ON_MS OFF_MS [HOLD_S [RECENT_S]]]: on/off 10-5000 ms, hold/recent 0-3600 s"
+msgstr "bk save [lp|normal|ON_MS OFF_MS [HOLD_S [RECENT_S]]]: on/off 10-5000 ms, hold/recent 0-3600 s"
+
+#: src/term/cmd.rs:2526
+#, fuzzy
+msgid "lcd [idle|partial|sleep on|off] [fps 0-20] [bl|keys 0-100|normal] [hz 2000-60000|normal] [dither 0-50|normal] [paint old|new] [bus] [reset]"
+msgstr "lcd [idle|partial|sleep on|off] [fps 0-20] [bl|keys 0-100|normal] [hz 2000-60000|normal] [dither 0-50|normal] [paint old|new] [bus] [reset]"
+
+#: src/term/cmd.rs:2590
+#, fuzzy
+msgid "bk turns [reset]: each slot's turns on a chip and their ms"
+msgstr "bk turns [reset]: izmene vsakega slota na čipu in njihovi ms"
+
+#: src/term/cmd.rs:2619
+#, fuzzy
+msgid "bk spi [HALF [READS]] | bk spi use RD WR: the BK4829 bus's half SCK period, 1-5 us in tenths (2.5; 5 is stock's): a test of READS rounds, or the read and write speeds set"
+msgstr "bk spi [HALF [READS]] | bk spi use RD WR: pol periode SCK vodila BK4829, 1-5 us v desetinkah (2.5; 5 je originalno): test READS krogov ali nastavitev hitrosti branja in pisanja"
+
+#: src/term/cmd.rs:2650
+#, fuzzy
+msgid "bk settle [WAKE [SLEEP]]: ms, 0 to 20 (0 is stock's, no wait); bk settle alone shows them"
+msgstr "bk settle [WAKE [SLEEP]]: ms, 0 do 20 (0 je originalno, brez čakanja); sam bk settle ju pokaže"
+
+#: src/term/cmd.rs:2670
+#, fuzzy
+msgid "rx both, rx one, or rx to ask: both band receive selects held on (a bench test)"
+msgstr "rx both, rx one ali rx za poizvedbo: oba izbora sprejema pasov vklopljena (test na mizi)"
+
+#: src/term/cmd.rs:2687
+#, fuzzy
+msgid "crash fault or crash hang: the radio restarts (a bench test of SAFE-8.1)"
+msgstr "crash fault ali crash hang: radio se znova zažene (test SAFE-8.1 na mizi)"
+
+#: src/term/cmd.rs:2715
+#, fuzzy
+msgid "gps, gps query [0|1|2|4|6] (CAS06), gps nmea off|on (CAS03), gps standby N [quiet] (1-65535 s)"
+msgstr "gps, gps query [0|1|2|4|6] (CAS06), gps nmea off|on (CAS03), gps standby N [quiet] (1-65535 s)"
+
+#: src/term/cmd.rs:2798
+#, fuzzy
+msgid "bt AT, bt AT+HELP or bt AT+WORD? (queries only); bt stat; bt baud 9600; bt pace 20 50"
+msgstr "bt AT, bt AT+HELP ali bt AT+WORD? (le poizvedbe); bt stat; bt baud 9600; bt pace 20 50"
+
+#: src/term/cmd.rs:2841
+#, fuzzy
+msgid "si BYTES... [reply N], si prop P [V]: hex; the reply starts with the status byte"
+msgstr "si BYTES... [reply N], si prop P [V]: hex; odgovor se začne s statusnim bajtom"
+
+#: src/term/cmd.rs:3044
+#, fuzzy
+msgid "Commands: type : then one of these, and Enter. A dump is made of the same lines."
+msgstr "Ukazi: vtipkaj : nato enega od teh in Enter. Dump je iz enakih vrstic."
+
+#: src/term/cmd.rs:3046
+#, fuzzy
+msgid "  set 0 7 1 Dark         a setting, by its number in the radio's menu"
+msgstr "  set 0 7 1 Dark         nastavitev, po številki v meniju radia"
+
+#: src/term/cmd.rs:3047
+#, fuzzy
+msgid "  get 0 7 1   get        one setting; every setting not at its default"
+msgstr "  get 0 7 1   get        ena nastavitev; vse, ki niso privzete"
+
+#: src/term/cmd.rs:3048
+#, fuzzy
+msgid "  choices 0 7 1          what a setting can be, one value a line; changes nothing"
+msgstr "  choices 0 7 1          možne vrednosti, ena na vrstico; nič ne spremeni"
+
+#: src/term/cmd.rs:3049
+#, fuzzy
+msgid "  ch 12                  channel 12, as its ch line"
+msgstr "  ch 12                  kanal 12, kot vrstica ch"
+
+#: src/term/cmd.rs:3050
+#, fuzzy
+msgid "  slot, slot A           the slots now; slot A 146.52 nfm high tone 100.0, slot A vfo,"
+msgstr "  slot, slot A           trenutni sloti; slot A 146.52 nfm high tone 100.0, slot A vfo,"
+
+#: src/term/cmd.rs:3051
+#, fuzzy
+msgid "                         slot B active, slot A offset off|-0.6, slot A split 446.0:"
+msgstr "                         slot B active, slot A offset off|-0.6, slot A split 446.0:"
+
+#: src/term/cmd.rs:3052
+#, fuzzy
+msgid "                         as the keys would (a channel slot: add vfo)"
+msgstr "                         kot bi tipke (slot s kanalom: dodaj vfo)"
+
+#: src/term/cmd.rs:3053
+#, fuzzy
+msgid "                         slot A sql 4, slot A step 12.5kHz: its squelch, its VFO's step"
+msgstr "                         slot A sql 4, slot A step 12.5kHz: njegov squelch, korak VFO"
+
+#: src/term/cmd.rs:3054
+#, fuzzy
+msgid "  ch 12 power high       one field: name rx offset tx mode bw tone rxtone txtone"
+msgstr "  ch 12 power high       eno polje: name rx offset tx mode bw tone rxtone txtone"
+
+#: src/term/cmd.rs:3055
+#, fuzzy
+msgid "                         power zone step squelch busy reverse skip aprs rxonly hidden priority"
+msgstr "                         power zone step squelch busy reverse skip aprs rxonly hidden priority"
+
+#: src/term/cmd.rs:3056
+#, fuzzy
+msgid "  ch 12 \"Name\" 146.52 offset=+0.6 tone=100.0 ...   a whole channel"
+msgstr "  ch 12 \"Name\" 146.52 offset=+0.6 tone=100.0 ...   cel kanal"
+
+#: src/term/cmd.rs:3057
+#, fuzzy
+msgid "  ch 12 delete           delete channel 12"
+msgstr "  ch 12 delete           izbriši kanal 12"
+
+#: src/term/cmd.rs:3058
+#, fuzzy
+msgid "  zone 2 \"Repeaters\"     a zone (made in order); fields scan shown resume ..."
+msgstr "  zone 2 \"Repeaters\"     cona (po vrsti); polja scan shown resume ..."
+
+#: src/term/cmd.rs:3059
+#, fuzzy
+msgid "  preset 1 \"2 m\" 144 148 a range preset; fields step mode bw"
+msgstr "  preset 1 \"2 m\" 144 148 profil obsega; polja step mode bw"
+
+#: src/term/cmd.rs:3060
+#, fuzzy
+msgid "  home 12   home none    the home channel"
+msgstr "  home 12   home none    domači kanal"
+
+#: src/term/cmd.rs:3061
+#, fuzzy
+msgid "  quick 3 \"On my way\"   quick message 3; quick 3 shows it, quick 3 factory resets it"
+msgstr "  quick 3 \"On my way\"   hitro sporočilo 3; quick 3 ga pokaže, quick 3 factory ponastavi"
+
+#: src/term/cmd.rs:3062
+#, fuzzy
+msgid "  dump                   everything, as these lines; save it with your terminal's log"
+msgstr "  dump                   vse, kot te vrstice; shrani z dnevnikom terminala"
+
+#: src/term/cmd.rs:3063
+#, fuzzy
+msgid "  load                   read a dump back: send the file, it ends at the line end"
+msgstr "  load                   preberi dump nazaj: pošlji datoteko, konča se na koncu vrstice"
+
+#: src/term/cmd.rs:3064
+#, fuzzy
+msgid "  sat                    the satellites; sat add pastes a TLE or OMM CSV, sat del N"
+msgstr "  sat                    sateliti; sat add prilepi TLE ali OMM CSV, sat del N"
+
+#: src/term/cmd.rs:3065
+#, fuzzy
+msgid "  clear channels N       delete every channel (N: how many there are)"
+msgstr "  clear channels N       izbriši vse kanale (N: koliko jih je)"
+
+#: src/term/cmd.rs:3066
+#, fuzzy
+msgid "  gps                    the GPS module's last GGA sentence, its age and heights"
+msgstr "  gps                    zadnji GGA stavek GPS modula, starost in višine"
+
+#: src/term/cmd.rs:3067
+#, fuzzy
+msgid "  xb   xb start  xb stop the crossband repeater: its state; start it as its # does; stop it"
+msgstr "  xb   xb start  xb stop crossband repetitor: stanje; zaženi kot njegov #; ustavi"
+
+#: src/term/cmd.rs:3073
+#, fuzzy
+msgid "Bench builds only (bring-up, tx-bench; hex addresses, registers and values; Esc stops):"
+msgstr "Samo bench različice (bring-up, tx-bench; hex naslovi, registri in vrednosti; Esc ustavi):"
+
+#: src/term/cmd.rs:3074
+#, fuzzy
+msgid "  mem 20000000 64        bytes of MCU memory (flash, RAM)"
+msgstr "  mem 20000000 64        bajti pomnilnika MCU (flash, RAM)"
+
+#: src/term/cmd.rs:3075
+#, fuzzy
+msgid "  mem32 40010808 4       32-bit words: use this for peripheral registers"
+msgstr "  mem32 40010808 4       32-bitne besede: za registre periferije"
+
+#: src/term/cmd.rs:3076
+#, fuzzy
+msgid "  gpio                   ports A to E: input and output bits, 15 to 0"
+msgstr "  gpio                   vrata A do E: vhodni in izhodni biti, 15 do 0"
+
+#: src/term/cmd.rs:3077
+#, fuzzy
+msgid "  bk 0 30   bk 0 dump    a BK4829 register, or all of them (0 VHF, 1 UHF/HF)"
+msgstr "  bk 0 30   bk 0 dump    register BK4829 ali vsi (0 VHF, 1 UHF/HF)"
+
+#: src/term/cmd.rs:3078
+#, fuzzy
+msgid "  bk 1 47 6142           write one, then read it back (no TX/PA bits, no GPIO)"
+msgstr "  bk 1 47 6142           zapiši enega, nato ga preberi (brez TX/PA bitov, brez GPIO)"
+
+#: src/term/cmd.rs:3079
+#, fuzzy
+msgid "  si 10 00   si prop 4001 [0003]   an SI4732 command; get or set a property"
+msgstr "  si 10 00   si prop 4001 [0003]   ukaz SI4732; beri ali nastavi lastnost"
+
+#: src/term/cmd.rs:3080
+#, fuzzy
+msgid "  bt AT+VERS?            ask the Bluetooth module (AT, AT+HELP, AT+WORD? only)"
+msgstr "  bt AT+VERS?            vprašaj Bluetooth modul (le AT, AT+HELP, AT+WORD?)"
+
+#. the RM-08's wording (its own key names)
+#: src/term/cmd.rs:3080
+#, fuzzy
+msgctxt "rm08"
+msgid "  bt   bt list   bt ver  the Bluetooth module: its state, devices found, version"
+msgstr "  bt   bt list   bt ver  Bluetooth modul: stanje, najdene naprave, različica"
+
+#: src/term/cmd.rs:3081
+#, fuzzy
+msgid "  bt stat, bt baud N     USART1's byte and error counts; its rate (the MCU's side)"
+msgstr "  bt stat, bt baud N     števci bajtov in napak USART1; hitrost (stran MCU)"
+
+#. the RM-08's wording (its own key names)
+#: src/term/cmd.rs:3081
+#, fuzzy
+msgctxt "rm08"
+msgid "  bt search   bt stop   search for devices (30 s); stop searching"
+msgstr "  bt search   bt stop   išči naprave (30 s); ustavi iskanje"
+
+#: src/term/cmd.rs:3082
+#, fuzzy
+msgid "  bt pace B G            Bluetooth sends B-byte bursts G ms apart (RAM only)"
+msgstr "  bt pace B G            Bluetooth pošilja izbruhe po B bajtov z razmikom G ms (le RAM)"
+
+#. the RM-08's wording (its own key names)
+#: src/term/cmd.rs:3082
+#, fuzzy
+msgctxt "rm08"
+msgid "  bt conn N   bt disc   bt role emitter|receiver   connect, disconnect, role"
+msgstr "  bt conn N   bt disc   bt role emitter|receiver   poveži, prekini, vloga"
+
+#: src/term/cmd.rs:3083
+#, fuzzy
+msgid "  rx both   rx one       bench test: VHF and UHF receive selects both on, or one"
+msgstr "  rx both   rx one       test na mizi: izbora sprejema VHF in UHF oba vkl ali eden"
+
+#: src/term/cmd.rs:3084
+#, fuzzy
+msgid "  crash fault|hang       bench test: the radio restarts and says so (SAFE-8.1)"
+msgstr "  crash fault|hang       test na mizi: radio se znova zažene in to javi (SAFE-8.1)"
+
+#: src/term/cmd.rs:3085
+#, fuzzy
+msgid "  bk settle 2 1          bench test: BK4829 wake and sleep waits, ms (0 stock's)"
+msgstr "  bk settle 2 1          test na mizi: čakanji BK4829 ob bujenju in spanju, ms (0 originalno)"
+
+#: src/term/cmd.rs:3086
+#, fuzzy
+msgid "  gps query [0|1|2|4|6]  ask the GPS module (CAS06: 0 firmware, 1 hardware, 6 chip)"
+msgstr "  gps query [0|1|2|4|6]  vprašaj GPS modul (CAS06: 0 firmware, 1 strojna oprema, 6 čip)"
+
+#: src/term/cmd.rs:3087
+#, fuzzy
+msgid "  gps nmea off   on      bench test: CAS03, all NMEA off (RAM only); on: Ferrite's set"
+msgstr "  gps nmea off   on      test na mizi: CAS03, vse NMEA izkl (le RAM); on: Ferritov nabor"
+
+#: src/term/cmd.rs:3088
+#, fuzzy
+msgid "  gps standby 60         bench test: CAS12, the module asleep 60 s (cable log)"
+msgstr "  gps standby 60         test na mizi: CAS12, modul spi 60 s (dnevnik kabla)"
+
+#: src/term/cmd.rs:3089
+#, fuzzy
+msgid "  gps standby 60 quiet   bench test: NMEA off, CAS12; NMEA on after the wake or 63 s"
+msgstr "  gps standby 60 quiet   test na mizi: NMEA izkl, CAS12; NMEA vkl po bujenju ali 63 s"
+
+#: src/term/cmd.rs:3090
+#, fuzzy
+msgid "  mic                    bench test: 32 ms of the mic tap (PA0) at 8 kHz, summed up"
+msgstr "  mic                    test na mizi: 32 ms odcepa mikrofona (PA0) pri 8 kHz, povzeto"
+
+#: src/term/cmd.rs:3091
+#, fuzzy
+msgid "  txtest 4fsk|sweep|afsk [voice|flat|data] [10-150]   bench test: that signal"
+msgstr "  txtest 4fsk|sweep|afsk [voice|flat|data] [10-150]   test na mizi: ta signal"
+
+#: src/term/cmd.rs:3092
+#, fuzzy
+msgid "                         at that % on the next PTT key-up until release (tx builds)"
+msgstr "                         pri tem % ob naslednjem PTT do spusta (tx različice)"
+
+#: src/term/cmd.rs:3093
+#, fuzzy
+msgid "  txtest afsk-bk [10-150]  the same AFSK flags from the BK4829's tone generator"
+msgstr "  txtest afsk-bk [10-150]  iste AFSK zastavice iz tonskega generatorja BK4829"
+
+#: src/term/cmd.rs:3094
+#, fuzzy
+msgid "  txtest fsk 2400 [rc]   PRBS9 NRZ at 300-9600 Bd, +-3 kHz; gmsk 4800: BT 0.5, h 0.5"
+msgstr "  txtest fsk 2400 [rc]   PRBS9 NRZ pri 300-9600 Bd, +-3 kHz; gmsk 4800: BT 0.5, h 0.5"
+
+#: src/term/cmd.rs:3095
+#, fuzzy
+msgid "  txtest g3ruh           9600 Bd packet's scrambled NRZ (txdata.py counts the errors)"
+msgstr "  txtest g3ruh           skremblani NRZ paketa 9600 Bd (txdata.py šteje napake)"
+
+#: src/term/cmd.rs:3096
+#, fuzzy
+msgid "  txtest sweep data bypass eq   REG_47 bypass, limiter off; eq flat to 5 kHz, eq8 8 kHz"
+msgstr "  txtest sweep data bypass eq   REG_47 bypass, omejevalnik izkl; eq ravno do 5 kHz, eq8 8 kHz"
+
+#: src/term/cmd.rs:3097
+#, fuzzy
+msgid "  txtest suite           every transmit test in one key-up, 60 s (sdrsuite.py)"
+msgstr "  txtest suite           vsi testi oddaje v eni oddaji, 60 s (sdrsuite.py)"
+
+#: src/term/cmd.rs:3098
+#, fuzzy
+msgid "  bk rxaf 700   bk rxaf off   bench test: REG_2B 10:8 after every FM tune (RX filters)"
+msgstr "  bk rxaf 700   bk rxaf off   test na mizi: REG_2B 10:8 po vsakem FM uglaševanju (RX filtri)"
+
+#: src/term/cmd.rs:3099
+#, fuzzy
+msgid "  bk rxif 5A20  bk rxif off   bench test: REG_43 after every FM tune (RX IF width)"
+msgstr "  bk rxif 5A20  bk rxif off   test na mizi: REG_43 po vsakem FM uglaševanju (RX širina IF)"
+
+#: src/term/cmd.rs:3100
+#, fuzzy
+msgid "  bk hold 73 4692   bk hold off   bench test: up to 4 registers after every FM tune"
+msgstr "  bk hold 73 4692   bk hold off   test na mizi: do 4 registri po vsakem FM uglaševanju"
+
+#: src/term/cmd.rs:3101
+#, fuzzy
+msgid "  meter on       meter        bench test: RX audio levels 50 Hz-12.5 kHz at 48 kHz"
+msgstr "  meter on       meter        test na mizi: RX nivoji zvoka 50 Hz-12.5 kHz pri 48 kHz"
+
+#: src/term/cmd.rs:3102
+#, fuzzy
+msgid "  acars feed [N]         the ACARS list: N sample messages heard now; acars clear; acars"
+msgstr "  acars feed [N]         seznam ACARS: N vzorčnih sporočil, kot da so slišana zdaj; acars clear; acars"
+
+#: src/term/cmd.rs:3107
+#, fuzzy
+msgid "  synthfsk 3000 4 2400 1290 10 40 70 100   bench test while keyed: 4FSK from tone 1's gain"
+msgstr "  synthfsk 3000 4 2400 1290 10 40 70 100   test na mizi med oddajo: 4FSK iz ojačanja tona 1"
+
+#: src/term/cmd.rs:3108
+#, fuzzy
+msgid "  fsk rx 2400 [nocrc]    bench test: the BK4829's FSK modem on the active slot; fsk, fsk off"
+msgstr "  fsk rx 2400 [nocrc]    test na mizi: FSK modem BK4829 na aktivnem slotu; fsk, fsk off"
+
+#: src/term/cmd.rs:3109
+#, fuzzy
+msgid "  fsk tx 2400 20         20 test frames at the next PTT key-up (Dry TX only; ffsk1800 ...)"
+msgstr "  fsk tx 2400 20         20 testnih okvirjev ob naslednjem PTT (le Dry TX; ffsk1800 ...)"
+
+#: src/term/cmd.rs:3114
+#, fuzzy
+msgid "  The radio's own logic may rewrite a register you set (a tune, Battery Save)."
+msgstr "  Logika radia lahko prepiše nastavljen register (uglaševanje, Varčevanje baterije)."
+
+#: src/term/cmd.rs:3120
+#, fuzzy
+msgid "Bench commands: mem mem32 gpio bk si bt rx mic txtest fsk, gps query|nmea|standby:"
+msgstr "Bench ukazi: mem mem32 gpio bk si bt rx mic txtest fsk, gps query|nmea|standby:"
+
+#: src/term/cmd.rs:3121
+#, fuzzy
+msgid "  not in this build; a bench build (bring-up, tx-bench) has them."
+msgstr "  niso v tej različici; ima jih bench različica (bring-up, tx-bench)."
+
+#: src/term/cmd.rs:3130
+#, fuzzy
+msgid "slot A|B|C [vfo] [FREQ] [MODE] [POWER] [tone T] [offset N] [split TX] [sql N] [step S] [active]"
+msgstr "slot A|B|C [vfo] [FREQ] [MODE] [POWER] [tone T] [offset N] [split TX] [sql N] [step S] [active]"
+
+#: src/term/cmd.rs:3155
+#, fuzzy
+msgid "offset: off, or MHz with a sign, e.g. -0.6"
+msgstr "offset: off ali MHz s predznakom, npr. -0.6"
+
+#: src/term/cmd.rs:3158
+#, fuzzy
+msgid "sql: 0 to 9"
+msgstr "sql: 0 do 9"
+
+#: src/term/cmd.rs:3164
+#, fuzzy
+msgid "step: one of the radio's steps, e.g. 12.5kHz"
+msgstr "step: eden od korakov radia, npr. 12.5kHz"
+
+#: src/term/cmd.rs:3167
+#, fuzzy
+msgid "split: the TX frequency in MHz"
+msgstr "split: TX frekvenca v MHz"
+
+#: src/term/line.rs:508
+msgid ""
+"Paste satellites: a TLE (name, line 1, line 2) or OMM CSV lines. One with a catalogue number\r\n"
+"held gets the new elements; another is added. It ends at \"end\" or Ctrl-D; Ctrl-C stops.\r\n"
+"\r\n"
+msgstr ""
+
+#: src/term/line.rs:510
+msgid ""
+"Load: send the dump now. A bad line is skipped and named. It ends at \"end\" or Ctrl-D;\r\n"
+"Ctrl-C stops. Use XON/XOFF flow control, or a short delay per line.\r\n"
+"\r\n"
+msgstr ""
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:21
+#, fuzzy
+msgid "Headsets and speakers: search, connect, volume."
+msgstr "Slušalke in zvočniki: iskanje, povezava, glasnost."
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:28
+#, fuzzy
+msgid "The Bluetooth module on or off (also 0 9 2 1)."
+msgstr "Bluetooth modul vkl ali izkl (tudi 0 9 2 1)."
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:29
+#, fuzzy
+msgid "Search, then Push on a device to connect."
+msgstr "Išči, nato Push na napravi za povezavo."
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:30
+#, fuzzy
+msgid "Devices connected before: connect or forget."
+msgstr "Prej povezane naprave: poveži ali pozabi."
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:31
+#, fuzzy
+msgid "Drop the connected headset or speaker."
+msgstr "Prekini povezane slušalke ali zvočnik."
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:32
+#, fuzzy
+msgid "The headset's level: 1 to 5."
+msgstr "Nivo slušalk: 1 do 5."
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:33
+#, fuzzy
+msgid "The headset mic's level: 1 to 6."
+msgstr "Nivo mikrofona slušalk: 1 do 6."
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:34
+#, fuzzy
+msgid "One at a time: a phone or PC app, or a headset or speaker."
+msgstr "Eno naenkrat: aplikacija na telefonu ali PC ali slušalke oz. zvočnik."
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:35
+#, fuzzy
+msgid "On: a connected headset's PTT button transmits."
+msgstr "Vkl: gumb PTT povezanih slušalk oddaja."

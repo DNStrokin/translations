@@ -1,0 +1,25 @@
+code	language	script	fonts	maintainer
+fr	French	Latin	Latin-1 + œ	
+es	Spanish	Latin	Latin-1	soyjulius
+de	German	Latin	Latin-1	
+it	Italian	Latin	Latin-1	
+pt_BR	Portuguese (Brazil)	Latin	Latin-1	mlapidusas
+pt_PT	Portuguese (Portugal)	Latin	Latin-1	
+nl	Dutch	Latin	Latin-1	fgel
+pl	Polish	Latin	Latin Extended-A	
+cs	Czech	Latin	Latin Extended-A	
+sk	Slovak	Latin	Latin Extended-A	
+sl	Slovenian	Latin	Latin Extended-A	
+hr	Croatian	Latin	Latin Extended-A	
+hu	Hungarian	Latin	Latin Extended-A	
+ro	Romanian	Latin	Latin Extended-A/B (ș ț)	
+sv	Swedish	Latin	Latin-1	
+da	Danish	Latin	Latin-1	
+nb	Norwegian Bokmål	Latin	Latin-1	
+fi	Finnish	Latin	Latin-1	
+tr	Turkish	Latin	Latin Extended-A	
+el	Greek	Greek	waits for fonts	
+ru	Russian	Cyrillic	waits for fonts	
+uk	Ukrainian	Cyrillic	waits for fonts	
+ja	Japanese	Kana and kanji	waits for fonts	
+ko	Korean	Hangul	waits for fonts	

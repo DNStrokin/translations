@@ -1,0 +1,4149 @@
+# Ferrite radio texts: Greek.
+# Drafts are marked fuzzy until a native speaker reviews them.
+msgid ""
+msgstr ""
+"Project-Id-Version: Ferrite radio\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Max-Bytes: 255\n"
+
+#: src/aprs.rs:936
+#, fuzzy
+msgid "slot C restored"
+msgstr "slot C επανήλθε"
+
+#: src/aprs.rs:1201
+#, fuzzy
+msgid "restored"
+msgstr "επανήλθε"
+
+#: src/link.rs:1319
+#, fuzzy
+msgid "receive-only build: no transmit"
+msgstr "έκδοση μόνο λήψης: χωρίς TX"
+
+#: src/link.rs:1323
+#, fuzzy
+msgid "KISS on: one engine at a time"
+msgstr "KISS ενεργό: μία μηχανή τη φορά"
+
+#: src/link.rs:1326
+#, fuzzy
+msgid "Hybrid mode off: subscribe to frames first"
+msgstr "Hybrid ανενεργό: πρώτα εγγραφή σε πλαίσια"
+
+#: src/link.rs:1331
+#, fuzzy
+msgid "Low Power Mode: nothing is sent"
+msgstr "Λειτ. Χαμηλής Ισχύος: δεν στέλνεται τίποτα"
+
+#: src/link.rs:2209
+#, fuzzy
+msgid "name: printable ASCII only"
+msgstr "όνομα: μόνο εκτυπώσιμοι ASCII"
+
+#: src/link.rs:2212
+#, fuzzy
+msgid "zone: no such zone"
+msgstr "zone: δεν υπάρχει ζώνη"
+
+#: src/link.rs:2222
+#, fuzzy
+msgid "mode or step out of range"
+msgstr "mode ή βήμα εκτός ορίων"
+
+#: src/link.rs:2245
+#, fuzzy
+msgid "position: latitude -90 to 90, longitude -180 to 180"
+msgstr "θέση: πλάτος -90 έως 90, μήκος -180 έως 180"
+
+#: src/link.rs:2269
+#, fuzzy
+msgid "name: 1 to 16 printable characters"
+msgstr "όνομα: 1 έως 16 εκτυπώσιμοι χαρ."
+
+#: src/link.rs:2271
+#, fuzzy
+msgid "resume out of range"
+msgstr "συνέχιση εκτός ορίων"
+
+#: src/link.rs:2275
+#, fuzzy
+msgid "priority channel out of range"
+msgstr "κανάλι προτεραιότητας εκτός ορίων"
+
+#: src/link.rs:2297
+#, fuzzy
+msgid "start and end: 18 to 1300 MHz, end above start"
+msgstr "αρχή και τέλος: 18-1300 MHz, τέλος > αρχή"
+
+#: src/link.rs:2300
+#, fuzzy
+msgid "step or mode out of range"
+msgstr "βήμα ή mode εκτός ορίων"
+
+#: src/link.rs:2316
+#, fuzzy
+msgid "callsign: capitals, digits and -, 3 to 9"
+msgstr "διακριτικό: κεφαλαία, ψηφία και -, 3 έως 9"
+
+#: src/link.rs:2330
+#, fuzzy
+msgid "1016 contacts"
+msgstr "1016 επαφές"
+
+#: src/link/lists.rs:201
+#, fuzzy
+msgid "quick message: up to 67 printable characters, no | ~ {"
+msgstr "γρήγορο μήνυμα: έως 67 εκτυπώσιμοι χαρ., όχι | ~ {"
+
+#: src/link/lists.rs:222
+#, fuzzy
+msgid "source: 0 marked, 1 APRS, 2 link, 3 grid"
+msgstr "πηγή: 0 σημειωμένο, 1 APRS, 2 σύνδεση, 3 grid"
+
+#: src/link/lists.rs:225
+#, fuzzy
+msgid "2032 waypoints"
+msgstr "2032 σημεία"
+
+#: src/link/lists.rs:240
+#, fuzzy
+msgid "symbols: 1 to 16 of 0-9 A-D * #"
+msgstr "σύμβολα: 1 έως 16 από 0-9 A-D * #"
+
+#: src/link/lists.rs:241
+#, fuzzy
+msgid "name: up to 10 printable characters"
+msgstr "όνομα: έως 10 εκτυπώσιμοι χαρ."
+
+#: src/link/lists.rs:267
+#, fuzzy
+msgid "capcode: named already"
+msgstr "capcode: έχει ήδη όνομα"
+
+#: src/link/lists.rs:283
+#, fuzzy
+msgid "48 skipped frequencies at most"
+msgstr "έως 48 παραλειπόμενες συχνότητες"
+
+#: src/link/lists.rs:287
+#, fuzzy
+msgid "skip: within the range's start and end"
+msgstr "skip: μέσα στην αρχή και το τέλος"
+
+#: src/link/lists.rs:290
+#, fuzzy
+msgid "skip: each frequency once"
+msgstr "skip: κάθε συχνότητα μία φορά"
+
+#: src/link/scope.rs:79
+#, fuzzy
+msgid "the scope is on the other port"
+msgstr "το scope είναι στην άλλη θύρα"
+
+#: src/link/scope.rs:82
+#, fuzzy
+msgid "transmitting: no scope while keyed"
+msgstr "εκπομπή: χωρίς scope σε TX"
+
+#: src/link/scope.rs:85
+#, fuzzy
+msgid "channel-only mode: no scope (PIN-5)"
+msgstr "μόνο κανάλια: χωρίς scope (PIN-5)"
+
+#: src/link/scope.rs:90
+#, fuzzy
+msgid "Low Power Mode: no scope (PWR-24.4)"
+msgstr "Χαμηλή Ισχύς: χωρίς scope (PWR-24.4)"
+
+#: src/link/scope.rs:93
+#, fuzzy
+msgid "a scan is running: stop the scan first"
+msgstr "σάρωση σε εξέλιξη: σταμάτα την πρώτα"
+
+#: src/link/scope.rs:96
+#, fuzzy
+msgid "another mode has the receiver: leave it first"
+msgstr "άλλη λειτουργία έχει τον δέκτη: βγες πρώτα"
+
+#: src/link/scope.rs:100
+#, fuzzy
+msgid "the radio is in a menu: home first"
+msgstr "ο πομποδέκτης είναι σε μενού: πρώτα αρχική"
+
+#: src/link/scope.rs:103
+#, fuzzy
+msgid "centre: 18-630 or 756-1300 MHz"
+msgstr "κέντρο: 18-630 ή 756-1300 MHz"
+
+#: src/link/scope.rs:108
+#, fuzzy
+msgid "step: a tuning step from 5 kHz"
+msgstr "βήμα: βήμα συντονισμού από 5 kHz"
+
+#: src/link/scope.rs:112
+#, fuzzy
+msgid "bars: 30, 60, 120 or 240"
+msgstr "μπάρες: 30, 60, 120 ή 240"
+
+#: src/link/scope.rs:140
+#, fuzzy
+msgid "opened over the link"
+msgstr "άνοιξε μέσω σύνδεσης"
+
+#: src/link/sub.rs:180
+#, fuzzy
+msgid "Hybrid mode is on the other port"
+msgstr "Το Hybrid είναι στην άλλη θύρα"
+
+#: src/link/sub.rs:724
+#, fuzzy
+msgid "No callsign: MENU 0 8 6 1"
+msgstr "Χωρίς διακριτικό: MENU 0 8 6 1"
+
+#: src/link/sub.rs:727
+#, fuzzy
+msgid "Callsign over 6: APRS can't carry it"
+msgstr "Διακριτικό >6: το APRS δεν το χωράει"
+
+#: src/link/sub.rs:734
+#, fuzzy
+msgid "to: 1-9 capitals, digits and -"
+msgstr "προς: 1-9 κεφαλαία, ψηφία και -"
+
+#: src/link/sub.rs:737
+#, fuzzy
+msgid "message: 1-67 printable characters, no | ~ {"
+msgstr "μήνυμα: 1-67 εκτυπώσιμοι χαρ., όχι | ~ {"
+
+#: src/link/sub.rs:854
+#, fuzzy
+msgid "custom path: one or two entries like WIDE2-2"
+msgstr "δική διαδρομή: μία ή δύο, π.χ. WIDE2-2"
+
+#: src/link/sub.rs:867
+#, fuzzy
+msgid "message sound or symbol out of range"
+msgstr "ήχος μηνύματος ή σύμβολο εκτός ορίων"
+
+#: src/link/sub.rs:870
+#, fuzzy
+msgid "TX delay: 10-100 (in 10 ms); Deviation: 0-2"
+msgstr "TX delay: 10-100 (ανά 10 ms); Απόκλιση: 0-2"
+
+#: src/link/sub.rs:873
+#, fuzzy
+msgid "comment: up to 40 characters"
+msgstr "σχόλιο: έως 40 χαρακτήρες"
+
+#: src/link/sub.rs:876
+#, fuzzy
+msgid "ambiguity, Mic-E or telemetry out of range"
+msgstr "ασάφεια, Mic-E ή τηλεμετρία εκτός ορίων"
+
+#: src/link/sub.rs:887
+#, fuzzy
+msgid "smart beaconing: preset 0-3; each value in range, the slow speed under the fast"
+msgstr "smart beaconing: προεπιλογή 0-3; κάθε τιμή εντός ορίων, η αργή ταχύτητα κάτω από τη γρήγορη"
+
+#: src/link/sub.rs:895
+#, fuzzy
+msgid "message retries: 0-4"
+msgstr "επαναλήψεις μηνύματος: 0-4"
+
+#: src/link/sub.rs:901
+#, fuzzy
+msgid "text rate: 0-3 (all, every 2nd, 4th or 8th)"
+msgstr "ρυθμός κειμένου: 0-3 (όλα, κάθε 2ο, 4ο ή 8ο)"
+
+#: src/link/sub.rs:914
+#, fuzzy
+msgid "auto reply: on/off and a delay of 0-3"
+msgstr "αυτόμ. απάντηση: on/off και καθυστέρηση 0-3"
+
+#: src/link/sub.rs:917
+#, fuzzy
+msgid "auto reply to: capitals, digits, - and *, up to 9"
+msgstr "αυτόμ. απάντηση σε: κεφαλαία, ψηφία, - και *, έως 9"
+
+#: src/link/sub.rs:920
+#, fuzzy
+msgid "auto reply: up to 45 printable characters"
+msgstr "αυτόμ. απάντηση: έως 45 εκτυπώσιμοι χαρ."
+
+#: src/link/sub.rs:932
+#, fuzzy
+msgid "frequency: APRS takes 64-300 or 430-440 MHz"
+msgstr "συχνότητα: APRS 64-300 ή 430-440 MHz"
+
+#: src/link/sub.rs:939
+#, fuzzy
+msgid "beacon mode out of range"
+msgstr "λειτουργία beacon εκτός ορίων"
+
+#: src/link/sub.rs:942
+#, fuzzy
+msgid "power or beacon after voice out of range"
+msgstr "ισχύς ή beacon μετά τη φωνή εκτός ορίων"
+
+#: src/link/sub.rs:945
+#, fuzzy
+msgid "path: none, WIDE1-1, WIDE1-1,WIDE2-1, APRSAT, ARISS, or custom once set"
+msgstr "διαδρομή: none, WIDE1-1, WIDE1-1,WIDE2-1, APRSAT, ARISS, ή δική αν οριστεί"
+
+#: src/link/sub.rs:948
+#, fuzzy
+msgid "digipeater out of range"
+msgstr "digipeater εκτός ορίων"
+
+#: src/link/sub.rs:951
+#, fuzzy
+msgid "SSID: 0-15"
+msgstr "SSID: 0-15"
+
+#: src/link/sub.rs:954
+#, fuzzy
+msgid "FX.25: 0 (off), 16, 32 or 64 check bytes"
+msgstr "FX.25: 0 (off), 16, 32 ή 64 bytes ελέγχου"
+
+#: src/local.rs:213
+#, fuzzy
+msgid "no position"
+msgstr "χωρίς θέση"
+
+#: src/local.rs:215
+#, fuzzy
+msgid "no channels in range"
+msgstr "κανένα κανάλι εντός"
+
+#: src/screens/advanced.rs:46
+#, fuzzy
+msgid "Watch, resume, priority, ranges, skips."
+msgstr "Watch, συνέχιση, προτεραιότητα, εύρη, skip."
+
+#: src/screens/advanced.rs:47
+#, fuzzy
+msgid "Browse channels and zones, add a repeater."
+msgstr "Κανάλια και ζώνες, προσθήκη αναμεταδότη."
+
+#: src/screens/advanced.rs:48
+#, fuzzy
+msgid "FM, scope, counter, HF, crossband, tones, ACARS."
+msgstr "FM, scope, μετρητής, HF, crossband, τόνοι, ACARS."
+
+#: src/screens/advanced.rs:49
+#, fuzzy
+msgid "Event log, pagers, DTMF, weather alerts."
+msgstr "Αρχείο, pagers, DTMF, ειδοπ. καιρού."
+
+#: src/screens/advanced.rs:50
+#, fuzzy
+msgid "Heard, messages, beacons, your station."
+msgstr "Ακούστηκαν, μηνύματα, beacon, σταθμός σου."
+
+#: src/screens/advanced.rs:51
+#, fuzzy
+msgid "GPS, position, units, time zone, clock."
+msgstr "GPS, θέση, μονάδες, ζώνη ώρας, ρολόι."
+
+#: src/screens/advanced.rs:52
+#, fuzzy
+msgid "Theme, layout, backlight, sounds, power."
+msgstr "Θέμα, διάταξη, φωτισμός, ήχοι, ισχύς."
+
+#: src/screens/advanced.rs:53
+#, fuzzy
+msgid "Timeout, VOX, mic gain, DTMF, callsign, ID."
+msgstr "Timeout, VOX, ενίσχ. μικ., DTMF, διακριτικό, ID."
+
+#: src/screens/advanced.rs:54
+#, fuzzy
+msgid "Keys, links, PIN, region, receiver, reset."
+msgstr "Πλήκτρα, συνδέσεις, PIN, περιοχή, δέκτης, reset."
+
+#: src/screens/autoreply.rs:108
+#, fuzzy
+msgid "On, but no message yet: nothing is sent."
+msgstr "Ενεργό, χωρίς μήνυμα: δεν στέλνεται τίποτα."
+
+#: src/screens/autoreply.rs:110
+#, fuzzy
+msgid "One reply per station, then none for 30 min."
+msgstr "Μία απάντηση ανά σταθμό, μετά καμία για 30 λ."
+
+#: src/screens/browse.rs:49
+#, fuzzy
+msgid "Its settings, in place on the active slot"
+msgstr "Οι ρυθμίσεις του, επί τόπου στο ενεργό slot"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/browse.rs:49
+#, fuzzy
+msgctxt "rm08"
+msgid "Its settings, on the active slot"
+msgstr "Οι ρυθμίσεις του, στο ενεργό slot"
+
+#: src/screens/browse.rs:50
+#, fuzzy
+msgid "Up to 16 characters"
+msgstr "Έως 16 χαρακτήρες"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/browse.rs:50
+#, fuzzy
+msgctxt "rm08"
+msgid "Up to 16 letters"
+msgstr "Έως 16 γράμματα"
+
+#: src/screens/browse.rs:51
+#, fuzzy
+msgid "To another zone, or none"
+msgstr "Σε άλλη ζώνη, ή σε καμία"
+
+#: src/screens/browse.rs:52
+#, fuzzy
+msgid "Changes its place in its zone"
+msgstr "Αλλάζει θέση στη ζώνη του"
+
+#: src/screens/browse.rs:53
+#, fuzzy
+msgid "The active slot goes to this channel"
+msgstr "Το ενεργό slot πάει σε αυτό το κανάλι"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/browse.rs:53
+#, fuzzy
+msgctxt "rm08"
+msgid "The active slot goes to it"
+msgstr "Το ενεργό slot πάει σε αυτό"
+
+#: src/screens/browse.rs:54
+#, fuzzy
+msgid "Left out of every scan"
+msgstr "Εκτός κάθε σάρωσης"
+
+#: src/screens/browse.rs:55
+#, fuzzy
+msgid "Out of the lists; still there by number"
+msgstr "Εκτός λιστών· υπάρχει με αριθμό"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/browse.rs:55
+#, fuzzy
+msgctxt "rm08"
+msgid "Out of lists; kept by number"
+msgstr "Εκτός λιστών· με αριθμό"
+
+#: src/screens/browse.rs:56
+#, fuzzy
+msgid "Asks first"
+msgstr "Ρωτά πρώτα"
+
+#: src/screens/browse.rs:332
+#, fuzzy
+msgid "back in scans"
+msgstr "ξανά σε σάρωση"
+
+#: src/screens/browse.rs:332
+#, fuzzy
+msgid "skipped in scans"
+msgstr "παραλείπεται"
+
+#: src/screens/browse.rs:339
+#, fuzzy
+msgid "hidden in lists"
+msgstr "κρυφό σε λίστες"
+
+#: src/screens/browse.rs:339
+#, fuzzy
+msgid "shown in lists"
+msgstr "ορατό σε λίστες"
+
+#: src/screens/browse.rs:354
+#, fuzzy
+msgid "256 channels at most"
+msgstr "έως 256 κανάλια"
+
+#: src/screens/browse.rs:455
+#, fuzzy
+msgid "pick A or B"
+msgstr "διάλεξε A ή B"
+
+#: src/ui/rm08/browse.rs:170
+#, fuzzy
+msgid "A zone's channels, by number"
+msgstr "Κανάλια ζώνης, με αριθμό"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/browse.rs:170
+#, fuzzy
+msgctxt "rm08"
+msgid "A zone's channels in order"
+msgstr "Κανάλια ζώνης, με σειρά"
+
+#: src/ui/rm08/browse.rs:172
+#, fuzzy
+msgid "Every channel, zoned or not"
+msgstr "Όλα τα κανάλια, με ή χωρίς ζώνη"
+
+#: src/ui/rm08/browse.rs:173
+#, fuzzy
+msgid "Channels heard lately, from the event log"
+msgstr "Κανάλια που ακούστηκαν, από το αρχείο"
+
+#: src/ui/rm08/browse.rs:174
+#, fuzzy
+msgid "Channels with a position, nearest first"
+msgstr "Κανάλια με θέση, πλησιέστερα πρώτα"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/browse.rs:174
+#, fuzzy
+msgctxt "rm08"
+msgid "Channels with a place, nearest first"
+msgstr "Κανάλια με θέση, πλησιέστερα πρώτα"
+
+#: src/ui/rm08/browse.rs:175
+#, fuzzy
+msgid "Saved FM stations: the FM screen's OK"
+msgstr "Σταθμοί FM: OK στην οθόνη FM"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/browse.rs:175
+#, fuzzy
+msgctxt "rm08"
+msgid "FM stations saved with Push or MENU on the FM screen"
+msgstr "Σταθμοί FM σωσμένοι με Push ή MENU στην οθόνη FM"
+
+#: src/ui/rm08/browse.rs:176
+#, fuzzy
+msgid "Every channel on this band"
+msgstr "Όλα τα κανάλια της μπάντας"
+
+#: src/ui/rm08/browse.rs:196
+#, fuzzy
+msgid "Knob picks the zone; OK moves it"
+msgstr "Η ροδέλα διαλέγει ζώνη· OK τη μετακινεί"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/browse.rs:196
+#, fuzzy
+msgctxt "rm08"
+msgid "Knob picks the zone; Push or MENU moves it"
+msgstr "Η ροδέλα διαλέγει ζώνη· Push ή MENU μετακινεί"
+
+#: src/ui/rm08/browse.rs:197
+#, fuzzy
+msgid "Knob steps 1, left and right 10; OK sets it"
+msgstr "Ροδέλα βήμα 1, αριστ./δεξ. 10· OK ορίζει"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/browse.rs:197
+#, fuzzy
+msgctxt "rm08"
+msgid "Knob steps 1, BAND 10 up; Push or MENU sets it"
+msgstr "Ροδέλα βήμα 1, BAND +10· Push ή MENU ορίζει"
+
+#: src/screens/confirm.rs:83
+#, fuzzy
+msgid "Every setting and the PIN, channels, zones, range presets, the home channel, messages, the event log, waypoints. Setup runs again."
+msgstr "Ρυθμίσεις, PIN, κανάλια, ζώνες, εύρη, αρχικό κανάλι, μηνύματα, αρχείο, σημεία. Ξανά αρχική ρύθμιση."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/confirm.rs:83
+#, fuzzy
+msgctxt "rm08"
+msgid "Settings, PIN, channels, zones, ranges, messages, event log, home channel, waypoints. Setup runs again."
+msgstr "Ρυθμίσεις, PIN, κανάλια, ζώνες, εύρη, μηνύματα, αρχείο, αρχικό κανάλι, σημεία. Ξανά αρχική ρύθμιση."
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/confirm.rs:83
+#, fuzzy
+msgctxt "xl"
+msgid "Every setting and the PIN, channels, zones, ranges, home channel, messages, event log, waypoints. Setup runs again."
+msgstr "Ρυθμίσεις, PIN, κανάλια, ζώνες, εύρη, αρχικό, μηνύματα, αρχείο, σημεία. Ξανά setup."
+
+#: src/screens/confirm.rs:84
+#, fuzzy
+msgid "Calibration, the SSB patch, the bootloader."
+msgstr "Βαθμονόμηση, SSB patch, bootloader."
+
+#: src/screens/confirm.rs:87
+#, fuzzy
+msgid "Every other channel, and the zone it was in."
+msgstr "Όλα τα άλλα κανάλια, και η ζώνη τους."
+
+#: src/screens/confirm.rs:88
+#, fuzzy
+msgid "Its channels: they move to no zone and stay in All."
+msgstr "Τα κανάλια της: χωρίς ζώνη, μένουν στο Όλα."
+
+#: src/screens/confirm.rs:89
+#, fuzzy
+msgid "Its skipped frequencies too."
+msgstr "Και οι παραλειπόμενες συχνότητές του."
+
+#: src/screens/confirm.rs:89
+#, fuzzy
+msgid "Every other range preset, and the channels."
+msgstr "Όλα τα άλλα εύρη, και τα κανάλια."
+
+#: src/screens/confirm.rs:90
+#, fuzzy
+msgid "The channels and frequencies themselves, and the range presets."
+msgstr "Τα ίδια τα κανάλια και οι συχνότητες, και τα εύρη."
+
+#: src/screens/confirm.rs:91
+#, fuzzy
+msgid "The HF VFOs and your channels."
+msgstr "Τα HF VFO και τα κανάλια σου."
+
+#: src/screens/confirm.rs:92
+#, fuzzy
+msgid "The RX tone is already set. BACK leaves TX as it is."
+msgstr "Ο τόνος RX έχει οριστεί. BACK αφήνει το TX ως έχει."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/confirm.rs:92
+#, fuzzy
+msgctxt "rm08"
+msgid "The RX tone is already set. EXIT leaves TX as it is."
+msgstr "Ο τόνος RX έχει οριστεί. EXIT αφήνει το TX ως έχει."
+
+#: src/screens/confirm.rs:95
+#, fuzzy
+msgid "Ferrite's record of it. It changed since Ferrite first read it: another firmware may have written it."
+msgstr "Η εγγραφή του Ferrite. Άλλαξε από την πρώτη ανάγνωση: ίσως το έγραψε άλλο firmware."
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/confirm.rs:95
+#, fuzzy
+msgctxt "xl"
+msgid "Ferrite's record of it: another firmware may have changed it since."
+msgstr "Εγγραφή του Ferrite: ίσως το άλλαξε άλλο firmware."
+
+#: src/screens/confirm.rs:96
+#, fuzzy
+msgid "The calibration, read only. Each value is checked first: it is used only if all of them pass."
+msgstr "Η βαθμονόμηση, μόνο ανάγνωση. Κάθε τιμή ελέγχεται: χρησιμοποιείται μόνο αν περάσουν όλες."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/confirm.rs:96
+#, fuzzy
+msgctxt "rm08"
+msgid "The calibration, read only, used only if all checks pass."
+msgstr "Βαθμονόμηση, μόνο ανάγνωση, αν περάσουν όλοι οι έλεγχοι."
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/confirm.rs:96
+#, fuzzy
+msgctxt "xl"
+msgid "The calibration, read only, used only if every value passes its check."
+msgstr "Βαθμονόμηση, μόνο ανάγνωση, αν περάσει κάθε τιμή."
+
+#: src/screens/confirm.rs:101
+#, fuzzy
+msgid "The VFO's frequency and settings: the channel's take their place."
+msgstr "Συχνότητα και ρυθμίσεις VFO: παίρνουν τη θέση τους του καναλιού."
+
+#: src/screens/confirm.rs:102
+#, fuzzy
+msgid "The channel, untouched: V/M goes back to it."
+msgstr "Το κανάλι, ανέγγιχτο: το V/M επιστρέφει σε αυτό."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/confirm.rs:102
+#, fuzzy
+msgctxt "rm08"
+msgid "The channel; V/M: back to it."
+msgstr "Το κανάλι· V/M: πίσω σε αυτό."
+
+#: src/screens/confirm.rs:172
+#, fuzzy
+msgid "cleared"
+msgstr "καθαρίστηκε"
+
+#: src/screens/confirm.rs:212
+#, fuzzy
+msgid "in the channel"
+msgstr "στο κανάλι"
+
+#: src/screens/contacts.rs:294
+#, fuzzy
+msgid "none selected"
+msgstr "καμία επιλογή"
+
+#: src/screens/contacts.rs:305
+#, fuzzy
+msgid "deleted"
+msgstr "διαγράφηκε"
+
+#: src/screens/contacts.rs:305
+#, fuzzy
+msgid "not deleted"
+msgstr "δεν διαγράφηκε"
+
+#: src/screens/contacts.rs:307
+#, fuzzy
+msgid "nothing selected"
+msgstr "τίποτα επιλεγμένο"
+
+#: src/screens/contacts.rs:331
+#, fuzzy
+msgid "like VE3KPW-9"
+msgstr "π.χ. VE3KPW-9"
+
+#: src/screens/contacts.rs:342
+#, fuzzy
+msgid "delete one first"
+msgstr "διάγραψε ένα πρώτα"
+
+#: src/screens/dtmf.rs:55
+#, fuzzy
+msgid "type digits first"
+msgstr "πληκτρολόγησε ψηφία"
+
+#: src/screens/dtmf.rs:76
+#, fuzzy
+msgid "all 16 are used"
+msgstr "και τα 16 πιάστηκαν"
+
+#: src/screens/dtmf.rs:182
+#, fuzzy
+msgid "OK opens one; # names it; * clears it."
+msgstr "OK ανοίγει· # ονομάζει· * καθαρίζει."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/dtmf.rs:182
+#, fuzzy
+msgctxt "rm08"
+msgid "Push: open, # name, * clear"
+msgstr "Push: άνοιγμα, # όνομα, * καθαρ."
+
+#: src/screens/dtmf.rs:218
+#, fuzzy
+msgid "Hold 1-4 for A-D. Hold MENU keeps it as a memory."
+msgstr "Κράτα 1-4 για A-D. Κράτα MENU: σώζεται στη μνήμη."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/dtmf.rs:218
+#, fuzzy
+msgctxt "rm08"
+msgid "Hold 1-4 for A-D. Hold Push or MENU: save it."
+msgstr "Κράτα 1-4 για A-D. Κράτα Push ή MENU: σώσε."
+
+#: src/screens/entry.rs:569
+#, fuzzy
+msgid "0.15 to 64 MHz"
+msgstr "0,15 έως 64 MHz"
+
+#: src/screens/entry.rs:590
+#, fuzzy
+msgid "10 kHz to 100 MHz"
+msgstr "10 kHz έως 100 MHz"
+
+#: src/screens/entry.rs:752
+#, fuzzy
+msgid "The point comes after 3 digits; * types it, * again enters (52*525*)."
+msgstr "Η τελεία μετά από 3 ψηφία· * τη γράφει, ξανά * καταχωρεί (52*525*)."
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/entry.rs:752
+#, fuzzy
+msgctxt "xl"
+msgid "The point comes by itself; * types it, * again enters."
+msgstr "Η τελεία μπαίνει μόνη· * τη γράφει, ξανά * καταχωρεί."
+
+#: src/screens/entry.rs:753
+#, fuzzy
+msgid "Type the channel number, then OK."
+msgstr "Γράψε αριθμό καναλιού, μετά OK."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/entry.rs:753
+#, fuzzy
+msgctxt "rm08"
+msgid "Type the channel number, then Push or MENU."
+msgstr "Γράψε αριθμό καναλιού, μετά Push ή MENU."
+
+#: src/screens/entry.rs:754
+#, fuzzy
+msgid "The repeater offset in MHz: 7*6 is 7.6. Up makes it +, Down -; OK keeps it."
+msgstr "Offset αναμεταδότη σε MHz: 7*6 = 7,6. Πάνω +, Κάτω -· OK κρατά."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/entry.rs:754
+#, fuzzy
+msgctxt "rm08"
+msgid "The repeater offset in MHz: 7*6 is 7.6. Up makes it +, Down -; Push or MENU keeps it."
+msgstr "Offset αναμεταδότη σε MHz: 7*6 = 7,6. Πάνω +, Κάτω -· Push ή MENU κρατά."
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/entry.rs:754
+#, fuzzy
+msgctxt "xl"
+msgid "In MHz: 7*6 is 7.6. Up makes it +, Down -; OK keeps it."
+msgstr "Σε MHz: 7*6 = 7,6. Πάνω +, Κάτω -· OK κρατά."
+
+#: src/screens/entry.rs:755
+#, fuzzy
+msgid "Transmit here whatever RX is on. OK or * keeps it; BACK keeps the old shift."
+msgstr "Εκπομπή εδώ όποιο κι αν είναι το RX. OK ή * κρατά· BACK κρατά το παλιό shift."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/entry.rs:755
+#, fuzzy
+msgctxt "rm08"
+msgid "Transmit here whatever RX is on. Push, MENU or * keeps it; EXIT keeps the old shift."
+msgstr "Εκπομπή εδώ όποιο κι αν είναι το RX. Push, MENU ή * κρατά· EXIT κρατά το παλιό shift."
+
+#: src/screens/entry.rs:756
+#, fuzzy
+msgid "* is the point, then * or OK keeps it. BACK deletes."
+msgstr "* η τελεία, μετά * ή OK κρατά. BACK σβήνει."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/entry.rs:756
+#, fuzzy
+msgctxt "rm08"
+msgid "* is the point, then *, Push or MENU keeps it. EXIT deletes."
+msgstr "* η τελεία, μετά *, Push ή MENU κρατά. EXIT σβήνει."
+
+#: src/screens/fm.rs:12
+#, fuzzy
+msgid "Tuning step: 50, 100 or 200 kHz."
+msgstr "Βήμα: 50, 100 ή 200 kHz."
+
+#: src/screens/fm.rs:13
+#, fuzzy
+msgid "Automatic gain, or a fixed gain."
+msgstr "Αυτόματη ή σταθερή ενίσχυση."
+
+#: src/screens/fm.rs:14
+#, fuzzy
+msgid "Slots keep watching; one opening interrupts."
+msgstr "Τα slot παρακολουθούν· ένα άνοιγμα διακόπτει."
+
+#: src/screens/fm.rs:15
+#, fuzzy
+msgid "End the broadcast after a time."
+msgstr "Τέλος εκπομπής μετά από χρόνο."
+
+#: src/screens/gps.rs:110
+#, fuzzy
+msgid "here"
+msgstr "εδώ"
+
+#: src/screens/gps.rs:114
+#, fuzzy
+msgid "can't mark here"
+msgstr "δεν σημειώνεται εδώ"
+
+#: src/screens/groups.rs:86
+#, fuzzy
+msgid "Plain log on the cable at power on."
+msgstr "Απλό log στο καλώδιο στην εκκίνηση."
+
+#: src/screens/groups.rs:153
+#, fuzzy
+msgid "Which slots are heard besides the active one."
+msgstr "Ποια slot ακούγονται πέρα από το ενεργό."
+
+#: src/screens/groups.rs:154
+#, fuzzy
+msgid "When a stopped scan moves on."
+msgstr "Πότε συνεχίζει μια σάρωση που σταμάτησε."
+
+#: src/screens/groups.rs:155
+#, fuzzy
+msgid "Look at the priority channels."
+msgstr "Έλεγχος καναλιών προτεραιότητας."
+
+#: src/screens/groups.rs:156
+#, fuzzy
+msgid "Named ranges to scan."
+msgstr "Εύρη με όνομα για σάρωση."
+
+#: src/screens/groups.rs:157
+#, fuzzy
+msgid "Frequencies * skipped in this scan."
+msgstr "Συχνότητες που παρέλειψε το * σε αυτή τη σάρωση."
+
+#: src/screens/groups.rs:158
+#, fuzzy
+msgid "VHF and UHF at once. Pauses Watch; more battery."
+msgstr "VHF και UHF μαζί. Παύει το Watch· περισσότερη μπαταρία."
+
+#: src/screens/groups.rs:159
+#, fuzzy
+msgid "Pause time, direction, scan inputs, return to."
+msgstr "Παύση, κατεύθυνση, είσοδοι σάρωσης, επιστροφή."
+
+#: src/screens/groups.rs:162
+#, fuzzy
+msgid "Zones, all channels, nearby, recent."
+msgstr "Ζώνες, όλα τα κανάλια, κοντινά, πρόσφατα."
+
+#: src/screens/groups.rs:163
+#, fuzzy
+msgid "Frequency, shift, tone, name."
+msgstr "Συχνότητα, shift, τόνος, όνομα."
+
+#: src/screens/groups.rs:164
+#, fuzzy
+msgid "Name, scan options, priority channels."
+msgstr "Όνομα, σάρωση, κανάλια προτεραιότητας."
+
+#: src/screens/groups.rs:165
+#, fuzzy
+msgid "Name, number or frequency on home."
+msgstr "Όνομα, αριθμός ή συχνότητα στην αρχική."
+
+#: src/screens/groups.rs:166
+#, fuzzy
+msgid "Channels this near to you, nearest first (GPS or 0 6 9)."
+msgstr "Κανάλια τόσο κοντά, πλησιέστερα πρώτα (GPS ή 0 6 9)."
+
+#: src/screens/groups.rs:167
+#, fuzzy
+msgid "Step, AGC, radio monitor, sleep timer."
+msgstr "Βήμα, AGC, παρακολ. πομποδέκτη, χρονοδιακόπτης."
+
+#: src/screens/groups.rs:170
+#, fuzzy
+msgid "Bars, step, speed, trigger, waterfall."
+msgstr "Μπάρες, βήμα, ταχύτητα, σκανδάλη, καταρράκτης."
+
+#: src/screens/groups.rs:171
+#, fuzzy
+msgid "Find a nearby transmitter's frequency."
+msgstr "Βρες τη συχνότητα κοντινού πομπού."
+
+#: src/screens/groups.rs:172
+#, fuzzy
+msgid "Below 64 MHz. Everything else pauses."
+msgstr "Κάτω από 64 MHz. Όλα τα άλλα σε παύση."
+
+#: src/screens/groups.rs:173
+#, fuzzy
+msgid "Repeat one slot's band on another's."
+msgstr "Αναμετάδοση μπάντας ενός slot σε άλλο."
+
+#: src/screens/groups.rs:174
+#, fuzzy
+msgid "Find the CTCSS or DCS in use."
+msgstr "Βρες το CTCSS ή DCS σε χρήση."
+
+#: src/screens/groups.rs:175
+#, fuzzy
+msgid "Passes, pointing and Doppler for FM satellites."
+msgstr "Περάσματα, στόχευση και Doppler για FM δορυφόρους."
+
+#: src/screens/groups.rs:176
+#, fuzzy
+msgid "Receive and send pictures."
+msgstr "Λήψη και αποστολή εικόνων."
+
+#: src/screens/groups.rs:177
+#, fuzzy
+msgid "Aircraft data messages (on trial)."
+msgstr "Μηνύματα δεδομένων αεροσκαφών (δοκιμαστικά)."
+
+#: src/screens/groups.rs:181
+#, fuzzy
+msgid "Every decode and alert."
+msgstr "Κάθε αποκωδ. και ειδοποίηση."
+
+#: src/screens/groups.rs:182
+#, fuzzy
+msgid "Pager frequency and capcode filter."
+msgstr "Συχνότητα pager και φίλτρο capcode."
+
+#: src/screens/groups.rs:183
+#, fuzzy
+msgid "DTMF digits heard, on the slot's card."
+msgstr "Ψηφία DTMF που ακούστηκαν, στην κάρτα του slot."
+
+#: src/screens/groups.rs:184
+#, fuzzy
+msgid "A 3 s toast for each decode."
+msgstr "Ειδοποίηση 3 s για κάθε αποκωδ."
+
+#: src/screens/groups.rs:185
+#, fuzzy
+msgid "SAME and your location codes."
+msgstr "SAME και οι κωδικοί περιοχής σου."
+
+#: src/screens/groups.rs:186
+#, fuzzy
+msgid "A repeater's Morse ID on the card. Uses more battery."
+msgstr "Το Morse ID αναμεταδότη στην κάρτα. Θέλει μπαταρία."
+
+#: src/screens/groups.rs:187
+#, fuzzy
+msgid "The signal level, big, with its peak and history."
+msgstr "Η στάθμη σήματος, μεγάλη, με κορυφή και ιστορικό."
+
+#: src/screens/groups.rs:188
+#, fuzzy
+msgid "APRS messages to you: a card over home, or a 3 s toast."
+msgstr "Μηνύματα APRS για σένα: κάρτα ή ειδοποίηση 3 s."
+
+#: src/screens/groups.rs:191
+#, fuzzy
+msgid "Stations heard, newest first."
+msgstr "Σταθμοί που ακούστηκαν, νεότεροι πρώτα."
+
+#: src/screens/groups.rs:192
+#, fuzzy
+msgid "Messages sent to you and by you."
+msgstr "Μηνύματα προς και από σένα."
+
+#: src/screens/groups.rs:193
+#, fuzzy
+msgid "Off, Tracker (beacons only), On, KISS or Pager."
+msgstr "Off, Tracker (μόνο beacon), On, KISS ή Pager."
+
+#: src/screens/groups.rs:194
+#, fuzzy
+msgid "OK types it; # the region's."
+msgstr "OK το γράφει· # της περιοχής."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:194
+#, fuzzy
+msgctxt "rm08"
+msgid "Push or MENU types it; # the region's."
+msgstr "Push ή MENU το γράφει· # της περιοχής."
+
+#: src/screens/groups.rs:195
+#, fuzzy
+msgid "SSID, symbol, comment, position."
+msgstr "SSID, σύμβολο, σχόλιο, θέση."
+
+#: src/screens/groups.rs:196
+#, fuzzy
+msgid "When to beacon: manual, timed, smart."
+msgstr "Πότε beacon: χειροκίνητα, ανά χρόνο, smart."
+
+#: src/screens/groups.rs:197
+#, fuzzy
+msgid "Relay others' packets."
+msgstr "Αναμετάδοση πακέτων άλλων."
+
+#: src/screens/groups.rs:199
+#, fuzzy
+msgid "Where 0 5 3's KISS goes: cable or Bluetooth."
+msgstr "Πού πάει το KISS του 0 5 3: καλώδιο ή Bluetooth."
+
+#: src/screens/groups.rs:200
+#, fuzzy
+msgid "Path, TX delay and level, FX.25."
+msgstr "Διαδρομή, TX delay και στάθμη, FX.25."
+
+#: src/screens/groups.rs:203
+#, fuzzy
+msgid "Off, Auto (when needed) or On."
+msgstr "Off, Auto (όταν χρειάζεται) ή On."
+
+#: src/screens/groups.rs:204
+#, fuzzy
+msgid "Fix, satellites, position, grid."
+msgstr "Fix, δορυφόροι, θέση, grid."
+
+#: src/screens/groups.rs:205
+#, fuzzy
+msgid "Decimal, DDM, DMS or grid square."
+msgstr "Δεκαδικό, DDM, DMS ή grid square."
+
+#: src/screens/groups.rs:206
+#, fuzzy
+msgid "Distance, altitude and speed units."
+msgstr "Μονάδες απόστασης, υψομέτρου, ταχύτητας."
+
+#: src/screens/groups.rs:207
+#, fuzzy
+msgid "The clock's offset from UTC."
+msgstr "Διαφορά ρολογιού από UTC."
+
+#: src/screens/groups.rs:208
+#, fuzzy
+msgid "12 or 24 h, from GPS; OK sets it by hand."
+msgstr "12 ή 24 ώρες, από GPS· OK ορίζει χειροκίνητα."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:208
+#, fuzzy
+msgctxt "rm08"
+msgid "12 or 24 h, from GPS; Push or MENU sets it by hand."
+msgstr "12 ή 24 ώρες, από GPS· Push ή MENU χειροκίνητα."
+
+#: src/screens/groups.rs:209
+#, fuzzy
+msgid "Marked places; go to one."
+msgstr "Σημειωμένα μέρη· πήγαινε σε ένα."
+
+#: src/screens/groups.rs:210
+#, fuzzy
+msgid "GPS off while receiving, transmitting or both."
+msgstr "GPS off σε λήψη, εκπομπή ή και τα δύο."
+
+#: src/screens/groups.rs:211
+#, fuzzy
+msgid "Used when there is no fix."
+msgstr "Όταν δεν υπάρχει fix."
+
+#: src/screens/groups.rs:214
+#, fuzzy
+msgid "Dark, daylight, night red, cyberpunk or colour."
+msgstr "Σκούρο, ημέρα, νυχτ. κόκκινο, cyberpunk ή χρώμα."
+
+#: src/screens/groups.rs:215
+#, fuzzy
+msgid "What home shows."
+msgstr "Τι δείχνει η αρχική."
+
+#: src/screens/groups.rs:216
+#, fuzzy
+msgid "S-meter, power-on message, boot screen, airband 8.33 kHz names."
+msgstr "S-meter, μήνυμα εκκίνησης, οθόνη εκκίνησης, ονόματα 8,33 kHz."
+
+#: src/screens/groups.rs:217
+#, fuzzy
+msgid "Timeout, brightness, wake, dim."
+msgstr "Timeout, φωτεινότητα, αφύπνιση, χαμήλωμα."
+
+#: src/screens/groups.rs:218
+#, fuzzy
+msgid "Key beep, volume, alert tones."
+msgstr "Ήχος πλήκτρων, ένταση, τόνοι ειδοπ."
+
+#: src/screens/groups.rs:219
+#, fuzzy
+msgid "And a flash while the screen is dark."
+msgstr "Και ένα φλας όσο η οθόνη είναι σβηστή."
+
+#: src/screens/groups.rs:220
+#, fuzzy
+msgid "Battery Save, Low Power Mode."
+msgstr "Εξοικ. μπαταρίας, Χαμηλή Ισχύς."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:220
+#, fuzzy
+msgctxt "rm08"
+msgid "None here: it runs on its supply."
+msgstr "Όχι εδώ: λειτουργεί από τροφοδοσία."
+
+#: src/screens/groups.rs:221
+#, fuzzy
+msgid "Off after a time without key or signal."
+msgstr "Off μετά από χρόνο χωρίς πλήκτρο ή σήμα."
+
+#: src/screens/groups.rs:222
+#, fuzzy
+msgid "An idle menu returns home."
+msgstr "Αδρανές μενού γυρνά στην αρχική."
+
+#: src/screens/groups.rs:225
+#, fuzzy
+msgid "Transmit stops after this; a beep says so."
+msgstr "Η εκπομπή σταματά μετά· ένα μπιπ το λέει."
+
+#: src/screens/groups.rs:226
+#, fuzzy
+msgid "Voice-operated transmit."
+msgstr "Εκπομπή με φωνή."
+
+#: src/screens/groups.rs:227
+#, fuzzy
+msgid "The radio's mic and a speaker mic, each its own."
+msgstr "Το μικ. του πομποδέκτη και μικρόφωνο-ηχείο, χωριστά."
+
+#: src/screens/groups.rs:228
+#, fuzzy
+msgid "A short tone as you let go of PTT."
+msgstr "Σύντομος τόνος όταν αφήνεις το PTT."
+
+#: src/screens/groups.rs:229
+#, fuzzy
+msgid "Dialer, memories, timing."
+msgstr "Κλήση, μνήμες, χρονισμός."
+
+#: src/screens/groups.rs:230
+#, fuzzy
+msgid "Your callsign, and CW ID."
+msgstr "Το διακριτικό σου και CW ID."
+
+#: src/screens/groups.rs:231
+#, fuzzy
+msgid "For new channels and the VFO."
+msgstr "Για νέα κανάλια και το VFO."
+
+#: src/screens/groups.rs:232
+#, fuzzy
+msgid "Subtone level, tail, Extend TX, Dry TX, audio filters."
+msgstr "Στάθμη υποτόνου, ουρά, Extend TX, Dry TX, φίλτρα ήχου."
+
+#: src/screens/groups.rs:235
+#, fuzzy
+msgid "Auto lock, key test, shortcuts, PTT B."
+msgstr "Αυτόμ. κλείδωμα, τεστ πλήκτρων, συντομεύσεις, PTT B."
+
+#: src/screens/groups.rs:236
+#, fuzzy
+msgid "Bluetooth, link status, cable port."
+msgstr "Bluetooth, κατάσταση σύνδεσης, θύρα καλωδίου."
+
+#: src/screens/groups.rs:237
+#, fuzzy
+msgid "PIN lock, channel-only mode, PIN."
+msgstr "Κλείδωμα PIN, μόνο κανάλια, PIN."
+
+#: src/screens/groups.rs:238
+#, fuzzy
+msgid "Your amateur bands and defaults."
+msgstr "Ερασιτ. μπάντες σου, προεπιλογές."
+
+#: src/screens/groups.rs:239
+#, fuzzy
+msgid "Decided by the chip as stock, or in software."
+msgstr "Από το chip όπως το stock, ή από λογισμικό."
+
+#: src/screens/groups.rs:240
+#, fuzzy
+msgid "USB, LSB and CW in HF mode."
+msgstr "USB, LSB και CW στη λειτουργία HF."
+
+#: src/screens/groups.rs:241
+#, fuzzy
+msgid "Run setup again, reset settings."
+msgstr "Ξανά αρχική ρύθμιση, reset ρυθμίσεων."
+
+#: src/screens/groups.rs:242
+#, fuzzy
+msgid "Version, identity, checks, battery."
+msgstr "Έκδοση, ταυτότητα, έλεγχοι, μπαταρία."
+
+#: src/screens/groups.rs:243
+#, fuzzy
+msgid "Squelch, calibration, terminal colour, MCU clock."
+msgstr "Squelch, βαθμονόμηση, χρώμα τερματικού, ρολόι MCU."
+
+#: src/screens/groups.rs:253
+#, fuzzy
+msgid "# on home pauses watch this long."
+msgstr "Το # στην αρχική παύει το watch τόσο."
+
+#: src/screens/groups.rs:254
+#, fuzzy
+msgid "Scan up or down."
+msgstr "Σάρωση πάνω ή κάτω."
+
+#: src/screens/groups.rs:255
+#, fuzzy
+msgid "Also a channel's TX frequency."
+msgstr "Και η συχνότητα TX καναλιού."
+
+#: src/screens/groups.rs:256
+#, fuzzy
+msgid "Where a stopped scan returns."
+msgstr "Πού γυρνά μια σάρωση που σταμάτησε."
+
+#: src/screens/groups.rs:259
+#, fuzzy
+msgid "Tuning step."
+msgstr "Βήμα συντον."
+
+#: src/screens/groups.rs:260
+#, fuzzy
+msgid "Auto, or a fixed gain: 1 the most, 10 the least."
+msgstr "Auto, ή σταθερή: 1 η μέγιστη, 10 η ελάχιστη."
+
+#: src/screens/groups.rs:261
+#, fuzzy
+msgid "A slot opening interrupts the broadcast."
+msgstr "Ένα slot που ανοίγει διακόπτει την εκπομπή."
+
+#: src/screens/groups.rs:265
+#, fuzzy
+msgid "Bars across; span is bars x step."
+msgstr "Μπάρες· εύρος = μπάρες x βήμα."
+
+#: src/screens/groups.rs:266
+#, fuzzy
+msgid "Distance between bars."
+msgstr "Απόσταση μεταξύ μπαρών."
+
+#: src/screens/groups.rs:267
+#, fuzzy
+msgid "Time on each point."
+msgstr "Χρόνος σε κάθε σημείο."
+
+#: src/screens/groups.rs:268
+#, fuzzy
+msgid "Over the line: monitor or log."
+msgstr "Πάνω από τη γραμμή: ακρόαση ή log."
+
+#: src/screens/groups.rs:269
+#, fuzzy
+msgid "History under the scope."
+msgstr "Ιστορικό κάτω από το scope."
+
+#: src/screens/groups.rs:270
+#, fuzzy
+msgid "Sweep around the active slot. Home: hold 1."
+msgstr "Σάρωση γύρω από το ενεργό slot. Αρχική: κράτα 1."
+
+#: src/screens/groups.rs:273
+#, fuzzy
+msgid "Pages heard, newest first."
+msgstr "Σελίδες, νεότερες πρώτα."
+
+#: src/screens/groups.rs:274
+#, fuzzy
+msgid "Pager mode: takes slot C from APRS."
+msgstr "Λειτουργία pager: παίρνει το slot C από το APRS."
+
+#: src/screens/groups.rs:275
+#, fuzzy
+msgid "The pager channel, any baud; OK types it."
+msgstr "Κανάλι pager, κάθε baud· OK το γράφει."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:275
+#, fuzzy
+msgctxt "rm08"
+msgid "The pager channel, any baud; Push or MENU types it."
+msgstr "Κανάλι pager, κάθε baud· Push ή MENU το γράφει."
+
+#: src/screens/groups.rs:276
+#, fuzzy
+msgid "Only this capcode: OK types it, # clears it."
+msgstr "Μόνο αυτό το capcode: OK γράφει, # καθαρίζει."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:276
+#, fuzzy
+msgctxt "rm08"
+msgid "Only this capcode: Push or MENU types it, # clears it."
+msgstr "Μόνο αυτό το capcode: Push ή MENU γράφει, # καθαρ."
+
+#: src/screens/groups.rs:277
+#, fuzzy
+msgid "The channel's baud: ham paging is 1200."
+msgstr "Το baud του καναλιού: το ερασιτεχνικό είναι 1200."
+
+#: src/screens/groups.rs:278
+#, fuzzy
+msgid "Only pages from capcodes with a name."
+msgstr "Μόνο σελίδες από capcode με όνομα."
+
+#: src/screens/groups.rs:281
+#, fuzzy
+msgid "Decode weather alerts."
+msgstr "Αποκωδ. ειδοποιήσεων καιρού."
+
+#: src/screens/groups.rs:282
+#, fuzzy
+msgid "Up to 8 FIPS or CLC codes."
+msgstr "Έως 8 κωδικοί FIPS ή CLC."
+
+#: src/screens/groups.rs:285
+#, fuzzy
+msgid "0-15 after your callsign."
+msgstr "0-15 μετά το διακριτικό."
+
+#: src/screens/groups.rs:286
+#, fuzzy
+msgid "Your map symbol."
+msgstr "Σύμβολο χάρτη."
+
+#: src/screens/groups.rs:287
+#, fuzzy
+msgid "Up to 40 characters."
+msgstr "Έως 40 χαρακτήρες."
+
+#: src/screens/groups.rs:288
+#, fuzzy
+msgid "GPS, or always the fixed position."
+msgstr "GPS, ή πάντα η σταθερή θέση."
+
+#: src/screens/groups.rs:289
+#, fuzzy
+msgid "Used without GPS."
+msgstr "Χωρίς GPS."
+
+#: src/screens/groups.rs:290
+#, fuzzy
+msgid "Digits dropped from your position."
+msgstr "Ψηφία που κόβονται από τη θέση."
+
+#: src/screens/groups.rs:291
+#, fuzzy
+msgid "Short beacons with a status."
+msgstr "Σύντομα beacon με κατάσταση."
+
+#: src/screens/groups.rs:294
+#, fuzzy
+msgid "Manual, timed or smart."
+msgstr "Χειροκίνητα, ανά χρόνο ή smart."
+
+#: src/screens/groups.rs:295
+#, fuzzy
+msgid "Beacon after you talk."
+msgstr "Beacon αφού μιλήσεις."
+
+#: src/screens/groups.rs:296
+#, fuzzy
+msgid "Beacon and message power."
+msgstr "Ισχύς beacon και μηνυμάτων."
+
+#: src/screens/groups.rs:297
+#, fuzzy
+msgid "Battery, temperature, power in the comment."
+msgstr "Μπαταρία, θερμοκρασία, ισχύς στο σχόλιο."
+
+#: src/screens/groups.rs:298
+#, fuzzy
+msgid "How often timed beacons carry your beacon text."
+msgstr "Πόσο συχνά τα beacon χρόνου έχουν το κείμενό σου."
+
+#: src/screens/groups.rs:299
+#, fuzzy
+msgid "Walking, cycling, driving or your own speeds. OK opens it."
+msgstr "Περπάτημα, ποδήλατο, οδήγηση ή δικές σου. OK ανοίγει."
+
+#: src/screens/groups.rs:303
+#, fuzzy
+msgid "WIDE1-1, and your call if chosen."
+msgstr "WIDE1-1, και το διακριτικό σου αν επιλεγεί."
+
+#: src/screens/groups.rs:304
+#, fuzzy
+msgid "Delay before relaying, 0-5 s."
+msgstr "Καθυστέρηση πριν την αναμετάδοση, 0-5 s."
+
+#: src/screens/groups.rs:307
+#, fuzzy
+msgid "The digipeater path; most use WIDE1-1,WIDE2-1."
+msgstr "Διαδρομή digipeater· οι περισσότεροι WIDE1-1,WIDE2-1."
+
+#: src/screens/groups.rs:308
+#, fuzzy
+msgid "Your own path, like WIDE2-2: OK types it."
+msgstr "Δική σου διαδρομή, π.χ. WIDE2-2: OK τη γράφει."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:308
+#, fuzzy
+msgctxt "rm08"
+msgid "Your own path, like WIDE2-2: Push or MENU types it."
+msgstr "Δική σου διαδρομή, π.χ. WIDE2-2: Push ή MENU."
+
+#: src/screens/groups.rs:309
+#, fuzzy
+msgid "Carrier before data."
+msgstr "Φέρον πριν τα δεδομένα."
+
+#: src/screens/groups.rs:310
+#, fuzzy
+msgid "How wide your packets swing; power is 0 5 6 3."
+msgstr "Απόκλιση των πακέτων σου· ισχύς στο 0 5 6 3."
+
+#: src/screens/groups.rs:311
+#, fuzzy
+msgid "Error correction on what you send."
+msgstr "Διόρθωση σφαλμάτων σε ό,τι στέλνεις."
+
+#: src/screens/groups.rs:312
+#, fuzzy
+msgid "Mute packets and pages on the speaker."
+msgstr "Σίγαση πακέτων και σελίδων στο ηχείο."
+
+#: src/screens/groups.rs:313
+#, fuzzy
+msgid "Who gets more time when A or B shares C's VHF chip."
+msgstr "Ποιος παίρνει χρόνο όταν A ή B μοιράζονται το VHF chip του C."
+
+#: src/screens/groups.rs:314
+#, fuzzy
+msgid "Logs packets that failed to decode, with a likely sender."
+msgstr "Καταγράφει πακέτα που απέτυχαν, με πιθανό αποστολέα."
+
+#: src/screens/groups.rs:315
+#, fuzzy
+msgid "Replies while you're away. OK opens it: who, when and what."
+msgstr "Απαντά όσο λείπεις. OK ανοίγει: ποιος, πότε, τι."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:315
+#, fuzzy
+msgctxt "rm08"
+msgid "Replies while you're away. Push opens it: who, when and what."
+msgstr "Απαντά όσο λείπεις. Push ανοίγει: ποιος, πότε, τι."
+
+#: src/screens/groups.rs:320
+#, fuzzy
+msgid "The Colour theme's colour: Phosphor green, Amber, Ice, Neon and six more."
+msgstr "Το χρώμα του θέματος Χρώμα: Phosphor πράσινο, Amber, Ice, Neon και έξι ακόμα."
+
+#: src/screens/groups.rs:323
+#, fuzzy
+msgid "Bars or dBm."
+msgstr "Μπάρες ή dBm."
+
+#: src/screens/groups.rs:324
+#, fuzzy
+msgid "Off, callsign or text."
+msgstr "Off, διακριτικό ή κείμενο."
+
+#: src/screens/groups.rs:325
+#, fuzzy
+msgid "Logo, the owner card, or your picture after the logo."
+msgstr "Λογότυπο, κάρτα κατόχου, ή η εικόνα σου μετά."
+
+#: src/screens/groups.rs:326
+#, fuzzy
+msgid "How long your picture shows; any key skips it."
+msgstr "Πόσο δείχνει η εικόνα· κάθε πλήκτρο την προσπερνά."
+
+#: src/screens/groups.rs:327
+#, fuzzy
+msgid "8.33 kHz airband as ICAO name 118.010 or frequency 118.008."
+msgstr "Αεροζώνη 8,33 kHz ως όνομα ICAO 118.010 ή συχνότητα 118.008."
+
+#: src/screens/groups.rs:330
+#, fuzzy
+msgid "Backlight off after this."
+msgstr "Φωτισμός off μετά από αυτό."
+
+#: src/screens/groups.rs:331
+#, fuzzy
+msgid "1-10; night red keeps its own."
+msgstr "1-10· το νυχτ. κόκκινο έχει δικό του."
+
+#: src/screens/groups.rs:332
+#, fuzzy
+msgid "Light up while transmitting."
+msgstr "Φως κατά την εκπομπή."
+
+#: src/screens/groups.rs:333
+#, fuzzy
+msgid "What wakes the screen."
+msgstr "Τι ξυπνά την οθόνη."
+
+#: src/screens/groups.rs:334
+#, fuzzy
+msgid "Off, with the screen, on key press, always."
+msgstr "Off, με την οθόνη, με πλήκτρο, πάντα."
+
+#: src/screens/groups.rs:335
+#, fuzzy
+msgid "At the timeout the screen dims instead of going dark."
+msgstr "Στο timeout η οθόνη χαμηλώνει αντί να σβήσει."
+
+#: src/screens/groups.rs:336
+#, fuzzy
+msgid "With Dim on: how long dimmed before the screen goes dark."
+msgstr "Με Χαμήλωμα: πόσο χαμηλωμένη πριν σβήσει."
+
+#: src/screens/groups.rs:339
+#, fuzzy
+msgid "Beep on key presses."
+msgstr "Μπιπ στα πλήκτρα."
+
+#: src/screens/groups.rs:340
+#, fuzzy
+msgid "Low, mid, high or max."
+msgstr "Χαμηλή, μεσαία, υψηλή ή μέγ."
+
+#: src/screens/groups.rs:341
+#, fuzzy
+msgid "Tones for alerts."
+msgstr "Τόνοι ειδοποιήσεων."
+
+#: src/screens/groups.rs:342
+#, fuzzy
+msgid "A tone on reaching a waypoint."
+msgstr "Τόνος στην άφιξη σε σημείο."
+
+#: src/screens/groups.rs:343
+#, fuzzy
+msgid "Sound for a message to you."
+msgstr "Ήχος για μήνυμα προς σένα."
+
+#: src/screens/groups.rs:344
+#, fuzzy
+msgid "How loud the message sound is."
+msgstr "Ένταση ήχου μηνύματος."
+
+#: src/screens/groups.rs:345
+#, fuzzy
+msgid "Tones on your speaker as you key up; never sent."
+msgstr "Τόνοι στο ηχείο σου στο πάτημα· δεν εκπέμπονται."
+
+#: src/screens/groups.rs:346
+#, fuzzy
+msgid "Talk permit, relative to Beep volume, about 6 dB a step."
+msgstr "Talk permit, σχετικά με την ένταση μπιπ, ~6 dB ανά βήμα."
+
+#: src/screens/groups.rs:347
+#, fuzzy
+msgid "Off: received FM isn't gated: less pumping, some more hiss."
+msgstr "Off: το FM δεν περνά gate: λιγότερο pumping, λίγο περισσότερο θόρυβος."
+
+#: src/screens/groups.rs:350
+#, fuzzy
+msgid "Receiver sleep: longer life, slower."
+msgstr "Ύπνος δέκτη: μεγαλύτερη διάρκεια, πιο αργός."
+
+#: src/screens/groups.rs:351
+#, fuzzy
+msgid "One VFO, everything else off. SIDE1+SIDE2 hold: leave."
+msgstr "Ένα VFO, όλα τα άλλα off. Κράτα SIDE1+SIDE2: έξοδος."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:351
+#, fuzzy
+msgctxt "rm08"
+msgid "One VFO, everything else off. P1+P2 hold: leave."
+msgstr "Ένα VFO, όλα τα άλλα off. Κράτα P1+P2: έξοδος."
+
+#: src/screens/groups.rs:352
+#, fuzzy
+msgid "Auto turns it on below this battery."
+msgstr "Το Auto το ανοίγει κάτω από αυτή τη μπαταρία."
+
+#: src/screens/groups.rs:355
+#, fuzzy
+msgid "Transmit when you talk."
+msgstr "Εκπομπή όταν μιλάς."
+
+#: src/screens/groups.rs:356
+#, fuzzy
+msgid "Higher needs a louder voice: 1 keys easiest."
+msgstr "Υψηλότερο θέλει δυνατή φωνή: το 1 πιο εύκολα."
+
+#: src/screens/groups.rs:357
+#, fuzzy
+msgid "Hang time after speech."
+msgstr "Αναμονή μετά την ομιλία."
+
+#: src/screens/groups.rs:361
+#, fuzzy
+msgid "1-12, higher is louder on air (10-12 for quiet mics)."
+msgstr "1-12, υψηλότερο = πιο δυνατά (10-12 για ήσυχα μικ.)."
+
+#: src/screens/groups.rs:362
+#, fuzzy
+msgid "A speaker mic's own gain: 1-12, higher is louder."
+msgstr "Ενίσχυση μικροφώνου-ηχείου: 1-12, υψηλότερο πιο δυνατά."
+
+#: src/screens/groups.rs:365
+#, fuzzy
+msgid "Type and send DTMF."
+msgstr "Γράψε και στείλε DTMF."
+
+#: src/screens/groups.rs:366
+#, fuzzy
+msgid "16 stored sequences."
+msgstr "16 αποθηκευμένες σειρές."
+
+#: src/screens/groups.rs:367
+#, fuzzy
+msgid "Each tone and each gap."
+msgstr "Κάθε τόνος και κάθε κενό."
+
+#: src/screens/groups.rs:368
+#, fuzzy
+msgid "Hear the digits you send."
+msgstr "Άκου τα ψηφία που στέλνεις."
+
+#: src/screens/groups.rs:369
+#, fuzzy
+msgid "Wait after key-up so a repeater opens."
+msgstr "Αναμονή μετά το πάτημα για να ανοίξει ο αναμεταδότης."
+
+#: src/screens/groups.rs:372
+#, fuzzy
+msgid "For APRS, CW ID, power-on message."
+msgstr "Για APRS, CW ID, μήνυμα εκκίνησης."
+
+#: src/screens/groups.rs:373
+#, fuzzy
+msgid "Send your callsign in CW."
+msgstr "Στείλε το διακριτικό σου σε CW."
+
+#: src/screens/groups.rs:376
+#, fuzzy
+msgid "CTCSS/DCS strength: raise for a deaf repeater."
+msgstr "Ισχύς CTCSS/DCS: αύξησε για «κουφό» αναμεταδότη."
+
+#: src/screens/groups.rs:377
+#, fuzzy
+msgid "Receive, transmit or both."
+msgstr "Λήψη, εκπομπή ή και τα δύο."
+
+#: src/screens/groups.rs:378
+#, fuzzy
+msgid "55 Hz or a phase shift."
+msgstr "55 Hz ή αλλαγή φάσης."
+
+#: src/screens/groups.rs:379
+#, fuzzy
+msgid "Transmit beyond the amateur bands."
+msgstr "Εκπομπή εκτός ερασιτεχνικών μπαντών."
+
+#: src/screens/groups.rs:380
+#, fuzzy
+msgid "Key with no RF out: bench tests."
+msgstr "Πάτημα χωρίς RF: τεστ πάγκου."
+
+#: src/screens/groups.rs:381
+#, fuzzy
+msgid "300 Hz cut on transmit. Off: more bass (not with a tone)."
+msgstr "Κόψιμο 300 Hz στο TX. Off: περισσότερο μπάσο (όχι με τόνο)."
+
+#: src/screens/groups.rs:382
+#, fuzzy
+msgid "Treble lift on transmit, as FM expects. Off: flatter."
+msgstr "Ενίσχυση πρίμων στο TX, όπως θέλει το FM. Off: πιο επίπεδο."
+
+#: src/screens/groups.rs:383
+#, fuzzy
+msgid "300 Hz cut on receive. Off: more bass (not with a tone)."
+msgstr "Κόψιμο 300 Hz στο RX. Off: περισσότερο μπάσο (όχι με τόνο)."
+
+#: src/screens/groups.rs:384
+#, fuzzy
+msgid "Treble cut on receive, as FM expects. Off: brighter."
+msgstr "Κόψιμο πρίμων στο RX, όπως θέλει το FM. Off: πιο φωτεινό."
+
+#: src/screens/groups.rs:387
+#, fuzzy
+msgid "Lock the keys after a time."
+msgstr "Κλείδωμα πλήκτρων μετά από χρόνο."
+
+#: src/screens/groups.rs:388
+#, fuzzy
+msgid "Each key's code, name and press."
+msgstr "Κωδικός, όνομα και πάτημα κάθε πλήκτρου."
+
+#: src/screens/groups.rs:389
+#, fuzzy
+msgid "What holding each digit on home does."
+msgstr "Τι κάνει το κράτημα κάθε ψηφίου στην αρχική."
+
+#: src/screens/groups.rs:390
+#, fuzzy
+msgid "Slot B transmits on slot B; Off does nothing."
+msgstr "Το slot B εκπέμπει στο slot B· Off δεν κάνει τίποτα."
+
+#: src/screens/groups.rs:393
+#, fuzzy
+msgid "The Bluetooth link to Ferrite Console."
+msgstr "Η σύνδεση Bluetooth με το Ferrite Console."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:393
+#, fuzzy
+msgctxt "rm08"
+msgid "The Bluetooth module on or off (also 0 3 9 1)."
+msgstr "Το Bluetooth module on/off (και 0 3 9 1)."
+
+#: src/screens/groups.rs:394
+#, fuzzy
+msgid "Cable and Bluetooth now."
+msgstr "Καλώδιο και Bluetooth τώρα."
+
+#: src/screens/groups.rs:395
+#, fuzzy
+msgid "Auto, link or terminal; KISS is 0 5 8."
+msgstr "Auto, link ή τερματικό· KISS στο 0 5 8."
+
+#: src/screens/groups.rs:398
+#, fuzzy
+msgid "Ask for the PIN at power on, or unlock too."
+msgstr "PIN στην εκκίνηση, ή και στο ξεκλείδωμα."
+
+#: src/screens/groups.rs:399
+#, fuzzy
+msgid "Hide VFO and editing."
+msgstr "Κρύβει VFO, επεξεργασία."
+
+#: src/screens/groups.rs:400
+#, fuzzy
+msgid "Type a new PIN; the old one first."
+msgstr "Γράψε νέο PIN· πρώτα το παλιό."
+
+#: src/screens/groups.rs:403
+#, fuzzy
+msgid "The first-boot questions."
+msgstr "Οι ερωτήσεις πρώτης εκκίνησης."
+
+#: src/screens/groups.rs:404
+#, fuzzy
+msgid "Everything but calibration."
+msgstr "Όλα εκτός της βαθμονόμησης."
+
+#: src/screens/groups.rs:407
+#, fuzzy
+msgid "Thresholds per band."
+msgstr "Κατώφλια ανά μπάντα."
+
+#: src/screens/groups.rs:408
+#, fuzzy
+msgid "The factory calibration, read only."
+msgstr "Η εργοστασιακή βαθμονόμηση, μόνο ανάγνωση."
+
+#: src/screens/groups.rs:409
+#, fuzzy
+msgid "Fast only while needed, or always."
+msgstr "Γρήγορο μόνο όταν χρειάζεται, ή πάντα."
+
+#: src/screens/groups.rs:515
+#, fuzzy
+msgid "KISS waits. Bluetooth is off: 0 9 2 1."
+msgstr "Το KISS περιμένει. Bluetooth off: 0 9 2 1."
+
+#: src/screens/groups.rs:1787
+#, fuzzy
+msgid "with that number"
+msgstr "με αυτόν τον αριθμό"
+
+#: src/screens/hf.rs:620
+#, fuzzy
+msgid "AM below 18 MHz only"
+msgstr "AM μόνο κάτω από 18 MHz"
+
+#: src/screens/hf.rs:714
+#, fuzzy
+msgid "Knob step: AM 1-10 kHz."
+msgstr "Βήμα ροδέλας: AM 1-10 kHz."
+
+#: src/screens/hf.rs:715
+#, fuzzy
+msgid "The receiver's filter."
+msgstr "Το φίλτρο του δέκτη."
+
+#: src/screens/hf.rs:717
+#, fuzzy
+msgid "The last 10 frequencies. # clears."
+msgstr "Οι 10 τελευταίες συχνότητες. # καθαρίζει."
+
+#: src/screens/home/mod.rs:437
+#, fuzzy
+msgid "APRS, watch on"
+msgstr "APRS, watch on"
+
+#: src/screens/home/mod.rs:439
+#, fuzzy
+msgid "# pauses it"
+msgstr "# το παύει"
+
+#: src/screens/home/mod.rs:760
+#, fuzzy
+msgid "V/M: channel"
+msgstr "V/M: κανάλι"
+
+#: src/ui/rm08/info.rs:82
+#, fuzzy
+msgid "Live: CPU is the share of the last 10 s the MCU was awake; RAM is the statics and the stack's peak since power-on; Clock is the MCU's speed now and its switches."
+msgstr "Ζωντανά: CPU το ποσοστό των 10 s που ήταν ξύπνιο το MCU· RAM statics και κορυφή στοίβας από την εκκίνηση· Ρολόι η ταχύτητα MCU και οι αλλαγές."
+
+#: src/ui/rm08/info.rs:88
+#, fuzzy
+msgid "A failed check never stops receive. Transmit needs the MCU and calibration checks to pass."
+msgstr "Ένας αποτυχημένος έλεγχος δεν σταματά τη λήψη. Το TX θέλει να περάσουν οι έλεγχοι MCU και βαθμονόμησης."
+
+#: src/ui/rm08/info.rs:107
+#, fuzzy
+msgid "Read only: Ferrite never writes the factory calibration. A failed check locks transmit on every band."
+msgstr "Μόνο ανάγνωση: το Ferrite δεν γράφει ποτέ τη βαθμονόμηση. Αποτυχία κλειδώνει το TX σε όλες τις μπάντες."
+
+#: src/ui/rm08/info.rs:113
+#, fuzzy
+msgid "Noise open, ceiling, RSSI open, glitch and hysteresis per band come from the calibration. Editing comes later."
+msgstr "Noise open, ceiling, RSSI open, glitch και hysteresis ανά μπάντα από τη βαθμονόμηση. Επεξεργασία αργότερα."
+
+#: src/ui/rm08/info.rs:119
+#, fuzzy
+msgid "Add it with Ferrite Console, from your stock backup or Radtel's update file. Without it HF mode has AM only."
+msgstr "Πρόσθεσέ το με το Ferrite Console, από backup stock ή το αρχείο Radtel. Χωρίς αυτό, το HF έχει μόνο AM."
+
+#: src/ui/rm08/info.rs:133
+#, fuzzy
+msgid "Callers connect to your callsign-SSID at 1200 baud to leave and read mail. Settings come with the packet station."
+msgstr "Σταθμοί συνδέονται στο διακριτικό-SSID σου στα 1200 baud για mail. Ρυθμίσεις στον σταθμό πακέτων."
+
+#: src/ui/rt950/info.rs:106
+#, fuzzy
+msgid "Import it from your own stock firmware with the flasher (--ssb-from) or Ferrite Console. Without it HF mode has AM only."
+msgstr "Εισαγωγή από το δικό σου stock firmware με τον flasher (--ssb-from) ή το Console. Χωρίς αυτό: μόνο AM."
+
+#: src/ui/rt950xl/info.rs:75
+#, fuzzy
+msgid "CPU: the last 10 s. RAM: the most since power-on. Clock: its speed now, its switches."
+msgstr "CPU: τα 10 s. RAM: μέγιστο από την εκκίνηση. Ρολόι: ταχύτητα, αλλαγές."
+
+#: src/screens/link.rs:159
+#, fuzzy
+msgid "Ferrite Console connects by cable or Bluetooth."
+msgstr "Το Ferrite Console συνδέεται με καλώδιο ή Bluetooth."
+
+#: src/screens/map.rs:372
+#, fuzzy
+msgid "not while transmitting"
+msgstr "όχι κατά την εκπομπή"
+
+#: src/screens/map.rs:412
+#, fuzzy
+msgid "Slot A or B?"
+msgstr "Slot A ή B;"
+
+#: src/screens/msgs.rs:174
+#, fuzzy
+msgid "MENU 0 8 6 1"
+msgstr "MENU 0 8 6 1"
+
+#: src/screens/msgs.rs:177
+#, fuzzy
+msgid "4 messages sending"
+msgstr "4 μηνύματα στέλνονται"
+
+#: src/screens/msgs.rs:183
+#, fuzzy
+msgid "try again"
+msgstr "ξαναδοκίμασε"
+
+#: src/screens/msgs.rs:982
+#, fuzzy
+msgid "the comment limit"
+msgstr "το όριο σχολίου"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/msgs.rs:982
+#, fuzzy
+msgctxt "rm08"
+msgid "comment limit"
+msgstr "όριο σχολίου"
+
+#: src/screens/msgs.rs:984
+#, fuzzy
+msgid "the reply limit"
+msgstr "το όριο απάντησης"
+
+#: src/screens/msgs.rs:986
+#, fuzzy
+msgid "the APRS limit"
+msgstr "το όριο APRS"
+
+#: src/screens/msgs.rs:1003
+#, fuzzy
+msgid "# to spell it"
+msgstr "# για συλλαβισμό"
+
+#: src/screens/msgs.rs:1175
+#, fuzzy
+msgid "no APRS"
+msgstr "χωρίς APRS"
+
+#: src/screens/msgs.rs:1179
+#, fuzzy
+msgid "add a recipient"
+msgstr "πρόσθεσε παραλήπτη"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/msgs.rs:1179
+#, fuzzy
+msgctxt "rm08"
+msgid "add a callsign"
+msgstr "πρόσθεσε διακριτικό"
+
+#: src/screens/msgs.rs:1179
+#, fuzzy
+msgid "write a message"
+msgstr "γράψε μήνυμα"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/msgs.rs:1179
+#, fuzzy
+msgctxt "rm08"
+msgid "type a message"
+msgstr "γράψε μήνυμα"
+
+#: src/screens/msgs.rs:1358
+#, fuzzy
+msgid "kept"
+msgstr "κρατήθηκε"
+
+#: src/screens/nav.rs:659
+#, fuzzy
+msgid "channel editor"
+msgstr "επεξ. καναλιού"
+
+#: src/screens/opts.rs:112
+#, fuzzy
+msgid "Clears the log's new count"
+msgstr "Μηδενίζει τα νέα του αρχείου"
+
+#: src/screens/opts.rs:113
+#, fuzzy
+msgid "All events, unread ones too"
+msgstr "Όλα τα συμβάντα, και τα αδιάβαστα"
+
+#: src/screens/opts.rs:114
+#, fuzzy
+msgid "Pagers, DTMF, popups, weather"
+msgstr "Pagers, DTMF, popups, καιρός"
+
+#: src/screens/opts.rs:117
+#, fuzzy
+msgid "Recipient, then the text"
+msgstr "Παραλήπτης, μετά κείμενο"
+
+#: src/screens/opts.rs:118
+#, fuzzy
+msgid "The nine shown on an empty message"
+msgstr "Τα εννέα σε κενό μήνυμα"
+
+#: src/screens/opts.rs:119
+#, fuzzy
+msgid "Saved stations and their names"
+msgstr "Σωσμένοι σταθμοί και ονόματα"
+
+#: src/screens/opts.rs:120
+#, fuzzy
+msgid "Clears the unread count"
+msgstr "Μηδενίζει τα αδιάβαστα"
+
+#: src/screens/opts.rs:121
+#, fuzzy
+msgid "Inbox and sent, unread too"
+msgstr "Εισερχ. και σταλμένα, και αδιάβαστα"
+
+#: src/screens/opts.rs:122
+#, fuzzy
+msgid "Ringer, path, beacons"
+msgstr "Κουδούνι, διαδρομή, beacon"
+
+#: src/screens/opts.rs:124
+#, fuzzy
+msgid "Tries after the first, until an ack"
+msgstr "Προσπάθειες μετά την πρώτη, ως το ack"
+
+#: src/screens/opts.rs:127
+#, fuzzy
+msgid "This one only, either way"
+msgstr "Μόνο αυτό, προς κάθε κατεύθυνση"
+
+#: src/screens/opts.rs:128
+#, fuzzy
+msgid "All with this station"
+msgstr "Όλα με αυτόν τον σταθμό"
+
+#: src/screens/opts.rs:134
+#, fuzzy
+msgid "No more tries; it stays, cancelled"
+msgstr "Τέλος προσπαθειών· μένει, ακυρωμένο"
+
+#: src/screens/opts.rs:143
+#, fuzzy
+msgid "As a new message, tried afresh"
+msgstr "Ως νέο μήνυμα, από την αρχή"
+
+#: src/screens/opts.rs:153
+#, fuzzy
+msgid "A waypoint at this fix"
+msgstr "Σημείο σε αυτό το fix"
+
+#: src/screens/opts.rs:154
+#, fuzzy
+msgid "Distance and bearing to each"
+msgstr "Απόσταση και αζιμούθιο προς το καθένα"
+
+#: src/screens/opts.rs:155
+#, fuzzy
+msgid "On or off, format, units, time zone"
+msgstr "On/off, μορφή, μονάδες, ζώνη ώρας"
+
+#: src/screens/opts.rs:157
+#, fuzzy
+msgid "Bars, step, speed, trigger, waterfall"
+msgstr "Μπάρες, βήμα, ταχύτητα, σκανδάλη, καταρράκτης"
+
+#: src/screens/opts.rs:164
+#, fuzzy
+msgid "Inbox, sent and compose"
+msgstr "Εισερχ., σταλμένα και σύνταξη"
+
+#: src/screens/opts.rs:165
+#, fuzzy
+msgid "Stations heard, newest first"
+msgstr "Σταθμοί που ακούστηκαν, νεότεροι πρώτα"
+
+#: src/screens/opts.rs:166
+#, fuzzy
+msgid "Your beacons and who repeated them"
+msgstr "Τα beacon σου και ποιοι τα αναμετέδωσαν"
+
+#: src/screens/opts.rs:167
+#, fuzzy
+msgid "Sends your position once (needs a callsign)"
+msgstr "Στέλνει τη θέση σου μία φορά (θέλει διακριτικό)"
+
+#: src/screens/opts.rs:168
+#, fuzzy
+msgid "Everything decoded and logged"
+msgstr "Όλα όσα αποκωδικοποιήθηκαν"
+
+#: src/screens/opts.rs:169
+#, fuzzy
+msgid "Stations return when heard"
+msgstr "Ξαναμπαίνουν όταν ακουστούν"
+
+#: src/screens/opts.rs:170
+#, fuzzy
+msgid "Beacon, path, symbol, frequency"
+msgstr "Beacon, διαδρομή, σύμβολο, συχνότητα"
+
+#: src/screens/opts.rs:172
+#, fuzzy
+msgid "Every packet heard lately, newest first"
+msgstr "Κάθε πρόσφατο πακέτο, νεότερο πρώτα"
+
+#: src/screens/opts.rs:173
+#, fuzzy
+msgid "Stations and channels around you"
+msgstr "Σταθμοί και κανάλια γύρω σου"
+
+#: src/screens/opts.rs:177
+#, fuzzy
+msgid "Pages heard, newest first"
+msgstr "Σελίδες, νεότερες πρώτα"
+
+#: src/screens/opts.rs:179
+#, fuzzy
+msgid "Only this capcode; # in it clears"
+msgstr "Μόνο αυτό το capcode· # καθαρίζει"
+
+#: src/screens/opts.rs:180
+#, fuzzy
+msgid "Decode, frequency, capcode"
+msgstr "Αποκωδ., συχνότητα, capcode"
+
+#: src/screens/opts.rs:182
+#, fuzzy
+msgid "Hidden channels stay reachable by number"
+msgstr "Τα κρυφά κανάλια μένουν με αριθμό"
+
+#: src/screens/opts.rs:185
+#, fuzzy
+msgid "A waypoint at a square's centre: FN31pr"
+msgstr "Σημείο στο κέντρο τετραγώνου: FN31pr"
+
+#: src/screens/opts.rs:186
+#, fuzzy
+msgid "Off, 50 m to 1 km from the one you go to"
+msgstr "Off, 50 m έως 1 km από τον στόχο"
+
+#: src/screens/opts.rs:187
+#, fuzzy
+msgid "This waypoint, used when there's no fix"
+msgstr "Αυτό το σημείο, όταν δεν υπάρχει fix"
+
+#: src/screens/opts.rs:188
+#, fuzzy
+msgid "Fix, satellites, grid square"
+msgstr "Fix, δορυφόροι, grid square"
+
+#: src/screens/opts.rs:189
+#, fuzzy
+msgid "This one; the rest move up"
+msgstr "Αυτό· τα υπόλοιπα ανεβαίνουν"
+
+#: src/screens/opts.rs:192
+#, fuzzy
+msgid "Write this station a message"
+msgstr "Γράψε μήνυμα σε αυτόν τον σταθμό"
+
+#: src/screens/opts.rs:193
+#, fuzzy
+msgid "Its callsign and a name; renames a saved one"
+msgstr "Διακριτικό και όνομα· μετονομάζει σωσμένο"
+
+#: src/screens/opts.rs:194
+#, fuzzy
+msgid "Its last position, named with its callsign"
+msgstr "Η τελευταία θέση του, με το διακριτικό"
+
+#: src/screens/opts.rs:197
+#, fuzzy
+msgid "Up to 12 characters"
+msgstr "Έως 12 χαρακτήρες"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/opts.rs:197
+#, fuzzy
+msgctxt "rm08"
+msgid "Up to 12 letters"
+msgstr "Έως 12 γράμματα"
+
+#: src/screens/opts.rs:198
+#, fuzzy
+msgid "Contact goes; messages stay"
+msgstr "Φεύγει η επαφή· μένουν τα μηνύματα"
+
+#: src/screens/opts.rs:199
+#, fuzzy
+msgid "Its page, when it is in the heard list"
+msgstr "Η σελίδα του, αν είναι στη λίστα"
+
+#: src/screens/opts.rs:468
+#, fuzzy
+msgid "waiting for GPS fix"
+msgstr "αναμονή για GPS fix"
+
+#: src/screens/opts.rs:470
+#, fuzzy
+msgid "done"
+msgstr "έγινε"
+
+#: src/screens/pin.rs:157
+#, fuzzy
+msgid "4 to 6 digits"
+msgstr "4 έως 6 ψηφία"
+
+#: src/screens/pin.rs:164
+#, fuzzy
+msgid "type it again"
+msgstr "γράψ' το ξανά"
+
+#: src/screens/posentry.rs:247
+#, fuzzy
+msgid "wait for a lock"
+msgstr "περίμενε lock"
+
+#: src/screens/posentry.rs:285
+#, fuzzy
+msgid "none"
+msgstr "κανένα"
+
+#: src/screens/posentry.rs:318
+#, fuzzy
+msgid "OK keeps the current GPS fix as the fixed position."
+msgstr "OK κρατά το τρέχον GPS fix ως σταθερή θέση."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/posentry.rs:318
+#, fuzzy
+msgctxt "rm08"
+msgid "Push keeps the GPS fix."
+msgstr "Push κρατά το GPS fix."
+
+#: src/screens/posentry.rs:320
+#, fuzzy
+msgid "OK types a grid square: its centre is used. # clears it."
+msgstr "OK γράφει grid square: χρήση του κέντρου. # καθαρίζει."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/posentry.rs:320
+#, fuzzy
+msgctxt "rm08"
+msgid "Push types a grid square."
+msgstr "Push γράφει grid square."
+
+#: src/screens/posentry.rs:322
+#, fuzzy
+msgid "Used when there is no GPS fix (APRS, Nearby). # clears it."
+msgstr "Όταν δεν υπάρχει GPS fix (APRS, Κοντινά). # καθαρίζει."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/posentry.rs:322
+#, fuzzy
+msgctxt "rm08"
+msgid "Used if no GPS fix. # clears"
+msgstr "Αν δεν υπάρχει fix. # καθαρ."
+
+#: src/ui/rm08/quick.rs:156
+#, fuzzy
+msgid "Your broadcast channels: OK plays one."
+msgstr "Τα κανάλια εκπομπής σου: OK παίζει ένα."
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/quick.rs:156
+#, fuzzy
+msgctxt "rm08"
+msgid "Your broadcast channels: Push or MENU plays one."
+msgstr "Τα κανάλια εκπομπής σου: Push ή MENU παίζει."
+
+#: src/ui/rm08/quick.rs:157
+#, fuzzy
+msgid "Every setting, by group."
+msgstr "Όλες οι ρυθμίσεις, ανά ομάδα."
+
+#: src/screens/samecodes.rs:99
+#, fuzzy
+msgid "six digits, not all 0"
+msgstr "έξι ψηφία, όχι όλα 0"
+
+#: src/ui/rm08/samecodes.rs:50
+#, fuzzy
+msgid "None set: every warning shows. Six digits each."
+msgstr "Κανένα: δείχνονται όλες. Έξι ψηφία το καθένα."
+
+#: src/ui/rm08/samecodes.rs:52
+#, fuzzy
+msgid "A warning shows when one of its areas is here."
+msgstr "Δείχνεται αν μία περιοχή του είναι εδώ."
+
+#: src/screens/sat.rs:599
+#, fuzzy
+msgid "Both sides, or the 70 cm side only"
+msgstr "Και οι δύο, ή μόνο τα 70 cm"
+
+#: src/screens/sat.rs:600
+#, fuzzy
+msgid "Low to start: a Yagi needs little"
+msgstr "Χαμηλή αρχικά: η Yagi θέλει λίγο"
+
+#: src/screens/sat.rs:601
+#, fuzzy
+msgid "Half mutes the downlink while you talk"
+msgstr "Το Half σιγεί το downlink όσο μιλάς"
+
+#: src/screens/sat.rs:602
+#, fuzzy
+msgid "Which mode PTT and the page use"
+msgstr "Ποιο mode χρησιμοποιούν PTT και σελίδα"
+
+#: src/screens/sat.rs:603
+#, fuzzy
+msgid "Downlink fine tune; OK sets it to 0"
+msgstr "Λεπτός συντονισμός downlink· OK το μηδενίζει"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/sat.rs:603
+#, fuzzy
+msgctxt "rm08"
+msgid "Downlink fine tune; Push or MENU sets it to 0"
+msgstr "Λεπτός συντ. downlink· Push ή MENU μηδενίζει"
+
+#: src/screens/sat.rs:604
+#, fuzzy
+msgid "Every satellite: passes peaking lower aren't listed"
+msgstr "Όλοι οι δορυφόροι: χαμηλότερα περάσματα κρύβονται"
+
+#: src/screens/save.rs:274
+#, fuzzy
+msgid "zone full (256)"
+msgstr "ζώνη γεμάτη (256)"
+
+#: src/ui/rm08/save.rs:76
+#, fuzzy
+msgid "OK: type the name. It can stay empty."
+msgstr "OK: γράψε όνομα. Μπορεί να μείνει κενό."
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/save.rs:76
+#, fuzzy
+msgctxt "rm08"
+msgid "Push or MENU: type the name. It can stay empty."
+msgstr "Push ή MENU: γράψε όνομα. Μπορεί κενό."
+
+#: src/ui/rm08/save.rs:77
+#, fuzzy
+msgid "OK: type it. The shift follows the band."
+msgstr "OK: γράψ' το. Το shift ακολουθεί τη μπάντα."
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/save.rs:77
+#, fuzzy
+msgctxt "rm08"
+msgid "Push or MENU: type it. Shift follows the band."
+msgstr "Push ή MENU: γράψ' το. Shift κατά μπάντα."
+
+#: src/ui/rm08/save.rs:78
+#, fuzzy
+msgid "Knob: the next free number."
+msgstr "Ροδέλα: ο επόμενος ελεύθερος αριθμός."
+
+#: src/ui/rm08/save.rs:79
+#, fuzzy
+msgid "Knob: another zone, or none."
+msgstr "Ροδέλα: άλλη ζώνη, ή καμία."
+
+#: src/ui/rm08/save.rs:80
+#, fuzzy
+msgid "Knob: change it. #: back to the usual one."
+msgstr "Ροδέλα: αλλαγή. #: πίσω στο συνηθισμένο."
+
+#: src/ui/rm08/save.rs:81
+#, fuzzy
+msgid "OK saves it."
+msgstr "OK το σώζει."
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/save.rs:81
+#, fuzzy
+msgctxt "rm08"
+msgid "Push or MENU saves it."
+msgstr "Push ή MENU το σώζει."
+
+#: src/screens/scan.rs:260
+#, fuzzy
+msgid "48 per preset"
+msgstr "48 ανά εύρος"
+
+#: src/screens/scan.rs:545
+#, fuzzy
+msgid "OK goes to that channel."
+msgstr "OK πάει σε αυτό το κανάλι."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/scan.rs:545
+#, fuzzy
+msgctxt "rm08"
+msgid "Push or MENU: go there."
+msgstr "Push ή MENU: πήγαινε."
+
+#: src/screens/scan.rs:545
+#, fuzzy
+msgid "OK tunes the VFO there; hold 9 saves it."
+msgstr "OK συντονίζει το VFO· κράτα 9 σώζει."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/scan.rs:545
+#, fuzzy
+msgctxt "rm08"
+msgid "Push: VFO; hold 9 saves it."
+msgstr "Push: VFO· κράτα 9 σώζει."
+
+#: src/screens/scan.rs:562
+#, fuzzy
+msgid "* skips it once"
+msgstr "* το παραλείπει"
+
+#: src/screens/scan.rs:607
+#, fuzzy
+msgid "for this scan"
+msgstr "για τη σάρωση"
+
+#: src/screens/scanlists.rs:50
+#, fuzzy
+msgid "Knob 100 kHz, left and right 1 MHz"
+msgstr "Ροδέλα 100 kHz, αριστ./δεξ. 1 MHz"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/scanlists.rs:50
+#, fuzzy
+msgctxt "rm08"
+msgid "Knob 100 kHz, BAND 1 MHz up"
+msgstr "Ροδέλα 100 kHz, BAND +1 MHz"
+
+#: src/screens/scanlists.rs:52
+#, fuzzy
+msgid "The scan's step through the range"
+msgstr "Βήμα σάρωσης στο εύρος"
+
+#: src/screens/scanlists.rs:53
+#, fuzzy
+msgid "FM wide, NFM narrow or AM (VFO-20)"
+msgstr "FM ευρύ, NFM στενό ή AM (VFO-20)"
+
+#: src/screens/scanlists.rs:54
+#, fuzzy
+msgid "Global follows MENU 0 1 2; or this range's own"
+msgstr "Global από MENU 0 1 2· ή δικό του εύρους"
+
+#: src/screens/scanlists.rs:55
+#, fuzzy
+msgid "Never stopped on (up to 48); * on a hit adds"
+msgstr "Ποτέ στάση (έως 48)· * σε εύρημα προσθέτει"
+
+#: src/ui/rm08/scanlists.rs:88
+#, fuzzy
+msgid "Crosses 64 MHz: a scan of it is refused (SCAN-14)"
+msgstr "Περνά τα 64 MHz: σάρωση απορρίπτεται (SCAN-14)"
+
+#: src/ui/rm08/scanlists.rs:90
+#, fuzzy
+msgid "Spans more than one band"
+msgstr "Πάνω από μία μπάντα"
+
+#: src/screens/scope.rs:404
+#, fuzzy
+msgid "SIDE1 at the marker"
+msgstr "SIDE1 στον δείκτη"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/scope.rs:404
+#, fuzzy
+msgctxt "rm08"
+msgid "P1 at the marker"
+msgstr "P1 στον δείκτη"
+
+#: src/screens/setup.rs:45
+#, fuzzy
+msgid "A few questions, one per page. Each has a default, so OK on every page gives a working radio. OK goes on, BACK goes back, # skips the rest (where you type, # changes the letters)."
+msgstr "Λίγες ερωτήσεις, μία ανά σελίδα, όλες με προεπιλογή: OK παντού αρκεί. OK μπρος, BACK πίσω, # τέλος (στο γράψιμο # αλλάζει γράμματα)."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/setup.rs:45
+#, fuzzy
+msgctxt "rm08"
+msgid "A few questions, one per page. Each has a default, so Push or MENU on every page gives a working radio. Push or MENU goes on, EXIT goes back, # skips the rest (where you type, # changes the letters)."
+msgstr "Λίγες ερωτήσεις, μία ανά σελίδα, όλες με προεπιλογή: Push ή MENU παντού αρκεί. Push ή MENU μπρος, EXIT πίσω, # τέλος (στο γράψιμο # αλλάζει γράμματα)."
+
+#: src/screens/setup.rs:50
+#, fuzzy
+msgid "For APRS, CW ID and the power-on message. May be left empty (MENU 0 8 6 1)."
+msgstr "Για APRS, CW ID και μήνυμα εκκίνησης. Μπορεί κενό (MENU 0 8 6 1)."
+
+#: src/screens/setup.rs:53
+#, fuzzy
+msgid "Where you may transmit, and defaults like weather alerts."
+msgstr "Πού μπορείς να εκπέμπεις, και προεπιλογές όπως καιρός."
+
+#: src/screens/setup.rs:56
+#, fuzzy
+msgid "Optional. Boot screen (MENU 0 7 3 3) can show it; later, edit it in Ferrite Console."
+msgstr "Προαιρετικό. Η οθόνη εκκίνησης (MENU 0 7 3 3) το δείχνει· αλλαγή στο Ferrite Console."
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/setup.rs:56
+#, fuzzy
+msgctxt "xl"
+msgid "Optional: the boot screen can show it (MENU 0 7 3 3); edit in Ferrite Console."
+msgstr "Προαιρετικό: οθόνη εκκίνησης (MENU 0 7 3 3)· αλλαγή στο Console."
+
+#: src/screens/setup.rs:59
+#, fuzzy
+msgid "Time zone, clock and units. The GPS sets the time once it has a fix."
+msgstr "Ζώνη ώρας, ρολόι, μονάδες. Το GPS ορίζει την ώρα με fix."
+
+#: src/screens/setup.rs:60
+#, fuzzy
+msgid "What home shows, and the colours."
+msgstr "Τι δείχνει η αρχική, και τα χρώματα."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/setup.rs:60
+#, fuzzy
+msgctxt "rm08"
+msgid "Home's layout and colours."
+msgstr "Διάταξη και χρώματα αρχικής."
+
+#: src/screens/setup.rs:63
+#, fuzzy
+msgid "The receivers sleep between checks: deeper lasts longer, but hears a call later."
+msgstr "Οι δέκτες κοιμούνται μεταξύ ελέγχων: βαθύτερα κρατά περισσότερο, ακούει αργότερα."
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/setup.rs:63
+#, fuzzy
+msgctxt "xl"
+msgid "The receivers sleep: deeper lasts longer, hears later."
+msgstr "Ύπνος δεκτών: βαθύτερα κρατά, ακούει αργά."
+
+#: src/screens/setup.rs:84
+#, fuzzy
+msgid "Receivers always on: hears everything, shortest battery life."
+msgstr "Δέκτες πάντα on: ακούνε τα πάντα, μικρότερη διάρκεια."
+
+#: src/screens/setup.rs:85
+#, fuzzy
+msgid "On 300 ms, off 500 ms: a signal can be heard up to 0.5 s late."
+msgstr "On 300 ms, off 500 ms: σήμα ακούγεται έως 0,5 s αργότερα."
+
+#: src/screens/setup.rs:86
+#, fuzzy
+msgid "On 180 ms, off 700 ms: a signal can be heard up to 0.7 s late."
+msgstr "On 180 ms, off 700 ms: σήμα ακούγεται έως 0,7 s αργότερα."
+
+#: src/screens/setup.rs:87
+#, fuzzy
+msgid "On 180 ms, off 800 ms: a signal can be heard up to 0.8 s late."
+msgstr "On 180 ms, off 800 ms: σήμα ακούγεται έως 0,8 s αργότερα."
+
+#: src/screens/setup.rs:419
+#, fuzzy
+msgid "No callsign: automatic transmissions stay off. "
+msgstr "Χωρίς διακριτικό: οι αυτόματες εκπομπές off. "
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/setup.rs:419
+#, fuzzy
+msgctxt "xl"
+msgid "No callsign: no automatic TX. "
+msgstr "Χωρίς διακρ.: όχι αυτόμ. TX. "
+
+#: src/screens/setup.rs:421
+#, fuzzy
+msgid "Add channels with hold 9 on a VFO, or load them with Ferrite Console. Run setup again: MENU 0 9 7 1."
+msgstr "Πρόσθεσε κανάλια κρατώντας 9 σε VFO, ή με το Ferrite Console. Ξανά ρύθμιση: MENU 0 9 7 1."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/setup.rs:421
+#, fuzzy
+msgctxt "rm08"
+msgid "Add channels: hold 9 on a VFO, or Ferrite Console."
+msgstr "Κανάλια: κράτα 9 σε VFO, ή Ferrite Console."
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/setup.rs:421
+#, fuzzy
+msgctxt "xl"
+msgid "Add channels: hold 9 on a VFO, or Ferrite Console. Setup again: MENU 0 9 7 1."
+msgstr "Κανάλια: κράτα 9 σε VFO, ή Console. Setup: MENU 0 9 7 1."
+
+#: src/ui/rm08/setup.rs:104
+#, fuzzy
+msgid "On: transmit outside the amateur bands too. Warns first."
+msgstr "On: εκπομπή και εκτός ερασιτ. μπαντών. Προειδοποιεί."
+
+#: src/ui/rm08/smartbeacon.rs:39
+#, fuzzy
+msgid "Slow rate under the slow speed, fast rate from the fast speed; a turn beacons sooner."
+msgstr "Αργός ρυθμός κάτω από την αργή ταχύτητα, γρήγορος από τη γρήγορη· η στροφή φέρνει beacon νωρίτερα."
+
+#: src/ui/rm08/smartbeacon.rs:41
+#, fuzzy
+msgid "Used when the beacon mode is Smart."
+msgstr "Όταν η λειτουργία beacon είναι Smart."
+
+#: src/screens/text.rs:402
+#, fuzzy
+msgid "up to 2097151"
+msgstr "έως 2097151"
+
+#: src/screens/text.rs:409
+#, fuzzy
+msgid "like 202610081430"
+msgstr "π.χ. 202610081430"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/text.rs:409
+#, fuzzy
+msgctxt "rm08"
+msgid "as 202610081430"
+msgstr "ως 202610081430"
+
+#: src/screens/text.rs:414
+#, fuzzy
+msgid "set"
+msgstr "ορίστηκε"
+
+#: src/screens/text.rs:423
+#, fuzzy
+msgid "like WIDE1-1,WIDE2-1"
+msgstr "π.χ. WIDE1-1,WIDE2-1"
+
+#: src/screens/text.rs:430
+#, fuzzy
+msgid "like FN31 or FN31PR"
+msgstr "π.χ. FN31 ή FN31PR"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/text.rs:430
+#, fuzzy
+msgctxt "rm08"
+msgid "like FN31PR"
+msgstr "π.χ. FN31PR"
+
+#: src/screens/text.rs:440
+#, fuzzy
+msgid "no room"
+msgstr "δεν χωρά"
+
+#: src/ui/rm08/text.rs:53
+#, fuzzy
+msgid "Year, month, day, hour, minute: 202610081430. Local time."
+msgstr "Έτος, μήνας, μέρα, ώρα, λεπτό: 202610081430. Τοπική ώρα."
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/text.rs:53
+#, fuzzy
+msgctxt "rm08"
+msgid "Local year, month, day, hour, minute: 202610081430."
+msgstr "Τοπικά έτος, μήνας, μέρα, ώρα, λεπτό: 202610081430."
+
+#: src/ui/rm08/text.rs:55
+#, fuzzy
+msgid "The capcode's digits. Empty keeps every capcode."
+msgstr "Τα ψηφία του capcode. Κενό: όλα τα capcode."
+
+#: src/ui/rm08/text.rs:57
+#, fuzzy
+msgid "* alone: everyone. VE7*: every call starting VE7. Else one callsign-SSID."
+msgstr "Σκέτο *: όλοι. VE7*: κάθε διακριτικό με VE7. Αλλιώς ένα διακριτικό-SSID."
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/text.rs:57
+#, fuzzy
+msgctxt "rm08"
+msgid "* is everyone; VE7* every VE7 call; or one callsign-SSID."
+msgstr "* όλοι· VE7* κάθε VE7· ή ένα διακριτικό-SSID."
+
+#: src/ui/rm08/text.rs:59
+#, fuzzy
+msgid "Like WIDE1-1,WIDE2-1: up to 2 entries, * between."
+msgstr "Π.χ. WIDE1-1,WIDE2-1: έως 2, με * ανάμεσα."
+
+#: src/ui/rm08/text.rs:61
+#, fuzzy
+msgid "Tap a key again for its next letter. Capitals only."
+msgstr "Πάτα ξανά για το επόμενο γράμμα. Μόνο κεφαλαία."
+
+#: src/ui/rm08/text.rs:63
+#, fuzzy
+msgid "Tap a key again for its next letter; # changes case, * is a space."
+msgstr "Πάτα ξανά για το επόμενο γράμμα· # πεζά/κεφαλαία, * κενό."
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/text.rs:63
+#, fuzzy
+msgctxt "rm08"
+msgid "Tap again for the next letter; # changes case, * is a space."
+msgstr "Ξανά για το επόμενο γράμμα· # πεζά/κεφ., * κενό."
+
+#: src/ui/rm08/tones.rs:79
+#, fuzzy
+msgid "Below: end tone and tail."
+msgstr "Κάτω: τόνος τέλους και ουρά."
+
+#: src/ui/rm08/tones.rs:79
+#, fuzzy
+msgid "RX and TX are set apart."
+msgstr "RX και TX χωριστά."
+
+#: src/ui/rm08/tones.rs:150
+#, fuzzy
+msgid "This channel's end tone and tail removal."
+msgstr "Τόνος τέλους και αφαίρεση ουράς του καναλιού."
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/tones.rs:150
+#, fuzzy
+msgctxt "rm08"
+msgid "Its end tone and tail."
+msgstr "Τόνος τέλους και ουρά."
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/ui/rm08/tones.rs:150
+#, fuzzy
+msgctxt "xl"
+msgid "This channel's end tone and tail."
+msgstr "Τόνος τέλους, ουρά."
+
+#: src/ui/rt950/tones.rs:72
+#, fuzzy
+msgid "RX and TX apart; further down, end tone and tail."
+msgstr "RX και TX χωριστά· πιο κάτω τόνος τέλους, ουρά."
+
+#: src/ui/rt950/tones.rs:72
+#, fuzzy
+msgid "RX and TX are set apart: any cross mode is a pair."
+msgstr "RX και TX χωριστά: κάθε cross mode είναι ζεύγος."
+
+#: src/screens/transmit.rs:630
+#, fuzzy
+msgid "Region isn't set. To set it:"
+msgstr "Η περιοχή δεν ορίστηκε. Για να οριστεί:"
+
+#: src/screens/transmit.rs:632
+#, fuzzy
+msgid "To allow any band the radio is calibrated for:"
+msgstr "Για κάθε μπάντα που είναι βαθμονομημένος:"
+
+#: src/screens/transmit.rs:634
+#, fuzzy
+msgid "{} MHz is outside the {} band in {} ({}-{})."
+msgstr "{} MHz: εκτός μπάντας {} σε {} ({}-{})."
+
+#: src/screens/transmit.rs:636
+#, fuzzy
+msgid "{} MHz is outside every band the radio is calibrated for."
+msgstr "{} MHz: εκτός κάθε βαθμονομημένης μπάντας."
+
+#: src/screens/transmit.rs:636
+#, fuzzy
+msgid "The calibration, read only:"
+msgstr "Η βαθμονόμηση, μόνο ανάγνωση:"
+
+#: src/screens/transmit.rs:637
+#, fuzzy
+msgid "This channel is receive only."
+msgstr "Το κανάλι είναι μόνο λήψης."
+
+#: src/screens/transmit.rs:640
+#, fuzzy
+msgid "Busy lockout: the channel is in use."
+msgstr "Busy lockout: το κανάλι είναι σε χρήση."
+
+#: src/screens/transmit.rs:641
+#, fuzzy
+msgid "The battery is below the transmit cut-off."
+msgstr "Η μπαταρία είναι κάτω από το όριο TX."
+
+#: src/screens/transmit.rs:641
+#, fuzzy
+msgid "Charge it or fit a fresh one. Its level:"
+msgstr "Φόρτισέ τη ή βάλε νέα. Στάθμη:"
+
+#: src/screens/transmit.rs:647
+#, fuzzy
+msgid "Transmit is locked: the MCU isn't the one this radio has."
+msgstr "TX κλειδωμένο: λάθος MCU για αυτόν τον πομποδέκτη."
+
+#: src/screens/transmit.rs:647
+#, fuzzy
+msgid "The check:"
+msgstr "Ο έλεγχος:"
+
+#: src/screens/transmit.rs:648
+#, fuzzy
+msgid "Transmit is locked: the calibration is blank."
+msgstr "TX κλειδωμένο: η βαθμονόμηση είναι κενή."
+
+#: src/screens/transmit.rs:652
+#, fuzzy
+msgid "Transmit is locked on this band: its calibration failed a check ({})."
+msgstr "TX κλειδωμένο σε αυτή τη μπάντα: αποτυχία ελέγχου βαθμονόμησης ({})."
+
+#: src/screens/transmit.rs:652
+#, fuzzy
+msgid "The other bands transmit. The check:"
+msgstr "Οι άλλες μπάντες εκπέμπουν. Ο έλεγχος:"
+
+#: src/screens/transmit.rs:657
+#, fuzzy
+msgid "Transmit is locked: a calibration value failed its check ({})."
+msgstr "TX κλειδωμένο: τιμή βαθμονόμησης απέτυχε ({})."
+
+#: src/screens/transmit.rs:660
+#, fuzzy
+msgid "Transmit is locked: the calibration couldn't be checked (the store isn't ready)."
+msgstr "TX κλειδωμένο: η βαθμονόμηση δεν ελέγχθηκε (η μνήμη δεν είναι έτοιμη)."
+
+#: src/screens/transmit.rs:660
+#, fuzzy
+msgid "Turn the radio off and on. The check:"
+msgstr "Σβήσε και άναψε τον πομποδέκτη. Ο έλεγχος:"
+
+#: src/screens/transmit.rs:663
+#, fuzzy
+msgid "Transmit is locked: the calibration changed since Ferrite first read it."
+msgstr "TX κλειδωμένο: η βαθμονόμηση άλλαξε από την πρώτη ανάγνωση."
+
+#: src/screens/transmit.rs:663
+#, fuzzy
+msgid "OK on About uses it as it is, if it checks out:"
+msgstr "OK στο Πληροφορίες τη χρησιμοποιεί ως έχει, αν περάσει:"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/transmit.rs:663
+#, fuzzy
+msgctxt "rm08"
+msgid "Push or MENU on About uses it if it checks out:"
+msgstr "Push ή MENU στο Πληροφορίες, αν περάσει:"
+
+#: src/screens/transmit.rs:665
+#, fuzzy
+msgid "Transmit is locked: a calibration or hardware check failed."
+msgstr "TX κλειδωμένο: απέτυχε έλεγχος βαθμονόμησης ή υλικού."
+
+#: src/screens/transmit.rs:665
+#, fuzzy
+msgid "Which check failed:"
+msgstr "Ποιος έλεγχος απέτυχε:"
+
+#: src/screens/transmit.rs:668
+#, fuzzy
+msgid "Another transmission is in progress."
+msgstr "Άλλη εκπομπή σε εξέλιξη."
+
+#: src/screens/transmit.rs:669
+#, fuzzy
+msgid "Automatic transmit needs a callsign."
+msgstr "Η αυτόματη εκπομπή θέλει διακριτικό."
+
+#: src/screens/transmit.rs:669
+#, fuzzy
+msgid "OK sets it, on its own page:"
+msgstr "OK το ορίζει, στη σελίδα του:"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/transmit.rs:669
+#, fuzzy
+msgctxt "rm08"
+msgid "Push or MENU sets it, on its own page:"
+msgstr "Push ή MENU το ορίζει, στη σελίδα του:"
+
+#: src/screens/transmit.rs:670
+#, fuzzy
+msgid "This build of Ferrite has no transmit code."
+msgstr "Αυτή η έκδοση Ferrite δεν έχει κώδικα TX."
+
+#: src/screens/transmit.rs:670
+#, fuzzy
+msgid "Flash a transmit build. The version:"
+msgstr "Φόρτωσε έκδοση TX. Η έκδοση:"
+
+#: src/screens/transmit.rs:671
+#, fuzzy
+msgid "Receive only here: below 18 MHz, USB, LSB and CW are on the SI4732."
+msgstr "Μόνο λήψη εδώ: κάτω από 18 MHz, USB, LSB, CW στο SI4732."
+
+#: src/screens/transmit.rs:672
+#, fuzzy
+msgid "The crossband repeater is running. Any key on its screen stops it."
+msgstr "Ο crossband αναμεταδότης τρέχει. Κάθε πλήκτρο στην οθόνη του τον σταματά."
+
+#: src/screens/transmit.rs:674
+#, fuzzy
+msgid "Split TX needs the HF relay: not allowed with this RX frequency."
+msgstr "Το split TX θέλει το ρελέ HF: όχι με αυτή τη συχνότητα RX."
+
+#: src/screens/transmit.rs:674
+#, fuzzy
+msgid "Keep RX and TX on the same side of 64 MHz."
+msgstr "RX και TX στην ίδια πλευρά των 64 MHz."
+
+#: src/screens/transmit.rs:676
+#, fuzzy
+msgid "AM is receive only: the radio has no AM modulator."
+msgstr "Το AM είναι μόνο λήψης: δεν υπάρχει διαμορφωτής AM."
+
+#: src/screens/transmit.rs:677
+#, fuzzy
+msgid "WFM is broadcast FM, receive only. For 25 kHz two-way FM pick FM, for 12.5 kHz NFM."
+msgstr "Το WFM είναι ραδιόφωνο FM, μόνο λήψη. Για FM 25 kHz διάλεξε FM, για 12,5 kHz NFM."
+
+#: src/screens/transmit.rs:678
+#, fuzzy
+msgid "An emergency frequency: only a person pressing PTT twice transmits here."
+msgstr "Συχνότητα κινδύνου: εκπέμπει μόνο άνθρωπος που πατά PTT δύο φορές."
+
+#: src/screens/transmit.rs:679
+#, fuzzy
+msgid "The timeout ended the last transmission. Release PTT, then press it again."
+msgstr "Το timeout έκοψε την εκπομπή. Άφησε το PTT, μετά πάτα ξανά."
+
+#: src/screens/transmit.rs:680
+#, fuzzy
+msgid "The broadcast receiver was still playing at key-up. Release PTT, then press it again. (TX-24)"
+msgstr "Ο δέκτης ραδιοφώνου έπαιζε στο πάτημα. Άφησε το PTT, μετά πάτα ξανά. (TX-24)"
+
+#: src/screens/transmit.rs:681
+#, fuzzy
+msgid "Console is connected over the cable: PTT is off until it disconnects. (TX-52)"
+msgstr "Το Console είναι στο καλώδιο: PTT off ως την αποσύνδεση. (TX-52)"
+
+#: src/screens/transmit.rs:682
+#, fuzzy
+msgid "PTT was held at power-on. Release every PTT, then press it again. (SAFE-14)"
+msgstr "PTT πατημένο στην εκκίνηση. Άφησε κάθε PTT, μετά πάτα ξανά. (SAFE-14)"
+
+#: src/screens/transmit.rs:683
+#, fuzzy
+msgid "The transmitter is cooling after a long time keyed."
+msgstr "Ο πομπός κρυώνει μετά από πολλή εκπομπή."
+
+#: src/screens/transmit.rs:683
+#, fuzzy
+msgid "It transmits again in a few minutes. (TX-31)"
+msgstr "Εκπέμπει ξανά σε λίγα λεπτά. (TX-31)"
+
+#: src/screens/zones.rs:626
+#, fuzzy
+msgid "In the set \"zones in scan all\" scans"
+msgstr "Στις σαρώσεις του σετ «ζώνες στη σάρωση όλων»"
+
+#: src/screens/zones.rs:627
+#, fuzzy
+msgid "Home's left and right stop on it (CHAN-11)"
+msgstr "Το αριστ./δεξ. της αρχικής σταματά εδώ (CHAN-11)"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/zones.rs:627
+#, fuzzy
+msgctxt "rm08"
+msgid "Home's BAND key stops on it"
+msgstr "Το BAND της αρχικής σταματά εδώ"
+
+#: src/screens/zones.rs:628
+#, fuzzy
+msgid "Nearest channel first, with a GPS fix"
+msgstr "Πλησιέστερο κανάλι πρώτα, με GPS fix"
+
+#: src/screens/zones.rs:629
+#, fuzzy
+msgid "After a hit; the radio's rule unless set"
+msgstr "Μετά από εύρημα· κανόνας πομποδέκτη αν δεν οριστεί"
+
+#: src/screens/zones.rs:630
+#, fuzzy
+msgid "Wait before resuming"
+msgstr "Αναμονή πριν τη συνέχιση"
+
+#: src/screens/zones.rs:631
+#, fuzzy
+msgid "Checked during scans (SCAN-12)"
+msgstr "Ελέγχεται στις σαρώσεις (SCAN-12)"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/zones.rs:631
+#, fuzzy
+msgctxt "rm08"
+msgid "Checked during scans"
+msgstr "Ελέγχεται στις σαρώσεις"
+
+#: src/screens/zones.rs:925
+#, fuzzy
+msgid "in this zone"
+msgstr "σε αυτή τη ζώνη"
+
+#: src/screens/zones.rs:927
+#, fuzzy
+msgid "<18 MHz or hidden"
+msgstr "<18 MHz ή κρυφό"
+
+#: src/slot.rs:501
+#, fuzzy
+msgid "Audio opens above this level. Home: SIDE1 + knob."
+msgstr "Ήχος πάνω από αυτή τη στάθμη. Αρχική: SIDE1 + ροδέλα."
+
+#. the RM-08's wording (its own key names)
+#: src/slot.rs:501
+#, fuzzy
+msgctxt "rm08"
+msgid "Audio opens above this level. Home: P1 + knob."
+msgstr "Ήχος πάνω από αυτή τη στάθμη. Αρχική: P1 + ροδέλα."
+
+#: src/slot.rs:502
+#, fuzzy
+msgid "Transmit power on this slot. Home: hold 2."
+msgstr "Ισχύς TX στο slot. Αρχική: κράτα 2."
+
+#: src/slot.rs:503
+#, fuzzy
+msgid "The tone that opens squelch. Off: any carrier."
+msgstr "Ο τόνος που ανοίγει το squelch. Off: κάθε φέρον."
+
+#: src/slot.rs:504
+#, fuzzy
+msgid "CTCSS or DCS sent with TX. OK: RX and TX apart."
+msgstr "CTCSS ή DCS με το TX. OK: RX και TX χωριστά."
+
+#. the RM-08's wording (its own key names)
+#: src/slot.rs:504
+#, fuzzy
+msgctxt "rm08"
+msgid "CTCSS/DCS with TX. Push or MENU: RX, TX apart."
+msgstr "CTCSS/DCS με TX. Push ή MENU: RX, TX χωριστά."
+
+#: src/slot.rs:505
+#, fuzzy
+msgid "Simplex, + or -, or Split: a TX freq. Hold 7."
+msgstr "Simplex, + ή -, ή Split: συχν. TX. Κράτα 7."
+
+#: src/slot.rs:506
+#, fuzzy
+msgid "How far a VFO tunes. Home: hold 6."
+msgstr "Βήμα VFO. Αρχική: κράτα 6."
+
+#: src/slot.rs:507
+#, fuzzy
+msgid "Listen on two or three slots. Home: hold 4."
+msgstr "Ακρόαση σε δύο ή τρία slot. Αρχική: κράτα 4."
+
+#: src/slot.rs:508
+#, fuzzy
+msgid "Save this VFO as a channel. Home: hold 9."
+msgstr "Σώσε το VFO ως κανάλι. Αρχική: κράτα 9."
+
+#: src/slot.rs:509
+#, fuzzy
+msgid "Edit this channel: name, zone, number, flags."
+msgstr "Επεξ. καναλιού: όνομα, ζώνη, αριθμός, σημαίες."
+
+#: src/slot.rs:510
+#, fuzzy
+msgid "Receiver sleep: deeper saves more, hears later."
+msgstr "Ύπνος δέκτη: βαθύτερα σώζει, ακούει αργότερα."
+
+#: src/slot.rs:511
+#, fuzzy
+msgid "Everything else, in nine groups."
+msgstr "Όλα τα άλλα, σε εννέα ομάδες."
+
+#: src/slot.rs:512
+#, fuzzy
+msgid "FM, NFM, AM, NAM (8.33 kHz). WFM: broadcast RX."
+msgstr "FM, NFM, AM, NAM (8,33 kHz). WFM: ραδιόφωνο."
+
+#: src/slot.rs:513
+#, fuzzy
+msgid "Refuse transmit while the channel is busy."
+msgstr "Άρνηση TX όσο το κανάλι είναι κατειλημμένο."
+
+#: src/slot.rs:514
+#, fuzzy
+msgid "Listen on the repeater's input. Hold *, PTT A."
+msgstr "Ακρόαση εισόδου αναμεταδότη. Κράτα *, PTT A."
+
+#. the RM-08's wording (its own key names)
+#: src/slot.rs:514
+#, fuzzy
+msgctxt "rm08"
+msgid "Listen on the repeater's input. Hold *, then PTT."
+msgstr "Ακρόαση εισόδου αναμεταδότη. Κράτα *, μετά PTT."
+
+#: src/term/cmd.rs:374
+#, fuzzy
+msgid "{}: on or off"
+msgstr "{}: on ή off"
+
+#: src/term/cmd.rs:390
+#, fuzzy
+msgid "{}: letters, digits and punctuation only"
+msgstr "{}: μόνο γράμματα, ψηφία και στίξη"
+
+#: src/term/cmd.rs:393
+#, fuzzy
+msgid "{}: {} characters at most"
+msgstr "{}: έως {} χαρακτήρες"
+
+#: src/term/cmd.rs:425
+#, fuzzy
+msgid "{}: a number from 1 to {}"
+msgstr "{}: αριθμός από 1 έως {}"
+
+#: src/term/cmd.rs:433
+#, fuzzy
+msgid "{}: MHz from 0.15 to 1300, e.g. 146.52"
+msgstr "{}: MHz από 0.15 έως 1300, π.χ. 146.52"
+
+#: src/term/cmd.rs:488
+#, fuzzy
+msgid "{}: lat,lon in degrees (45.42,-75.69), a grid square, or none"
+msgstr "{}: lat,lon σε μοίρες (45.42,-75.69), grid square, ή none"
+
+#: src/term/cmd.rs:543
+#, fuzzy
+msgid "{}: off, a CTCSS tone (100.0) or a DCS code (D023N, D023I)"
+msgstr "{}: off, τόνος CTCSS (100.0) ή κωδικός DCS (D023N, D023I)"
+
+#: src/term/cmd.rs:565
+#, fuzzy
+msgid "{}: {}.{} Hz is outside 60.0 to 260.0 Hz"
+msgstr "{}: {}.{} Hz εκτός 60.0 έως 260.0 Hz"
+
+#: src/term/cmd.rs:574
+#, fuzzy
+msgid "{}{}"
+msgstr "{}{}"
+
+#: src/term/cmd.rs:577
+#, fuzzy
+msgid "{}: {} takes {}"
+msgstr "{}: το {} δέχεται {}"
+
+#: src/term/cmd.rs:626
+#, fuzzy
+msgid "offset: simplex, or MHz with a sign, e.g. +5 or -0.6"
+msgstr "offset: simplex, ή MHz με πρόσημο, π.χ. +5 ή -0.6"
+
+#: src/term/cmd.rs:638
+#, fuzzy
+msgid "step: one of the radio's steps, e.g. 12.5kHz or 25kHz"
+msgstr "step: ένα από τα βήματα, π.χ. 12.5kHz ή 25kHz"
+
+#: src/term/cmd.rs:731
+#, fuzzy
+msgid "{}: no such field; help lists them"
+msgstr "{}: δεν υπάρχει πεδίο· δες help"
+
+#: src/term/cmd.rs:753
+#, fuzzy
+msgid "reverse: on or off"
+msgstr "reverse: on ή off"
+
+#: src/term/cmd.rs:771
+#, fuzzy
+msgid "{}: needs a value, e.g. {}=..."
+msgstr "{}: θέλει τιμή, π.χ. {}=..."
+
+#: src/term/cmd.rs:813
+#, fuzzy
+msgid "zone: zone {} doesn't exist; the radio has {}"
+msgstr "zone: η ζώνη {} δεν υπάρχει· υπάρχουν {}"
+
+#: src/term/cmd.rs:822
+#, fuzzy
+msgid "squelch: global, or 0 to 9"
+msgstr "squelch: global, ή 0 έως 9"
+
+#: src/term/cmd.rs:888
+#, fuzzy
+msgid "ch {}: no such channel"
+msgstr "ch {}: δεν υπάρχει κανάλι"
+
+#: src/term/cmd.rs:890
+#, fuzzy
+msgid "Channel {} is open in the radio's editor"
+msgstr "Το κανάλι {} είναι ανοιχτό στον πομποδέκτη"
+
+#: src/term/cmd.rs:902
+#, fuzzy
+msgid "ch: a name in quotes goes right after the number"
+msgstr "ch: όνομα σε εισαγωγικά αμέσως μετά τον αριθμό"
+
+#: src/term/cmd.rs:929
+#, fuzzy
+msgid "pos: latitude,longitude, a grid square, or none"
+msgstr "pos: lat,lon, grid square, ή none"
+
+#: src/term/cmd.rs:932
+#, fuzzy
+msgid "ch: one field at a time"
+msgstr "ch: ένα πεδίο τη φορά"
+
+#: src/term/cmd.rs:968
+#, fuzzy
+msgid "resume: radio, 1s to 10s, carrier or stop"
+msgstr "resume: radio, 1s έως 10s, carrier ή stop"
+
+#: src/term/cmd.rs:975
+#, fuzzy
+msgid "{}: radio, or 1s to {}s"
+msgstr "{}: radio, ή 1s έως {}s"
+
+#: src/term/cmd.rs:1011
+#, fuzzy
+msgid "{}: one name per {}"
+msgstr "{}: ένα όνομα ανά {}"
+
+#: src/term/cmd.rs:1013
+#, fuzzy
+msgid "{}: fields are key=value, e.g. {}"
+msgstr "{}: πεδία key=value, π.χ. {}"
+
+#: src/term/cmd.rs:1022
+#, fuzzy
+msgid "{} {}: {}s are made in order; the radio has {}, so the next is {} {}"
+msgstr "{} {}: τα {} φτιάχνονται με σειρά· υπάρχουν {}, άρα επόμενο το {} {}"
+
+#: src/term/cmd.rs:1033
+#, fuzzy
+msgid "{} {}: the radio is full or busy; try again"
+msgstr "{} {}: γεμάτο ή απασχολημένο· ξαναδοκίμασε"
+
+#: src/term/cmd.rs:1045
+#, fuzzy
+msgid "zone {}: its name in quotes, e.g. zone {} \"Repeaters\""
+msgstr "zone {}: όνομα σε εισαγωγικά, π.χ. zone {} \"Αναμεταδότες\""
+
+#: src/term/cmd.rs:1051
+#, fuzzy
+msgid "zone: no field {}; they are scan, shown, distance, resume, dwell, pri1, pri2"
+msgstr "zone: δεν υπάρχει πεδίο {}· είναι scan, shown, distance, resume, dwell, pri1, pri2"
+
+#: src/term/cmd.rs:1084
+#, fuzzy
+msgid "preset: its name in quotes, then start and end in MHz"
+msgstr "preset: όνομα σε εισαγωγικά, μετά αρχή και τέλος σε MHz"
+
+#: src/term/cmd.rs:1089
+#, fuzzy
+msgid "preset: the end must be above the start"
+msgstr "preset: το τέλος πρέπει να είναι πάνω από την αρχή"
+
+#: src/term/cmd.rs:1109
+#, fuzzy
+msgid "preset: no field {}; they are step, mode, bw, resume"
+msgstr "preset: δεν υπάρχει πεδίο {}· είναι step, mode, bw, resume"
+
+#: src/term/cmd.rs:1138
+#, fuzzy
+msgid "quick: APRS can't carry {}"
+msgstr "quick: το APRS δεν χωρά {}"
+
+#: src/term/cmd.rs:1236
+#, fuzzy
+msgid "Dry TX goes off only on the radio"
+msgstr "Το Dry TX κλείνει μόνο στον πομποδέκτη"
+
+#: src/term/cmd.rs:1247
+#, fuzzy
+msgid "Line commands: not in this build."
+msgstr "Εντολές γραμμής: όχι σε αυτή την έκδοση."
+
+#: src/term/cmd.rs:1265
+#, fuzzy
+msgid "{} changes only on the radio"
+msgstr "Το {} αλλάζει μόνο στον πομποδέκτη"
+
+#: src/term/cmd.rs:1269
+#, fuzzy
+msgid "{} is open on the radio's menu"
+msgstr "Το {} είναι ανοιχτό στο μενού"
+
+#: src/term/cmd.rs:1272
+#, fuzzy
+msgid "{}: {}"
+msgstr "{}: {}"
+
+#: src/term/cmd.rs:1294
+#, fuzzy
+msgid "{} can't be set yet"
+msgstr "Το {} δεν ορίζεται ακόμα"
+
+#: src/term/cmd.rs:1298
+#, fuzzy
+msgid "set needs a value, e.g. set 0 7 1 Dark"
+msgstr "το set θέλει τιμή, π.χ. set 0 7 1 Dark"
+
+#: src/term/cmd.rs:1311
+#, fuzzy
+msgid "{}: a capcode up to 2097151, or None"
+msgstr "{}: capcode έως 2097151, ή None"
+
+#: src/term/cmd.rs:1319
+#, fuzzy
+msgid "{}: up to 40 characters (no #), or None"
+msgstr "{}: έως 40 χαρακτήρες (όχι #), ή None"
+
+#: src/term/cmd.rs:1326
+#, fuzzy
+msgid "{}: a frequency in MHz, e.g. 145.495"
+msgstr "{}: συχνότητα σε MHz, π.χ. 145.495"
+
+#: src/term/cmd.rs:1341
+#, fuzzy
+msgid "{}: one or two entries like WIDE1-1,WIDE2-1 (16 characters at most), or None"
+msgstr "{}: μία ή δύο όπως WIDE1-1,WIDE2-1 (έως 16 χαρακτήρες), ή None"
+
+#: src/term/cmd.rs:1364
+#, fuzzy
+msgid "{}: no picture stored, {}"
+msgstr "{}: δεν υπάρχει εικόνα, {}"
+
+#: src/term/cmd.rs:1374
+#, fuzzy
+msgid "{}: not changed"
+msgstr "{}: δεν άλλαξε"
+
+#: src/term/cmd.rs:1481
+#, fuzzy
+msgid "{}: not a setting changed from here"
+msgstr "{}: δεν αλλάζει από εδώ"
+
+#: src/term/cmd.rs:1567
+#, fuzzy
+msgid "sat add can't be in a load"
+msgstr "το sat add δεν μπαίνει σε load"
+
+#: src/term/cmd.rs:1570
+#, fuzzy
+msgid "sat del N: N as sat lists it, 1-32"
+msgstr "sat del N: N όπως στο sat, 1-32"
+
+#: src/term/cmd.rs:1572
+#, fuzzy
+msgid "No satellite at {}"
+msgstr "Κανένας δορυφόρος στο {}"
+
+#: src/term/cmd.rs:1576
+#, fuzzy
+msgid "busy: try again"
+msgstr "σε χρήση: ξανά"
+
+#: src/term/cmd.rs:1643
+#, fuzzy
+msgid "not a TLE: catalogue number"
+msgstr "όχι TLE: αριθμός καταλόγου"
+
+#: src/term/cmd.rs:1643
+#, fuzzy
+msgid "not a TLE: line 1"
+msgstr "όχι TLE: γραμμή 1"
+
+#: src/term/cmd.rs:1646
+#, fuzzy
+msgid "not a TLE: line 1, then line 2"
+msgstr "όχι TLE: γραμμή 1, μετά γραμμή 2"
+
+#: src/term/cmd.rs:1651
+#, fuzzy
+msgid "not OMM CSV: CelesTrak's columns, NAME,ID,EPOCH,..."
+msgstr "όχι OMM CSV: στήλες CelesTrak, NAME,ID,EPOCH,..."
+
+#: src/term/cmd.rs:1662
+#, fuzzy
+msgid "32 satellites held: sat del N first"
+msgstr "32 δορυφόροι: πρώτα sat del N"
+
+#: src/term/cmd.rs:1677
+#, fuzzy
+msgid "elements out of range"
+msgstr "στοιχεία εκτός ορίων"
+
+#: src/term/cmd.rs:1680
+#, fuzzy
+msgid "busy: paste it again"
+msgstr "σε χρήση: επικόλλησε ξανά"
+
+#: src/term/cmd.rs:1836
+#, fuzzy
+msgid "{} can't be in a load"
+msgstr "Το {} δεν μπαίνει σε load"
+
+#: src/term/cmd.rs:1842
+#, fuzzy
+msgid "{}: not in this build: a bench-extra build has it"
+msgstr "{}: όχι σε αυτή την έκδοση: την έχει η bench-extra"
+
+#: src/term/cmd.rs:1843
+#, fuzzy
+msgid "{}: no such command; help lists them"
+msgstr "{}: δεν υπάρχει εντολή· δες help"
+
+#: src/term/cmd.rs:1922
+#, fuzzy
+msgid "home: channel {} doesn't exist"
+msgstr "home: το κανάλι {} δεν υπάρχει"
+
+#: src/term/cmd.rs:1941
+#, fuzzy
+msgid "This deletes all {} channels. To go ahead, type: clear channels {}"
+msgstr "Διαγράφει και τα {} κανάλια. Για συνέχεια γράψε: clear channels {}"
+
+#: src/term/cmd.rs:1952
+#, fuzzy
+msgid "{}: no such key; ui keys lists them"
+msgstr "{}: δεν υπάρχει πλήκτρο· δες ui keys"
+
+#: src/term/cmd.rs:1964
+#, fuzzy
+msgid "key: {}"
+msgstr "key: {}"
+
+#: src/term/cmd.rs:1981
+#, fuzzy
+msgid "knob: {}"
+msgstr "knob: {}"
+
+#: src/term/cmd.rs:2023
+#, fuzzy
+msgid "xb start: already running; xb stop stops it"
+msgstr "xb start: τρέχει ήδη· το xb stop το σταματά"
+
+#: src/term/cmd.rs:2026
+#, fuzzy
+msgid "xb start: transmitting: send it after the unkey"
+msgstr "xb start: σε εκπομπή: στείλ' το μετά"
+
+#: src/term/cmd.rs:2029
+#, fuzzy
+msgid "xb start: not now: the radio shows {}"
+msgstr "xb start: όχι τώρα: η οθόνη δείχνει {}"
+
+#: src/term/cmd.rs:2032
+#, fuzzy
+msgid "xb start: channel-only mode (PIN-5): no repeater"
+msgstr "xb start: μόνο κανάλια (PIN-5): χωρίς αναμεταδότη"
+
+#: src/term/cmd.rs:2040
+#, fuzzy
+msgid "xb start: can't start: {}"
+msgstr "xb start: δεν ξεκινά: {}"
+
+#: src/term/cmd.rs:2045
+#, fuzzy
+msgid "xb stop: the repeater isn't running"
+msgstr "xb stop: ο αναμεταδότης δεν τρέχει"
+
+#: src/term/cmd.rs:2050
+#, fuzzy
+msgid "xb, xb start or xb stop: the crossband repeater"
+msgstr "xb, xb start ή xb stop: ο crossband αναμεταδότης"
+
+#: src/term/cmd.rs:2115
+#, fuzzy
+msgid "{}: not in this build: a bench build has it"
+msgstr "{}: όχι σε αυτή την έκδοση: την έχει η bench"
+
+#: src/term/cmd.rs:2178
+#, fuzzy
+msgid "refused: {}"
+msgstr "απορρίφθηκε: {}"
+
+#: src/term/cmd.rs:2704
+#, fuzzy
+msgid "gps {}: not in this build: a bench build has it"
+msgstr "gps {}: όχι σε αυτή την έκδοση: την έχει η bench"
+
+#: src/term/cmd.rs:2705
+#, fuzzy
+msgid "gps alone: query, nmea and standby need a bench build"
+msgstr "σκέτο gps: τα query, nmea, standby θέλουν bench"
+
+#: src/term/cmd.rs:2861
+#, fuzzy
+msgid "reply: 1 to 16 bytes"
+msgstr "reply: 1 έως 16 bytes"
+
+#: src/term/cmd.rs:2865
+#, fuzzy
+msgid "si: at most 8 command bytes"
+msgstr "si: έως 8 bytes εντολής"
+
+#: src/term/cmd.rs:3171
+#, fuzzy
+msgid "{}: not a slot word; {}"
+msgstr "{}: δεν είναι λέξη slot· {}"
+
+#: src/term/cmd.rs:3175
+#, fuzzy
+msgid "slot {}: {}"
+msgstr "slot {}: {}"
+
+#: src/term/cmd.rs:309
+#, fuzzy
+msgid "a name has no closing quote"
+msgstr "ένα όνομα δεν κλείνει εισαγωγικά"
+
+#: src/term/cmd.rs:573
+#, fuzzy
+msgid ": off, 100.0, D023N, or a mode and value (ctcss 100.0, dcs-n 023, dcs-i 023)"
+msgstr ": off, 100.0, D023N, ή mode και τιμή (ctcss 100.0, dcs-n 023, dcs-i 023)"
+
+#: src/term/cmd.rs:853
+#, fuzzy
+msgid "zone: full (256 channels at most)"
+msgstr "zone: γεμάτη (έως 256 κανάλια)"
+
+#: src/term/cmd.rs:886
+#, fuzzy
+msgid "ch: which channel, e.g. ch 12"
+msgstr "ch: ποιο κανάλι, π.χ. ch 12"
+
+#: src/term/cmd.rs:897
+#, fuzzy
+msgid "ch: the RX MHz after the name"
+msgstr "ch: τα MHz RX μετά το όνομα"
+
+#: src/term/cmd.rs:1041
+#, fuzzy
+msgid "zone: which zone, e.g. zone 2 \"Repeaters\""
+msgstr "zone: ποια ζώνη, π.χ. zone 2 \"Αναμεταδότες\""
+
+#: src/term/cmd.rs:1082
+#, fuzzy
+msgid "preset: which one, e.g. preset 1 \"2 m\" 144 148"
+msgstr "preset: ποιο, π.χ. preset 1 \"2 m\" 144 148"
+
+#: src/term/cmd.rs:1086
+#, fuzzy
+msgid "preset: the start in MHz after the name"
+msgstr "preset: η αρχή σε MHz μετά το όνομα"
+
+#: src/term/cmd.rs:1087
+#, fuzzy
+msgid "preset: the end in MHz after the start"
+msgstr "preset: το τέλος σε MHz μετά την αρχή"
+
+#: src/term/cmd.rs:1119
+#, fuzzy
+msgid "quick 3 \"On my way\", quick 3 factory, or quick 3 to show it"
+msgstr "quick 3 \"Έρχομαι\", quick 3 factory, ή quick 3 για προβολή"
+
+#: src/term/cmd.rs:1154
+#, fuzzy
+msgid "a menu number from MENU, e.g. 0 7 1 (Theme)"
+msgstr "αριθμός μενού από το MENU, π.χ. 0 7 1 (Θέμα)"
+
+#: src/term/cmd.rs:1478
+#, fuzzy
+msgid "choices: a menu number alone, e.g. choices 0 7 1"
+msgstr "choices: σκέτος αριθμός μενού, π.χ. choices 0 7 1"
+
+#: src/term/cmd.rs:1564
+#, fuzzy
+msgid "sat lists them; sat add pastes a TLE or OMM CSV; sat del N deletes one"
+msgstr "sat τους δείχνει· sat add επικολλά TLE ή OMM CSV· sat del N διαγράφει"
+
+#: src/term/cmd.rs:1831
+#, fuzzy
+msgid "a command first; help lists them"
+msgstr "πρώτα εντολή· δες help"
+
+#: src/term/cmd.rs:1860
+#, fuzzy
+msgid "ui, ui keys, ui status or ui radio"
+msgstr "ui, ui keys, ui status ή ui radio"
+
+#: src/term/cmd.rs:1915
+#, fuzzy
+msgid "home: a channel number, or none"
+msgstr "home: αριθμός καναλιού, ή none"
+
+#: src/term/cmd.rs:1930
+#, fuzzy
+msgid "clear channels N: deletes every channel"
+msgstr "clear channels N: διαγράφει όλα τα κανάλια"
+
+#: src/term/cmd.rs:1940
+#, fuzzy
+msgid "There are no channels to delete"
+msgstr "Δεν υπάρχουν κανάλια για διαγραφή"
+
+#: src/term/cmd.rs:1950
+#, fuzzy
+msgid "key NAME [long|down|up]: ui keys lists the names"
+msgstr "key NAME [long|down|up]: ui keys για τα ονόματα"
+
+#: src/term/cmd.rs:1970
+#, fuzzy
+msgid "knob +N or -N: 1 to 20 steps, + clockwise"
+msgstr "knob +N ή -N: 1 έως 20 βήματα, + δεξιόστροφα"
+
+#: src/term/cmd.rs:2075
+#, fuzzy
+msgid "acars, acars feed [N] (the first N sample frames), acars clear, acars tune FREQ|off"
+msgstr "acars, acars feed [N] (τα πρώτα N δείγματα), acars clear, acars tune FREQ|off"
+
+#: src/term/cmd.rs:2076
+#, fuzzy
+msgid "acars: no ACARS list here"
+msgstr "acars: δεν υπάρχει λίστα ACARS εδώ"
+
+#: src/term/cmd.rs:2135
+#, fuzzy
+msgid "mem32 ADDR [WORDS]: hex address, word-aligned; up to 256 words"
+msgstr "mem32 ADDR [WORDS]: hex διεύθυνση, στοίχιση word· έως 256 words"
+
+#: src/term/cmd.rs:2135
+#, fuzzy
+msgid "mem ADDR [LEN]: hex address, up to 1024 bytes"
+msgstr "mem ADDR [LEN]: hex διεύθυνση, έως 1024 bytes"
+
+#: src/term/cmd.rs:2154
+#, fuzzy
+msgid "bk CHIP REG [VALUE] (hex; 0 VHF, 1 UHF/HF), bk CHIP dump, bk settle|save|turns|spi|rxaf|rxif|hold"
+msgstr "bk CHIP REG [VALUE] (hex· 0 VHF, 1 UHF/HF), bk CHIP dump, bk settle|save|turns|spi|rxaf|rxif|hold"
+
+#: src/term/cmd.rs:2192
+#, fuzzy
+msgid "bk rxaf [HEX|off]: REG_2B 10:8 after FM tunes (400 HPF, 200 LPF, 100 de-emph off); 9xxx: route 9"
+msgstr "bk rxaf [HEX|off]: REG_2B 10:8 μετά από FM tune (400 HPF, 200 LPF, 100 de-emph off)· 9xxx: route 9"
+
+#: src/term/cmd.rs:2210
+#, fuzzy
+msgid "bk rxif [HEX|off]: REG_43 after FM tunes (14:12 IF width, 11:9 weak, 5:4 BW; 5A20: 25 kHz data)"
+msgstr "bk rxif [HEX|off]: REG_43 μετά από FM tune (14:12 εύρος IF, 11:9 weak, 5:4 BW· 5A20: δεδομένα 25 kHz)"
+
+#: src/term/cmd.rs:2228
+#, fuzzy
+msgid "bk swap [A|B|C|off]: the slot on the other band's chip, a bench test"
+msgstr "bk swap [A|B|C|off]: το slot στο chip της άλλης μπάντας, τεστ πάγκου"
+
+#: src/term/cmd.rs:2246
+#, fuzzy
+msgid "bk hold [REG VALUE|off]: hex register (not 00) and value, both chips after FM tunes; up to four"
+msgstr "bk hold [REG VALUE|off]: hex register (όχι 00) και τιμή, και στα δύο chip μετά από FM tune· έως τέσσερα"
+
+#: src/term/cmd.rs:2274
+#, fuzzy
+msgid "pin pa15|pc12|pc9|pb8|pe1|pe4 0|1|u|d (u, d: an input with a pull), until the next path step"
+msgstr "pin pa15|pc12|pc9|pb8|pe1|pe4 0|1|u|d (u, d: είσοδος με pull), ως το επόμενο βήμα διαδρομής"
+
+#: src/term/cmd.rs:2296
+#, fuzzy
+msgid "dac HZ [LEVEL] (HZ 100-5000, LEVEL 1-11), or dac off"
+msgstr "dac HZ [LEVEL] (HZ 100-5000, LEVEL 1-11), ή dac off"
+
+#: src/term/cmd.rs:2323
+#, fuzzy
+msgid "synthfsk cal MS SHIFT DEV, or synthfsk MS SUB SHIFT DEV G0 G1 G2 G3: while keyed, Dry TX only"
+msgstr "synthfsk cal MS SHIFT DEV, ή synthfsk MS SUB SHIFT DEV G0 G1 G2 G3: σε εκπομπή, μόνο Dry TX"
+
+#: src/term/cmd.rs:2356
+#, fuzzy
+msgid "meter [on|off]: receive audio levels, 50 Hz-12.5 kHz from ADC1 at 48 kHz, loudest 100 ms"
+msgstr "meter [on|off]: στάθμες ήχου λήψης, 50 Hz-12,5 kHz από ADC1 στα 48 kHz, μέγιστο 100 ms"
+
+#: src/term/cmd.rs:2378
+#, fuzzy
+msgid "fsk [off], fsk rx|tx SPEED [N] [nocrc] [sync=HEX pre=N ptype=N inv scr base=fsk|ffsk]: SPEED 300-9600, ffsk1800, ffsk2400 or acars; tx N 1-999"
+msgstr "fsk [off], fsk rx|tx SPEED [N] [nocrc] [sync=HEX pre=N ptype=N inv scr base=fsk|ffsk]: SPEED 300-9600, ffsk1800, ffsk2400 ή acars· tx N 1-999"
+
+#: src/term/cmd.rs:2425
+#, fuzzy
+msgid "txtest 4fsk|sweep|afsk[-bk]|fsk|gmsk B|g3ruh|suite|off [voice|flat|data] [bypass] [eq|eq8] [%]"
+msgstr "txtest 4fsk|sweep|afsk[-bk]|fsk|gmsk B|g3ruh|suite|off [voice|flat|data] [bypass] [eq|eq8] [%]"
+
+#: src/term/cmd.rs:2482
+#, fuzzy
+msgid "bk save [lp|normal|ON_MS OFF_MS [HOLD_S [RECENT_S]]]: on/off 10-5000 ms, hold/recent 0-3600 s"
+msgstr "bk save [lp|normal|ON_MS OFF_MS [HOLD_S [RECENT_S]]]: on/off 10-5000 ms, hold/recent 0-3600 s"
+
+#: src/term/cmd.rs:2526
+#, fuzzy
+msgid "lcd [idle|partial|sleep on|off] [fps 0-20] [bl|keys 0-100|normal] [hz 2000-60000|normal] [dither 0-50|normal] [paint old|new] [bus] [reset]"
+msgstr "lcd [idle|partial|sleep on|off] [fps 0-20] [bl|keys 0-100|normal] [hz 2000-60000|normal] [dither 0-50|normal] [paint old|new] [bus] [reset]"
+
+#: src/term/cmd.rs:2590
+#, fuzzy
+msgid "bk turns [reset]: each slot's turns on a chip and their ms"
+msgstr "bk turns [reset]: οι σειρές κάθε slot σε chip και τα ms τους"
+
+#: src/term/cmd.rs:2619
+#, fuzzy
+msgid "bk spi [HALF [READS]] | bk spi use RD WR: the BK4829 bus's half SCK period, 1-5 us in tenths (2.5; 5 is stock's): a test of READS rounds, or the read and write speeds set"
+msgstr "bk spi [HALF [READS]] | bk spi use RD WR: μισή περίοδος SCK του BK4829, 1-5 us σε δέκατα (2.5· 5 του stock): τεστ READS γύρων, ή ορίζει ταχύτητες ανάγνωσης/εγγραφής"
+
+#: src/term/cmd.rs:2650
+#, fuzzy
+msgid "bk settle [WAKE [SLEEP]]: ms, 0 to 20 (0 is stock's, no wait); bk settle alone shows them"
+msgstr "bk settle [WAKE [SLEEP]]: ms, 0 έως 20 (0 του stock, χωρίς αναμονή)· σκέτο bk settle τα δείχνει"
+
+#: src/term/cmd.rs:2670
+#, fuzzy
+msgid "rx both, rx one, or rx to ask: both band receive selects held on (a bench test)"
+msgstr "rx both, rx one, ή rx για ερώτηση: και οι δύο επιλογές λήψης on (τεστ πάγκου)"
+
+#: src/term/cmd.rs:2687
+#, fuzzy
+msgid "crash fault or crash hang: the radio restarts (a bench test of SAFE-8.1)"
+msgstr "crash fault ή crash hang: επανεκκίνηση (τεστ πάγκου του SAFE-8.1)"
+
+#: src/term/cmd.rs:2715
+#, fuzzy
+msgid "gps, gps query [0|1|2|4|6] (CAS06), gps nmea off|on (CAS03), gps standby N [quiet] (1-65535 s)"
+msgstr "gps, gps query [0|1|2|4|6] (CAS06), gps nmea off|on (CAS03), gps standby N [quiet] (1-65535 s)"
+
+#: src/term/cmd.rs:2798
+#, fuzzy
+msgid "bt AT, bt AT+HELP or bt AT+WORD? (queries only); bt stat; bt baud 9600; bt pace 20 50"
+msgstr "bt AT, bt AT+HELP ή bt AT+WORD? (μόνο ερωτήσεις)· bt stat· bt baud 9600· bt pace 20 50"
+
+#: src/term/cmd.rs:2841
+#, fuzzy
+msgid "si BYTES... [reply N], si prop P [V]: hex; the reply starts with the status byte"
+msgstr "si BYTES... [reply N], si prop P [V]: hex· η απάντηση ξεκινά με το byte κατάστασης"
+
+#: src/term/cmd.rs:3044
+#, fuzzy
+msgid "Commands: type : then one of these, and Enter. A dump is made of the same lines."
+msgstr "Εντολές: γράψε : και μία από αυτές, και Enter. Το dump έχει τις ίδιες γραμμές."
+
+#: src/term/cmd.rs:3046
+#, fuzzy
+msgid "  set 0 7 1 Dark         a setting, by its number in the radio's menu"
+msgstr "  set 0 7 1 Dark         μια ρύθμιση, με τον αριθμό της στο μενού"
+
+#: src/term/cmd.rs:3047
+#, fuzzy
+msgid "  get 0 7 1   get        one setting; every setting not at its default"
+msgstr "  get 0 7 1   get        μία ρύθμιση· όσες δεν είναι στην προεπιλογή"
+
+#: src/term/cmd.rs:3048
+#, fuzzy
+msgid "  choices 0 7 1          what a setting can be, one value a line; changes nothing"
+msgstr "  choices 0 7 1          οι τιμές μιας ρύθμισης, μία ανά γραμμή· δεν αλλάζει τίποτα"
+
+#: src/term/cmd.rs:3049
+#, fuzzy
+msgid "  ch 12                  channel 12, as its ch line"
+msgstr "  ch 12                  κανάλι 12, ως γραμμή ch"
+
+#: src/term/cmd.rs:3050
+#, fuzzy
+msgid "  slot, slot A           the slots now; slot A 146.52 nfm high tone 100.0, slot A vfo,"
+msgstr "  slot, slot A           τα slot τώρα· slot A 146.52 nfm high tone 100.0, slot A vfo,"
+
+#: src/term/cmd.rs:3051
+#, fuzzy
+msgid "                         slot B active, slot A offset off|-0.6, slot A split 446.0:"
+msgstr "                         slot B active, slot A offset off|-0.6, slot A split 446.0:"
+
+#: src/term/cmd.rs:3052
+#, fuzzy
+msgid "                         as the keys would (a channel slot: add vfo)"
+msgstr "                         όπως τα πλήκτρα (slot καναλιού: πρόσθεσε vfo)"
+
+#: src/term/cmd.rs:3053
+#, fuzzy
+msgid "                         slot A sql 4, slot A step 12.5kHz: its squelch, its VFO's step"
+msgstr "                         slot A sql 4, slot A step 12.5kHz: squelch, βήμα VFO"
+
+#: src/term/cmd.rs:3054
+#, fuzzy
+msgid "  ch 12 power high       one field: name rx offset tx mode bw tone rxtone txtone"
+msgstr "  ch 12 power high       ένα πεδίο: name rx offset tx mode bw tone rxtone txtone"
+
+#: src/term/cmd.rs:3055
+#, fuzzy
+msgid "                         power zone step squelch busy reverse skip aprs rxonly hidden priority"
+msgstr "                         power zone step squelch busy reverse skip aprs rxonly hidden priority"
+
+#: src/term/cmd.rs:3056
+#, fuzzy
+msgid "  ch 12 \"Name\" 146.52 offset=+0.6 tone=100.0 ...   a whole channel"
+msgstr "  ch 12 \"Όνομα\" 146.52 offset=+0.6 tone=100.0 ...   ολόκληρο κανάλι"
+
+#: src/term/cmd.rs:3057
+#, fuzzy
+msgid "  ch 12 delete           delete channel 12"
+msgstr "  ch 12 delete           διαγραφή καναλιού 12"
+
+#: src/term/cmd.rs:3058
+#, fuzzy
+msgid "  zone 2 \"Repeaters\"     a zone (made in order); fields scan shown resume ..."
+msgstr "  zone 2 \"Repeaters\"     ζώνη (με σειρά)· πεδία scan shown resume ..."
+
+#: src/term/cmd.rs:3059
+#, fuzzy
+msgid "  preset 1 \"2 m\" 144 148 a range preset; fields step mode bw"
+msgstr "  preset 1 \"2 m\" 144 148 εύρος· πεδία step mode bw"
+
+#: src/term/cmd.rs:3060
+#, fuzzy
+msgid "  home 12   home none    the home channel"
+msgstr "  home 12   home none    το αρχικό κανάλι"
+
+#: src/term/cmd.rs:3061
+#, fuzzy
+msgid "  quick 3 \"On my way\"   quick message 3; quick 3 shows it, quick 3 factory resets it"
+msgstr "  quick 3 \"Έρχομαι\"     γρήγορο μήνυμα 3· quick 3 το δείχνει, quick 3 factory reset"
+
+#: src/term/cmd.rs:3062
+#, fuzzy
+msgid "  dump                   everything, as these lines; save it with your terminal's log"
+msgstr "  dump                   όλα, ως τέτοιες γραμμές· σώσ' το με το log του τερματικού"
+
+#: src/term/cmd.rs:3063
+#, fuzzy
+msgid "  load                   read a dump back: send the file, it ends at the line end"
+msgstr "  load                   διάβασε dump: στείλε το αρχείο, τελειώνει στο τέλος γραμμής"
+
+#: src/term/cmd.rs:3064
+#, fuzzy
+msgid "  sat                    the satellites; sat add pastes a TLE or OMM CSV, sat del N"
+msgstr "  sat                    οι δορυφόροι· sat add επικολλά TLE ή OMM CSV, sat del N"
+
+#: src/term/cmd.rs:3065
+#, fuzzy
+msgid "  clear channels N       delete every channel (N: how many there are)"
+msgstr "  clear channels N       διαγραφή όλων των καναλιών (N: πόσα είναι)"
+
+#: src/term/cmd.rs:3066
+#, fuzzy
+msgid "  gps                    the GPS module's last GGA sentence, its age and heights"
+msgstr "  gps                    η τελευταία πρόταση GGA του GPS, ηλικία και ύψη"
+
+#: src/term/cmd.rs:3067
+#, fuzzy
+msgid "  xb   xb start  xb stop the crossband repeater: its state; start it as its # does; stop it"
+msgstr "  xb   xb start  xb stop ο crossband αναμεταδότης: κατάσταση· έναρξη όπως το #· στάση"
+
+#: src/term/cmd.rs:3073
+#, fuzzy
+msgid "Bench builds only (bring-up, tx-bench; hex addresses, registers and values; Esc stops):"
+msgstr "Μόνο εκδόσεις bench (bring-up, tx-bench· hex διευθύνσεις, registers, τιμές· Esc σταματά):"
+
+#: src/term/cmd.rs:3074
+#, fuzzy
+msgid "  mem 20000000 64        bytes of MCU memory (flash, RAM)"
+msgstr "  mem 20000000 64        bytes μνήμης MCU (flash, RAM)"
+
+#: src/term/cmd.rs:3075
+#, fuzzy
+msgid "  mem32 40010808 4       32-bit words: use this for peripheral registers"
+msgstr "  mem32 40010808 4       λέξεις 32-bit: για registers περιφερειακών"
+
+#: src/term/cmd.rs:3076
+#, fuzzy
+msgid "  gpio                   ports A to E: input and output bits, 15 to 0"
+msgstr "  gpio                   θύρες A έως E: bits εισόδου και εξόδου, 15 έως 0"
+
+#: src/term/cmd.rs:3077
+#, fuzzy
+msgid "  bk 0 30   bk 0 dump    a BK4829 register, or all of them (0 VHF, 1 UHF/HF)"
+msgstr "  bk 0 30   bk 0 dump    ένας register BK4829, ή όλοι (0 VHF, 1 UHF/HF)"
+
+#: src/term/cmd.rs:3078
+#, fuzzy
+msgid "  bk 1 47 6142           write one, then read it back (no TX/PA bits, no GPIO)"
+msgstr "  bk 1 47 6142           γράψε έναν, μετά διάβασέ τον (όχι bits TX/PA, όχι GPIO)"
+
+#: src/term/cmd.rs:3079
+#, fuzzy
+msgid "  si 10 00   si prop 4001 [0003]   an SI4732 command; get or set a property"
+msgstr "  si 10 00   si prop 4001 [0003]   εντολή SI4732· διάβασε ή όρισε ιδιότητα"
+
+#: src/term/cmd.rs:3080
+#, fuzzy
+msgid "  bt AT+VERS?            ask the Bluetooth module (AT, AT+HELP, AT+WORD? only)"
+msgstr "  bt AT+VERS?            ρώτα το Bluetooth module (μόνο AT, AT+HELP, AT+WORD?)"
+
+#. the RM-08's wording (its own key names)
+#: src/term/cmd.rs:3080
+#, fuzzy
+msgctxt "rm08"
+msgid "  bt   bt list   bt ver  the Bluetooth module: its state, devices found, version"
+msgstr "  bt   bt list   bt ver  το Bluetooth module: κατάσταση, συσκευές, έκδοση"
+
+#: src/term/cmd.rs:3081
+#, fuzzy
+msgid "  bt stat, bt baud N     USART1's byte and error counts; its rate (the MCU's side)"
+msgstr "  bt stat, bt baud N     μετρητές bytes και σφαλμάτων USART1· ρυθμός (πλευρά MCU)"
+
+#. the RM-08's wording (its own key names)
+#: src/term/cmd.rs:3081
+#, fuzzy
+msgctxt "rm08"
+msgid "  bt search   bt stop   search for devices (30 s); stop searching"
+msgstr "  bt search   bt stop   αναζήτηση συσκευών (30 s)· διακοπή"
+
+#: src/term/cmd.rs:3082
+#, fuzzy
+msgid "  bt pace B G            Bluetooth sends B-byte bursts G ms apart (RAM only)"
+msgstr "  bt pace B G            το Bluetooth στέλνει ριπές B bytes ανά G ms (μόνο RAM)"
+
+#. the RM-08's wording (its own key names)
+#: src/term/cmd.rs:3082
+#, fuzzy
+msgctxt "rm08"
+msgid "  bt conn N   bt disc   bt role emitter|receiver   connect, disconnect, role"
+msgstr "  bt conn N   bt disc   bt role emitter|receiver   σύνδεση, αποσύνδεση, ρόλος"
+
+#: src/term/cmd.rs:3083
+#, fuzzy
+msgid "  rx both   rx one       bench test: VHF and UHF receive selects both on, or one"
+msgstr "  rx both   rx one       τεστ πάγκου: επιλογές λήψης VHF και UHF και οι δύο on, ή μία"
+
+#: src/term/cmd.rs:3084
+#, fuzzy
+msgid "  crash fault|hang       bench test: the radio restarts and says so (SAFE-8.1)"
+msgstr "  crash fault|hang       τεστ πάγκου: επανεκκίνηση και αναφορά (SAFE-8.1)"
+
+#: src/term/cmd.rs:3085
+#, fuzzy
+msgid "  bk settle 2 1          bench test: BK4829 wake and sleep waits, ms (0 stock's)"
+msgstr "  bk settle 2 1          τεστ πάγκου: αναμονές αφύπνισης/ύπνου BK4829, ms (0 stock)"
+
+#: src/term/cmd.rs:3086
+#, fuzzy
+msgid "  gps query [0|1|2|4|6]  ask the GPS module (CAS06: 0 firmware, 1 hardware, 6 chip)"
+msgstr "  gps query [0|1|2|4|6]  ρώτα το GPS module (CAS06: 0 firmware, 1 υλικό, 6 chip)"
+
+#: src/term/cmd.rs:3087
+#, fuzzy
+msgid "  gps nmea off   on      bench test: CAS03, all NMEA off (RAM only); on: Ferrite's set"
+msgstr "  gps nmea off   on      τεστ πάγκου: CAS03, όλα τα NMEA off (μόνο RAM)· on: του Ferrite"
+
+#: src/term/cmd.rs:3088
+#, fuzzy
+msgid "  gps standby 60         bench test: CAS12, the module asleep 60 s (cable log)"
+msgstr "  gps standby 60         τεστ πάγκου: CAS12, module σε ύπνο 60 s (log καλωδίου)"
+
+#: src/term/cmd.rs:3089
+#, fuzzy
+msgid "  gps standby 60 quiet   bench test: NMEA off, CAS12; NMEA on after the wake or 63 s"
+msgstr "  gps standby 60 quiet   τεστ πάγκου: NMEA off, CAS12· NMEA on μετά την αφύπνιση ή 63 s"
+
+#: src/term/cmd.rs:3090
+#, fuzzy
+msgid "  mic                    bench test: 32 ms of the mic tap (PA0) at 8 kHz, summed up"
+msgstr "  mic                    τεστ πάγκου: 32 ms από το μικ. (PA0) στα 8 kHz, σύνοψη"
+
+#: src/term/cmd.rs:3091
+#, fuzzy
+msgid "  txtest 4fsk|sweep|afsk [voice|flat|data] [10-150]   bench test: that signal"
+msgstr "  txtest 4fsk|sweep|afsk [voice|flat|data] [10-150]   τεστ πάγκου: αυτό το σήμα"
+
+#: src/term/cmd.rs:3092
+#, fuzzy
+msgid "                         at that % on the next PTT key-up until release (tx builds)"
+msgstr "                         σε αυτό το % στο επόμενο PTT ως την απελευθέρωση (εκδόσεις tx)"
+
+#: src/term/cmd.rs:3093
+#, fuzzy
+msgid "  txtest afsk-bk [10-150]  the same AFSK flags from the BK4829's tone generator"
+msgstr "  txtest afsk-bk [10-150]  οι ίδιες σημαίες AFSK από τη γεννήτρια τόνων BK4829"
+
+#: src/term/cmd.rs:3094
+#, fuzzy
+msgid "  txtest fsk 2400 [rc]   PRBS9 NRZ at 300-9600 Bd, +-3 kHz; gmsk 4800: BT 0.5, h 0.5"
+msgstr "  txtest fsk 2400 [rc]   PRBS9 NRZ στα 300-9600 Bd, +-3 kHz· gmsk 4800: BT 0.5, h 0.5"
+
+#: src/term/cmd.rs:3095
+#, fuzzy
+msgid "  txtest g3ruh           9600 Bd packet's scrambled NRZ (txdata.py counts the errors)"
+msgstr "  txtest g3ruh           scrambled NRZ πακέτων 9600 Bd (το txdata.py μετρά σφάλματα)"
+
+#: src/term/cmd.rs:3096
+#, fuzzy
+msgid "  txtest sweep data bypass eq   REG_47 bypass, limiter off; eq flat to 5 kHz, eq8 8 kHz"
+msgstr "  txtest sweep data bypass eq   REG_47 bypass, limiter off· eq επίπεδο ως 5 kHz, eq8 8 kHz"
+
+#: src/term/cmd.rs:3097
+#, fuzzy
+msgid "  txtest suite           every transmit test in one key-up, 60 s (sdrsuite.py)"
+msgstr "  txtest suite           όλα τα τεστ TX σε ένα πάτημα, 60 s (sdrsuite.py)"
+
+#: src/term/cmd.rs:3098
+#, fuzzy
+msgid "  bk rxaf 700   bk rxaf off   bench test: REG_2B 10:8 after every FM tune (RX filters)"
+msgstr "  bk rxaf 700   bk rxaf off   τεστ πάγκου: REG_2B 10:8 μετά από κάθε FM tune (φίλτρα RX)"
+
+#: src/term/cmd.rs:3099
+#, fuzzy
+msgid "  bk rxif 5A20  bk rxif off   bench test: REG_43 after every FM tune (RX IF width)"
+msgstr "  bk rxif 5A20  bk rxif off   τεστ πάγκου: REG_43 μετά από κάθε FM tune (εύρος IF RX)"
+
+#: src/term/cmd.rs:3100
+#, fuzzy
+msgid "  bk hold 73 4692   bk hold off   bench test: up to 4 registers after every FM tune"
+msgstr "  bk hold 73 4692   bk hold off   τεστ πάγκου: έως 4 registers μετά από κάθε FM tune"
+
+#: src/term/cmd.rs:3101
+#, fuzzy
+msgid "  meter on       meter        bench test: RX audio levels 50 Hz-12.5 kHz at 48 kHz"
+msgstr "  meter on       meter        τεστ πάγκου: στάθμες ήχου RX 50 Hz-12,5 kHz στα 48 kHz"
+
+#: src/term/cmd.rs:3102
+#, fuzzy
+msgid "  acars feed [N]         the ACARS list: N sample messages heard now; acars clear; acars"
+msgstr "  acars feed [N]         η λίστα ACARS: N δείγματα μηνυμάτων τώρα· acars clear· acars"
+
+#: src/term/cmd.rs:3107
+#, fuzzy
+msgid "  synthfsk 3000 4 2400 1290 10 40 70 100   bench test while keyed: 4FSK from tone 1's gain"
+msgstr "  synthfsk 3000 4 2400 1290 10 40 70 100   τεστ πάγκου σε εκπομπή: 4FSK από την ενίσχυση τόνου 1"
+
+#: src/term/cmd.rs:3108
+#, fuzzy
+msgid "  fsk rx 2400 [nocrc]    bench test: the BK4829's FSK modem on the active slot; fsk, fsk off"
+msgstr "  fsk rx 2400 [nocrc]    τεστ πάγκου: το FSK modem του BK4829 στο ενεργό slot· fsk, fsk off"
+
+#: src/term/cmd.rs:3109
+#, fuzzy
+msgid "  fsk tx 2400 20         20 test frames at the next PTT key-up (Dry TX only; ffsk1800 ...)"
+msgstr "  fsk tx 2400 20         20 πλαίσια τεστ στο επόμενο PTT (μόνο Dry TX· ffsk1800 ...)"
+
+#: src/term/cmd.rs:3114
+#, fuzzy
+msgid "  The radio's own logic may rewrite a register you set (a tune, Battery Save)."
+msgstr "  Η λογική του πομποδέκτη μπορεί να ξαναγράψει έναν register (tune, Εξοικ. μπαταρίας)."
+
+#: src/term/cmd.rs:3120
+#, fuzzy
+msgid "Bench commands: mem mem32 gpio bk si bt rx mic txtest fsk, gps query|nmea|standby:"
+msgstr "Εντολές bench: mem mem32 gpio bk si bt rx mic txtest fsk, gps query|nmea|standby:"
+
+#: src/term/cmd.rs:3121
+#, fuzzy
+msgid "  not in this build; a bench build (bring-up, tx-bench) has them."
+msgstr "  όχι σε αυτή την έκδοση· τις έχει μια έκδοση bench (bring-up, tx-bench)."
+
+#: src/term/cmd.rs:3130
+#, fuzzy
+msgid "slot A|B|C [vfo] [FREQ] [MODE] [POWER] [tone T] [offset N] [split TX] [sql N] [step S] [active]"
+msgstr "slot A|B|C [vfo] [FREQ] [MODE] [POWER] [tone T] [offset N] [split TX] [sql N] [step S] [active]"
+
+#: src/term/cmd.rs:3155
+#, fuzzy
+msgid "offset: off, or MHz with a sign, e.g. -0.6"
+msgstr "offset: off, ή MHz με πρόσημο, π.χ. -0.6"
+
+#: src/term/cmd.rs:3158
+#, fuzzy
+msgid "sql: 0 to 9"
+msgstr "sql: 0 έως 9"
+
+#: src/term/cmd.rs:3164
+#, fuzzy
+msgid "step: one of the radio's steps, e.g. 12.5kHz"
+msgstr "step: ένα από τα βήματα, π.χ. 12.5kHz"
+
+#: src/term/cmd.rs:3167
+#, fuzzy
+msgid "split: the TX frequency in MHz"
+msgstr "split: η συχνότητα TX σε MHz"
+
+#: src/term/line.rs:508
+msgid ""
+"Paste satellites: a TLE (name, line 1, line 2) or OMM CSV lines. One with a catalogue number\r\n"
+"held gets the new elements; another is added. It ends at \"end\" or Ctrl-D; Ctrl-C stops.\r\n"
+"\r\n"
+msgstr ""
+
+#: src/term/line.rs:510
+msgid ""
+"Load: send the dump now. A bad line is skipped and named. It ends at \"end\" or Ctrl-D;\r\n"
+"Ctrl-C stops. Use XON/XOFF flow control, or a short delay per line.\r\n"
+"\r\n"
+msgstr ""
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:21
+#, fuzzy
+msgid "Headsets and speakers: search, connect, volume."
+msgstr "Ακουστικά και ηχεία: αναζήτηση, σύνδεση, ένταση."
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:28
+#, fuzzy
+msgid "The Bluetooth module on or off (also 0 9 2 1)."
+msgstr "Το Bluetooth module on/off (και 0 9 2 1)."
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:29
+#, fuzzy
+msgid "Search, then Push on a device to connect."
+msgstr "Αναζήτηση, μετά Push σε συσκευή για σύνδεση."
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:30
+#, fuzzy
+msgid "Devices connected before: connect or forget."
+msgstr "Συσκευές από πριν: σύνδεση ή διαγραφή."
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:31
+#, fuzzy
+msgid "Drop the connected headset or speaker."
+msgstr "Αποσύνδεση ακουστικών ή ηχείου."
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:32
+#, fuzzy
+msgid "The headset's level: 1 to 5."
+msgstr "Στάθμη ακουστικών: 1 έως 5."
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:33
+#, fuzzy
+msgid "The headset mic's level: 1 to 6."
+msgstr "Στάθμη μικ. ακουστικών: 1 έως 6."
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:34
+#, fuzzy
+msgid "One at a time: a phone or PC app, or a headset or speaker."
+msgstr "Ένα τη φορά: εφαρμογή κινητού/PC, ή ακουστικά/ηχείο."
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:35
+#, fuzzy
+msgid "On: a connected headset's PTT button transmits."
+msgstr "On: το PTT των συνδεδεμένων ακουστικών εκπέμπει."

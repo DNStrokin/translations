@@ -1,0 +1,24 @@
+name: Fix a wording
+description: A text on the radio is wrong, awkward or too long in your language.
+labels: [wording]
+body:
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      placeholder: e.g. Spanish
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: What the radio shows
+      description: The text as you see it (a photo helps).
+    validations:
+      required: true
+  - type: textarea
+    id: better
+    attributes:
+      label: What it should say
+    validations:
+      required: true

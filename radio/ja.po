@@ -1,0 +1,4149 @@
+# Ferrite radio texts: Japanese.
+# Drafts are marked fuzzy until a native speaker reviews them.
+msgid ""
+msgstr ""
+"Project-Id-Version: Ferrite radio\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Max-Bytes: 255\n"
+
+#: src/aprs.rs:936
+#, fuzzy
+msgid "slot C restored"
+msgstr "スロットC復元"
+
+#: src/aprs.rs:1201
+#, fuzzy
+msgid "restored"
+msgstr "復元しました"
+
+#: src/link.rs:1319
+#, fuzzy
+msgid "receive-only build: no transmit"
+msgstr "受信専用ビルド: 送信不可"
+
+#: src/link.rs:1323
+#, fuzzy
+msgid "KISS on: one engine at a time"
+msgstr "KISSオン: エンジンは一度に1つ"
+
+#: src/link.rs:1326
+#, fuzzy
+msgid "Hybrid mode off: subscribe to frames first"
+msgstr "ハイブリッドモードオフ: 先にフレームを購読"
+
+#: src/link.rs:1331
+#, fuzzy
+msgid "Low Power Mode: nothing is sent"
+msgstr "低電力モード: 何も送信しません"
+
+#: src/link.rs:2209
+#, fuzzy
+msgid "name: printable ASCII only"
+msgstr "名前: 印字可能なASCIIのみ"
+
+#: src/link.rs:2212
+#, fuzzy
+msgid "zone: no such zone"
+msgstr "ゾーン: 該当ゾーンなし"
+
+#: src/link.rs:2222
+#, fuzzy
+msgid "mode or step out of range"
+msgstr "モードかステップが範囲外"
+
+#: src/link.rs:2245
+#, fuzzy
+msgid "position: latitude -90 to 90, longitude -180 to 180"
+msgstr "位置: 緯度-90～90、経度-180～180"
+
+#: src/link.rs:2269
+#, fuzzy
+msgid "name: 1 to 16 printable characters"
+msgstr "名前: 印字可能文字1～16"
+
+#: src/link.rs:2271
+#, fuzzy
+msgid "resume out of range"
+msgstr "再開が範囲外"
+
+#: src/link.rs:2275
+#, fuzzy
+msgid "priority channel out of range"
+msgstr "優先チャンネルが範囲外"
+
+#: src/link.rs:2297
+#, fuzzy
+msgid "start and end: 18 to 1300 MHz, end above start"
+msgstr "開始と終了: 18～1300 MHz、終了は開始より上"
+
+#: src/link.rs:2300
+#, fuzzy
+msgid "step or mode out of range"
+msgstr "ステップかモードが範囲外"
+
+#: src/link.rs:2316
+#, fuzzy
+msgid "callsign: capitals, digits and -, 3 to 9"
+msgstr "コールサイン: 大文字、数字、-で3～9文字"
+
+#: src/link.rs:2330
+#, fuzzy
+msgid "1016 contacts"
+msgstr "連絡先は1016件"
+
+#: src/link/lists.rs:201
+#, fuzzy
+msgid "quick message: up to 67 printable characters, no | ~ {"
+msgstr "定型文: 印字可能文字67まで、| ~ { 不可"
+
+#: src/link/lists.rs:222
+#, fuzzy
+msgid "source: 0 marked, 1 APRS, 2 link, 3 grid"
+msgstr "ソース: 0 マーク、1 APRS、2 リンク、3 グリッド"
+
+#: src/link/lists.rs:225
+#, fuzzy
+msgid "2032 waypoints"
+msgstr "ウェイポイントは2032件"
+
+#: src/link/lists.rs:240
+#, fuzzy
+msgid "symbols: 1 to 16 of 0-9 A-D * #"
+msgstr "記号: 0-9 A-D * # を1～16個"
+
+#: src/link/lists.rs:241
+#, fuzzy
+msgid "name: up to 10 printable characters"
+msgstr "名前: 印字可能文字10まで"
+
+#: src/link/lists.rs:267
+#, fuzzy
+msgid "capcode: named already"
+msgstr "キャップコード: 名前登録済み"
+
+#: src/link/lists.rs:283
+#, fuzzy
+msgid "48 skipped frequencies at most"
+msgstr "スキップ周波数は最大48"
+
+#: src/link/lists.rs:287
+#, fuzzy
+msgid "skip: within the range's start and end"
+msgstr "スキップ: 範囲の開始～終了内で"
+
+#: src/link/lists.rs:290
+#, fuzzy
+msgid "skip: each frequency once"
+msgstr "スキップ: 各周波数1回のみ"
+
+#: src/link/scope.rs:79
+#, fuzzy
+msgid "the scope is on the other port"
+msgstr "スコープは別ポートで使用中"
+
+#: src/link/scope.rs:82
+#, fuzzy
+msgid "transmitting: no scope while keyed"
+msgstr "送信中: スコープ不可"
+
+#: src/link/scope.rs:85
+#, fuzzy
+msgid "channel-only mode: no scope (PIN-5)"
+msgstr "チャンネル専用モード: スコープ不可 (PIN-5)"
+
+#: src/link/scope.rs:90
+#, fuzzy
+msgid "Low Power Mode: no scope (PWR-24.4)"
+msgstr "低電力モード: スコープ不可 (PWR-24.4)"
+
+#: src/link/scope.rs:93
+#, fuzzy
+msgid "a scan is running: stop the scan first"
+msgstr "スキャン中: 先にスキャンを停止"
+
+#: src/link/scope.rs:96
+#, fuzzy
+msgid "another mode has the receiver: leave it first"
+msgstr "別モードが受信機を使用中: 先に終了"
+
+#: src/link/scope.rs:100
+#, fuzzy
+msgid "the radio is in a menu: home first"
+msgstr "メニュー表示中: 先にホームへ"
+
+#: src/link/scope.rs:103
+#, fuzzy
+msgid "centre: 18-630 or 756-1300 MHz"
+msgstr "中心: 18-630 または 756-1300 MHz"
+
+#: src/link/scope.rs:108
+#, fuzzy
+msgid "step: a tuning step from 5 kHz"
+msgstr "ステップ: 5 kHz以上の同調ステップ"
+
+#: src/link/scope.rs:112
+#, fuzzy
+msgid "bars: 30, 60, 120 or 240"
+msgstr "バー: 30、60、120、240"
+
+#: src/link/scope.rs:140
+#, fuzzy
+msgid "opened over the link"
+msgstr "リンク経由で開きました"
+
+#: src/link/sub.rs:180
+#, fuzzy
+msgid "Hybrid mode is on the other port"
+msgstr "ハイブリッドモードは別ポートで使用中"
+
+#: src/link/sub.rs:724
+#, fuzzy
+msgid "No callsign: MENU 0 8 6 1"
+msgstr "コールサインなし: MENU 0 8 6 1"
+
+#: src/link/sub.rs:727
+#, fuzzy
+msgid "Callsign over 6: APRS can't carry it"
+msgstr "コールサイン6文字超: APRSで送れません"
+
+#: src/link/sub.rs:734
+#, fuzzy
+msgid "to: 1-9 capitals, digits and -"
+msgstr "宛先: 大文字、数字、-で1-9文字"
+
+#: src/link/sub.rs:737
+#, fuzzy
+msgid "message: 1-67 printable characters, no | ~ {"
+msgstr "メッセージ: 印字可能文字1-67、| ~ { 不可"
+
+#: src/link/sub.rs:854
+#, fuzzy
+msgid "custom path: one or two entries like WIDE2-2"
+msgstr "カスタムパス: WIDE2-2 のような項目を1～2個"
+
+#: src/link/sub.rs:867
+#, fuzzy
+msgid "message sound or symbol out of range"
+msgstr "メッセージ音か記号が範囲外"
+
+#: src/link/sub.rs:870
+#, fuzzy
+msgid "TX delay: 10-100 (in 10 ms); Deviation: 0-2"
+msgstr "TX遅延: 10-100 (10 ms単位); デビエーション: 0-2"
+
+#: src/link/sub.rs:873
+#, fuzzy
+msgid "comment: up to 40 characters"
+msgstr "コメント: 40文字まで"
+
+#: src/link/sub.rs:876
+#, fuzzy
+msgid "ambiguity, Mic-E or telemetry out of range"
+msgstr "アンビギュイティ、Mic-E、テレメトリが範囲外"
+
+#: src/link/sub.rs:887
+#, fuzzy
+msgid "smart beaconing: preset 0-3; each value in range, the slow speed under the fast"
+msgstr "スマートビーコン: プリセット0-3; 各値は範囲内、低速は高速未満"
+
+#: src/link/sub.rs:895
+#, fuzzy
+msgid "message retries: 0-4"
+msgstr "メッセージ再送: 0-4"
+
+#: src/link/sub.rs:901
+#, fuzzy
+msgid "text rate: 0-3 (all, every 2nd, 4th or 8th)"
+msgstr "テキスト頻度: 0-3 (毎回、2、4、8回ごと)"
+
+#: src/link/sub.rs:914
+#, fuzzy
+msgid "auto reply: on/off and a delay of 0-3"
+msgstr "自動返信: オン/オフと遅延0-3"
+
+#: src/link/sub.rs:917
+#, fuzzy
+msgid "auto reply to: capitals, digits, - and *, up to 9"
+msgstr "自動返信先: 大文字、数字、-、*で9文字まで"
+
+#: src/link/sub.rs:920
+#, fuzzy
+msgid "auto reply: up to 45 printable characters"
+msgstr "自動返信: 印字可能文字45まで"
+
+#: src/link/sub.rs:932
+#, fuzzy
+msgid "frequency: APRS takes 64-300 or 430-440 MHz"
+msgstr "周波数: APRSは64-300 または 430-440 MHz"
+
+#: src/link/sub.rs:939
+#, fuzzy
+msgid "beacon mode out of range"
+msgstr "ビーコンモードが範囲外"
+
+#: src/link/sub.rs:942
+#, fuzzy
+msgid "power or beacon after voice out of range"
+msgstr "出力か音声後ビーコンが範囲外"
+
+#: src/link/sub.rs:945
+#, fuzzy
+msgid "path: none, WIDE1-1, WIDE1-1,WIDE2-1, APRSAT, ARISS, or custom once set"
+msgstr "パス: なし、WIDE1-1、WIDE1-1,WIDE2-1、APRSAT、ARISS、設定後はカスタム"
+
+#: src/link/sub.rs:948
+#, fuzzy
+msgid "digipeater out of range"
+msgstr "デジピーターが範囲外"
+
+#: src/link/sub.rs:951
+#, fuzzy
+msgid "SSID: 0-15"
+msgstr "SSID: 0-15"
+
+#: src/link/sub.rs:954
+#, fuzzy
+msgid "FX.25: 0 (off), 16, 32 or 64 check bytes"
+msgstr "FX.25: 0 (オフ)、16、32、64チェックバイト"
+
+#: src/local.rs:213
+#, fuzzy
+msgid "no position"
+msgstr "位置なし"
+
+#: src/local.rs:215
+#, fuzzy
+msgid "no channels in range"
+msgstr "範囲内にチャンネルなし"
+
+#: src/screens/advanced.rs:46
+#, fuzzy
+msgid "Watch, resume, priority, ranges, skips."
+msgstr "ウォッチ、再開、優先、範囲、スキップ。"
+
+#: src/screens/advanced.rs:47
+#, fuzzy
+msgid "Browse channels and zones, add a repeater."
+msgstr "チャンネルとゾーンの閲覧、レピーター追加。"
+
+#: src/screens/advanced.rs:48
+#, fuzzy
+msgid "FM, scope, counter, HF, crossband, tones, ACARS."
+msgstr "FM、スコープ、カウンター、HF、クロスバンド、トーン、ACARS。"
+
+#: src/screens/advanced.rs:49
+#, fuzzy
+msgid "Event log, pagers, DTMF, weather alerts."
+msgstr "イベントログ、ページャー、DTMF、気象警報。"
+
+#: src/screens/advanced.rs:50
+#, fuzzy
+msgid "Heard, messages, beacons, your station."
+msgstr "受信局、メッセージ、ビーコン、自局。"
+
+#: src/screens/advanced.rs:51
+#, fuzzy
+msgid "GPS, position, units, time zone, clock."
+msgstr "GPS、位置、単位、タイムゾーン、時計。"
+
+#: src/screens/advanced.rs:52
+#, fuzzy
+msgid "Theme, layout, backlight, sounds, power."
+msgstr "テーマ、レイアウト、バックライト、音、電源。"
+
+#: src/screens/advanced.rs:53
+#, fuzzy
+msgid "Timeout, VOX, mic gain, DTMF, callsign, ID."
+msgstr "タイムアウト、VOX、マイクゲイン、DTMF、コールサイン、ID。"
+
+#: src/screens/advanced.rs:54
+#, fuzzy
+msgid "Keys, links, PIN, region, receiver, reset."
+msgstr "キー、リンク、PIN、地域、受信機、リセット。"
+
+#: src/screens/autoreply.rs:108
+#, fuzzy
+msgid "On, but no message yet: nothing is sent."
+msgstr "オンですがメッセージ未設定: 何も送信しません。"
+
+#: src/screens/autoreply.rs:110
+#, fuzzy
+msgid "One reply per station, then none for 30 min."
+msgstr "1局に1回返信、その後30分なし。"
+
+#: src/screens/browse.rs:49
+#, fuzzy
+msgid "Its settings, in place on the active slot"
+msgstr "設定を、アクティブスロットでその場で"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/browse.rs:49
+#, fuzzy
+msgctxt "rm08"
+msgid "Its settings, on the active slot"
+msgstr "設定を、アクティブスロットで"
+
+#: src/screens/browse.rs:50
+#, fuzzy
+msgid "Up to 16 characters"
+msgstr "16文字まで"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/browse.rs:50
+#, fuzzy
+msgctxt "rm08"
+msgid "Up to 16 letters"
+msgstr "16文字まで"
+
+#: src/screens/browse.rs:51
+#, fuzzy
+msgid "To another zone, or none"
+msgstr "別のゾーンへ、またはなし"
+
+#: src/screens/browse.rs:52
+#, fuzzy
+msgid "Changes its place in its zone"
+msgstr "ゾーン内の位置を変更"
+
+#: src/screens/browse.rs:53
+#, fuzzy
+msgid "The active slot goes to this channel"
+msgstr "アクティブスロットがこのチャンネルへ"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/browse.rs:53
+#, fuzzy
+msgctxt "rm08"
+msgid "The active slot goes to it"
+msgstr "アクティブスロットがそこへ"
+
+#: src/screens/browse.rs:54
+#, fuzzy
+msgid "Left out of every scan"
+msgstr "全スキャンから除外"
+
+#: src/screens/browse.rs:55
+#, fuzzy
+msgid "Out of the lists; still there by number"
+msgstr "一覧から除外; 番号では使用可"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/browse.rs:55
+#, fuzzy
+msgctxt "rm08"
+msgid "Out of lists; kept by number"
+msgstr "一覧から除外; 番号で残る"
+
+#: src/screens/browse.rs:56
+#, fuzzy
+msgid "Asks first"
+msgstr "先に確認します"
+
+#: src/screens/browse.rs:332
+#, fuzzy
+msgid "back in scans"
+msgstr "スキャンに復帰"
+
+#: src/screens/browse.rs:332
+#, fuzzy
+msgid "skipped in scans"
+msgstr "スキャンでスキップ"
+
+#: src/screens/browse.rs:339
+#, fuzzy
+msgid "hidden in lists"
+msgstr "一覧で非表示"
+
+#: src/screens/browse.rs:339
+#, fuzzy
+msgid "shown in lists"
+msgstr "一覧に表示"
+
+#: src/screens/browse.rs:354
+#, fuzzy
+msgid "256 channels at most"
+msgstr "チャンネルは最大256"
+
+#: src/screens/browse.rs:455
+#, fuzzy
+msgid "pick A or B"
+msgstr "AかBを選択"
+
+#: src/ui/rm08/browse.rs:170
+#, fuzzy
+msgid "A zone's channels, by number"
+msgstr "ゾーンのチャンネル、番号順"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/browse.rs:170
+#, fuzzy
+msgctxt "rm08"
+msgid "A zone's channels in order"
+msgstr "ゾーンのチャンネル、順番に"
+
+#: src/ui/rm08/browse.rs:172
+#, fuzzy
+msgid "Every channel, zoned or not"
+msgstr "全チャンネル、ゾーン有無問わず"
+
+#: src/ui/rm08/browse.rs:173
+#, fuzzy
+msgid "Channels heard lately, from the event log"
+msgstr "最近受信したチャンネル (イベントログから)"
+
+#: src/ui/rm08/browse.rs:174
+#, fuzzy
+msgid "Channels with a position, nearest first"
+msgstr "位置付きチャンネル、近い順"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/browse.rs:174
+#, fuzzy
+msgctxt "rm08"
+msgid "Channels with a place, nearest first"
+msgstr "場所付きチャンネル、近い順"
+
+#: src/ui/rm08/browse.rs:175
+#, fuzzy
+msgid "Saved FM stations: the FM screen's OK"
+msgstr "保存したFM局: FM画面のOK"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/browse.rs:175
+#, fuzzy
+msgctxt "rm08"
+msgid "FM stations saved with Push or MENU on the FM screen"
+msgstr "FM画面でPushかMENUで保存したFM局"
+
+#: src/ui/rm08/browse.rs:176
+#, fuzzy
+msgid "Every channel on this band"
+msgstr "このバンドの全チャンネル"
+
+#: src/ui/rm08/browse.rs:196
+#, fuzzy
+msgid "Knob picks the zone; OK moves it"
+msgstr "ダイヤルでゾーン選択; OKで移動"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/browse.rs:196
+#, fuzzy
+msgctxt "rm08"
+msgid "Knob picks the zone; Push or MENU moves it"
+msgstr "ダイヤルでゾーン選択; PushかMENUで移動"
+
+#: src/ui/rm08/browse.rs:197
+#, fuzzy
+msgid "Knob steps 1, left and right 10; OK sets it"
+msgstr "ダイヤルで1、左右で10; OKで設定"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/browse.rs:197
+#, fuzzy
+msgctxt "rm08"
+msgid "Knob steps 1, BAND 10 up; Push or MENU sets it"
+msgstr "ダイヤルで1、BANDで10上; PushかMENUで設定"
+
+#: src/screens/confirm.rs:83
+#, fuzzy
+msgid "Every setting and the PIN, channels, zones, range presets, the home channel, messages, the event log, waypoints. Setup runs again."
+msgstr "全設定とPIN、チャンネル、ゾーン、範囲プリセット、ホームチャンネル、メッセージ、イベントログ、ウェイポイント。セットアップを再実行します。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/confirm.rs:83
+#, fuzzy
+msgctxt "rm08"
+msgid "Settings, PIN, channels, zones, ranges, messages, event log, home channel, waypoints. Setup runs again."
+msgstr "設定、PIN、チャンネル、ゾーン、範囲、メッセージ、イベントログ、ホームチャンネル、ウェイポイント。セットアップ再実行。"
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/confirm.rs:83
+#, fuzzy
+msgctxt "xl"
+msgid "Every setting and the PIN, channels, zones, ranges, home channel, messages, event log, waypoints. Setup runs again."
+msgstr "全設定とPIN、チャンネル、ゾーン、範囲、ホームCH、メッセージ、イベントログ、ウェイポイント。セットアップ再実行。"
+
+#: src/screens/confirm.rs:84
+#, fuzzy
+msgid "Calibration, the SSB patch, the bootloader."
+msgstr "校正値、SSBパッチ、ブートローダー。"
+
+#: src/screens/confirm.rs:87
+#, fuzzy
+msgid "Every other channel, and the zone it was in."
+msgstr "他の全チャンネルと、所属ゾーン。"
+
+#: src/screens/confirm.rs:88
+#, fuzzy
+msgid "Its channels: they move to no zone and stay in All."
+msgstr "所属チャンネルはゾーンなしになり、Allに残ります。"
+
+#: src/screens/confirm.rs:89
+#, fuzzy
+msgid "Its skipped frequencies too."
+msgstr "スキップ周波数も。"
+
+#: src/screens/confirm.rs:89
+#, fuzzy
+msgid "Every other range preset, and the channels."
+msgstr "他の全範囲プリセットとチャンネル。"
+
+#: src/screens/confirm.rs:90
+#, fuzzy
+msgid "The channels and frequencies themselves, and the range presets."
+msgstr "チャンネルと周波数そのもの、範囲プリセット。"
+
+#: src/screens/confirm.rs:91
+#, fuzzy
+msgid "The HF VFOs and your channels."
+msgstr "HFのVFOとチャンネル。"
+
+#: src/screens/confirm.rs:92
+#, fuzzy
+msgid "The RX tone is already set. BACK leaves TX as it is."
+msgstr "RXトーンは設定済み。BACKでTXはそのまま。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/confirm.rs:92
+#, fuzzy
+msgctxt "rm08"
+msgid "The RX tone is already set. EXIT leaves TX as it is."
+msgstr "RXトーンは設定済み。EXITでTXはそのまま。"
+
+#: src/screens/confirm.rs:95
+#, fuzzy
+msgid "Ferrite's record of it. It changed since Ferrite first read it: another firmware may have written it."
+msgstr "Ferriteの記録です。Ferriteが最初に読んだ後に変更あり: 別のファームウェアが書き込んだ可能性。"
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/confirm.rs:95
+#, fuzzy
+msgctxt "xl"
+msgid "Ferrite's record of it: another firmware may have changed it since."
+msgstr "Ferriteの記録: その後別のファームウェアが変更した可能性。"
+
+#: src/screens/confirm.rs:96
+#, fuzzy
+msgid "The calibration, read only. Each value is checked first: it is used only if all of them pass."
+msgstr "校正値 (読み取り専用)。各値を先にチェックし、すべて合格した場合のみ使用。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/confirm.rs:96
+#, fuzzy
+msgctxt "rm08"
+msgid "The calibration, read only, used only if all checks pass."
+msgstr "校正値 (読み取り専用)、全チェック合格時のみ使用。"
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/confirm.rs:96
+#, fuzzy
+msgctxt "xl"
+msgid "The calibration, read only, used only if every value passes its check."
+msgstr "校正値 (読み取り専用)、全値がチェック合格時のみ使用。"
+
+#: src/screens/confirm.rs:101
+#, fuzzy
+msgid "The VFO's frequency and settings: the channel's take their place."
+msgstr "VFOの周波数と設定: チャンネルの値に置き換わります。"
+
+#: src/screens/confirm.rs:102
+#, fuzzy
+msgid "The channel, untouched: V/M goes back to it."
+msgstr "チャンネルはそのまま: V/Mで戻ります。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/confirm.rs:102
+#, fuzzy
+msgctxt "rm08"
+msgid "The channel; V/M: back to it."
+msgstr "チャンネルはそのまま; V/Mで戻る。"
+
+#: src/screens/confirm.rs:172
+#, fuzzy
+msgid "cleared"
+msgstr "クリアしました"
+
+#: src/screens/confirm.rs:212
+#, fuzzy
+msgid "in the channel"
+msgstr "チャンネル内"
+
+#: src/screens/contacts.rs:294
+#, fuzzy
+msgid "none selected"
+msgstr "選択なし"
+
+#: src/screens/contacts.rs:305
+#, fuzzy
+msgid "deleted"
+msgstr "削除しました"
+
+#: src/screens/contacts.rs:305
+#, fuzzy
+msgid "not deleted"
+msgstr "削除しませんでした"
+
+#: src/screens/contacts.rs:307
+#, fuzzy
+msgid "nothing selected"
+msgstr "何も選択されていません"
+
+#: src/screens/contacts.rs:331
+#, fuzzy
+msgid "like VE3KPW-9"
+msgstr "例: VE3KPW-9"
+
+#: src/screens/contacts.rs:342
+#, fuzzy
+msgid "delete one first"
+msgstr "先に1つ削除"
+
+#: src/screens/dtmf.rs:55
+#, fuzzy
+msgid "type digits first"
+msgstr "先に数字を入力"
+
+#: src/screens/dtmf.rs:76
+#, fuzzy
+msgid "all 16 are used"
+msgstr "16個すべて使用中"
+
+#: src/screens/dtmf.rs:182
+#, fuzzy
+msgid "OK opens one; # names it; * clears it."
+msgstr "OKで開く; #で命名; *でクリア。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/dtmf.rs:182
+#, fuzzy
+msgctxt "rm08"
+msgid "Push: open, # name, * clear"
+msgstr "Push: 開く、# 命名、* クリア"
+
+#: src/screens/dtmf.rs:218
+#, fuzzy
+msgid "Hold 1-4 for A-D. Hold MENU keeps it as a memory."
+msgstr "1-4長押しでA-D。MENU長押しでメモリに保存。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/dtmf.rs:218
+#, fuzzy
+msgctxt "rm08"
+msgid "Hold 1-4 for A-D. Hold Push or MENU: save it."
+msgstr "1-4長押しでA-D。PushかMENU長押し: 保存。"
+
+#: src/screens/entry.rs:569
+#, fuzzy
+msgid "0.15 to 64 MHz"
+msgstr "0.15～64 MHz"
+
+#: src/screens/entry.rs:590
+#, fuzzy
+msgid "10 kHz to 100 MHz"
+msgstr "10 kHz～100 MHz"
+
+#: src/screens/entry.rs:752
+#, fuzzy
+msgid "The point comes after 3 digits; * types it, * again enters (52*525*)."
+msgstr "小数点は3桁の後; *で入力、もう一度*で確定 (52*525*)。"
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/entry.rs:752
+#, fuzzy
+msgctxt "xl"
+msgid "The point comes by itself; * types it, * again enters."
+msgstr "小数点は自動; *で入力、もう一度*で確定。"
+
+#: src/screens/entry.rs:753
+#, fuzzy
+msgid "Type the channel number, then OK."
+msgstr "チャンネル番号を入力し、OK。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/entry.rs:753
+#, fuzzy
+msgctxt "rm08"
+msgid "Type the channel number, then Push or MENU."
+msgstr "チャンネル番号を入力し、PushかMENU。"
+
+#: src/screens/entry.rs:754
+#, fuzzy
+msgid "The repeater offset in MHz: 7*6 is 7.6. Up makes it +, Down -; OK keeps it."
+msgstr "レピーターのオフセット (MHz): 7*6で7.6。Upで+、Downで-; OKで確定。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/entry.rs:754
+#, fuzzy
+msgctxt "rm08"
+msgid "The repeater offset in MHz: 7*6 is 7.6. Up makes it +, Down -; Push or MENU keeps it."
+msgstr "レピーターのオフセット (MHz): 7*6で7.6。Upで+、Downで-; PushかMENUで確定。"
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/entry.rs:754
+#, fuzzy
+msgctxt "xl"
+msgid "In MHz: 7*6 is 7.6. Up makes it +, Down -; OK keeps it."
+msgstr "MHz: 7*6で7.6。Upで+、Downで-; OKで確定。"
+
+#: src/screens/entry.rs:755
+#, fuzzy
+msgid "Transmit here whatever RX is on. OK or * keeps it; BACK keeps the old shift."
+msgstr "RXが何であってもここで送信。OKか*で確定; BACKで元のシフト。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/entry.rs:755
+#, fuzzy
+msgctxt "rm08"
+msgid "Transmit here whatever RX is on. Push, MENU or * keeps it; EXIT keeps the old shift."
+msgstr "RXが何であってもここで送信。Push、MENU、*で確定; EXITで元のシフト。"
+
+#: src/screens/entry.rs:756
+#, fuzzy
+msgid "* is the point, then * or OK keeps it. BACK deletes."
+msgstr "*が小数点、*かOKで確定。BACKで削除。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/entry.rs:756
+#, fuzzy
+msgctxt "rm08"
+msgid "* is the point, then *, Push or MENU keeps it. EXIT deletes."
+msgstr "*が小数点、*、Push、MENUで確定。EXITで削除。"
+
+#: src/screens/fm.rs:12
+#, fuzzy
+msgid "Tuning step: 50, 100 or 200 kHz."
+msgstr "同調ステップ: 50、100、200 kHz。"
+
+#: src/screens/fm.rs:13
+#, fuzzy
+msgid "Automatic gain, or a fixed gain."
+msgstr "自動ゲインか固定ゲイン。"
+
+#: src/screens/fm.rs:14
+#, fuzzy
+msgid "Slots keep watching; one opening interrupts."
+msgstr "スロットはウォッチ継続; 信号で中断。"
+
+#: src/screens/fm.rs:15
+#, fuzzy
+msgid "End the broadcast after a time."
+msgstr "一定時間で放送を終了。"
+
+#: src/screens/gps.rs:110
+#, fuzzy
+msgid "here"
+msgstr "ここ"
+
+#: src/screens/gps.rs:114
+#, fuzzy
+msgid "can't mark here"
+msgstr "ここではマーク不可"
+
+#: src/screens/groups.rs:86
+#, fuzzy
+msgid "Plain log on the cable at power on."
+msgstr "電源オン時にケーブルへプレーンログ。"
+
+#: src/screens/groups.rs:153
+#, fuzzy
+msgid "Which slots are heard besides the active one."
+msgstr "アクティブ以外に聞くスロット。"
+
+#: src/screens/groups.rs:154
+#, fuzzy
+msgid "When a stopped scan moves on."
+msgstr "停止したスキャンが再開する条件。"
+
+#: src/screens/groups.rs:155
+#, fuzzy
+msgid "Look at the priority channels."
+msgstr "優先チャンネルを確認。"
+
+#: src/screens/groups.rs:156
+#, fuzzy
+msgid "Named ranges to scan."
+msgstr "スキャンする名前付き範囲。"
+
+#: src/screens/groups.rs:157
+#, fuzzy
+msgid "Frequencies * skipped in this scan."
+msgstr "このスキャンで*でスキップした周波数。"
+
+#: src/screens/groups.rs:158
+#, fuzzy
+msgid "VHF and UHF at once. Pauses Watch; more battery."
+msgstr "VHFとUHFを同時に。ウォッチ停止; 電池消費増。"
+
+#: src/screens/groups.rs:159
+#, fuzzy
+msgid "Pause time, direction, scan inputs, return to."
+msgstr "停止時間、方向、スキャン対象、戻り先。"
+
+#: src/screens/groups.rs:162
+#, fuzzy
+msgid "Zones, all channels, nearby, recent."
+msgstr "ゾーン、全チャンネル、近く、最近。"
+
+#: src/screens/groups.rs:163
+#, fuzzy
+msgid "Frequency, shift, tone, name."
+msgstr "周波数、シフト、トーン、名前。"
+
+#: src/screens/groups.rs:164
+#, fuzzy
+msgid "Name, scan options, priority channels."
+msgstr "名前、スキャン設定、優先チャンネル。"
+
+#: src/screens/groups.rs:165
+#, fuzzy
+msgid "Name, number or frequency on home."
+msgstr "ホームに名前、番号、周波数。"
+
+#: src/screens/groups.rs:166
+#, fuzzy
+msgid "Channels this near to you, nearest first (GPS or 0 6 9)."
+msgstr "この距離内のチャンネル、近い順 (GPSか0 6 9)。"
+
+#: src/screens/groups.rs:167
+#, fuzzy
+msgid "Step, AGC, radio monitor, sleep timer."
+msgstr "ステップ、AGC、無線モニター、スリープタイマー。"
+
+#: src/screens/groups.rs:170
+#, fuzzy
+msgid "Bars, step, speed, trigger, waterfall."
+msgstr "バー、ステップ、速度、トリガー、ウォーターフォール。"
+
+#: src/screens/groups.rs:171
+#, fuzzy
+msgid "Find a nearby transmitter's frequency."
+msgstr "近くの送信機の周波数を探す。"
+
+#: src/screens/groups.rs:172
+#, fuzzy
+msgid "Below 64 MHz. Everything else pauses."
+msgstr "64 MHz未満。他はすべて一時停止。"
+
+#: src/screens/groups.rs:173
+#, fuzzy
+msgid "Repeat one slot's band on another's."
+msgstr "あるスロットのバンドを別スロットで中継。"
+
+#: src/screens/groups.rs:174
+#, fuzzy
+msgid "Find the CTCSS or DCS in use."
+msgstr "使用中のCTCSSかDCSを探す。"
+
+#: src/screens/groups.rs:175
+#, fuzzy
+msgid "Passes, pointing and Doppler for FM satellites."
+msgstr "FM衛星のパス、方向、ドップラー。"
+
+#: src/screens/groups.rs:176
+#, fuzzy
+msgid "Receive and send pictures."
+msgstr "画像の受信と送信。"
+
+#: src/screens/groups.rs:177
+#, fuzzy
+msgid "Aircraft data messages (on trial)."
+msgstr "航空機データメッセージ (試験中)。"
+
+#: src/screens/groups.rs:181
+#, fuzzy
+msgid "Every decode and alert."
+msgstr "全デコードと警報。"
+
+#: src/screens/groups.rs:182
+#, fuzzy
+msgid "Pager frequency and capcode filter."
+msgstr "ページャー周波数とキャップコードフィルター。"
+
+#: src/screens/groups.rs:183
+#, fuzzy
+msgid "DTMF digits heard, on the slot's card."
+msgstr "受信したDTMF数字をスロットのカードに。"
+
+#: src/screens/groups.rs:184
+#, fuzzy
+msgid "A 3 s toast for each decode."
+msgstr "デコードごとに3秒の通知。"
+
+#: src/screens/groups.rs:185
+#, fuzzy
+msgid "SAME and your location codes."
+msgstr "SAMEと地域コード。"
+
+#: src/screens/groups.rs:186
+#, fuzzy
+msgid "A repeater's Morse ID on the card. Uses more battery."
+msgstr "レピーターのモールスIDをカードに。電池消費増。"
+
+#: src/screens/groups.rs:187
+#, fuzzy
+msgid "The signal level, big, with its peak and history."
+msgstr "信号レベルを大きく、ピークと履歴付き。"
+
+#: src/screens/groups.rs:188
+#, fuzzy
+msgid "APRS messages to you: a card over home, or a 3 s toast."
+msgstr "自局宛APRSメッセージ: ホームにカード、または3秒通知。"
+
+#: src/screens/groups.rs:191
+#, fuzzy
+msgid "Stations heard, newest first."
+msgstr "受信局、新しい順。"
+
+#: src/screens/groups.rs:192
+#, fuzzy
+msgid "Messages sent to you and by you."
+msgstr "受信と送信のメッセージ。"
+
+#: src/screens/groups.rs:193
+#, fuzzy
+msgid "Off, Tracker (beacons only), On, KISS or Pager."
+msgstr "オフ、トラッカー (ビーコンのみ)、オン、KISS、ページャー。"
+
+#: src/screens/groups.rs:194
+#, fuzzy
+msgid "OK types it; # the region's."
+msgstr "OKで入力; #で地域の値。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:194
+#, fuzzy
+msgctxt "rm08"
+msgid "Push or MENU types it; # the region's."
+msgstr "PushかMENUで入力; #で地域の値。"
+
+#: src/screens/groups.rs:195
+#, fuzzy
+msgid "SSID, symbol, comment, position."
+msgstr "SSID、シンボル、コメント、位置。"
+
+#: src/screens/groups.rs:196
+#, fuzzy
+msgid "When to beacon: manual, timed, smart."
+msgstr "ビーコンの時期: 手動、定時、スマート。"
+
+#: src/screens/groups.rs:197
+#, fuzzy
+msgid "Relay others' packets."
+msgstr "他局のパケットを中継。"
+
+#: src/screens/groups.rs:199
+#, fuzzy
+msgid "Where 0 5 3's KISS goes: cable or Bluetooth."
+msgstr "0 5 3のKISSの出力先: ケーブルかBluetooth。"
+
+#: src/screens/groups.rs:200
+#, fuzzy
+msgid "Path, TX delay and level, FX.25."
+msgstr "パス、TX遅延とレベル、FX.25。"
+
+#: src/screens/groups.rs:203
+#, fuzzy
+msgid "Off, Auto (when needed) or On."
+msgstr "オフ、自動 (必要時)、オン。"
+
+#: src/screens/groups.rs:204
+#, fuzzy
+msgid "Fix, satellites, position, grid."
+msgstr "測位、衛星、位置、グリッド。"
+
+#: src/screens/groups.rs:205
+#, fuzzy
+msgid "Decimal, DDM, DMS or grid square."
+msgstr "10進、DDM、DMS、グリッドスクエア。"
+
+#: src/screens/groups.rs:206
+#, fuzzy
+msgid "Distance, altitude and speed units."
+msgstr "距離、高度、速度の単位。"
+
+#: src/screens/groups.rs:207
+#, fuzzy
+msgid "The clock's offset from UTC."
+msgstr "UTCからの時差。"
+
+#: src/screens/groups.rs:208
+#, fuzzy
+msgid "12 or 24 h, from GPS; OK sets it by hand."
+msgstr "12/24時間、GPSから; OKで手動設定。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:208
+#, fuzzy
+msgctxt "rm08"
+msgid "12 or 24 h, from GPS; Push or MENU sets it by hand."
+msgstr "12/24時間、GPSから; PushかMENUで手動設定。"
+
+#: src/screens/groups.rs:209
+#, fuzzy
+msgid "Marked places; go to one."
+msgstr "マークした場所; 選んで移動。"
+
+#: src/screens/groups.rs:210
+#, fuzzy
+msgid "GPS off while receiving, transmitting or both."
+msgstr "受信中、送信中、または両方でGPSオフ。"
+
+#: src/screens/groups.rs:211
+#, fuzzy
+msgid "Used when there is no fix."
+msgstr "測位がないときに使用。"
+
+#: src/screens/groups.rs:214
+#, fuzzy
+msgid "Dark, daylight, night red, cyberpunk or colour."
+msgstr "ダーク、デイライト、ナイトレッド、サイバーパンク、カラー。"
+
+#: src/screens/groups.rs:215
+#, fuzzy
+msgid "What home shows."
+msgstr "ホームの表示内容。"
+
+#: src/screens/groups.rs:216
+#, fuzzy
+msgid "S-meter, power-on message, boot screen, airband 8.33 kHz names."
+msgstr "Sメーター、起動メッセージ、起動画面、航空8.33 kHz名。"
+
+#: src/screens/groups.rs:217
+#, fuzzy
+msgid "Timeout, brightness, wake, dim."
+msgstr "タイムアウト、明るさ、復帰、減光。"
+
+#: src/screens/groups.rs:218
+#, fuzzy
+msgid "Key beep, volume, alert tones."
+msgstr "キー音、音量、警報音。"
+
+#: src/screens/groups.rs:219
+#, fuzzy
+msgid "And a flash while the screen is dark."
+msgstr "画面消灯中は点滅も。"
+
+#: src/screens/groups.rs:220
+#, fuzzy
+msgid "Battery Save, Low Power Mode."
+msgstr "バッテリーセーブ、低電力モード。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:220
+#, fuzzy
+msgctxt "rm08"
+msgid "None here: it runs on its supply."
+msgstr "なし: 外部電源で動作。"
+
+#: src/screens/groups.rs:221
+#, fuzzy
+msgid "Off after a time without key or signal."
+msgstr "キー操作も信号もない時間で電源オフ。"
+
+#: src/screens/groups.rs:222
+#, fuzzy
+msgid "An idle menu returns home."
+msgstr "放置したメニューはホームに戻る。"
+
+#: src/screens/groups.rs:225
+#, fuzzy
+msgid "Transmit stops after this; a beep says so."
+msgstr "この時間で送信停止; ビープで通知。"
+
+#: src/screens/groups.rs:226
+#, fuzzy
+msgid "Voice-operated transmit."
+msgstr "音声で送信 (VOX)。"
+
+#: src/screens/groups.rs:227
+#, fuzzy
+msgid "The radio's mic and a speaker mic, each its own."
+msgstr "本体マイクとスピーカーマイク、個別に。"
+
+#: src/screens/groups.rs:228
+#, fuzzy
+msgid "A short tone as you let go of PTT."
+msgstr "PTTを離すと短いトーン。"
+
+#: src/screens/groups.rs:229
+#, fuzzy
+msgid "Dialer, memories, timing."
+msgstr "ダイヤラー、メモリ、タイミング。"
+
+#: src/screens/groups.rs:230
+#, fuzzy
+msgid "Your callsign, and CW ID."
+msgstr "コールサインとCW ID。"
+
+#: src/screens/groups.rs:231
+#, fuzzy
+msgid "For new channels and the VFO."
+msgstr "新規チャンネルとVFO用。"
+
+#: src/screens/groups.rs:232
+#, fuzzy
+msgid "Subtone level, tail, Extend TX, Dry TX, audio filters."
+msgstr "サブトーンレベル、テール、Extend TX、Dry TX、音声フィルター。"
+
+#: src/screens/groups.rs:235
+#, fuzzy
+msgid "Auto lock, key test, shortcuts, PTT B."
+msgstr "自動ロック、キーテスト、ショートカット、PTT B。"
+
+#: src/screens/groups.rs:236
+#, fuzzy
+msgid "Bluetooth, link status, cable port."
+msgstr "Bluetooth、リンク状態、ケーブルポート。"
+
+#: src/screens/groups.rs:237
+#, fuzzy
+msgid "PIN lock, channel-only mode, PIN."
+msgstr "PINロック、チャンネル専用モード、PIN。"
+
+#: src/screens/groups.rs:238
+#, fuzzy
+msgid "Your amateur bands and defaults."
+msgstr "アマチュアバンドと既定値。"
+
+#: src/screens/groups.rs:239
+#, fuzzy
+msgid "Decided by the chip as stock, or in software."
+msgstr "純正同様チップで判定、またはソフトで。"
+
+#: src/screens/groups.rs:240
+#, fuzzy
+msgid "USB, LSB and CW in HF mode."
+msgstr "HFモードのUSB、LSB、CW。"
+
+#: src/screens/groups.rs:241
+#, fuzzy
+msgid "Run setup again, reset settings."
+msgstr "セットアップ再実行、設定リセット。"
+
+#: src/screens/groups.rs:242
+#, fuzzy
+msgid "Version, identity, checks, battery."
+msgstr "バージョン、識別、チェック、電池。"
+
+#: src/screens/groups.rs:243
+#, fuzzy
+msgid "Squelch, calibration, terminal colour, MCU clock."
+msgstr "スケルチ、校正、ターミナル色、MCUクロック。"
+
+#: src/screens/groups.rs:253
+#, fuzzy
+msgid "# on home pauses watch this long."
+msgstr "ホームの#でウォッチを一時停止する時間。"
+
+#: src/screens/groups.rs:254
+#, fuzzy
+msgid "Scan up or down."
+msgstr "上か下へスキャン。"
+
+#: src/screens/groups.rs:255
+#, fuzzy
+msgid "Also a channel's TX frequency."
+msgstr "チャンネルのTX周波数も。"
+
+#: src/screens/groups.rs:256
+#, fuzzy
+msgid "Where a stopped scan returns."
+msgstr "停止したスキャンの戻り先。"
+
+#: src/screens/groups.rs:259
+#, fuzzy
+msgid "Tuning step."
+msgstr "同調ステップ。"
+
+#: src/screens/groups.rs:260
+#, fuzzy
+msgid "Auto, or a fixed gain: 1 the most, 10 the least."
+msgstr "自動か固定ゲイン: 1が最大、10が最小。"
+
+#: src/screens/groups.rs:261
+#, fuzzy
+msgid "A slot opening interrupts the broadcast."
+msgstr "スロットの信号で放送を中断。"
+
+#: src/screens/groups.rs:265
+#, fuzzy
+msgid "Bars across; span is bars x step."
+msgstr "バー数; スパンはバー数xステップ。"
+
+#: src/screens/groups.rs:266
+#, fuzzy
+msgid "Distance between bars."
+msgstr "バーの間隔。"
+
+#: src/screens/groups.rs:267
+#, fuzzy
+msgid "Time on each point."
+msgstr "各点の時間。"
+
+#: src/screens/groups.rs:268
+#, fuzzy
+msgid "Over the line: monitor or log."
+msgstr "ライン超え: モニターかログ。"
+
+#: src/screens/groups.rs:269
+#, fuzzy
+msgid "History under the scope."
+msgstr "スコープ下の履歴。"
+
+#: src/screens/groups.rs:270
+#, fuzzy
+msgid "Sweep around the active slot. Home: hold 1."
+msgstr "アクティブスロット周辺を掃引。ホーム: 1長押し。"
+
+#: src/screens/groups.rs:273
+#, fuzzy
+msgid "Pages heard, newest first."
+msgstr "受信したページ、新しい順。"
+
+#: src/screens/groups.rs:274
+#, fuzzy
+msgid "Pager mode: takes slot C from APRS."
+msgstr "ページャーモード: APRSからスロットCを使用。"
+
+#: src/screens/groups.rs:275
+#, fuzzy
+msgid "The pager channel, any baud; OK types it."
+msgstr "ページャーチャンネル、任意のボー; OKで入力。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:275
+#, fuzzy
+msgctxt "rm08"
+msgid "The pager channel, any baud; Push or MENU types it."
+msgstr "ページャーチャンネル、任意のボー; PushかMENUで入力。"
+
+#: src/screens/groups.rs:276
+#, fuzzy
+msgid "Only this capcode: OK types it, # clears it."
+msgstr "このキャップコードのみ: OKで入力、#でクリア。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:276
+#, fuzzy
+msgctxt "rm08"
+msgid "Only this capcode: Push or MENU types it, # clears it."
+msgstr "このキャップコードのみ: PushかMENUで入力、#でクリア。"
+
+#: src/screens/groups.rs:277
+#, fuzzy
+msgid "The channel's baud: ham paging is 1200."
+msgstr "チャンネルのボー: アマチュアのページングは1200。"
+
+#: src/screens/groups.rs:278
+#, fuzzy
+msgid "Only pages from capcodes with a name."
+msgstr "名前付きキャップコードのページのみ。"
+
+#: src/screens/groups.rs:281
+#, fuzzy
+msgid "Decode weather alerts."
+msgstr "気象警報をデコード。"
+
+#: src/screens/groups.rs:282
+#, fuzzy
+msgid "Up to 8 FIPS or CLC codes."
+msgstr "FIPSかCLCコードを8個まで。"
+
+#: src/screens/groups.rs:285
+#, fuzzy
+msgid "0-15 after your callsign."
+msgstr "コールサインの後の0-15。"
+
+#: src/screens/groups.rs:286
+#, fuzzy
+msgid "Your map symbol."
+msgstr "地図上のシンボル。"
+
+#: src/screens/groups.rs:287
+#, fuzzy
+msgid "Up to 40 characters."
+msgstr "40文字まで。"
+
+#: src/screens/groups.rs:288
+#, fuzzy
+msgid "GPS, or always the fixed position."
+msgstr "GPS、または常に固定位置。"
+
+#: src/screens/groups.rs:289
+#, fuzzy
+msgid "Used without GPS."
+msgstr "GPSなしで使用。"
+
+#: src/screens/groups.rs:290
+#, fuzzy
+msgid "Digits dropped from your position."
+msgstr "位置から省く桁数。"
+
+#: src/screens/groups.rs:291
+#, fuzzy
+msgid "Short beacons with a status."
+msgstr "ステータス付きの短いビーコン。"
+
+#: src/screens/groups.rs:294
+#, fuzzy
+msgid "Manual, timed or smart."
+msgstr "手動、定時、スマート。"
+
+#: src/screens/groups.rs:295
+#, fuzzy
+msgid "Beacon after you talk."
+msgstr "送話後にビーコン。"
+
+#: src/screens/groups.rs:296
+#, fuzzy
+msgid "Beacon and message power."
+msgstr "ビーコンとメッセージの出力。"
+
+#: src/screens/groups.rs:297
+#, fuzzy
+msgid "Battery, temperature, power in the comment."
+msgstr "電池、温度、出力をコメントに。"
+
+#: src/screens/groups.rs:298
+#, fuzzy
+msgid "How often timed beacons carry your beacon text."
+msgstr "定時ビーコンにビーコンテキストを載せる頻度。"
+
+#: src/screens/groups.rs:299
+#, fuzzy
+msgid "Walking, cycling, driving or your own speeds. OK opens it."
+msgstr "徒歩、自転車、車、または独自速度。OKで開く。"
+
+#: src/screens/groups.rs:303
+#, fuzzy
+msgid "WIDE1-1, and your call if chosen."
+msgstr "WIDE1-1、選べば自局コールも。"
+
+#: src/screens/groups.rs:304
+#, fuzzy
+msgid "Delay before relaying, 0-5 s."
+msgstr "中継前の遅延、0-5秒。"
+
+#: src/screens/groups.rs:307
+#, fuzzy
+msgid "The digipeater path; most use WIDE1-1,WIDE2-1."
+msgstr "デジピーターパス; 通常はWIDE1-1,WIDE2-1。"
+
+#: src/screens/groups.rs:308
+#, fuzzy
+msgid "Your own path, like WIDE2-2: OK types it."
+msgstr "独自パス、例: WIDE2-2: OKで入力。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:308
+#, fuzzy
+msgctxt "rm08"
+msgid "Your own path, like WIDE2-2: Push or MENU types it."
+msgstr "独自パス、例: WIDE2-2: PushかMENUで入力。"
+
+#: src/screens/groups.rs:309
+#, fuzzy
+msgid "Carrier before data."
+msgstr "データ前のキャリア。"
+
+#: src/screens/groups.rs:310
+#, fuzzy
+msgid "How wide your packets swing; power is 0 5 6 3."
+msgstr "パケットの偏移幅; 出力は0 5 6 3。"
+
+#: src/screens/groups.rs:311
+#, fuzzy
+msgid "Error correction on what you send."
+msgstr "送信データの誤り訂正。"
+
+#: src/screens/groups.rs:312
+#, fuzzy
+msgid "Mute packets and pages on the speaker."
+msgstr "スピーカーでパケットとページをミュート。"
+
+#: src/screens/groups.rs:313
+#, fuzzy
+msgid "Who gets more time when A or B shares C's VHF chip."
+msgstr "AかBがCのVHFチップを共有するときの優先。"
+
+#: src/screens/groups.rs:314
+#, fuzzy
+msgid "Logs packets that failed to decode, with a likely sender."
+msgstr "デコード失敗パケットを推定送信者付きで記録。"
+
+#: src/screens/groups.rs:315
+#, fuzzy
+msgid "Replies while you're away. OK opens it: who, when and what."
+msgstr "不在時に返信。OKで開く: 相手、時期、内容。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:315
+#, fuzzy
+msgctxt "rm08"
+msgid "Replies while you're away. Push opens it: who, when and what."
+msgstr "不在時に返信。Pushで開く: 相手、時期、内容。"
+
+#: src/screens/groups.rs:320
+#, fuzzy
+msgid "The Colour theme's colour: Phosphor green, Amber, Ice, Neon and six more."
+msgstr "カラーテーマの色: Phosphor green、Amber、Ice、Neonほか6色。"
+
+#: src/screens/groups.rs:323
+#, fuzzy
+msgid "Bars or dBm."
+msgstr "バーかdBm。"
+
+#: src/screens/groups.rs:324
+#, fuzzy
+msgid "Off, callsign or text."
+msgstr "オフ、コールサイン、テキスト。"
+
+#: src/screens/groups.rs:325
+#, fuzzy
+msgid "Logo, the owner card, or your picture after the logo."
+msgstr "ロゴ、オーナーカード、またはロゴ後に画像。"
+
+#: src/screens/groups.rs:326
+#, fuzzy
+msgid "How long your picture shows; any key skips it."
+msgstr "画像の表示時間; 任意のキーでスキップ。"
+
+#: src/screens/groups.rs:327
+#, fuzzy
+msgid "8.33 kHz airband as ICAO name 118.010 or frequency 118.008."
+msgstr "8.33 kHz航空帯をICAO名118.010か周波数118.008で。"
+
+#: src/screens/groups.rs:330
+#, fuzzy
+msgid "Backlight off after this."
+msgstr "この時間でバックライトオフ。"
+
+#: src/screens/groups.rs:331
+#, fuzzy
+msgid "1-10; night red keeps its own."
+msgstr "1-10; ナイトレッドは別設定。"
+
+#: src/screens/groups.rs:332
+#, fuzzy
+msgid "Light up while transmitting."
+msgstr "送信中に点灯。"
+
+#: src/screens/groups.rs:333
+#, fuzzy
+msgid "What wakes the screen."
+msgstr "画面を復帰させる操作。"
+
+#: src/screens/groups.rs:334
+#, fuzzy
+msgid "Off, with the screen, on key press, always."
+msgstr "オフ、画面連動、キー押下時、常時。"
+
+#: src/screens/groups.rs:335
+#, fuzzy
+msgid "At the timeout the screen dims instead of going dark."
+msgstr "タイムアウトで消灯せず減光。"
+
+#: src/screens/groups.rs:336
+#, fuzzy
+msgid "With Dim on: how long dimmed before the screen goes dark."
+msgstr "減光オン時: 消灯までの減光時間。"
+
+#: src/screens/groups.rs:339
+#, fuzzy
+msgid "Beep on key presses."
+msgstr "キー押下でビープ。"
+
+#: src/screens/groups.rs:340
+#, fuzzy
+msgid "Low, mid, high or max."
+msgstr "低、中、高、最大。"
+
+#: src/screens/groups.rs:341
+#, fuzzy
+msgid "Tones for alerts."
+msgstr "警報のトーン。"
+
+#: src/screens/groups.rs:342
+#, fuzzy
+msgid "A tone on reaching a waypoint."
+msgstr "ウェイポイント到着でトーン。"
+
+#: src/screens/groups.rs:343
+#, fuzzy
+msgid "Sound for a message to you."
+msgstr "自局宛メッセージの音。"
+
+#: src/screens/groups.rs:344
+#, fuzzy
+msgid "How loud the message sound is."
+msgstr "メッセージ音の音量。"
+
+#: src/screens/groups.rs:345
+#, fuzzy
+msgid "Tones on your speaker as you key up; never sent."
+msgstr "送信開始時にスピーカーでトーン; 送信はされません。"
+
+#: src/screens/groups.rs:346
+#, fuzzy
+msgid "Talk permit, relative to Beep volume, about 6 dB a step."
+msgstr "トークパーミット、ビープ音量に対し1段約6 dB。"
+
+#: src/screens/groups.rs:347
+#, fuzzy
+msgid "Off: received FM isn't gated: less pumping, some more hiss."
+msgstr "オフ: 受信FMをゲートしない: 揺れ減、ヒス少し増。"
+
+#: src/screens/groups.rs:350
+#, fuzzy
+msgid "Receiver sleep: longer life, slower."
+msgstr "受信機スリープ: 長持ち、反応遅め。"
+
+#: src/screens/groups.rs:351
+#, fuzzy
+msgid "One VFO, everything else off. SIDE1+SIDE2 hold: leave."
+msgstr "VFO1つ、他はすべてオフ。SIDE1+SIDE2長押し: 終了。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:351
+#, fuzzy
+msgctxt "rm08"
+msgid "One VFO, everything else off. P1+P2 hold: leave."
+msgstr "VFO1つ、他はすべてオフ。P1+P2長押し: 終了。"
+
+#: src/screens/groups.rs:352
+#, fuzzy
+msgid "Auto turns it on below this battery."
+msgstr "電池がこれ未満で自動オン。"
+
+#: src/screens/groups.rs:355
+#, fuzzy
+msgid "Transmit when you talk."
+msgstr "話すと送信。"
+
+#: src/screens/groups.rs:356
+#, fuzzy
+msgid "Higher needs a louder voice: 1 keys easiest."
+msgstr "高いほど大きな声が必要: 1が最も反応しやすい。"
+
+#: src/screens/groups.rs:357
+#, fuzzy
+msgid "Hang time after speech."
+msgstr "発話後の保持時間。"
+
+#: src/screens/groups.rs:361
+#, fuzzy
+msgid "1-12, higher is louder on air (10-12 for quiet mics)."
+msgstr "1-12、高いほど送信音大 (静かなマイクは10-12)。"
+
+#: src/screens/groups.rs:362
+#, fuzzy
+msgid "A speaker mic's own gain: 1-12, higher is louder."
+msgstr "スピーカーマイクのゲイン: 1-12、高いほど大。"
+
+#: src/screens/groups.rs:365
+#, fuzzy
+msgid "Type and send DTMF."
+msgstr "DTMFを入力して送信。"
+
+#: src/screens/groups.rs:366
+#, fuzzy
+msgid "16 stored sequences."
+msgstr "保存シーケンス16個。"
+
+#: src/screens/groups.rs:367
+#, fuzzy
+msgid "Each tone and each gap."
+msgstr "各トーンと各間隔。"
+
+#: src/screens/groups.rs:368
+#, fuzzy
+msgid "Hear the digits you send."
+msgstr "送信した数字を聞く。"
+
+#: src/screens/groups.rs:369
+#, fuzzy
+msgid "Wait after key-up so a repeater opens."
+msgstr "レピーターが開くまでキーダウン後に待機。"
+
+#: src/screens/groups.rs:372
+#, fuzzy
+msgid "For APRS, CW ID, power-on message."
+msgstr "APRS、CW ID、起動メッセージ用。"
+
+#: src/screens/groups.rs:373
+#, fuzzy
+msgid "Send your callsign in CW."
+msgstr "コールサインをCWで送信。"
+
+#: src/screens/groups.rs:376
+#, fuzzy
+msgid "CTCSS/DCS strength: raise for a deaf repeater."
+msgstr "CTCSS/DCSの強さ: 反応しないレピーターなら上げる。"
+
+#: src/screens/groups.rs:377
+#, fuzzy
+msgid "Receive, transmit or both."
+msgstr "受信、送信、または両方。"
+
+#: src/screens/groups.rs:378
+#, fuzzy
+msgid "55 Hz or a phase shift."
+msgstr "55 Hzか位相反転。"
+
+#: src/screens/groups.rs:379
+#, fuzzy
+msgid "Transmit beyond the amateur bands."
+msgstr "アマチュアバンド外で送信。"
+
+#: src/screens/groups.rs:380
+#, fuzzy
+msgid "Key with no RF out: bench tests."
+msgstr "RF出力なしでキー: ベンチテスト。"
+
+#: src/screens/groups.rs:381
+#, fuzzy
+msgid "300 Hz cut on transmit. Off: more bass (not with a tone)."
+msgstr "送信で300 Hzカット。オフ: 低音増 (トーン時除く)。"
+
+#: src/screens/groups.rs:382
+#, fuzzy
+msgid "Treble lift on transmit, as FM expects. Off: flatter."
+msgstr "送信で高音強調 (FM標準)。オフ: フラット。"
+
+#: src/screens/groups.rs:383
+#, fuzzy
+msgid "300 Hz cut on receive. Off: more bass (not with a tone)."
+msgstr "受信で300 Hzカット。オフ: 低音増 (トーン時除く)。"
+
+#: src/screens/groups.rs:384
+#, fuzzy
+msgid "Treble cut on receive, as FM expects. Off: brighter."
+msgstr "受信で高音カット (FM標準)。オフ: 明るめ。"
+
+#: src/screens/groups.rs:387
+#, fuzzy
+msgid "Lock the keys after a time."
+msgstr "一定時間でキーをロック。"
+
+#: src/screens/groups.rs:388
+#, fuzzy
+msgid "Each key's code, name and press."
+msgstr "各キーのコード、名前、押し方。"
+
+#: src/screens/groups.rs:389
+#, fuzzy
+msgid "What holding each digit on home does."
+msgstr "ホームで各数字長押しの動作。"
+
+#: src/screens/groups.rs:390
+#, fuzzy
+msgid "Slot B transmits on slot B; Off does nothing."
+msgstr "スロットBはスロットBで送信; オフは何もしない。"
+
+#: src/screens/groups.rs:393
+#, fuzzy
+msgid "The Bluetooth link to Ferrite Console."
+msgstr "Ferrite ConsoleへのBluetoothリンク。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:393
+#, fuzzy
+msgctxt "rm08"
+msgid "The Bluetooth module on or off (also 0 3 9 1)."
+msgstr "Bluetoothモジュールのオン/オフ (0 3 9 1も)。"
+
+#: src/screens/groups.rs:394
+#, fuzzy
+msgid "Cable and Bluetooth now."
+msgstr "現在のケーブルとBluetooth。"
+
+#: src/screens/groups.rs:395
+#, fuzzy
+msgid "Auto, link or terminal; KISS is 0 5 8."
+msgstr "自動、リンク、ターミナル; KISSは0 5 8。"
+
+#: src/screens/groups.rs:398
+#, fuzzy
+msgid "Ask for the PIN at power on, or unlock too."
+msgstr "電源オン時にPIN要求、またはロック解除時も。"
+
+#: src/screens/groups.rs:399
+#, fuzzy
+msgid "Hide VFO and editing."
+msgstr "VFOと編集を隠す。"
+
+#: src/screens/groups.rs:400
+#, fuzzy
+msgid "Type a new PIN; the old one first."
+msgstr "新しいPINを入力; 先に旧PIN。"
+
+#: src/screens/groups.rs:403
+#, fuzzy
+msgid "The first-boot questions."
+msgstr "初回起動時の質問。"
+
+#: src/screens/groups.rs:404
+#, fuzzy
+msgid "Everything but calibration."
+msgstr "校正以外すべて。"
+
+#: src/screens/groups.rs:407
+#, fuzzy
+msgid "Thresholds per band."
+msgstr "バンドごとのしきい値。"
+
+#: src/screens/groups.rs:408
+#, fuzzy
+msgid "The factory calibration, read only."
+msgstr "工場校正値 (読み取り専用)。"
+
+#: src/screens/groups.rs:409
+#, fuzzy
+msgid "Fast only while needed, or always."
+msgstr "必要時のみ高速、または常時。"
+
+#: src/screens/groups.rs:515
+#, fuzzy
+msgid "KISS waits. Bluetooth is off: 0 9 2 1."
+msgstr "KISS待機中。Bluetoothオフ: 0 9 2 1。"
+
+#: src/screens/groups.rs:1787
+#, fuzzy
+msgid "with that number"
+msgstr "その番号で"
+
+#: src/screens/hf.rs:620
+#, fuzzy
+msgid "AM below 18 MHz only"
+msgstr "AMは18 MHz未満のみ"
+
+#: src/screens/hf.rs:714
+#, fuzzy
+msgid "Knob step: AM 1-10 kHz."
+msgstr "ダイヤルステップ: AM 1-10 kHz。"
+
+#: src/screens/hf.rs:715
+#, fuzzy
+msgid "The receiver's filter."
+msgstr "受信機のフィルター。"
+
+#: src/screens/hf.rs:717
+#, fuzzy
+msgid "The last 10 frequencies. # clears."
+msgstr "直近10周波数。#でクリア。"
+
+#: src/screens/home/mod.rs:437
+#, fuzzy
+msgid "APRS, watch on"
+msgstr "APRS、ウォッチオン"
+
+#: src/screens/home/mod.rs:439
+#, fuzzy
+msgid "# pauses it"
+msgstr "#で一時停止"
+
+#: src/screens/home/mod.rs:760
+#, fuzzy
+msgid "V/M: channel"
+msgstr "V/M: チャンネル"
+
+#: src/ui/rm08/info.rs:82
+#, fuzzy
+msgid "Live: CPU is the share of the last 10 s the MCU was awake; RAM is the statics and the stack's peak since power-on; Clock is the MCU's speed now and its switches."
+msgstr "ライブ: CPUは直近10秒のMCU稼働率; RAMは静的領域と起動後のスタック最大; クロックは現在のMCU速度と切替回数。"
+
+#: src/ui/rm08/info.rs:88
+#, fuzzy
+msgid "A failed check never stops receive. Transmit needs the MCU and calibration checks to pass."
+msgstr "チェック失敗でも受信は止まりません。送信にはMCUと校正のチェック合格が必要。"
+
+#: src/ui/rm08/info.rs:107
+#, fuzzy
+msgid "Read only: Ferrite never writes the factory calibration. A failed check locks transmit on every band."
+msgstr "読み取り専用: Ferriteは工場校正値を書き込みません。チェック失敗で全バンドの送信をロック。"
+
+#: src/ui/rm08/info.rs:113
+#, fuzzy
+msgid "Noise open, ceiling, RSSI open, glitch and hysteresis per band come from the calibration. Editing comes later."
+msgstr "ノイズ開、上限、RSSI開、グリッチ、ヒステリシスはバンドごとに校正値から。編集は今後対応。"
+
+#: src/ui/rm08/info.rs:119
+#, fuzzy
+msgid "Add it with Ferrite Console, from your stock backup or Radtel's update file. Without it HF mode has AM only."
+msgstr "Ferrite Consoleで、純正バックアップかRadtelの更新ファイルから追加。ないとHFモードはAMのみ。"
+
+#: src/ui/rm08/info.rs:133
+#, fuzzy
+msgid "Callers connect to your callsign-SSID at 1200 baud to leave and read mail. Settings come with the packet station."
+msgstr "相手は1200ボーで自局コール-SSIDに接続しメールを残し読みます。設定はパケット局と共通。"
+
+#: src/ui/rt950/info.rs:106
+#, fuzzy
+msgid "Import it from your own stock firmware with the flasher (--ssb-from) or Ferrite Console. Without it HF mode has AM only."
+msgstr "フラッシャー (--ssb-from) かFerrite Consoleで自分の純正ファームからインポート。ないとHFモードはAMのみ。"
+
+#: src/ui/rt950xl/info.rs:75
+#, fuzzy
+msgid "CPU: the last 10 s. RAM: the most since power-on. Clock: its speed now, its switches."
+msgstr "CPU: 直近10秒。RAM: 起動後の最大。クロック: 現在の速度、切替回数。"
+
+#: src/screens/link.rs:159
+#, fuzzy
+msgid "Ferrite Console connects by cable or Bluetooth."
+msgstr "Ferrite ConsoleはケーブルかBluetoothで接続。"
+
+#: src/screens/map.rs:372
+#, fuzzy
+msgid "not while transmitting"
+msgstr "送信中は不可"
+
+#: src/screens/map.rs:412
+#, fuzzy
+msgid "Slot A or B?"
+msgstr "スロットAかB?"
+
+#: src/screens/msgs.rs:174
+#, fuzzy
+msgid "MENU 0 8 6 1"
+msgstr "MENU 0 8 6 1"
+
+#: src/screens/msgs.rs:177
+#, fuzzy
+msgid "4 messages sending"
+msgstr "4件送信中"
+
+#: src/screens/msgs.rs:183
+#, fuzzy
+msgid "try again"
+msgstr "再試行してください"
+
+#: src/screens/msgs.rs:982
+#, fuzzy
+msgid "the comment limit"
+msgstr "コメントの上限"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/msgs.rs:982
+#, fuzzy
+msgctxt "rm08"
+msgid "comment limit"
+msgstr "コメント上限"
+
+#: src/screens/msgs.rs:984
+#, fuzzy
+msgid "the reply limit"
+msgstr "返信の上限"
+
+#: src/screens/msgs.rs:986
+#, fuzzy
+msgid "the APRS limit"
+msgstr "APRSの上限"
+
+#: src/screens/msgs.rs:1003
+#, fuzzy
+msgid "# to spell it"
+msgstr "#で文字入力"
+
+#: src/screens/msgs.rs:1175
+#, fuzzy
+msgid "no APRS"
+msgstr "APRSなし"
+
+#: src/screens/msgs.rs:1179
+#, fuzzy
+msgid "add a recipient"
+msgstr "宛先を追加"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/msgs.rs:1179
+#, fuzzy
+msgctxt "rm08"
+msgid "add a callsign"
+msgstr "コールサインを追加"
+
+#: src/screens/msgs.rs:1179
+#, fuzzy
+msgid "write a message"
+msgstr "メッセージを作成"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/msgs.rs:1179
+#, fuzzy
+msgctxt "rm08"
+msgid "type a message"
+msgstr "メッセージを入力"
+
+#: src/screens/msgs.rs:1358
+#, fuzzy
+msgid "kept"
+msgstr "保持しました"
+
+#: src/screens/nav.rs:659
+#, fuzzy
+msgid "channel editor"
+msgstr "チャンネルエディター"
+
+#: src/screens/opts.rs:112
+#, fuzzy
+msgid "Clears the log's new count"
+msgstr "ログの新着数をクリア"
+
+#: src/screens/opts.rs:113
+#, fuzzy
+msgid "All events, unread ones too"
+msgstr "全イベント、未読も含む"
+
+#: src/screens/opts.rs:114
+#, fuzzy
+msgid "Pagers, DTMF, popups, weather"
+msgstr "ページャー、DTMF、ポップアップ、気象"
+
+#: src/screens/opts.rs:117
+#, fuzzy
+msgid "Recipient, then the text"
+msgstr "宛先、次に本文"
+
+#: src/screens/opts.rs:118
+#, fuzzy
+msgid "The nine shown on an empty message"
+msgstr "空のメッセージで表示される9件"
+
+#: src/screens/opts.rs:119
+#, fuzzy
+msgid "Saved stations and their names"
+msgstr "保存局とその名前"
+
+#: src/screens/opts.rs:120
+#, fuzzy
+msgid "Clears the unread count"
+msgstr "未読数をクリア"
+
+#: src/screens/opts.rs:121
+#, fuzzy
+msgid "Inbox and sent, unread too"
+msgstr "受信箱と送信済み、未読も"
+
+#: src/screens/opts.rs:122
+#, fuzzy
+msgid "Ringer, path, beacons"
+msgstr "着信音、パス、ビーコン"
+
+#: src/screens/opts.rs:124
+#, fuzzy
+msgid "Tries after the first, until an ack"
+msgstr "初回後の再送回数 (ACKまで)"
+
+#: src/screens/opts.rs:127
+#, fuzzy
+msgid "This one only, either way"
+msgstr "これのみ、どちら側も"
+
+#: src/screens/opts.rs:128
+#, fuzzy
+msgid "All with this station"
+msgstr "この局とのすべて"
+
+#: src/screens/opts.rs:134
+#, fuzzy
+msgid "No more tries; it stays, cancelled"
+msgstr "再送停止; 取消済みとして残る"
+
+#: src/screens/opts.rs:143
+#, fuzzy
+msgid "As a new message, tried afresh"
+msgstr "新規メッセージとして再送"
+
+#: src/screens/opts.rs:153
+#, fuzzy
+msgid "A waypoint at this fix"
+msgstr "この測位地点にウェイポイント"
+
+#: src/screens/opts.rs:154
+#, fuzzy
+msgid "Distance and bearing to each"
+msgstr "各地点への距離と方位"
+
+#: src/screens/opts.rs:155
+#, fuzzy
+msgid "On or off, format, units, time zone"
+msgstr "オン/オフ、形式、単位、タイムゾーン"
+
+#: src/screens/opts.rs:157
+#, fuzzy
+msgid "Bars, step, speed, trigger, waterfall"
+msgstr "バー、ステップ、速度、トリガー、ウォーターフォール"
+
+#: src/screens/opts.rs:164
+#, fuzzy
+msgid "Inbox, sent and compose"
+msgstr "受信箱、送信済み、作成"
+
+#: src/screens/opts.rs:165
+#, fuzzy
+msgid "Stations heard, newest first"
+msgstr "受信局、新しい順"
+
+#: src/screens/opts.rs:166
+#, fuzzy
+msgid "Your beacons and who repeated them"
+msgstr "自局ビーコンと中継した局"
+
+#: src/screens/opts.rs:167
+#, fuzzy
+msgid "Sends your position once (needs a callsign)"
+msgstr "位置を1回送信 (コールサイン必要)"
+
+#: src/screens/opts.rs:168
+#, fuzzy
+msgid "Everything decoded and logged"
+msgstr "デコードと記録のすべて"
+
+#: src/screens/opts.rs:169
+#, fuzzy
+msgid "Stations return when heard"
+msgstr "受信すると局が戻る"
+
+#: src/screens/opts.rs:170
+#, fuzzy
+msgid "Beacon, path, symbol, frequency"
+msgstr "ビーコン、パス、シンボル、周波数"
+
+#: src/screens/opts.rs:172
+#, fuzzy
+msgid "Every packet heard lately, newest first"
+msgstr "最近受信した全パケット、新しい順"
+
+#: src/screens/opts.rs:173
+#, fuzzy
+msgid "Stations and channels around you"
+msgstr "周辺の局とチャンネル"
+
+#: src/screens/opts.rs:177
+#, fuzzy
+msgid "Pages heard, newest first"
+msgstr "受信したページ、新しい順"
+
+#: src/screens/opts.rs:179
+#, fuzzy
+msgid "Only this capcode; # in it clears"
+msgstr "このキャップコードのみ; #でクリア"
+
+#: src/screens/opts.rs:180
+#, fuzzy
+msgid "Decode, frequency, capcode"
+msgstr "デコード、周波数、キャップコード"
+
+#: src/screens/opts.rs:182
+#, fuzzy
+msgid "Hidden channels stay reachable by number"
+msgstr "非表示チャンネルは番号で使用可"
+
+#: src/screens/opts.rs:185
+#, fuzzy
+msgid "A waypoint at a square's centre: FN31pr"
+msgstr "グリッドの中心にウェイポイント: FN31pr"
+
+#: src/screens/opts.rs:186
+#, fuzzy
+msgid "Off, 50 m to 1 km from the one you go to"
+msgstr "オフ、目的地から50 m～1 km"
+
+#: src/screens/opts.rs:187
+#, fuzzy
+msgid "This waypoint, used when there's no fix"
+msgstr "このウェイポイント、測位なし時に使用"
+
+#: src/screens/opts.rs:188
+#, fuzzy
+msgid "Fix, satellites, grid square"
+msgstr "測位、衛星、グリッドスクエア"
+
+#: src/screens/opts.rs:189
+#, fuzzy
+msgid "This one; the rest move up"
+msgstr "これを; 残りは繰り上がり"
+
+#: src/screens/opts.rs:192
+#, fuzzy
+msgid "Write this station a message"
+msgstr "この局にメッセージ"
+
+#: src/screens/opts.rs:193
+#, fuzzy
+msgid "Its callsign and a name; renames a saved one"
+msgstr "コールサインと名前; 保存済みは改名"
+
+#: src/screens/opts.rs:194
+#, fuzzy
+msgid "Its last position, named with its callsign"
+msgstr "最後の位置、コールサイン名で"
+
+#: src/screens/opts.rs:197
+#, fuzzy
+msgid "Up to 12 characters"
+msgstr "12文字まで"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/opts.rs:197
+#, fuzzy
+msgctxt "rm08"
+msgid "Up to 12 letters"
+msgstr "12文字まで"
+
+#: src/screens/opts.rs:198
+#, fuzzy
+msgid "Contact goes; messages stay"
+msgstr "連絡先は削除; メッセージは残る"
+
+#: src/screens/opts.rs:199
+#, fuzzy
+msgid "Its page, when it is in the heard list"
+msgstr "受信局一覧にあればそのページ"
+
+#: src/screens/opts.rs:468
+#, fuzzy
+msgid "waiting for GPS fix"
+msgstr "GPS測位待ち"
+
+#: src/screens/opts.rs:470
+#, fuzzy
+msgid "done"
+msgstr "完了"
+
+#: src/screens/pin.rs:157
+#, fuzzy
+msgid "4 to 6 digits"
+msgstr "4～6桁"
+
+#: src/screens/pin.rs:164
+#, fuzzy
+msgid "type it again"
+msgstr "もう一度入力"
+
+#: src/screens/posentry.rs:247
+#, fuzzy
+msgid "wait for a lock"
+msgstr "ロックを待機"
+
+#: src/screens/posentry.rs:285
+#, fuzzy
+msgid "none"
+msgstr "なし"
+
+#: src/screens/posentry.rs:318
+#, fuzzy
+msgid "OK keeps the current GPS fix as the fixed position."
+msgstr "OKで現在のGPS測位を固定位置に。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/posentry.rs:318
+#, fuzzy
+msgctxt "rm08"
+msgid "Push keeps the GPS fix."
+msgstr "PushでGPS測位を保持。"
+
+#: src/screens/posentry.rs:320
+#, fuzzy
+msgid "OK types a grid square: its centre is used. # clears it."
+msgstr "OKでグリッドスクエア入力: 中心を使用。#でクリア。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/posentry.rs:320
+#, fuzzy
+msgctxt "rm08"
+msgid "Push types a grid square."
+msgstr "Pushでグリッドスクエア入力。"
+
+#: src/screens/posentry.rs:322
+#, fuzzy
+msgid "Used when there is no GPS fix (APRS, Nearby). # clears it."
+msgstr "GPS測位がないときに使用 (APRS、近く)。#でクリア。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/posentry.rs:322
+#, fuzzy
+msgctxt "rm08"
+msgid "Used if no GPS fix. # clears"
+msgstr "測位なし時に使用。#でクリア"
+
+#: src/ui/rm08/quick.rs:156
+#, fuzzy
+msgid "Your broadcast channels: OK plays one."
+msgstr "放送チャンネル: OKで再生。"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/quick.rs:156
+#, fuzzy
+msgctxt "rm08"
+msgid "Your broadcast channels: Push or MENU plays one."
+msgstr "放送チャンネル: PushかMENUで再生。"
+
+#: src/ui/rm08/quick.rs:157
+#, fuzzy
+msgid "Every setting, by group."
+msgstr "全設定、グループ別。"
+
+#: src/screens/samecodes.rs:99
+#, fuzzy
+msgid "six digits, not all 0"
+msgstr "6桁、すべて0は不可"
+
+#: src/ui/rm08/samecodes.rs:50
+#, fuzzy
+msgid "None set: every warning shows. Six digits each."
+msgstr "未設定: すべての警報を表示。各6桁。"
+
+#: src/ui/rm08/samecodes.rs:52
+#, fuzzy
+msgid "A warning shows when one of its areas is here."
+msgstr "対象地域がここを含むと警報表示。"
+
+#: src/screens/sat.rs:599
+#, fuzzy
+msgid "Both sides, or the 70 cm side only"
+msgstr "両側、または70 cm側のみ"
+
+#: src/screens/sat.rs:600
+#, fuzzy
+msgid "Low to start: a Yagi needs little"
+msgstr "最初は低く: 八木なら少しで十分"
+
+#: src/screens/sat.rs:601
+#, fuzzy
+msgid "Half mutes the downlink while you talk"
+msgstr "ハーフは送話中ダウンリンクをミュート"
+
+#: src/screens/sat.rs:602
+#, fuzzy
+msgid "Which mode PTT and the page use"
+msgstr "PTTとページで使うモード"
+
+#: src/screens/sat.rs:603
+#, fuzzy
+msgid "Downlink fine tune; OK sets it to 0"
+msgstr "ダウンリンク微調整; OKで0に"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/sat.rs:603
+#, fuzzy
+msgctxt "rm08"
+msgid "Downlink fine tune; Push or MENU sets it to 0"
+msgstr "ダウンリンク微調整; PushかMENUで0に"
+
+#: src/screens/sat.rs:604
+#, fuzzy
+msgid "Every satellite: passes peaking lower aren't listed"
+msgstr "全衛星: これより低いパスは非表示"
+
+#: src/screens/save.rs:274
+#, fuzzy
+msgid "zone full (256)"
+msgstr "ゾーン満杯 (256)"
+
+#: src/ui/rm08/save.rs:76
+#, fuzzy
+msgid "OK: type the name. It can stay empty."
+msgstr "OK: 名前を入力。空でも可。"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/save.rs:76
+#, fuzzy
+msgctxt "rm08"
+msgid "Push or MENU: type the name. It can stay empty."
+msgstr "PushかMENU: 名前を入力。空でも可。"
+
+#: src/ui/rm08/save.rs:77
+#, fuzzy
+msgid "OK: type it. The shift follows the band."
+msgstr "OK: 入力。シフトはバンドに従う。"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/save.rs:77
+#, fuzzy
+msgctxt "rm08"
+msgid "Push or MENU: type it. Shift follows the band."
+msgstr "PushかMENU: 入力。シフトはバンドに従う。"
+
+#: src/ui/rm08/save.rs:78
+#, fuzzy
+msgid "Knob: the next free number."
+msgstr "ダイヤル: 次の空き番号。"
+
+#: src/ui/rm08/save.rs:79
+#, fuzzy
+msgid "Knob: another zone, or none."
+msgstr "ダイヤル: 別のゾーン、またはなし。"
+
+#: src/ui/rm08/save.rs:80
+#, fuzzy
+msgid "Knob: change it. #: back to the usual one."
+msgstr "ダイヤル: 変更。#: 通常に戻す。"
+
+#: src/ui/rm08/save.rs:81
+#, fuzzy
+msgid "OK saves it."
+msgstr "OKで保存。"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/save.rs:81
+#, fuzzy
+msgctxt "rm08"
+msgid "Push or MENU saves it."
+msgstr "PushかMENUで保存。"
+
+#: src/screens/scan.rs:260
+#, fuzzy
+msgid "48 per preset"
+msgstr "プリセットごとに48"
+
+#: src/screens/scan.rs:545
+#, fuzzy
+msgid "OK goes to that channel."
+msgstr "OKでそのチャンネルへ。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/scan.rs:545
+#, fuzzy
+msgctxt "rm08"
+msgid "Push or MENU: go there."
+msgstr "PushかMENU: そこへ移動。"
+
+#: src/screens/scan.rs:545
+#, fuzzy
+msgid "OK tunes the VFO there; hold 9 saves it."
+msgstr "OKでVFOをそこへ; 9長押しで保存。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/scan.rs:545
+#, fuzzy
+msgctxt "rm08"
+msgid "Push: VFO; hold 9 saves it."
+msgstr "Push: VFO; 9長押しで保存。"
+
+#: src/screens/scan.rs:562
+#, fuzzy
+msgid "* skips it once"
+msgstr "*で1回スキップ"
+
+#: src/screens/scan.rs:607
+#, fuzzy
+msgid "for this scan"
+msgstr "このスキャンのみ"
+
+#: src/screens/scanlists.rs:50
+#, fuzzy
+msgid "Knob 100 kHz, left and right 1 MHz"
+msgstr "ダイヤル100 kHz、左右1 MHz"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/scanlists.rs:50
+#, fuzzy
+msgctxt "rm08"
+msgid "Knob 100 kHz, BAND 1 MHz up"
+msgstr "ダイヤル100 kHz、BANDで1 MHz上"
+
+#: src/screens/scanlists.rs:52
+#, fuzzy
+msgid "The scan's step through the range"
+msgstr "範囲内のスキャンステップ"
+
+#: src/screens/scanlists.rs:53
+#, fuzzy
+msgid "FM wide, NFM narrow or AM (VFO-20)"
+msgstr "FMワイド、NFMナロー、AM (VFO-20)"
+
+#: src/screens/scanlists.rs:54
+#, fuzzy
+msgid "Global follows MENU 0 1 2; or this range's own"
+msgstr "グローバルはMENU 0 1 2に従う; または範囲独自"
+
+#: src/screens/scanlists.rs:55
+#, fuzzy
+msgid "Never stopped on (up to 48); * on a hit adds"
+msgstr "停止しない (最大48); ヒット時*で追加"
+
+#: src/ui/rm08/scanlists.rs:88
+#, fuzzy
+msgid "Crosses 64 MHz: a scan of it is refused (SCAN-14)"
+msgstr "64 MHzをまたぐ: スキャン不可 (SCAN-14)"
+
+#: src/ui/rm08/scanlists.rs:90
+#, fuzzy
+msgid "Spans more than one band"
+msgstr "複数バンドにまたがる"
+
+#: src/screens/scope.rs:404
+#, fuzzy
+msgid "SIDE1 at the marker"
+msgstr "マーカー位置でSIDE1"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/scope.rs:404
+#, fuzzy
+msgctxt "rm08"
+msgid "P1 at the marker"
+msgstr "マーカー位置でP1"
+
+#: src/screens/setup.rs:45
+#, fuzzy
+msgid "A few questions, one per page. Each has a default, so OK on every page gives a working radio. OK goes on, BACK goes back, # skips the rest (where you type, # changes the letters)."
+msgstr "いくつかの質問、1ページに1つ。各項目に既定値があり、全ページOKで使える状態に。OKで次へ、BACKで戻る、#で残りをスキップ (入力中は#で文字種切替)。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/setup.rs:45
+#, fuzzy
+msgctxt "rm08"
+msgid "A few questions, one per page. Each has a default, so Push or MENU on every page gives a working radio. Push or MENU goes on, EXIT goes back, # skips the rest (where you type, # changes the letters)."
+msgstr "いくつかの質問、1ページに1つ。各項目に既定値があり、全ページPushかMENUで使える状態に。PushかMENUで次へ、EXITで戻る、#で残りをスキップ (入力中は#で文字種切替)。"
+
+#: src/screens/setup.rs:50
+#, fuzzy
+msgid "For APRS, CW ID and the power-on message. May be left empty (MENU 0 8 6 1)."
+msgstr "APRS、CW ID、起動メッセージ用。空でも可 (MENU 0 8 6 1)。"
+
+#: src/screens/setup.rs:53
+#, fuzzy
+msgid "Where you may transmit, and defaults like weather alerts."
+msgstr "送信可能な範囲と、気象警報などの既定値。"
+
+#: src/screens/setup.rs:56
+#, fuzzy
+msgid "Optional. Boot screen (MENU 0 7 3 3) can show it; later, edit it in Ferrite Console."
+msgstr "任意。起動画面 (MENU 0 7 3 3) に表示可; 後でFerrite Consoleで編集。"
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/setup.rs:56
+#, fuzzy
+msgctxt "xl"
+msgid "Optional: the boot screen can show it (MENU 0 7 3 3); edit in Ferrite Console."
+msgstr "任意: 起動画面に表示可 (MENU 0 7 3 3); Ferrite Consoleで編集。"
+
+#: src/screens/setup.rs:59
+#, fuzzy
+msgid "Time zone, clock and units. The GPS sets the time once it has a fix."
+msgstr "タイムゾーン、時計、単位。GPS測位で時刻を設定。"
+
+#: src/screens/setup.rs:60
+#, fuzzy
+msgid "What home shows, and the colours."
+msgstr "ホームの表示と色。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/setup.rs:60
+#, fuzzy
+msgctxt "rm08"
+msgid "Home's layout and colours."
+msgstr "ホームのレイアウトと色。"
+
+#: src/screens/setup.rs:63
+#, fuzzy
+msgid "The receivers sleep between checks: deeper lasts longer, but hears a call later."
+msgstr "受信機はチェック間にスリープ: 深いほど長持ち、呼出し検出は遅め。"
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/setup.rs:63
+#, fuzzy
+msgctxt "xl"
+msgid "The receivers sleep: deeper lasts longer, hears later."
+msgstr "受信機スリープ: 深いほど長持ち、検出遅め。"
+
+#: src/screens/setup.rs:84
+#, fuzzy
+msgid "Receivers always on: hears everything, shortest battery life."
+msgstr "受信機常時オン: すべて受信、電池は最短。"
+
+#: src/screens/setup.rs:85
+#, fuzzy
+msgid "On 300 ms, off 500 ms: a signal can be heard up to 0.5 s late."
+msgstr "オン300 ms、オフ500 ms: 信号検出が最大0.5秒遅れる。"
+
+#: src/screens/setup.rs:86
+#, fuzzy
+msgid "On 180 ms, off 700 ms: a signal can be heard up to 0.7 s late."
+msgstr "オン180 ms、オフ700 ms: 信号検出が最大0.7秒遅れる。"
+
+#: src/screens/setup.rs:87
+#, fuzzy
+msgid "On 180 ms, off 800 ms: a signal can be heard up to 0.8 s late."
+msgstr "オン180 ms、オフ800 ms: 信号検出が最大0.8秒遅れる。"
+
+#: src/screens/setup.rs:419
+#, fuzzy
+msgid "No callsign: automatic transmissions stay off. "
+msgstr "コールサインなし: 自動送信はオフ。 "
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/setup.rs:419
+#, fuzzy
+msgctxt "xl"
+msgid "No callsign: no automatic TX. "
+msgstr "コールサインなし: 自動TXなし。 "
+
+#: src/screens/setup.rs:421
+#, fuzzy
+msgid "Add channels with hold 9 on a VFO, or load them with Ferrite Console. Run setup again: MENU 0 9 7 1."
+msgstr "VFOで9長押しでチャンネル追加、またはFerrite Consoleで読み込み。セットアップ再実行: MENU 0 9 7 1。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/setup.rs:421
+#, fuzzy
+msgctxt "rm08"
+msgid "Add channels: hold 9 on a VFO, or Ferrite Console."
+msgstr "チャンネル追加: VFOで9長押し、またはFerrite Console。"
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/setup.rs:421
+#, fuzzy
+msgctxt "xl"
+msgid "Add channels: hold 9 on a VFO, or Ferrite Console. Setup again: MENU 0 9 7 1."
+msgstr "チャンネル追加: VFOで9長押し、またはFerrite Console。再セットアップ: MENU 0 9 7 1。"
+
+#: src/ui/rm08/setup.rs:104
+#, fuzzy
+msgid "On: transmit outside the amateur bands too. Warns first."
+msgstr "オン: アマチュアバンド外でも送信。先に警告。"
+
+#: src/ui/rm08/smartbeacon.rs:39
+#, fuzzy
+msgid "Slow rate under the slow speed, fast rate from the fast speed; a turn beacons sooner."
+msgstr "低速以下は低頻度、高速以上は高頻度; 曲がると早めにビーコン。"
+
+#: src/ui/rm08/smartbeacon.rs:41
+#, fuzzy
+msgid "Used when the beacon mode is Smart."
+msgstr "ビーコンモードがスマートのとき使用。"
+
+#: src/screens/text.rs:402
+#, fuzzy
+msgid "up to 2097151"
+msgstr "2097151まで"
+
+#: src/screens/text.rs:409
+#, fuzzy
+msgid "like 202610081430"
+msgstr "例: 202610081430"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/text.rs:409
+#, fuzzy
+msgctxt "rm08"
+msgid "as 202610081430"
+msgstr "例: 202610081430"
+
+#: src/screens/text.rs:414
+#, fuzzy
+msgid "set"
+msgstr "設定済み"
+
+#: src/screens/text.rs:423
+#, fuzzy
+msgid "like WIDE1-1,WIDE2-1"
+msgstr "例: WIDE1-1,WIDE2-1"
+
+#: src/screens/text.rs:430
+#, fuzzy
+msgid "like FN31 or FN31PR"
+msgstr "例: FN31、FN31PR"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/text.rs:430
+#, fuzzy
+msgctxt "rm08"
+msgid "like FN31PR"
+msgstr "例: FN31PR"
+
+#: src/screens/text.rs:440
+#, fuzzy
+msgid "no room"
+msgstr "空きなし"
+
+#: src/ui/rm08/text.rs:53
+#, fuzzy
+msgid "Year, month, day, hour, minute: 202610081430. Local time."
+msgstr "年、月、日、時、分: 202610081430。現地時刻。"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/text.rs:53
+#, fuzzy
+msgctxt "rm08"
+msgid "Local year, month, day, hour, minute: 202610081430."
+msgstr "現地の年、月、日、時、分: 202610081430。"
+
+#: src/ui/rm08/text.rs:55
+#, fuzzy
+msgid "The capcode's digits. Empty keeps every capcode."
+msgstr "キャップコードの数字。空ならすべて。"
+
+#: src/ui/rm08/text.rs:57
+#, fuzzy
+msgid "* alone: everyone. VE7*: every call starting VE7. Else one callsign-SSID."
+msgstr "*のみ: 全員。VE7*: VE7で始まる全コール。他は1つのコール-SSID。"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/text.rs:57
+#, fuzzy
+msgctxt "rm08"
+msgid "* is everyone; VE7* every VE7 call; or one callsign-SSID."
+msgstr "*は全員; VE7*はVE7の全コール; または1つのコール-SSID。"
+
+#: src/ui/rm08/text.rs:59
+#, fuzzy
+msgid "Like WIDE1-1,WIDE2-1: up to 2 entries, * between."
+msgstr "例: WIDE1-1,WIDE2-1: 2項目まで、間に*。"
+
+#: src/ui/rm08/text.rs:61
+#, fuzzy
+msgid "Tap a key again for its next letter. Capitals only."
+msgstr "同じキーを再度押すと次の文字。大文字のみ。"
+
+#: src/ui/rm08/text.rs:63
+#, fuzzy
+msgid "Tap a key again for its next letter; # changes case, * is a space."
+msgstr "同じキーを再度押すと次の文字; #で大小切替、*はスペース。"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/text.rs:63
+#, fuzzy
+msgctxt "rm08"
+msgid "Tap again for the next letter; # changes case, * is a space."
+msgstr "再度押すと次の文字; #で大小切替、*はスペース。"
+
+#: src/ui/rm08/tones.rs:79
+#, fuzzy
+msgid "Below: end tone and tail."
+msgstr "下: 終了トーンとテール。"
+
+#: src/ui/rm08/tones.rs:79
+#, fuzzy
+msgid "RX and TX are set apart."
+msgstr "RXとTXは個別設定。"
+
+#: src/ui/rm08/tones.rs:150
+#, fuzzy
+msgid "This channel's end tone and tail removal."
+msgstr "このチャンネルの終了トーンとテール除去。"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/tones.rs:150
+#, fuzzy
+msgctxt "rm08"
+msgid "Its end tone and tail."
+msgstr "終了トーンとテール。"
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/ui/rm08/tones.rs:150
+#, fuzzy
+msgctxt "xl"
+msgid "This channel's end tone and tail."
+msgstr "このチャンネルの終了トーンとテール。"
+
+#: src/ui/rt950/tones.rs:72
+#, fuzzy
+msgid "RX and TX apart; further down, end tone and tail."
+msgstr "RXとTXは個別; その下に終了トーンとテール。"
+
+#: src/ui/rt950/tones.rs:72
+#, fuzzy
+msgid "RX and TX are set apart: any cross mode is a pair."
+msgstr "RXとTXは個別設定: クロスモードはペアで。"
+
+#: src/screens/transmit.rs:630
+#, fuzzy
+msgid "Region isn't set. To set it:"
+msgstr "地域が未設定です。設定方法:"
+
+#: src/screens/transmit.rs:632
+#, fuzzy
+msgid "To allow any band the radio is calibrated for:"
+msgstr "本機が校正済みの全バンドを許可するには:"
+
+#: src/screens/transmit.rs:634
+#, fuzzy
+msgid "{} MHz is outside the {} band in {} ({}-{})."
+msgstr "{} MHzは{}バンド外です ({}、{}-{})。"
+
+#: src/screens/transmit.rs:636
+#, fuzzy
+msgid "{} MHz is outside every band the radio is calibrated for."
+msgstr "{} MHzは本機の校正済み全バンドの外です。"
+
+#: src/screens/transmit.rs:636
+#, fuzzy
+msgid "The calibration, read only:"
+msgstr "校正値 (読み取り専用):"
+
+#: src/screens/transmit.rs:637
+#, fuzzy
+msgid "This channel is receive only."
+msgstr "このチャンネルは受信専用です。"
+
+#: src/screens/transmit.rs:640
+#, fuzzy
+msgid "Busy lockout: the channel is in use."
+msgstr "ビジーロックアウト: チャンネル使用中。"
+
+#: src/screens/transmit.rs:641
+#, fuzzy
+msgid "The battery is below the transmit cut-off."
+msgstr "電池が送信下限を下回っています。"
+
+#: src/screens/transmit.rs:641
+#, fuzzy
+msgid "Charge it or fit a fresh one. Its level:"
+msgstr "充電するか交換してください。残量:"
+
+#: src/screens/transmit.rs:647
+#, fuzzy
+msgid "Transmit is locked: the MCU isn't the one this radio has."
+msgstr "送信ロック: MCUが本機のものと違います。"
+
+#: src/screens/transmit.rs:647
+#, fuzzy
+msgid "The check:"
+msgstr "チェック:"
+
+#: src/screens/transmit.rs:648
+#, fuzzy
+msgid "Transmit is locked: the calibration is blank."
+msgstr "送信ロック: 校正値が空です。"
+
+#: src/screens/transmit.rs:652
+#, fuzzy
+msgid "Transmit is locked on this band: its calibration failed a check ({})."
+msgstr "このバンドは送信ロック: 校正値がチェック不合格 ({})。"
+
+#: src/screens/transmit.rs:652
+#, fuzzy
+msgid "The other bands transmit. The check:"
+msgstr "他のバンドは送信可。チェック:"
+
+#: src/screens/transmit.rs:657
+#, fuzzy
+msgid "Transmit is locked: a calibration value failed its check ({})."
+msgstr "送信ロック: 校正値がチェック不合格 ({})。"
+
+#: src/screens/transmit.rs:660
+#, fuzzy
+msgid "Transmit is locked: the calibration couldn't be checked (the store isn't ready)."
+msgstr "送信ロック: 校正値をチェックできません (ストア未準備)。"
+
+#: src/screens/transmit.rs:660
+#, fuzzy
+msgid "Turn the radio off and on. The check:"
+msgstr "電源を入れ直してください。チェック:"
+
+#: src/screens/transmit.rs:663
+#, fuzzy
+msgid "Transmit is locked: the calibration changed since Ferrite first read it."
+msgstr "送信ロック: Ferriteが最初に読んだ後に校正値が変更されました。"
+
+#: src/screens/transmit.rs:663
+#, fuzzy
+msgid "OK on About uses it as it is, if it checks out:"
+msgstr "AboutでOKを押すと、チェック合格ならそのまま使用:"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/transmit.rs:663
+#, fuzzy
+msgctxt "rm08"
+msgid "Push or MENU on About uses it if it checks out:"
+msgstr "AboutでPushかMENU、チェック合格なら使用:"
+
+#: src/screens/transmit.rs:665
+#, fuzzy
+msgid "Transmit is locked: a calibration or hardware check failed."
+msgstr "送信ロック: 校正またはハードウェアのチェック不合格。"
+
+#: src/screens/transmit.rs:665
+#, fuzzy
+msgid "Which check failed:"
+msgstr "不合格のチェック:"
+
+#: src/screens/transmit.rs:668
+#, fuzzy
+msgid "Another transmission is in progress."
+msgstr "別の送信が進行中です。"
+
+#: src/screens/transmit.rs:669
+#, fuzzy
+msgid "Automatic transmit needs a callsign."
+msgstr "自動送信にはコールサインが必要です。"
+
+#: src/screens/transmit.rs:669
+#, fuzzy
+msgid "OK sets it, on its own page:"
+msgstr "OKで専用ページで設定:"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/transmit.rs:669
+#, fuzzy
+msgctxt "rm08"
+msgid "Push or MENU sets it, on its own page:"
+msgstr "PushかMENUで専用ページで設定:"
+
+#: src/screens/transmit.rs:670
+#, fuzzy
+msgid "This build of Ferrite has no transmit code."
+msgstr "このFerriteビルドには送信コードがありません。"
+
+#: src/screens/transmit.rs:670
+#, fuzzy
+msgid "Flash a transmit build. The version:"
+msgstr "送信ビルドを書き込んでください。バージョン:"
+
+#: src/screens/transmit.rs:671
+#, fuzzy
+msgid "Receive only here: below 18 MHz, USB, LSB and CW are on the SI4732."
+msgstr "ここは受信のみ: 18 MHz未満のUSB、LSB、CWはSI4732。"
+
+#: src/screens/transmit.rs:672
+#, fuzzy
+msgid "The crossband repeater is running. Any key on its screen stops it."
+msgstr "クロスバンドレピーター動作中。画面で任意のキーで停止。"
+
+#: src/screens/transmit.rs:674
+#, fuzzy
+msgid "Split TX needs the HF relay: not allowed with this RX frequency."
+msgstr "スプリットTXにはHFリレーが必要: このRX周波数では不可。"
+
+#: src/screens/transmit.rs:674
+#, fuzzy
+msgid "Keep RX and TX on the same side of 64 MHz."
+msgstr "RXとTXは64 MHzの同じ側に。"
+
+#: src/screens/transmit.rs:676
+#, fuzzy
+msgid "AM is receive only: the radio has no AM modulator."
+msgstr "AMは受信のみ: 本機にAM変調器はありません。"
+
+#: src/screens/transmit.rs:677
+#, fuzzy
+msgid "WFM is broadcast FM, receive only. For 25 kHz two-way FM pick FM, for 12.5 kHz NFM."
+msgstr "WFMは放送FMで受信のみ。25 kHz交信はFM、12.5 kHzはNFMを選択。"
+
+#: src/screens/transmit.rs:678
+#, fuzzy
+msgid "An emergency frequency: only a person pressing PTT twice transmits here."
+msgstr "非常用周波数: 人がPTTを2回押した場合のみ送信。"
+
+#: src/screens/transmit.rs:679
+#, fuzzy
+msgid "The timeout ended the last transmission. Release PTT, then press it again."
+msgstr "前回の送信はタイムアウトで終了。PTTを離して再度押してください。"
+
+#: src/screens/transmit.rs:680
+#, fuzzy
+msgid "The broadcast receiver was still playing at key-up. Release PTT, then press it again. (TX-24)"
+msgstr "キーダウン時に放送受信機が再生中でした。PTTを離して再度押してください。(TX-24)"
+
+#: src/screens/transmit.rs:681
+#, fuzzy
+msgid "Console is connected over the cable: PTT is off until it disconnects. (TX-52)"
+msgstr "Consoleがケーブル接続中: 切断までPTT無効。(TX-52)"
+
+#: src/screens/transmit.rs:682
+#, fuzzy
+msgid "PTT was held at power-on. Release every PTT, then press it again. (SAFE-14)"
+msgstr "電源オン時にPTTが押されていました。全PTTを離して再度押してください。(SAFE-14)"
+
+#: src/screens/transmit.rs:683
+#, fuzzy
+msgid "The transmitter is cooling after a long time keyed."
+msgstr "長時間送信のため送信機を冷却中。"
+
+#: src/screens/transmit.rs:683
+#, fuzzy
+msgid "It transmits again in a few minutes. (TX-31)"
+msgstr "数分後に再び送信できます。(TX-31)"
+
+#: src/screens/zones.rs:626
+#, fuzzy
+msgid "In the set \"zones in scan all\" scans"
+msgstr "「スキャンするゾーン」セットに含める"
+
+#: src/screens/zones.rs:627
+#, fuzzy
+msgid "Home's left and right stop on it (CHAN-11)"
+msgstr "ホームの左右で停止 (CHAN-11)"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/zones.rs:627
+#, fuzzy
+msgctxt "rm08"
+msgid "Home's BAND key stops on it"
+msgstr "ホームのBANDキーで停止"
+
+#: src/screens/zones.rs:628
+#, fuzzy
+msgid "Nearest channel first, with a GPS fix"
+msgstr "近いチャンネル順、GPS測位時"
+
+#: src/screens/zones.rs:629
+#, fuzzy
+msgid "After a hit; the radio's rule unless set"
+msgstr "ヒット後; 未設定なら本体の設定"
+
+#: src/screens/zones.rs:630
+#, fuzzy
+msgid "Wait before resuming"
+msgstr "再開までの待機"
+
+#: src/screens/zones.rs:631
+#, fuzzy
+msgid "Checked during scans (SCAN-12)"
+msgstr "スキャン中に確認 (SCAN-12)"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/zones.rs:631
+#, fuzzy
+msgctxt "rm08"
+msgid "Checked during scans"
+msgstr "スキャン中に確認"
+
+#: src/screens/zones.rs:925
+#, fuzzy
+msgid "in this zone"
+msgstr "このゾーン内"
+
+#: src/screens/zones.rs:927
+#, fuzzy
+msgid "<18 MHz or hidden"
+msgstr "<18 MHzか非表示"
+
+#: src/slot.rs:501
+#, fuzzy
+msgid "Audio opens above this level. Home: SIDE1 + knob."
+msgstr "このレベルを超えると音声オン。ホーム: SIDE1+ダイヤル。"
+
+#. the RM-08's wording (its own key names)
+#: src/slot.rs:501
+#, fuzzy
+msgctxt "rm08"
+msgid "Audio opens above this level. Home: P1 + knob."
+msgstr "このレベルを超えると音声オン。ホーム: P1+ダイヤル。"
+
+#: src/slot.rs:502
+#, fuzzy
+msgid "Transmit power on this slot. Home: hold 2."
+msgstr "このスロットの送信出力。ホーム: 2長押し。"
+
+#: src/slot.rs:503
+#, fuzzy
+msgid "The tone that opens squelch. Off: any carrier."
+msgstr "スケルチを開くトーン。オフ: 任意のキャリア。"
+
+#: src/slot.rs:504
+#, fuzzy
+msgid "CTCSS or DCS sent with TX. OK: RX and TX apart."
+msgstr "TXで送るCTCSSかDCS。OK: RXとTX個別。"
+
+#. the RM-08's wording (its own key names)
+#: src/slot.rs:504
+#, fuzzy
+msgctxt "rm08"
+msgid "CTCSS/DCS with TX. Push or MENU: RX, TX apart."
+msgstr "TXのCTCSS/DCS。PushかMENU: RX、TX個別。"
+
+#: src/slot.rs:505
+#, fuzzy
+msgid "Simplex, + or -, or Split: a TX freq. Hold 7."
+msgstr "シンプレックス、+、-、スプリット: TX周波数。7長押し。"
+
+#: src/slot.rs:506
+#, fuzzy
+msgid "How far a VFO tunes. Home: hold 6."
+msgstr "VFOの同調幅。ホーム: 6長押し。"
+
+#: src/slot.rs:507
+#, fuzzy
+msgid "Listen on two or three slots. Home: hold 4."
+msgstr "2～3スロットを受信。ホーム: 4長押し。"
+
+#: src/slot.rs:508
+#, fuzzy
+msgid "Save this VFO as a channel. Home: hold 9."
+msgstr "このVFOをチャンネル保存。ホーム: 9長押し。"
+
+#: src/slot.rs:509
+#, fuzzy
+msgid "Edit this channel: name, zone, number, flags."
+msgstr "このチャンネルを編集: 名前、ゾーン、番号、フラグ。"
+
+#: src/slot.rs:510
+#, fuzzy
+msgid "Receiver sleep: deeper saves more, hears later."
+msgstr "受信機スリープ: 深いほど節電、検出遅め。"
+
+#: src/slot.rs:511
+#, fuzzy
+msgid "Everything else, in nine groups."
+msgstr "その他すべて、9グループ。"
+
+#: src/slot.rs:512
+#, fuzzy
+msgid "FM, NFM, AM, NAM (8.33 kHz). WFM: broadcast RX."
+msgstr "FM、NFM、AM、NAM (8.33 kHz)。WFM: 放送受信。"
+
+#: src/slot.rs:513
+#, fuzzy
+msgid "Refuse transmit while the channel is busy."
+msgstr "チャンネル使用中は送信を拒否。"
+
+#: src/slot.rs:514
+#, fuzzy
+msgid "Listen on the repeater's input. Hold *, PTT A."
+msgstr "レピーターの入力を受信。*長押し、PTT A。"
+
+#. the RM-08's wording (its own key names)
+#: src/slot.rs:514
+#, fuzzy
+msgctxt "rm08"
+msgid "Listen on the repeater's input. Hold *, then PTT."
+msgstr "レピーターの入力を受信。*長押し後PTT。"
+
+#: src/term/cmd.rs:374
+#, fuzzy
+msgid "{}: on or off"
+msgstr "{}: オンかオフ"
+
+#: src/term/cmd.rs:390
+#, fuzzy
+msgid "{}: letters, digits and punctuation only"
+msgstr "{}: 英字、数字、記号のみ"
+
+#: src/term/cmd.rs:393
+#, fuzzy
+msgid "{}: {} characters at most"
+msgstr "{}: 最大{}文字"
+
+#: src/term/cmd.rs:425
+#, fuzzy
+msgid "{}: a number from 1 to {}"
+msgstr "{}: 1～{}の数値"
+
+#: src/term/cmd.rs:433
+#, fuzzy
+msgid "{}: MHz from 0.15 to 1300, e.g. 146.52"
+msgstr "{}: 0.15～1300 MHz、例 146.52"
+
+#: src/term/cmd.rs:488
+#, fuzzy
+msgid "{}: lat,lon in degrees (45.42,-75.69), a grid square, or none"
+msgstr "{}: 緯度,経度 (45.42,-75.69)、グリッド、またはnone"
+
+#: src/term/cmd.rs:543
+#, fuzzy
+msgid "{}: off, a CTCSS tone (100.0) or a DCS code (D023N, D023I)"
+msgstr "{}: off、CTCSSトーン (100.0)、DCSコード (D023N、D023I)"
+
+#: src/term/cmd.rs:565
+#, fuzzy
+msgid "{}: {}.{} Hz is outside 60.0 to 260.0 Hz"
+msgstr "{}: {}.{} Hzは60.0～260.0 Hzの範囲外"
+
+#: src/term/cmd.rs:574
+#, fuzzy
+msgid "{}{}"
+msgstr "{}{}"
+
+#: src/term/cmd.rs:577
+#, fuzzy
+msgid "{}: {} takes {}"
+msgstr "{}: {}は{}を取ります"
+
+#: src/term/cmd.rs:626
+#, fuzzy
+msgid "offset: simplex, or MHz with a sign, e.g. +5 or -0.6"
+msgstr "offset: simplex、または符号付きMHz、例 +5、-0.6"
+
+#: src/term/cmd.rs:638
+#, fuzzy
+msgid "step: one of the radio's steps, e.g. 12.5kHz or 25kHz"
+msgstr "step: 本機のステップの1つ、例 12.5kHz、25kHz"
+
+#: src/term/cmd.rs:731
+#, fuzzy
+msgid "{}: no such field; help lists them"
+msgstr "{}: 該当フィールドなし; helpで一覧"
+
+#: src/term/cmd.rs:753
+#, fuzzy
+msgid "reverse: on or off"
+msgstr "reverse: on か off"
+
+#: src/term/cmd.rs:771
+#, fuzzy
+msgid "{}: needs a value, e.g. {}=..."
+msgstr "{}: 値が必要、例 {}=..."
+
+#: src/term/cmd.rs:813
+#, fuzzy
+msgid "zone: zone {} doesn't exist; the radio has {}"
+msgstr "zone: ゾーン{}は存在しません; 本機は{}個"
+
+#: src/term/cmd.rs:822
+#, fuzzy
+msgid "squelch: global, or 0 to 9"
+msgstr "squelch: global、または0～9"
+
+#: src/term/cmd.rs:888
+#, fuzzy
+msgid "ch {}: no such channel"
+msgstr "ch {}: 該当チャンネルなし"
+
+#: src/term/cmd.rs:890
+#, fuzzy
+msgid "Channel {} is open in the radio's editor"
+msgstr "チャンネル{}は本機のエディターで開いています"
+
+#: src/term/cmd.rs:902
+#, fuzzy
+msgid "ch: a name in quotes goes right after the number"
+msgstr "ch: 引用符付きの名前は番号の直後に"
+
+#: src/term/cmd.rs:929
+#, fuzzy
+msgid "pos: latitude,longitude, a grid square, or none"
+msgstr "pos: 緯度,経度、グリッド、またはnone"
+
+#: src/term/cmd.rs:932
+#, fuzzy
+msgid "ch: one field at a time"
+msgstr "ch: 一度に1フィールド"
+
+#: src/term/cmd.rs:968
+#, fuzzy
+msgid "resume: radio, 1s to 10s, carrier or stop"
+msgstr "resume: radio、1s～10s、carrier、stop"
+
+#: src/term/cmd.rs:975
+#, fuzzy
+msgid "{}: radio, or 1s to {}s"
+msgstr "{}: radio、または1s～{}s"
+
+#: src/term/cmd.rs:1011
+#, fuzzy
+msgid "{}: one name per {}"
+msgstr "{}: {}ごとに名前1つ"
+
+#: src/term/cmd.rs:1013
+#, fuzzy
+msgid "{}: fields are key=value, e.g. {}"
+msgstr "{}: フィールドはkey=value、例 {}"
+
+#: src/term/cmd.rs:1022
+#, fuzzy
+msgid "{} {}: {}s are made in order; the radio has {}, so the next is {} {}"
+msgstr "{} {}: {}は順番に作成; 本機は{}個、次は{} {}"
+
+#: src/term/cmd.rs:1033
+#, fuzzy
+msgid "{} {}: the radio is full or busy; try again"
+msgstr "{} {}: 本機が満杯か使用中; 再試行してください"
+
+#: src/term/cmd.rs:1045
+#, fuzzy
+msgid "zone {}: its name in quotes, e.g. zone {} \"Repeaters\""
+msgstr "zone {}: 名前を引用符で、例 zone {} \"Repeaters\""
+
+#: src/term/cmd.rs:1051
+#, fuzzy
+msgid "zone: no field {}; they are scan, shown, distance, resume, dwell, pri1, pri2"
+msgstr "zone: フィールド{}なし; scan、shown、distance、resume、dwell、pri1、pri2"
+
+#: src/term/cmd.rs:1084
+#, fuzzy
+msgid "preset: its name in quotes, then start and end in MHz"
+msgstr "preset: 引用符付きの名前、次に開始と終了 (MHz)"
+
+#: src/term/cmd.rs:1089
+#, fuzzy
+msgid "preset: the end must be above the start"
+msgstr "preset: 終了は開始より上に"
+
+#: src/term/cmd.rs:1109
+#, fuzzy
+msgid "preset: no field {}; they are step, mode, bw, resume"
+msgstr "preset: フィールド{}なし; step、mode、bw、resume"
+
+#: src/term/cmd.rs:1138
+#, fuzzy
+msgid "quick: APRS can't carry {}"
+msgstr "quick: APRSでは{}を送れません"
+
+#: src/term/cmd.rs:1236
+#, fuzzy
+msgid "Dry TX goes off only on the radio"
+msgstr "Dry TXは本機でのみオフにできます"
+
+#: src/term/cmd.rs:1247
+#, fuzzy
+msgid "Line commands: not in this build."
+msgstr "ラインコマンド: このビルドにはありません。"
+
+#: src/term/cmd.rs:1265
+#, fuzzy
+msgid "{} changes only on the radio"
+msgstr "{}は本機でのみ変更可"
+
+#: src/term/cmd.rs:1269
+#, fuzzy
+msgid "{} is open on the radio's menu"
+msgstr "{}は本機のメニューで開いています"
+
+#: src/term/cmd.rs:1272
+#, fuzzy
+msgid "{}: {}"
+msgstr "{}: {}"
+
+#: src/term/cmd.rs:1294
+#, fuzzy
+msgid "{} can't be set yet"
+msgstr "{}はまだ設定できません"
+
+#: src/term/cmd.rs:1298
+#, fuzzy
+msgid "set needs a value, e.g. set 0 7 1 Dark"
+msgstr "setには値が必要、例 set 0 7 1 Dark"
+
+#: src/term/cmd.rs:1311
+#, fuzzy
+msgid "{}: a capcode up to 2097151, or None"
+msgstr "{}: 2097151までのキャップコード、またはNone"
+
+#: src/term/cmd.rs:1319
+#, fuzzy
+msgid "{}: up to 40 characters (no #), or None"
+msgstr "{}: 40文字まで (#不可)、またはNone"
+
+#: src/term/cmd.rs:1326
+#, fuzzy
+msgid "{}: a frequency in MHz, e.g. 145.495"
+msgstr "{}: 周波数 (MHz)、例 145.495"
+
+#: src/term/cmd.rs:1341
+#, fuzzy
+msgid "{}: one or two entries like WIDE1-1,WIDE2-1 (16 characters at most), or None"
+msgstr "{}: WIDE1-1,WIDE2-1 のような項目1～2個 (最大16文字)、またはNone"
+
+#: src/term/cmd.rs:1364
+#, fuzzy
+msgid "{}: no picture stored, {}"
+msgstr "{}: 画像が保存されていません、{}"
+
+#: src/term/cmd.rs:1374
+#, fuzzy
+msgid "{}: not changed"
+msgstr "{}: 変更なし"
+
+#: src/term/cmd.rs:1481
+#, fuzzy
+msgid "{}: not a setting changed from here"
+msgstr "{}: ここから変更できる設定ではありません"
+
+#: src/term/cmd.rs:1567
+#, fuzzy
+msgid "sat add can't be in a load"
+msgstr "sat addはloadに含められません"
+
+#: src/term/cmd.rs:1570
+#, fuzzy
+msgid "sat del N: N as sat lists it, 1-32"
+msgstr "sat del N: Nはsatの一覧の番号、1-32"
+
+#: src/term/cmd.rs:1572
+#, fuzzy
+msgid "No satellite at {}"
+msgstr "{}に衛星なし"
+
+#: src/term/cmd.rs:1576
+#, fuzzy
+msgid "busy: try again"
+msgstr "使用中: 再試行してください"
+
+#: src/term/cmd.rs:1643
+#, fuzzy
+msgid "not a TLE: catalogue number"
+msgstr "TLEではありません: カタログ番号"
+
+#: src/term/cmd.rs:1643
+#, fuzzy
+msgid "not a TLE: line 1"
+msgstr "TLEではありません: 1行目"
+
+#: src/term/cmd.rs:1646
+#, fuzzy
+msgid "not a TLE: line 1, then line 2"
+msgstr "TLEではありません: 1行目、次に2行目"
+
+#: src/term/cmd.rs:1651
+#, fuzzy
+msgid "not OMM CSV: CelesTrak's columns, NAME,ID,EPOCH,..."
+msgstr "OMM CSVではありません: CelesTrakの列、NAME,ID,EPOCH,..."
+
+#: src/term/cmd.rs:1662
+#, fuzzy
+msgid "32 satellites held: sat del N first"
+msgstr "衛星32個保持中: 先にsat del N"
+
+#: src/term/cmd.rs:1677
+#, fuzzy
+msgid "elements out of range"
+msgstr "軌道要素が範囲外"
+
+#: src/term/cmd.rs:1680
+#, fuzzy
+msgid "busy: paste it again"
+msgstr "使用中: もう一度貼り付けてください"
+
+#: src/term/cmd.rs:1836
+#, fuzzy
+msgid "{} can't be in a load"
+msgstr "{}はloadに含められません"
+
+#: src/term/cmd.rs:1842
+#, fuzzy
+msgid "{}: not in this build: a bench-extra build has it"
+msgstr "{}: このビルドにはありません: bench-extraビルドにあります"
+
+#: src/term/cmd.rs:1843
+#, fuzzy
+msgid "{}: no such command; help lists them"
+msgstr "{}: 該当コマンドなし; helpで一覧"
+
+#: src/term/cmd.rs:1922
+#, fuzzy
+msgid "home: channel {} doesn't exist"
+msgstr "home: チャンネル{}は存在しません"
+
+#: src/term/cmd.rs:1941
+#, fuzzy
+msgid "This deletes all {} channels. To go ahead, type: clear channels {}"
+msgstr "全{}チャンネルを削除します。実行するには入力: clear channels {}"
+
+#: src/term/cmd.rs:1952
+#, fuzzy
+msgid "{}: no such key; ui keys lists them"
+msgstr "{}: 該当キーなし; ui keysで一覧"
+
+#: src/term/cmd.rs:1964
+#, fuzzy
+msgid "key: {}"
+msgstr "key: {}"
+
+#: src/term/cmd.rs:1981
+#, fuzzy
+msgid "knob: {}"
+msgstr "knob: {}"
+
+#: src/term/cmd.rs:2023
+#, fuzzy
+msgid "xb start: already running; xb stop stops it"
+msgstr "xb start: 動作中; xb stopで停止"
+
+#: src/term/cmd.rs:2026
+#, fuzzy
+msgid "xb start: transmitting: send it after the unkey"
+msgstr "xb start: 送信中: キーアップ後に送ってください"
+
+#: src/term/cmd.rs:2029
+#, fuzzy
+msgid "xb start: not now: the radio shows {}"
+msgstr "xb start: 今は不可: 本機の表示は{}"
+
+#: src/term/cmd.rs:2032
+#, fuzzy
+msgid "xb start: channel-only mode (PIN-5): no repeater"
+msgstr "xb start: チャンネル専用モード (PIN-5): レピーター不可"
+
+#: src/term/cmd.rs:2040
+#, fuzzy
+msgid "xb start: can't start: {}"
+msgstr "xb start: 開始できません: {}"
+
+#: src/term/cmd.rs:2045
+#, fuzzy
+msgid "xb stop: the repeater isn't running"
+msgstr "xb stop: レピーターは動作していません"
+
+#: src/term/cmd.rs:2050
+#, fuzzy
+msgid "xb, xb start or xb stop: the crossband repeater"
+msgstr "xb、xb start、xb stop: クロスバンドレピーター"
+
+#: src/term/cmd.rs:2115
+#, fuzzy
+msgid "{}: not in this build: a bench build has it"
+msgstr "{}: このビルドにはありません: benchビルドにあります"
+
+#: src/term/cmd.rs:2178
+#, fuzzy
+msgid "refused: {}"
+msgstr "拒否: {}"
+
+#: src/term/cmd.rs:2704
+#, fuzzy
+msgid "gps {}: not in this build: a bench build has it"
+msgstr "gps {}: このビルドにはありません: benchビルドにあります"
+
+#: src/term/cmd.rs:2705
+#, fuzzy
+msgid "gps alone: query, nmea and standby need a bench build"
+msgstr "gpsのみ: query、nmea、standbyはbenchビルドが必要"
+
+#: src/term/cmd.rs:2861
+#, fuzzy
+msgid "reply: 1 to 16 bytes"
+msgstr "reply: 1～16バイト"
+
+#: src/term/cmd.rs:2865
+#, fuzzy
+msgid "si: at most 8 command bytes"
+msgstr "si: コマンドバイトは最大8"
+
+#: src/term/cmd.rs:3171
+#, fuzzy
+msgid "{}: not a slot word; {}"
+msgstr "{}: スロットの語ではありません; {}"
+
+#: src/term/cmd.rs:3175
+#, fuzzy
+msgid "slot {}: {}"
+msgstr "slot {}: {}"
+
+#: src/term/cmd.rs:309
+#, fuzzy
+msgid "a name has no closing quote"
+msgstr "名前の閉じ引用符がありません"
+
+#: src/term/cmd.rs:573
+#, fuzzy
+msgid ": off, 100.0, D023N, or a mode and value (ctcss 100.0, dcs-n 023, dcs-i 023)"
+msgstr ": off、100.0、D023N、またはモードと値 (ctcss 100.0、dcs-n 023、dcs-i 023)"
+
+#: src/term/cmd.rs:853
+#, fuzzy
+msgid "zone: full (256 channels at most)"
+msgstr "zone: 満杯 (最大256チャンネル)"
+
+#: src/term/cmd.rs:886
+#, fuzzy
+msgid "ch: which channel, e.g. ch 12"
+msgstr "ch: どのチャンネルか、例 ch 12"
+
+#: src/term/cmd.rs:897
+#, fuzzy
+msgid "ch: the RX MHz after the name"
+msgstr "ch: 名前の後にRX MHz"
+
+#: src/term/cmd.rs:1041
+#, fuzzy
+msgid "zone: which zone, e.g. zone 2 \"Repeaters\""
+msgstr "zone: どのゾーンか、例 zone 2 \"Repeaters\""
+
+#: src/term/cmd.rs:1082
+#, fuzzy
+msgid "preset: which one, e.g. preset 1 \"2 m\" 144 148"
+msgstr "preset: どれか、例 preset 1 \"2 m\" 144 148"
+
+#: src/term/cmd.rs:1086
+#, fuzzy
+msgid "preset: the start in MHz after the name"
+msgstr "preset: 名前の後に開始MHz"
+
+#: src/term/cmd.rs:1087
+#, fuzzy
+msgid "preset: the end in MHz after the start"
+msgstr "preset: 開始の後に終了MHz"
+
+#: src/term/cmd.rs:1119
+#, fuzzy
+msgid "quick 3 \"On my way\", quick 3 factory, or quick 3 to show it"
+msgstr "quick 3 \"On my way\"、quick 3 factory、またはquick 3で表示"
+
+#: src/term/cmd.rs:1154
+#, fuzzy
+msgid "a menu number from MENU, e.g. 0 7 1 (Theme)"
+msgstr "MENUのメニュー番号、例 0 7 1 (Theme)"
+
+#: src/term/cmd.rs:1478
+#, fuzzy
+msgid "choices: a menu number alone, e.g. choices 0 7 1"
+msgstr "choices: メニュー番号のみ、例 choices 0 7 1"
+
+#: src/term/cmd.rs:1564
+#, fuzzy
+msgid "sat lists them; sat add pastes a TLE or OMM CSV; sat del N deletes one"
+msgstr "satで一覧; sat addでTLEかOMM CSVを貼り付け; sat del Nで削除"
+
+#: src/term/cmd.rs:1831
+#, fuzzy
+msgid "a command first; help lists them"
+msgstr "まずコマンドを; helpで一覧"
+
+#: src/term/cmd.rs:1860
+#, fuzzy
+msgid "ui, ui keys, ui status or ui radio"
+msgstr "ui、ui keys、ui status、ui radio"
+
+#: src/term/cmd.rs:1915
+#, fuzzy
+msgid "home: a channel number, or none"
+msgstr "home: チャンネル番号、またはnone"
+
+#: src/term/cmd.rs:1930
+#, fuzzy
+msgid "clear channels N: deletes every channel"
+msgstr "clear channels N: 全チャンネルを削除"
+
+#: src/term/cmd.rs:1940
+#, fuzzy
+msgid "There are no channels to delete"
+msgstr "削除するチャンネルがありません"
+
+#: src/term/cmd.rs:1950
+#, fuzzy
+msgid "key NAME [long|down|up]: ui keys lists the names"
+msgstr "key NAME [long|down|up]: ui keysで名前一覧"
+
+#: src/term/cmd.rs:1970
+#, fuzzy
+msgid "knob +N or -N: 1 to 20 steps, + clockwise"
+msgstr "knob +N か -N: 1～20ステップ、+は時計回り"
+
+#: src/term/cmd.rs:2075
+#, fuzzy
+msgid "acars, acars feed [N] (the first N sample frames), acars clear, acars tune FREQ|off"
+msgstr "acars、acars feed [N] (最初のNサンプルフレーム)、acars clear、acars tune FREQ|off"
+
+#: src/term/cmd.rs:2076
+#, fuzzy
+msgid "acars: no ACARS list here"
+msgstr "acars: ここにACARS一覧はありません"
+
+#: src/term/cmd.rs:2135
+#, fuzzy
+msgid "mem32 ADDR [WORDS]: hex address, word-aligned; up to 256 words"
+msgstr "mem32 ADDR [WORDS]: 16進アドレス、ワード境界; 最大256ワード"
+
+#: src/term/cmd.rs:2135
+#, fuzzy
+msgid "mem ADDR [LEN]: hex address, up to 1024 bytes"
+msgstr "mem ADDR [LEN]: 16進アドレス、最大1024バイト"
+
+#: src/term/cmd.rs:2154
+#, fuzzy
+msgid "bk CHIP REG [VALUE] (hex; 0 VHF, 1 UHF/HF), bk CHIP dump, bk settle|save|turns|spi|rxaf|rxif|hold"
+msgstr "bk CHIP REG [VALUE] (16進; 0 VHF、1 UHF/HF)、bk CHIP dump、bk settle|save|turns|spi|rxaf|rxif|hold"
+
+#: src/term/cmd.rs:2192
+#, fuzzy
+msgid "bk rxaf [HEX|off]: REG_2B 10:8 after FM tunes (400 HPF, 200 LPF, 100 de-emph off); 9xxx: route 9"
+msgstr "bk rxaf [HEX|off]: FM同調後のREG_2B 10:8 (400 HPF、200 LPF、100 ディエンファシスオフ); 9xxx: ルート9"
+
+#: src/term/cmd.rs:2210
+#, fuzzy
+msgid "bk rxif [HEX|off]: REG_43 after FM tunes (14:12 IF width, 11:9 weak, 5:4 BW; 5A20: 25 kHz data)"
+msgstr "bk rxif [HEX|off]: FM同調後のREG_43 (14:12 IF幅、11:9 弱信号、5:4 BW; 5A20: 25 kHzデータ)"
+
+#: src/term/cmd.rs:2228
+#, fuzzy
+msgid "bk swap [A|B|C|off]: the slot on the other band's chip, a bench test"
+msgstr "bk swap [A|B|C|off]: 他バンドのチップ上のスロット、ベンチテスト"
+
+#: src/term/cmd.rs:2246
+#, fuzzy
+msgid "bk hold [REG VALUE|off]: hex register (not 00) and value, both chips after FM tunes; up to four"
+msgstr "bk hold [REG VALUE|off]: 16進レジスタ (00以外) と値、FM同調後に両チップ; 4つまで"
+
+#: src/term/cmd.rs:2274
+#, fuzzy
+msgid "pin pa15|pc12|pc9|pb8|pe1|pe4 0|1|u|d (u, d: an input with a pull), until the next path step"
+msgstr "pin pa15|pc12|pc9|pb8|pe1|pe4 0|1|u|d (u、d: プル付き入力)、次のパス切替まで"
+
+#: src/term/cmd.rs:2296
+#, fuzzy
+msgid "dac HZ [LEVEL] (HZ 100-5000, LEVEL 1-11), or dac off"
+msgstr "dac HZ [LEVEL] (HZ 100-5000、LEVEL 1-11)、またはdac off"
+
+#: src/term/cmd.rs:2323
+#, fuzzy
+msgid "synthfsk cal MS SHIFT DEV, or synthfsk MS SUB SHIFT DEV G0 G1 G2 G3: while keyed, Dry TX only"
+msgstr "synthfsk cal MS SHIFT DEV、またはsynthfsk MS SUB SHIFT DEV G0 G1 G2 G3: 送信中、Dry TXのみ"
+
+#: src/term/cmd.rs:2356
+#, fuzzy
+msgid "meter [on|off]: receive audio levels, 50 Hz-12.5 kHz from ADC1 at 48 kHz, loudest 100 ms"
+msgstr "meter [on|off]: 受信音声レベル、ADC1 48 kHzで50 Hz-12.5 kHz、100 msの最大値"
+
+#: src/term/cmd.rs:2378
+#, fuzzy
+msgid "fsk [off], fsk rx|tx SPEED [N] [nocrc] [sync=HEX pre=N ptype=N inv scr base=fsk|ffsk]: SPEED 300-9600, ffsk1800, ffsk2400 or acars; tx N 1-999"
+msgstr "fsk [off]、fsk rx|tx SPEED [N] [nocrc] [sync=HEX pre=N ptype=N inv scr base=fsk|ffsk]: SPEED 300-9600、ffsk1800、ffsk2400、acars; tx N 1-999"
+
+#: src/term/cmd.rs:2425
+#, fuzzy
+msgid "txtest 4fsk|sweep|afsk[-bk]|fsk|gmsk B|g3ruh|suite|off [voice|flat|data] [bypass] [eq|eq8] [%]"
+msgstr "txtest 4fsk|sweep|afsk[-bk]|fsk|gmsk B|g3ruh|suite|off [voice|flat|data] [bypass] [eq|eq8] [%]"
+
+#: src/term/cmd.rs:2482
+#, fuzzy
+msgid "bk save [lp|normal|ON_MS OFF_MS [HOLD_S [RECENT_S]]]: on/off 10-5000 ms, hold/recent 0-3600 s"
+msgstr "bk save [lp|normal|ON_MS OFF_MS [HOLD_S [RECENT_S]]]: on/off 10-5000 ms、hold/recent 0-3600 s"
+
+#: src/term/cmd.rs:2526
+#, fuzzy
+msgid "lcd [idle|partial|sleep on|off] [fps 0-20] [bl|keys 0-100|normal] [hz 2000-60000|normal] [dither 0-50|normal] [paint old|new] [bus] [reset]"
+msgstr "lcd [idle|partial|sleep on|off] [fps 0-20] [bl|keys 0-100|normal] [hz 2000-60000|normal] [dither 0-50|normal] [paint old|new] [bus] [reset]"
+
+#: src/term/cmd.rs:2590
+#, fuzzy
+msgid "bk turns [reset]: each slot's turns on a chip and their ms"
+msgstr "bk turns [reset]: 各スロットのチップ使用回数とms"
+
+#: src/term/cmd.rs:2619
+#, fuzzy
+msgid "bk spi [HALF [READS]] | bk spi use RD WR: the BK4829 bus's half SCK period, 1-5 us in tenths (2.5; 5 is stock's): a test of READS rounds, or the read and write speeds set"
+msgstr "bk spi [HALF [READS]] | bk spi use RD WR: BK4829バスのSCK半周期、1-5 us (0.1刻み、2.5; 純正は5): READS回のテスト、または読み書き速度設定"
+
+#: src/term/cmd.rs:2650
+#, fuzzy
+msgid "bk settle [WAKE [SLEEP]]: ms, 0 to 20 (0 is stock's, no wait); bk settle alone shows them"
+msgstr "bk settle [WAKE [SLEEP]]: ms、0～20 (純正は0、待機なし); bk settleのみで表示"
+
+#: src/term/cmd.rs:2670
+#, fuzzy
+msgid "rx both, rx one, or rx to ask: both band receive selects held on (a bench test)"
+msgstr "rx both、rx one、またはrxで照会: 両バンド受信選択をオン保持 (ベンチテスト)"
+
+#: src/term/cmd.rs:2687
+#, fuzzy
+msgid "crash fault or crash hang: the radio restarts (a bench test of SAFE-8.1)"
+msgstr "crash fault か crash hang: 本機が再起動 (SAFE-8.1のベンチテスト)"
+
+#: src/term/cmd.rs:2715
+#, fuzzy
+msgid "gps, gps query [0|1|2|4|6] (CAS06), gps nmea off|on (CAS03), gps standby N [quiet] (1-65535 s)"
+msgstr "gps、gps query [0|1|2|4|6] (CAS06)、gps nmea off|on (CAS03)、gps standby N [quiet] (1-65535 s)"
+
+#: src/term/cmd.rs:2798
+#, fuzzy
+msgid "bt AT, bt AT+HELP or bt AT+WORD? (queries only); bt stat; bt baud 9600; bt pace 20 50"
+msgstr "bt AT、bt AT+HELP、bt AT+WORD? (照会のみ); bt stat; bt baud 9600; bt pace 20 50"
+
+#: src/term/cmd.rs:2841
+#, fuzzy
+msgid "si BYTES... [reply N], si prop P [V]: hex; the reply starts with the status byte"
+msgstr "si BYTES... [reply N]、si prop P [V]: 16進; 応答はステータスバイトから"
+
+#: src/term/cmd.rs:3044
+#, fuzzy
+msgid "Commands: type : then one of these, and Enter. A dump is made of the same lines."
+msgstr "コマンド: : を入力し、以下のいずれかとEnter。ダンプも同じ行形式です。"
+
+#: src/term/cmd.rs:3046
+#, fuzzy
+msgid "  set 0 7 1 Dark         a setting, by its number in the radio's menu"
+msgstr "  set 0 7 1 Dark         設定、本機メニューの番号で"
+
+#: src/term/cmd.rs:3047
+#, fuzzy
+msgid "  get 0 7 1   get        one setting; every setting not at its default"
+msgstr "  get 0 7 1   get        1つの設定; 既定値以外の全設定"
+
+#: src/term/cmd.rs:3048
+#, fuzzy
+msgid "  choices 0 7 1          what a setting can be, one value a line; changes nothing"
+msgstr "  choices 0 7 1          設定の選択肢、1行1値; 変更なし"
+
+#: src/term/cmd.rs:3049
+#, fuzzy
+msgid "  ch 12                  channel 12, as its ch line"
+msgstr "  ch 12                  チャンネル12、ch行の形式で"
+
+#: src/term/cmd.rs:3050
+#, fuzzy
+msgid "  slot, slot A           the slots now; slot A 146.52 nfm high tone 100.0, slot A vfo,"
+msgstr "  slot, slot A           現在のスロット; slot A 146.52 nfm high tone 100.0, slot A vfo,"
+
+#: src/term/cmd.rs:3051
+#, fuzzy
+msgid "                         slot B active, slot A offset off|-0.6, slot A split 446.0:"
+msgstr "                         slot B active, slot A offset off|-0.6, slot A split 446.0:"
+
+#: src/term/cmd.rs:3052
+#, fuzzy
+msgid "                         as the keys would (a channel slot: add vfo)"
+msgstr "                         キー操作と同様 (チャンネルスロット: vfoを追加)"
+
+#: src/term/cmd.rs:3053
+#, fuzzy
+msgid "                         slot A sql 4, slot A step 12.5kHz: its squelch, its VFO's step"
+msgstr "                         slot A sql 4, slot A step 12.5kHz: スケルチ、VFOのステップ"
+
+#: src/term/cmd.rs:3054
+#, fuzzy
+msgid "  ch 12 power high       one field: name rx offset tx mode bw tone rxtone txtone"
+msgstr "  ch 12 power high       1フィールド: name rx offset tx mode bw tone rxtone txtone"
+
+#: src/term/cmd.rs:3055
+#, fuzzy
+msgid "                         power zone step squelch busy reverse skip aprs rxonly hidden priority"
+msgstr "                         power zone step squelch busy reverse skip aprs rxonly hidden priority"
+
+#: src/term/cmd.rs:3056
+#, fuzzy
+msgid "  ch 12 \"Name\" 146.52 offset=+0.6 tone=100.0 ...   a whole channel"
+msgstr "  ch 12 \"Name\" 146.52 offset=+0.6 tone=100.0 ...   チャンネル全体"
+
+#: src/term/cmd.rs:3057
+#, fuzzy
+msgid "  ch 12 delete           delete channel 12"
+msgstr "  ch 12 delete           チャンネル12を削除"
+
+#: src/term/cmd.rs:3058
+#, fuzzy
+msgid "  zone 2 \"Repeaters\"     a zone (made in order); fields scan shown resume ..."
+msgstr "  zone 2 \"Repeaters\"     ゾーン (順番に作成); フィールド scan shown resume ..."
+
+#: src/term/cmd.rs:3059
+#, fuzzy
+msgid "  preset 1 \"2 m\" 144 148 a range preset; fields step mode bw"
+msgstr "  preset 1 \"2 m\" 144 148 範囲プリセット; フィールド step mode bw"
+
+#: src/term/cmd.rs:3060
+#, fuzzy
+msgid "  home 12   home none    the home channel"
+msgstr "  home 12   home none    ホームチャンネル"
+
+#: src/term/cmd.rs:3061
+#, fuzzy
+msgid "  quick 3 \"On my way\"   quick message 3; quick 3 shows it, quick 3 factory resets it"
+msgstr "  quick 3 \"On my way\"   定型文3; quick 3で表示、quick 3 factoryで初期化"
+
+#: src/term/cmd.rs:3062
+#, fuzzy
+msgid "  dump                   everything, as these lines; save it with your terminal's log"
+msgstr "  dump                   全内容をこの行形式で; ターミナルのログで保存"
+
+#: src/term/cmd.rs:3063
+#, fuzzy
+msgid "  load                   read a dump back: send the file, it ends at the line end"
+msgstr "  load                   ダンプを読み戻す: ファイルを送信、行末で終了"
+
+#: src/term/cmd.rs:3064
+#, fuzzy
+msgid "  sat                    the satellites; sat add pastes a TLE or OMM CSV, sat del N"
+msgstr "  sat                    衛星; sat addでTLEかOMM CSVを貼り付け、sat del N"
+
+#: src/term/cmd.rs:3065
+#, fuzzy
+msgid "  clear channels N       delete every channel (N: how many there are)"
+msgstr "  clear channels N       全チャンネル削除 (N: 現在の数)"
+
+#: src/term/cmd.rs:3066
+#, fuzzy
+msgid "  gps                    the GPS module's last GGA sentence, its age and heights"
+msgstr "  gps                    GPSモジュールの最新GGA文、経過時間と高度"
+
+#: src/term/cmd.rs:3067
+#, fuzzy
+msgid "  xb   xb start  xb stop the crossband repeater: its state; start it as its # does; stop it"
+msgstr "  xb   xb start  xb stop クロスバンドレピーター: 状態; #と同様に開始; 停止"
+
+#: src/term/cmd.rs:3073
+#, fuzzy
+msgid "Bench builds only (bring-up, tx-bench; hex addresses, registers and values; Esc stops):"
+msgstr "benchビルドのみ (bring-up、tx-bench; 16進アドレス、レジスタ、値; Escで停止):"
+
+#: src/term/cmd.rs:3074
+#, fuzzy
+msgid "  mem 20000000 64        bytes of MCU memory (flash, RAM)"
+msgstr "  mem 20000000 64        MCUメモリのバイト (フラッシュ、RAM)"
+
+#: src/term/cmd.rs:3075
+#, fuzzy
+msgid "  mem32 40010808 4       32-bit words: use this for peripheral registers"
+msgstr "  mem32 40010808 4       32ビットワード: 周辺レジスタはこちら"
+
+#: src/term/cmd.rs:3076
+#, fuzzy
+msgid "  gpio                   ports A to E: input and output bits, 15 to 0"
+msgstr "  gpio                   ポートA～E: 入出力ビット、15～0"
+
+#: src/term/cmd.rs:3077
+#, fuzzy
+msgid "  bk 0 30   bk 0 dump    a BK4829 register, or all of them (0 VHF, 1 UHF/HF)"
+msgstr "  bk 0 30   bk 0 dump    BK4829レジスタ1つ、または全部 (0 VHF、1 UHF/HF)"
+
+#: src/term/cmd.rs:3078
+#, fuzzy
+msgid "  bk 1 47 6142           write one, then read it back (no TX/PA bits, no GPIO)"
+msgstr "  bk 1 47 6142           1つ書き込み、読み戻し (TX/PAビット、GPIO不可)"
+
+#: src/term/cmd.rs:3079
+#, fuzzy
+msgid "  si 10 00   si prop 4001 [0003]   an SI4732 command; get or set a property"
+msgstr "  si 10 00   si prop 4001 [0003]   SI4732コマンド; プロパティの取得/設定"
+
+#: src/term/cmd.rs:3080
+#, fuzzy
+msgid "  bt AT+VERS?            ask the Bluetooth module (AT, AT+HELP, AT+WORD? only)"
+msgstr "  bt AT+VERS?            Bluetoothモジュールに照会 (AT、AT+HELP、AT+WORD?のみ)"
+
+#. the RM-08's wording (its own key names)
+#: src/term/cmd.rs:3080
+#, fuzzy
+msgctxt "rm08"
+msgid "  bt   bt list   bt ver  the Bluetooth module: its state, devices found, version"
+msgstr "  bt   bt list   bt ver  Bluetoothモジュール: 状態、検出機器、バージョン"
+
+#: src/term/cmd.rs:3081
+#, fuzzy
+msgid "  bt stat, bt baud N     USART1's byte and error counts; its rate (the MCU's side)"
+msgstr "  bt stat, bt baud N     USART1のバイト数とエラー数; 速度 (MCU側)"
+
+#. the RM-08's wording (its own key names)
+#: src/term/cmd.rs:3081
+#, fuzzy
+msgctxt "rm08"
+msgid "  bt search   bt stop   search for devices (30 s); stop searching"
+msgstr "  bt search   bt stop   機器を検索 (30秒); 検索停止"
+
+#: src/term/cmd.rs:3082
+#, fuzzy
+msgid "  bt pace B G            Bluetooth sends B-byte bursts G ms apart (RAM only)"
+msgstr "  bt pace B G            BluetoothをBバイトずつG ms間隔で送信 (RAMのみ)"
+
+#. the RM-08's wording (its own key names)
+#: src/term/cmd.rs:3082
+#, fuzzy
+msgctxt "rm08"
+msgid "  bt conn N   bt disc   bt role emitter|receiver   connect, disconnect, role"
+msgstr "  bt conn N   bt disc   bt role emitter|receiver   接続、切断、役割"
+
+#: src/term/cmd.rs:3083
+#, fuzzy
+msgid "  rx both   rx one       bench test: VHF and UHF receive selects both on, or one"
+msgstr "  rx both   rx one       ベンチテスト: VHFとUHFの受信選択を両方オン、または1つ"
+
+#: src/term/cmd.rs:3084
+#, fuzzy
+msgid "  crash fault|hang       bench test: the radio restarts and says so (SAFE-8.1)"
+msgstr "  crash fault|hang       ベンチテスト: 本機が再起動しその旨表示 (SAFE-8.1)"
+
+#: src/term/cmd.rs:3085
+#, fuzzy
+msgid "  bk settle 2 1          bench test: BK4829 wake and sleep waits, ms (0 stock's)"
+msgstr "  bk settle 2 1          ベンチテスト: BK4829の復帰とスリープ待機、ms (純正0)"
+
+#: src/term/cmd.rs:3086
+#, fuzzy
+msgid "  gps query [0|1|2|4|6]  ask the GPS module (CAS06: 0 firmware, 1 hardware, 6 chip)"
+msgstr "  gps query [0|1|2|4|6]  GPSモジュールに照会 (CAS06: 0 ファーム、1 ハード、6 チップ)"
+
+#: src/term/cmd.rs:3087
+#, fuzzy
+msgid "  gps nmea off   on      bench test: CAS03, all NMEA off (RAM only); on: Ferrite's set"
+msgstr "  gps nmea off   on      ベンチテスト: CAS03、全NMEAオフ (RAMのみ); on: Ferriteの設定"
+
+#: src/term/cmd.rs:3088
+#, fuzzy
+msgid "  gps standby 60         bench test: CAS12, the module asleep 60 s (cable log)"
+msgstr "  gps standby 60         ベンチテスト: CAS12、モジュール60秒スリープ (ケーブルログ)"
+
+#: src/term/cmd.rs:3089
+#, fuzzy
+msgid "  gps standby 60 quiet   bench test: NMEA off, CAS12; NMEA on after the wake or 63 s"
+msgstr "  gps standby 60 quiet   ベンチテスト: NMEAオフ、CAS12; 復帰か63秒後にNMEAオン"
+
+#: src/term/cmd.rs:3090
+#, fuzzy
+msgid "  mic                    bench test: 32 ms of the mic tap (PA0) at 8 kHz, summed up"
+msgstr "  mic                    ベンチテスト: マイクタップ (PA0) 8 kHzで32 ms、集計"
+
+#: src/term/cmd.rs:3091
+#, fuzzy
+msgid "  txtest 4fsk|sweep|afsk [voice|flat|data] [10-150]   bench test: that signal"
+msgstr "  txtest 4fsk|sweep|afsk [voice|flat|data] [10-150]   ベンチテスト: その信号を"
+
+#: src/term/cmd.rs:3092
+#, fuzzy
+msgid "                         at that % on the next PTT key-up until release (tx builds)"
+msgstr "                         その%で次のPTTキーダウンから離すまで (txビルド)"
+
+#: src/term/cmd.rs:3093
+#, fuzzy
+msgid "  txtest afsk-bk [10-150]  the same AFSK flags from the BK4829's tone generator"
+msgstr "  txtest afsk-bk [10-150]  同じAFSKフラグをBK4829のトーン発生器から"
+
+#: src/term/cmd.rs:3094
+#, fuzzy
+msgid "  txtest fsk 2400 [rc]   PRBS9 NRZ at 300-9600 Bd, +-3 kHz; gmsk 4800: BT 0.5, h 0.5"
+msgstr "  txtest fsk 2400 [rc]   PRBS9 NRZ 300-9600 Bd、+-3 kHz; gmsk 4800: BT 0.5、h 0.5"
+
+#: src/term/cmd.rs:3095
+#, fuzzy
+msgid "  txtest g3ruh           9600 Bd packet's scrambled NRZ (txdata.py counts the errors)"
+msgstr "  txtest g3ruh           9600 Bdパケットのスクランブル済みNRZ (txdata.pyで誤り計数)"
+
+#: src/term/cmd.rs:3096
+#, fuzzy
+msgid "  txtest sweep data bypass eq   REG_47 bypass, limiter off; eq flat to 5 kHz, eq8 8 kHz"
+msgstr "  txtest sweep data bypass eq   REG_47 bypass、リミッターオフ; eqは5 kHzまでフラット、eq8は8 kHz"
+
+#: src/term/cmd.rs:3097
+#, fuzzy
+msgid "  txtest suite           every transmit test in one key-up, 60 s (sdrsuite.py)"
+msgstr "  txtest suite           全送信テストを1回のキーダウンで、60秒 (sdrsuite.py)"
+
+#: src/term/cmd.rs:3098
+#, fuzzy
+msgid "  bk rxaf 700   bk rxaf off   bench test: REG_2B 10:8 after every FM tune (RX filters)"
+msgstr "  bk rxaf 700   bk rxaf off   ベンチテスト: 毎FM同調後にREG_2B 10:8 (RXフィルター)"
+
+#: src/term/cmd.rs:3099
+#, fuzzy
+msgid "  bk rxif 5A20  bk rxif off   bench test: REG_43 after every FM tune (RX IF width)"
+msgstr "  bk rxif 5A20  bk rxif off   ベンチテスト: 毎FM同調後にREG_43 (RX IF幅)"
+
+#: src/term/cmd.rs:3100
+#, fuzzy
+msgid "  bk hold 73 4692   bk hold off   bench test: up to 4 registers after every FM tune"
+msgstr "  bk hold 73 4692   bk hold off   ベンチテスト: 毎FM同調後にレジスタ4つまで"
+
+#: src/term/cmd.rs:3101
+#, fuzzy
+msgid "  meter on       meter        bench test: RX audio levels 50 Hz-12.5 kHz at 48 kHz"
+msgstr "  meter on       meter        ベンチテスト: RX音声レベル 50 Hz-12.5 kHz、48 kHz"
+
+#: src/term/cmd.rs:3102
+#, fuzzy
+msgid "  acars feed [N]         the ACARS list: N sample messages heard now; acars clear; acars"
+msgstr "  acars feed [N]         ACARS一覧: 今受信したNサンプルメッセージ; acars clear; acars"
+
+#: src/term/cmd.rs:3107
+#, fuzzy
+msgid "  synthfsk 3000 4 2400 1290 10 40 70 100   bench test while keyed: 4FSK from tone 1's gain"
+msgstr "  synthfsk 3000 4 2400 1290 10 40 70 100   送信中のベンチテスト: トーン1のゲインで4FSK"
+
+#: src/term/cmd.rs:3108
+#, fuzzy
+msgid "  fsk rx 2400 [nocrc]    bench test: the BK4829's FSK modem on the active slot; fsk, fsk off"
+msgstr "  fsk rx 2400 [nocrc]    ベンチテスト: アクティブスロットでBK4829のFSKモデム; fsk、fsk off"
+
+#: src/term/cmd.rs:3109
+#, fuzzy
+msgid "  fsk tx 2400 20         20 test frames at the next PTT key-up (Dry TX only; ffsk1800 ...)"
+msgstr "  fsk tx 2400 20         次のPTTキーダウンでテストフレーム20個 (Dry TXのみ; ffsk1800 ...)"
+
+#: src/term/cmd.rs:3114
+#, fuzzy
+msgid "  The radio's own logic may rewrite a register you set (a tune, Battery Save)."
+msgstr "  本機自身の処理が設定したレジスタを書き換えることがあります (同調、バッテリーセーブ)。"
+
+#: src/term/cmd.rs:3120
+#, fuzzy
+msgid "Bench commands: mem mem32 gpio bk si bt rx mic txtest fsk, gps query|nmea|standby:"
+msgstr "benchコマンド: mem mem32 gpio bk si bt rx mic txtest fsk、gps query|nmea|standby:"
+
+#: src/term/cmd.rs:3121
+#, fuzzy
+msgid "  not in this build; a bench build (bring-up, tx-bench) has them."
+msgstr "  このビルドにはありません; benchビルド (bring-up、tx-bench) にあります。"
+
+#: src/term/cmd.rs:3130
+#, fuzzy
+msgid "slot A|B|C [vfo] [FREQ] [MODE] [POWER] [tone T] [offset N] [split TX] [sql N] [step S] [active]"
+msgstr "slot A|B|C [vfo] [FREQ] [MODE] [POWER] [tone T] [offset N] [split TX] [sql N] [step S] [active]"
+
+#: src/term/cmd.rs:3155
+#, fuzzy
+msgid "offset: off, or MHz with a sign, e.g. -0.6"
+msgstr "offset: off、または符号付きMHz、例 -0.6"
+
+#: src/term/cmd.rs:3158
+#, fuzzy
+msgid "sql: 0 to 9"
+msgstr "sql: 0～9"
+
+#: src/term/cmd.rs:3164
+#, fuzzy
+msgid "step: one of the radio's steps, e.g. 12.5kHz"
+msgstr "step: 本機のステップの1つ、例 12.5kHz"
+
+#: src/term/cmd.rs:3167
+#, fuzzy
+msgid "split: the TX frequency in MHz"
+msgstr "split: TX周波数 (MHz)"
+
+#: src/term/line.rs:508
+msgid ""
+"Paste satellites: a TLE (name, line 1, line 2) or OMM CSV lines. One with a catalogue number\r\n"
+"held gets the new elements; another is added. It ends at \"end\" or Ctrl-D; Ctrl-C stops.\r\n"
+"\r\n"
+msgstr ""
+
+#: src/term/line.rs:510
+msgid ""
+"Load: send the dump now. A bad line is skipped and named. It ends at \"end\" or Ctrl-D;\r\n"
+"Ctrl-C stops. Use XON/XOFF flow control, or a short delay per line.\r\n"
+"\r\n"
+msgstr ""
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:21
+#, fuzzy
+msgid "Headsets and speakers: search, connect, volume."
+msgstr "ヘッドセットとスピーカー: 検索、接続、音量。"
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:28
+#, fuzzy
+msgid "The Bluetooth module on or off (also 0 9 2 1)."
+msgstr "Bluetoothモジュールのオン/オフ (0 9 2 1も)。"
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:29
+#, fuzzy
+msgid "Search, then Push on a device to connect."
+msgstr "検索し、機器でPushを押して接続。"
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:30
+#, fuzzy
+msgid "Devices connected before: connect or forget."
+msgstr "以前接続した機器: 接続か削除。"
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:31
+#, fuzzy
+msgid "Drop the connected headset or speaker."
+msgstr "接続中のヘッドセットかスピーカーを切断。"
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:32
+#, fuzzy
+msgid "The headset's level: 1 to 5."
+msgstr "ヘッドセットの音量: 1～5。"
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:33
+#, fuzzy
+msgid "The headset mic's level: 1 to 6."
+msgstr "ヘッドセットマイクのレベル: 1～6。"
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:34
+#, fuzzy
+msgid "One at a time: a phone or PC app, or a headset or speaker."
+msgstr "一度に1つ: スマホかPCアプリ、またはヘッドセットかスピーカー。"
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:35
+#, fuzzy
+msgid "On: a connected headset's PTT button transmits."
+msgstr "オン: 接続したヘッドセットのPTTボタンで送信。"

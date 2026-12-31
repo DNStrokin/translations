@@ -1,0 +1,23 @@
+name: Review a language
+description: I'm a native speaker and can review a language's texts.
+labels: [reviewer]
+body:
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      placeholder: e.g. Dutch
+    validations:
+      required: true
+  - type: textarea
+    id: about
+    attributes:
+      label: About you
+      description: Do you use Ferrite? Which radio? Anything else you'd like us to know.
+  - type: checkboxes
+    id: cla
+    attributes:
+      label: Contributor agreement
+      options:
+        - label: I've read the contributor agreement (https://github.com/FerriteFW/ferrite/blob/main/CLA.md) and agree to it for my translations.
+          required: true

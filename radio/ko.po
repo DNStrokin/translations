@@ -1,0 +1,4149 @@
+# Ferrite radio texts: Korean.
+# Drafts are marked fuzzy until a native speaker reviews them.
+msgid ""
+msgstr ""
+"Project-Id-Version: Ferrite radio\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Max-Bytes: 255\n"
+
+#: src/aprs.rs:936
+#, fuzzy
+msgid "slot C restored"
+msgstr "슬롯 C 복원됨"
+
+#: src/aprs.rs:1201
+#, fuzzy
+msgid "restored"
+msgstr "복원됨"
+
+#: src/link.rs:1319
+#, fuzzy
+msgid "receive-only build: no transmit"
+msgstr "수신 전용 빌드: 송신 불가"
+
+#: src/link.rs:1323
+#, fuzzy
+msgid "KISS on: one engine at a time"
+msgstr "KISS 켜짐: 엔진은 한 번에 하나"
+
+#: src/link.rs:1326
+#, fuzzy
+msgid "Hybrid mode off: subscribe to frames first"
+msgstr "하이브리드 모드 꺼짐: 먼저 프레임 구독"
+
+#: src/link.rs:1331
+#, fuzzy
+msgid "Low Power Mode: nothing is sent"
+msgstr "저전력 모드: 아무것도 보내지 않음"
+
+#: src/link.rs:2209
+#, fuzzy
+msgid "name: printable ASCII only"
+msgstr "이름: 인쇄 가능한 ASCII만"
+
+#: src/link.rs:2212
+#, fuzzy
+msgid "zone: no such zone"
+msgstr "존: 해당 존 없음"
+
+#: src/link.rs:2222
+#, fuzzy
+msgid "mode or step out of range"
+msgstr "모드 또는 스텝이 범위 밖"
+
+#: src/link.rs:2245
+#, fuzzy
+msgid "position: latitude -90 to 90, longitude -180 to 180"
+msgstr "위치: 위도 -90~90, 경도 -180~180"
+
+#: src/link.rs:2269
+#, fuzzy
+msgid "name: 1 to 16 printable characters"
+msgstr "이름: 인쇄 가능 문자 1~16자"
+
+#: src/link.rs:2271
+#, fuzzy
+msgid "resume out of range"
+msgstr "재개 값이 범위 밖"
+
+#: src/link.rs:2275
+#, fuzzy
+msgid "priority channel out of range"
+msgstr "우선 채널이 범위 밖"
+
+#: src/link.rs:2297
+#, fuzzy
+msgid "start and end: 18 to 1300 MHz, end above start"
+msgstr "시작과 끝: 18~1300 MHz, 끝은 시작보다 위"
+
+#: src/link.rs:2300
+#, fuzzy
+msgid "step or mode out of range"
+msgstr "스텝 또는 모드가 범위 밖"
+
+#: src/link.rs:2316
+#, fuzzy
+msgid "callsign: capitals, digits and -, 3 to 9"
+msgstr "호출부호: 대문자, 숫자, -, 3~9자"
+
+#: src/link.rs:2330
+#, fuzzy
+msgid "1016 contacts"
+msgstr "연락처 1016개"
+
+#: src/link/lists.rs:201
+#, fuzzy
+msgid "quick message: up to 67 printable characters, no | ~ {"
+msgstr "빠른 메시지: 인쇄 가능 문자 67자까지, | ~ { 불가"
+
+#: src/link/lists.rs:222
+#, fuzzy
+msgid "source: 0 marked, 1 APRS, 2 link, 3 grid"
+msgstr "소스: 0 표시, 1 APRS, 2 링크, 3 그리드"
+
+#: src/link/lists.rs:225
+#, fuzzy
+msgid "2032 waypoints"
+msgstr "웨이포인트 2032개"
+
+#: src/link/lists.rs:240
+#, fuzzy
+msgid "symbols: 1 to 16 of 0-9 A-D * #"
+msgstr "기호: 0-9 A-D * # 중 1~16개"
+
+#: src/link/lists.rs:241
+#, fuzzy
+msgid "name: up to 10 printable characters"
+msgstr "이름: 인쇄 가능 문자 10자까지"
+
+#: src/link/lists.rs:267
+#, fuzzy
+msgid "capcode: named already"
+msgstr "캡코드: 이미 이름 있음"
+
+#: src/link/lists.rs:283
+#, fuzzy
+msgid "48 skipped frequencies at most"
+msgstr "건너뛸 주파수 최대 48개"
+
+#: src/link/lists.rs:287
+#, fuzzy
+msgid "skip: within the range's start and end"
+msgstr "건너뛰기: 범위의 시작과 끝 사이"
+
+#: src/link/lists.rs:290
+#, fuzzy
+msgid "skip: each frequency once"
+msgstr "건너뛰기: 주파수마다 한 번"
+
+#: src/link/scope.rs:79
+#, fuzzy
+msgid "the scope is on the other port"
+msgstr "스코프가 다른 포트에서 사용 중"
+
+#: src/link/scope.rs:82
+#, fuzzy
+msgid "transmitting: no scope while keyed"
+msgstr "송신 중: 스코프 불가"
+
+#: src/link/scope.rs:85
+#, fuzzy
+msgid "channel-only mode: no scope (PIN-5)"
+msgstr "채널 전용 모드: 스코프 불가 (PIN-5)"
+
+#: src/link/scope.rs:90
+#, fuzzy
+msgid "Low Power Mode: no scope (PWR-24.4)"
+msgstr "저전력 모드: 스코프 불가 (PWR-24.4)"
+
+#: src/link/scope.rs:93
+#, fuzzy
+msgid "a scan is running: stop the scan first"
+msgstr "스캔 중: 먼저 스캔 중지"
+
+#: src/link/scope.rs:96
+#, fuzzy
+msgid "another mode has the receiver: leave it first"
+msgstr "다른 모드가 수신기 사용 중: 먼저 종료"
+
+#: src/link/scope.rs:100
+#, fuzzy
+msgid "the radio is in a menu: home first"
+msgstr "메뉴 표시 중: 먼저 홈으로"
+
+#: src/link/scope.rs:103
+#, fuzzy
+msgid "centre: 18-630 or 756-1300 MHz"
+msgstr "중심: 18-630 또는 756-1300 MHz"
+
+#: src/link/scope.rs:108
+#, fuzzy
+msgid "step: a tuning step from 5 kHz"
+msgstr "스텝: 5 kHz 이상의 튜닝 스텝"
+
+#: src/link/scope.rs:112
+#, fuzzy
+msgid "bars: 30, 60, 120 or 240"
+msgstr "막대: 30, 60, 120 또는 240"
+
+#: src/link/scope.rs:140
+#, fuzzy
+msgid "opened over the link"
+msgstr "링크로 열림"
+
+#: src/link/sub.rs:180
+#, fuzzy
+msgid "Hybrid mode is on the other port"
+msgstr "하이브리드 모드가 다른 포트에서 사용 중"
+
+#: src/link/sub.rs:724
+#, fuzzy
+msgid "No callsign: MENU 0 8 6 1"
+msgstr "호출부호 없음: MENU 0 8 6 1"
+
+#: src/link/sub.rs:727
+#, fuzzy
+msgid "Callsign over 6: APRS can't carry it"
+msgstr "호출부호 6자 초과: APRS로 보낼 수 없음"
+
+#: src/link/sub.rs:734
+#, fuzzy
+msgid "to: 1-9 capitals, digits and -"
+msgstr "수신자: 대문자, 숫자, - 1-9자"
+
+#: src/link/sub.rs:737
+#, fuzzy
+msgid "message: 1-67 printable characters, no | ~ {"
+msgstr "메시지: 인쇄 가능 문자 1-67자, | ~ { 불가"
+
+#: src/link/sub.rs:854
+#, fuzzy
+msgid "custom path: one or two entries like WIDE2-2"
+msgstr "사용자 경로: WIDE2-2 같은 항목 1~2개"
+
+#: src/link/sub.rs:867
+#, fuzzy
+msgid "message sound or symbol out of range"
+msgstr "메시지 소리 또는 기호가 범위 밖"
+
+#: src/link/sub.rs:870
+#, fuzzy
+msgid "TX delay: 10-100 (in 10 ms); Deviation: 0-2"
+msgstr "TX 지연: 10-100 (10 ms 단위); 편이: 0-2"
+
+#: src/link/sub.rs:873
+#, fuzzy
+msgid "comment: up to 40 characters"
+msgstr "코멘트: 40자까지"
+
+#: src/link/sub.rs:876
+#, fuzzy
+msgid "ambiguity, Mic-E or telemetry out of range"
+msgstr "모호성, Mic-E 또는 텔레메트리가 범위 밖"
+
+#: src/link/sub.rs:887
+#, fuzzy
+msgid "smart beaconing: preset 0-3; each value in range, the slow speed under the fast"
+msgstr "스마트 비컨: 프리셋 0-3; 각 값은 범위 안, 저속은 고속 미만"
+
+#: src/link/sub.rs:895
+#, fuzzy
+msgid "message retries: 0-4"
+msgstr "메시지 재시도: 0-4"
+
+#: src/link/sub.rs:901
+#, fuzzy
+msgid "text rate: 0-3 (all, every 2nd, 4th or 8th)"
+msgstr "텍스트 빈도: 0-3 (매번, 2번째, 4번째, 8번째마다)"
+
+#: src/link/sub.rs:914
+#, fuzzy
+msgid "auto reply: on/off and a delay of 0-3"
+msgstr "자동 응답: 켬/끔과 지연 0-3"
+
+#: src/link/sub.rs:917
+#, fuzzy
+msgid "auto reply to: capitals, digits, - and *, up to 9"
+msgstr "자동 응답 대상: 대문자, 숫자, -, *, 9자까지"
+
+#: src/link/sub.rs:920
+#, fuzzy
+msgid "auto reply: up to 45 printable characters"
+msgstr "자동 응답: 인쇄 가능 문자 45자까지"
+
+#: src/link/sub.rs:932
+#, fuzzy
+msgid "frequency: APRS takes 64-300 or 430-440 MHz"
+msgstr "주파수: APRS는 64-300 또는 430-440 MHz"
+
+#: src/link/sub.rs:939
+#, fuzzy
+msgid "beacon mode out of range"
+msgstr "비컨 모드가 범위 밖"
+
+#: src/link/sub.rs:942
+#, fuzzy
+msgid "power or beacon after voice out of range"
+msgstr "출력 또는 음성 후 비컨이 범위 밖"
+
+#: src/link/sub.rs:945
+#, fuzzy
+msgid "path: none, WIDE1-1, WIDE1-1,WIDE2-1, APRSAT, ARISS, or custom once set"
+msgstr "경로: 없음, WIDE1-1, WIDE1-1,WIDE2-1, APRSAT, ARISS, 설정 후 사용자 경로"
+
+#: src/link/sub.rs:948
+#, fuzzy
+msgid "digipeater out of range"
+msgstr "디지피터가 범위 밖"
+
+#: src/link/sub.rs:951
+#, fuzzy
+msgid "SSID: 0-15"
+msgstr "SSID: 0-15"
+
+#: src/link/sub.rs:954
+#, fuzzy
+msgid "FX.25: 0 (off), 16, 32 or 64 check bytes"
+msgstr "FX.25: 0 (끔), 16, 32 또는 64 검사 바이트"
+
+#: src/local.rs:213
+#, fuzzy
+msgid "no position"
+msgstr "위치 없음"
+
+#: src/local.rs:215
+#, fuzzy
+msgid "no channels in range"
+msgstr "범위 안에 채널 없음"
+
+#: src/screens/advanced.rs:46
+#, fuzzy
+msgid "Watch, resume, priority, ranges, skips."
+msgstr "워치, 재개, 우선, 범위, 건너뛰기."
+
+#: src/screens/advanced.rs:47
+#, fuzzy
+msgid "Browse channels and zones, add a repeater."
+msgstr "채널과 존 보기, 중계기 추가."
+
+#: src/screens/advanced.rs:48
+#, fuzzy
+msgid "FM, scope, counter, HF, crossband, tones, ACARS."
+msgstr "FM, 스코프, 카운터, HF, 크로스밴드, 톤, ACARS."
+
+#: src/screens/advanced.rs:49
+#, fuzzy
+msgid "Event log, pagers, DTMF, weather alerts."
+msgstr "이벤트 로그, 페이저, DTMF, 기상 경보."
+
+#: src/screens/advanced.rs:50
+#, fuzzy
+msgid "Heard, messages, beacons, your station."
+msgstr "수신국, 메시지, 비컨, 내 국."
+
+#: src/screens/advanced.rs:51
+#, fuzzy
+msgid "GPS, position, units, time zone, clock."
+msgstr "GPS, 위치, 단위, 시간대, 시계."
+
+#: src/screens/advanced.rs:52
+#, fuzzy
+msgid "Theme, layout, backlight, sounds, power."
+msgstr "테마, 레이아웃, 백라이트, 소리, 전원."
+
+#: src/screens/advanced.rs:53
+#, fuzzy
+msgid "Timeout, VOX, mic gain, DTMF, callsign, ID."
+msgstr "타임아웃, VOX, 마이크 게인, DTMF, 호출부호, ID."
+
+#: src/screens/advanced.rs:54
+#, fuzzy
+msgid "Keys, links, PIN, region, receiver, reset."
+msgstr "키, 링크, PIN, 지역, 수신기, 초기화."
+
+#: src/screens/autoreply.rs:108
+#, fuzzy
+msgid "On, but no message yet: nothing is sent."
+msgstr "켜짐, 하지만 메시지 없음: 아무것도 안 보냄."
+
+#: src/screens/autoreply.rs:110
+#, fuzzy
+msgid "One reply per station, then none for 30 min."
+msgstr "국마다 한 번 응답, 이후 30분간 없음."
+
+#: src/screens/browse.rs:49
+#, fuzzy
+msgid "Its settings, in place on the active slot"
+msgstr "설정을 활성 슬롯에서 바로"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/browse.rs:49
+#, fuzzy
+msgctxt "rm08"
+msgid "Its settings, on the active slot"
+msgstr "설정을 활성 슬롯에서"
+
+#: src/screens/browse.rs:50
+#, fuzzy
+msgid "Up to 16 characters"
+msgstr "16자까지"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/browse.rs:50
+#, fuzzy
+msgctxt "rm08"
+msgid "Up to 16 letters"
+msgstr "16자까지"
+
+#: src/screens/browse.rs:51
+#, fuzzy
+msgid "To another zone, or none"
+msgstr "다른 존으로, 또는 없음"
+
+#: src/screens/browse.rs:52
+#, fuzzy
+msgid "Changes its place in its zone"
+msgstr "존 안의 위치 변경"
+
+#: src/screens/browse.rs:53
+#, fuzzy
+msgid "The active slot goes to this channel"
+msgstr "활성 슬롯이 이 채널로 이동"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/browse.rs:53
+#, fuzzy
+msgctxt "rm08"
+msgid "The active slot goes to it"
+msgstr "활성 슬롯이 여기로 이동"
+
+#: src/screens/browse.rs:54
+#, fuzzy
+msgid "Left out of every scan"
+msgstr "모든 스캔에서 제외"
+
+#: src/screens/browse.rs:55
+#, fuzzy
+msgid "Out of the lists; still there by number"
+msgstr "목록에서 제외; 번호로는 사용 가능"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/browse.rs:55
+#, fuzzy
+msgctxt "rm08"
+msgid "Out of lists; kept by number"
+msgstr "목록에서 제외; 번호로 유지"
+
+#: src/screens/browse.rs:56
+#, fuzzy
+msgid "Asks first"
+msgstr "먼저 확인함"
+
+#: src/screens/browse.rs:332
+#, fuzzy
+msgid "back in scans"
+msgstr "스캔에 다시 포함"
+
+#: src/screens/browse.rs:332
+#, fuzzy
+msgid "skipped in scans"
+msgstr "스캔에서 건너뜀"
+
+#: src/screens/browse.rs:339
+#, fuzzy
+msgid "hidden in lists"
+msgstr "목록에서 숨김"
+
+#: src/screens/browse.rs:339
+#, fuzzy
+msgid "shown in lists"
+msgstr "목록에 표시"
+
+#: src/screens/browse.rs:354
+#, fuzzy
+msgid "256 channels at most"
+msgstr "채널 최대 256개"
+
+#: src/screens/browse.rs:455
+#, fuzzy
+msgid "pick A or B"
+msgstr "A 또는 B 선택"
+
+#: src/ui/rm08/browse.rs:170
+#, fuzzy
+msgid "A zone's channels, by number"
+msgstr "존의 채널, 번호순"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/browse.rs:170
+#, fuzzy
+msgctxt "rm08"
+msgid "A zone's channels in order"
+msgstr "존의 채널, 순서대로"
+
+#: src/ui/rm08/browse.rs:172
+#, fuzzy
+msgid "Every channel, zoned or not"
+msgstr "모든 채널, 존 유무 무관"
+
+#: src/ui/rm08/browse.rs:173
+#, fuzzy
+msgid "Channels heard lately, from the event log"
+msgstr "최근 들은 채널, 이벤트 로그에서"
+
+#: src/ui/rm08/browse.rs:174
+#, fuzzy
+msgid "Channels with a position, nearest first"
+msgstr "위치 있는 채널, 가까운 순"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/browse.rs:174
+#, fuzzy
+msgctxt "rm08"
+msgid "Channels with a place, nearest first"
+msgstr "장소 있는 채널, 가까운 순"
+
+#: src/ui/rm08/browse.rs:175
+#, fuzzy
+msgid "Saved FM stations: the FM screen's OK"
+msgstr "저장된 FM 방송국: FM 화면의 OK"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/browse.rs:175
+#, fuzzy
+msgctxt "rm08"
+msgid "FM stations saved with Push or MENU on the FM screen"
+msgstr "FM 화면에서 Push나 MENU로 저장한 FM 방송국"
+
+#: src/ui/rm08/browse.rs:176
+#, fuzzy
+msgid "Every channel on this band"
+msgstr "이 밴드의 모든 채널"
+
+#: src/ui/rm08/browse.rs:196
+#, fuzzy
+msgid "Knob picks the zone; OK moves it"
+msgstr "다이얼로 존 선택; OK로 이동"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/browse.rs:196
+#, fuzzy
+msgctxt "rm08"
+msgid "Knob picks the zone; Push or MENU moves it"
+msgstr "다이얼로 존 선택; Push나 MENU로 이동"
+
+#: src/ui/rm08/browse.rs:197
+#, fuzzy
+msgid "Knob steps 1, left and right 10; OK sets it"
+msgstr "다이얼 1씩, 좌우 10씩; OK로 설정"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/browse.rs:197
+#, fuzzy
+msgctxt "rm08"
+msgid "Knob steps 1, BAND 10 up; Push or MENU sets it"
+msgstr "다이얼 1씩, BAND 10 위로; Push나 MENU로 설정"
+
+#: src/screens/confirm.rs:83
+#, fuzzy
+msgid "Every setting and the PIN, channels, zones, range presets, the home channel, messages, the event log, waypoints. Setup runs again."
+msgstr "모든 설정과 PIN, 채널, 존, 범위 프리셋, 홈 채널, 메시지, 이벤트 로그, 웨이포인트. 설정 마법사가 다시 실행됩니다."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/confirm.rs:83
+#, fuzzy
+msgctxt "rm08"
+msgid "Settings, PIN, channels, zones, ranges, messages, event log, home channel, waypoints. Setup runs again."
+msgstr "설정, PIN, 채널, 존, 범위, 메시지, 이벤트 로그, 홈 채널, 웨이포인트. 설정 마법사 재실행."
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/confirm.rs:83
+#, fuzzy
+msgctxt "xl"
+msgid "Every setting and the PIN, channels, zones, ranges, home channel, messages, event log, waypoints. Setup runs again."
+msgstr "모든 설정과 PIN, 채널, 존, 범위, 홈 채널, 메시지, 이벤트 로그, 웨이포인트. 설정 마법사 재실행."
+
+#: src/screens/confirm.rs:84
+#, fuzzy
+msgid "Calibration, the SSB patch, the bootloader."
+msgstr "교정값, SSB 패치, 부트로더."
+
+#: src/screens/confirm.rs:87
+#, fuzzy
+msgid "Every other channel, and the zone it was in."
+msgstr "다른 모든 채널과 그 채널의 존."
+
+#: src/screens/confirm.rs:88
+#, fuzzy
+msgid "Its channels: they move to no zone and stay in All."
+msgstr "소속 채널: 존 없음으로 옮겨지고 All에 남음."
+
+#: src/screens/confirm.rs:89
+#, fuzzy
+msgid "Its skipped frequencies too."
+msgstr "건너뛴 주파수도."
+
+#: src/screens/confirm.rs:89
+#, fuzzy
+msgid "Every other range preset, and the channels."
+msgstr "다른 모든 범위 프리셋과 채널."
+
+#: src/screens/confirm.rs:90
+#, fuzzy
+msgid "The channels and frequencies themselves, and the range presets."
+msgstr "채널과 주파수 자체, 범위 프리셋."
+
+#: src/screens/confirm.rs:91
+#, fuzzy
+msgid "The HF VFOs and your channels."
+msgstr "HF VFO와 내 채널."
+
+#: src/screens/confirm.rs:92
+#, fuzzy
+msgid "The RX tone is already set. BACK leaves TX as it is."
+msgstr "RX 톤은 이미 설정됨. BACK은 TX를 그대로 둠."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/confirm.rs:92
+#, fuzzy
+msgctxt "rm08"
+msgid "The RX tone is already set. EXIT leaves TX as it is."
+msgstr "RX 톤은 이미 설정됨. EXIT는 TX를 그대로 둠."
+
+#: src/screens/confirm.rs:95
+#, fuzzy
+msgid "Ferrite's record of it. It changed since Ferrite first read it: another firmware may have written it."
+msgstr "Ferrite의 기록. Ferrite가 처음 읽은 뒤 바뀜: 다른 펌웨어가 썼을 수 있음."
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/confirm.rs:95
+#, fuzzy
+msgctxt "xl"
+msgid "Ferrite's record of it: another firmware may have changed it since."
+msgstr "Ferrite의 기록: 이후 다른 펌웨어가 바꿨을 수 있음."
+
+#: src/screens/confirm.rs:96
+#, fuzzy
+msgid "The calibration, read only. Each value is checked first: it is used only if all of them pass."
+msgstr "교정값, 읽기 전용. 각 값을 먼저 검사: 모두 통과해야만 사용."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/confirm.rs:96
+#, fuzzy
+msgctxt "rm08"
+msgid "The calibration, read only, used only if all checks pass."
+msgstr "교정값, 읽기 전용, 모든 검사 통과 시에만 사용."
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/confirm.rs:96
+#, fuzzy
+msgctxt "xl"
+msgid "The calibration, read only, used only if every value passes its check."
+msgstr "교정값, 읽기 전용, 모든 값이 검사를 통과해야만 사용."
+
+#: src/screens/confirm.rs:101
+#, fuzzy
+msgid "The VFO's frequency and settings: the channel's take their place."
+msgstr "VFO의 주파수와 설정: 채널 값으로 바뀜."
+
+#: src/screens/confirm.rs:102
+#, fuzzy
+msgid "The channel, untouched: V/M goes back to it."
+msgstr "채널은 그대로: V/M으로 돌아감."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/confirm.rs:102
+#, fuzzy
+msgctxt "rm08"
+msgid "The channel; V/M: back to it."
+msgstr "채널은 그대로; V/M: 복귀."
+
+#: src/screens/confirm.rs:172
+#, fuzzy
+msgid "cleared"
+msgstr "지워짐"
+
+#: src/screens/confirm.rs:212
+#, fuzzy
+msgid "in the channel"
+msgstr "채널 안"
+
+#: src/screens/contacts.rs:294
+#, fuzzy
+msgid "none selected"
+msgstr "선택 없음"
+
+#: src/screens/contacts.rs:305
+#, fuzzy
+msgid "deleted"
+msgstr "삭제됨"
+
+#: src/screens/contacts.rs:305
+#, fuzzy
+msgid "not deleted"
+msgstr "삭제 안 됨"
+
+#: src/screens/contacts.rs:307
+#, fuzzy
+msgid "nothing selected"
+msgstr "선택된 것 없음"
+
+#: src/screens/contacts.rs:331
+#, fuzzy
+msgid "like VE3KPW-9"
+msgstr "예: VE3KPW-9"
+
+#: src/screens/contacts.rs:342
+#, fuzzy
+msgid "delete one first"
+msgstr "먼저 하나 삭제"
+
+#: src/screens/dtmf.rs:55
+#, fuzzy
+msgid "type digits first"
+msgstr "먼저 숫자 입력"
+
+#: src/screens/dtmf.rs:76
+#, fuzzy
+msgid "all 16 are used"
+msgstr "16개 모두 사용 중"
+
+#: src/screens/dtmf.rs:182
+#, fuzzy
+msgid "OK opens one; # names it; * clears it."
+msgstr "OK로 열기; #로 이름; *로 지우기."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/dtmf.rs:182
+#, fuzzy
+msgctxt "rm08"
+msgid "Push: open, # name, * clear"
+msgstr "Push: 열기, # 이름, * 지우기"
+
+#: src/screens/dtmf.rs:218
+#, fuzzy
+msgid "Hold 1-4 for A-D. Hold MENU keeps it as a memory."
+msgstr "1-4 길게: A-D. MENU 길게: 메모리로 저장."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/dtmf.rs:218
+#, fuzzy
+msgctxt "rm08"
+msgid "Hold 1-4 for A-D. Hold Push or MENU: save it."
+msgstr "1-4 길게: A-D. Push나 MENU 길게: 저장."
+
+#: src/screens/entry.rs:569
+#, fuzzy
+msgid "0.15 to 64 MHz"
+msgstr "0.15~64 MHz"
+
+#: src/screens/entry.rs:590
+#, fuzzy
+msgid "10 kHz to 100 MHz"
+msgstr "10 kHz~100 MHz"
+
+#: src/screens/entry.rs:752
+#, fuzzy
+msgid "The point comes after 3 digits; * types it, * again enters (52*525*)."
+msgstr "소수점은 3자리 뒤; *로 입력, *를 다시 누르면 확정 (52*525*)."
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/entry.rs:752
+#, fuzzy
+msgctxt "xl"
+msgid "The point comes by itself; * types it, * again enters."
+msgstr "소수점은 자동; *로 입력, *를 다시 누르면 확정."
+
+#: src/screens/entry.rs:753
+#, fuzzy
+msgid "Type the channel number, then OK."
+msgstr "채널 번호 입력 후 OK."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/entry.rs:753
+#, fuzzy
+msgctxt "rm08"
+msgid "Type the channel number, then Push or MENU."
+msgstr "채널 번호 입력 후 Push나 MENU."
+
+#: src/screens/entry.rs:754
+#, fuzzy
+msgid "The repeater offset in MHz: 7*6 is 7.6. Up makes it +, Down -; OK keeps it."
+msgstr "중계기 오프셋 (MHz): 7*6은 7.6. Up은 +, Down은 -; OK로 유지."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/entry.rs:754
+#, fuzzy
+msgctxt "rm08"
+msgid "The repeater offset in MHz: 7*6 is 7.6. Up makes it +, Down -; Push or MENU keeps it."
+msgstr "중계기 오프셋 (MHz): 7*6은 7.6. Up은 +, Down은 -; Push나 MENU로 유지."
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/entry.rs:754
+#, fuzzy
+msgctxt "xl"
+msgid "In MHz: 7*6 is 7.6. Up makes it +, Down -; OK keeps it."
+msgstr "MHz: 7*6은 7.6. Up은 +, Down은 -; OK로 유지."
+
+#: src/screens/entry.rs:755
+#, fuzzy
+msgid "Transmit here whatever RX is on. OK or * keeps it; BACK keeps the old shift."
+msgstr "RX가 무엇이든 여기서 송신. OK나 *로 유지; BACK은 이전 시프트 유지."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/entry.rs:755
+#, fuzzy
+msgctxt "rm08"
+msgid "Transmit here whatever RX is on. Push, MENU or * keeps it; EXIT keeps the old shift."
+msgstr "RX가 무엇이든 여기서 송신. Push, MENU, *로 유지; EXIT는 이전 시프트 유지."
+
+#: src/screens/entry.rs:756
+#, fuzzy
+msgid "* is the point, then * or OK keeps it. BACK deletes."
+msgstr "*는 소수점, 그다음 *나 OK로 유지. BACK은 삭제."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/entry.rs:756
+#, fuzzy
+msgctxt "rm08"
+msgid "* is the point, then *, Push or MENU keeps it. EXIT deletes."
+msgstr "*는 소수점, 그다음 *, Push, MENU로 유지. EXIT는 삭제."
+
+#: src/screens/fm.rs:12
+#, fuzzy
+msgid "Tuning step: 50, 100 or 200 kHz."
+msgstr "튜닝 스텝: 50, 100 또는 200 kHz."
+
+#: src/screens/fm.rs:13
+#, fuzzy
+msgid "Automatic gain, or a fixed gain."
+msgstr "자동 게인 또는 고정 게인."
+
+#: src/screens/fm.rs:14
+#, fuzzy
+msgid "Slots keep watching; one opening interrupts."
+msgstr "슬롯은 워치 계속; 신호가 오면 중단."
+
+#: src/screens/fm.rs:15
+#, fuzzy
+msgid "End the broadcast after a time."
+msgstr "일정 시간 뒤 방송 종료."
+
+#: src/screens/gps.rs:110
+#, fuzzy
+msgid "here"
+msgstr "여기"
+
+#: src/screens/gps.rs:114
+#, fuzzy
+msgid "can't mark here"
+msgstr "여기는 표시 불가"
+
+#: src/screens/groups.rs:86
+#, fuzzy
+msgid "Plain log on the cable at power on."
+msgstr "전원 켤 때 케이블로 일반 로그."
+
+#: src/screens/groups.rs:153
+#, fuzzy
+msgid "Which slots are heard besides the active one."
+msgstr "활성 슬롯 외에 들을 슬롯."
+
+#: src/screens/groups.rs:154
+#, fuzzy
+msgid "When a stopped scan moves on."
+msgstr "멈춘 스캔이 다시 진행할 때."
+
+#: src/screens/groups.rs:155
+#, fuzzy
+msgid "Look at the priority channels."
+msgstr "우선 채널 확인."
+
+#: src/screens/groups.rs:156
+#, fuzzy
+msgid "Named ranges to scan."
+msgstr "스캔할 이름 붙은 범위."
+
+#: src/screens/groups.rs:157
+#, fuzzy
+msgid "Frequencies * skipped in this scan."
+msgstr "이 스캔에서 *로 건너뛴 주파수."
+
+#: src/screens/groups.rs:158
+#, fuzzy
+msgid "VHF and UHF at once. Pauses Watch; more battery."
+msgstr "VHF와 UHF 동시. 워치 일시정지; 배터리 소모 증가."
+
+#: src/screens/groups.rs:159
+#, fuzzy
+msgid "Pause time, direction, scan inputs, return to."
+msgstr "정지 시간, 방향, 스캔 대상, 복귀 위치."
+
+#: src/screens/groups.rs:162
+#, fuzzy
+msgid "Zones, all channels, nearby, recent."
+msgstr "존, 모든 채널, 근처, 최근."
+
+#: src/screens/groups.rs:163
+#, fuzzy
+msgid "Frequency, shift, tone, name."
+msgstr "주파수, 시프트, 톤, 이름."
+
+#: src/screens/groups.rs:164
+#, fuzzy
+msgid "Name, scan options, priority channels."
+msgstr "이름, 스캔 옵션, 우선 채널."
+
+#: src/screens/groups.rs:165
+#, fuzzy
+msgid "Name, number or frequency on home."
+msgstr "홈에 이름, 번호 또는 주파수."
+
+#: src/screens/groups.rs:166
+#, fuzzy
+msgid "Channels this near to you, nearest first (GPS or 0 6 9)."
+msgstr "이 거리 안의 채널, 가까운 순 (GPS 또는 0 6 9)."
+
+#: src/screens/groups.rs:167
+#, fuzzy
+msgid "Step, AGC, radio monitor, sleep timer."
+msgstr "스텝, AGC, 라디오 모니터, 슬립 타이머."
+
+#: src/screens/groups.rs:170
+#, fuzzy
+msgid "Bars, step, speed, trigger, waterfall."
+msgstr "막대, 스텝, 속도, 트리거, 워터폴."
+
+#: src/screens/groups.rs:171
+#, fuzzy
+msgid "Find a nearby transmitter's frequency."
+msgstr "근처 송신기의 주파수 찾기."
+
+#: src/screens/groups.rs:172
+#, fuzzy
+msgid "Below 64 MHz. Everything else pauses."
+msgstr "64 MHz 미만. 나머지는 모두 일시정지."
+
+#: src/screens/groups.rs:173
+#, fuzzy
+msgid "Repeat one slot's band on another's."
+msgstr "한 슬롯의 밴드를 다른 슬롯으로 중계."
+
+#: src/screens/groups.rs:174
+#, fuzzy
+msgid "Find the CTCSS or DCS in use."
+msgstr "사용 중인 CTCSS 또는 DCS 찾기."
+
+#: src/screens/groups.rs:175
+#, fuzzy
+msgid "Passes, pointing and Doppler for FM satellites."
+msgstr "FM 위성의 패스, 방향, 도플러."
+
+#: src/screens/groups.rs:176
+#, fuzzy
+msgid "Receive and send pictures."
+msgstr "사진 수신 및 송신."
+
+#: src/screens/groups.rs:177
+#, fuzzy
+msgid "Aircraft data messages (on trial)."
+msgstr "항공기 데이터 메시지 (시험 중)."
+
+#: src/screens/groups.rs:181
+#, fuzzy
+msgid "Every decode and alert."
+msgstr "모든 디코드와 경보."
+
+#: src/screens/groups.rs:182
+#, fuzzy
+msgid "Pager frequency and capcode filter."
+msgstr "페이저 주파수와 캡코드 필터."
+
+#: src/screens/groups.rs:183
+#, fuzzy
+msgid "DTMF digits heard, on the slot's card."
+msgstr "들은 DTMF 숫자, 슬롯 카드에 표시."
+
+#: src/screens/groups.rs:184
+#, fuzzy
+msgid "A 3 s toast for each decode."
+msgstr "디코드마다 3초 알림."
+
+#: src/screens/groups.rs:185
+#, fuzzy
+msgid "SAME and your location codes."
+msgstr "SAME과 지역 코드."
+
+#: src/screens/groups.rs:186
+#, fuzzy
+msgid "A repeater's Morse ID on the card. Uses more battery."
+msgstr "중계기의 모스 ID를 카드에. 배터리 소모 증가."
+
+#: src/screens/groups.rs:187
+#, fuzzy
+msgid "The signal level, big, with its peak and history."
+msgstr "신호 레벨, 크게, 피크와 기록 포함."
+
+#: src/screens/groups.rs:188
+#, fuzzy
+msgid "APRS messages to you: a card over home, or a 3 s toast."
+msgstr "내게 온 APRS 메시지: 홈 위 카드 또는 3초 알림."
+
+#: src/screens/groups.rs:191
+#, fuzzy
+msgid "Stations heard, newest first."
+msgstr "수신국, 최신순."
+
+#: src/screens/groups.rs:192
+#, fuzzy
+msgid "Messages sent to you and by you."
+msgstr "받은 메시지와 보낸 메시지."
+
+#: src/screens/groups.rs:193
+#, fuzzy
+msgid "Off, Tracker (beacons only), On, KISS or Pager."
+msgstr "끔, 트래커 (비컨만), 켬, KISS 또는 페이저."
+
+#: src/screens/groups.rs:194
+#, fuzzy
+msgid "OK types it; # the region's."
+msgstr "OK로 입력; #은 지역 기본값."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:194
+#, fuzzy
+msgctxt "rm08"
+msgid "Push or MENU types it; # the region's."
+msgstr "Push나 MENU로 입력; #은 지역 기본값."
+
+#: src/screens/groups.rs:195
+#, fuzzy
+msgid "SSID, symbol, comment, position."
+msgstr "SSID, 심볼, 코멘트, 위치."
+
+#: src/screens/groups.rs:196
+#, fuzzy
+msgid "When to beacon: manual, timed, smart."
+msgstr "비컨 시점: 수동, 정시, 스마트."
+
+#: src/screens/groups.rs:197
+#, fuzzy
+msgid "Relay others' packets."
+msgstr "다른 국의 패킷 중계."
+
+#: src/screens/groups.rs:199
+#, fuzzy
+msgid "Where 0 5 3's KISS goes: cable or Bluetooth."
+msgstr "0 5 3의 KISS 출력: 케이블 또는 Bluetooth."
+
+#: src/screens/groups.rs:200
+#, fuzzy
+msgid "Path, TX delay and level, FX.25."
+msgstr "경로, TX 지연과 레벨, FX.25."
+
+#: src/screens/groups.rs:203
+#, fuzzy
+msgid "Off, Auto (when needed) or On."
+msgstr "끔, 자동 (필요 시) 또는 켬."
+
+#: src/screens/groups.rs:204
+#, fuzzy
+msgid "Fix, satellites, position, grid."
+msgstr "측위, 위성, 위치, 그리드."
+
+#: src/screens/groups.rs:205
+#, fuzzy
+msgid "Decimal, DDM, DMS or grid square."
+msgstr "10진수, DDM, DMS 또는 그리드 스퀘어."
+
+#: src/screens/groups.rs:206
+#, fuzzy
+msgid "Distance, altitude and speed units."
+msgstr "거리, 고도, 속도 단위."
+
+#: src/screens/groups.rs:207
+#, fuzzy
+msgid "The clock's offset from UTC."
+msgstr "UTC와의 시차."
+
+#: src/screens/groups.rs:208
+#, fuzzy
+msgid "12 or 24 h, from GPS; OK sets it by hand."
+msgstr "12 또는 24시간, GPS 기준; OK로 직접 설정."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:208
+#, fuzzy
+msgctxt "rm08"
+msgid "12 or 24 h, from GPS; Push or MENU sets it by hand."
+msgstr "12 또는 24시간, GPS 기준; Push나 MENU로 직접 설정."
+
+#: src/screens/groups.rs:209
+#, fuzzy
+msgid "Marked places; go to one."
+msgstr "표시한 장소; 하나로 이동."
+
+#: src/screens/groups.rs:210
+#, fuzzy
+msgid "GPS off while receiving, transmitting or both."
+msgstr "수신 중, 송신 중 또는 둘 다 GPS 끔."
+
+#: src/screens/groups.rs:211
+#, fuzzy
+msgid "Used when there is no fix."
+msgstr "측위가 없을 때 사용."
+
+#: src/screens/groups.rs:214
+#, fuzzy
+msgid "Dark, daylight, night red, cyberpunk or colour."
+msgstr "다크, 데이라이트, 나이트 레드, 사이버펑크, 컬러."
+
+#: src/screens/groups.rs:215
+#, fuzzy
+msgid "What home shows."
+msgstr "홈에 표시할 내용."
+
+#: src/screens/groups.rs:216
+#, fuzzy
+msgid "S-meter, power-on message, boot screen, airband 8.33 kHz names."
+msgstr "S미터, 시작 메시지, 부팅 화면, 항공 8.33 kHz 이름."
+
+#: src/screens/groups.rs:217
+#, fuzzy
+msgid "Timeout, brightness, wake, dim."
+msgstr "타임아웃, 밝기, 깨우기, 감광."
+
+#: src/screens/groups.rs:218
+#, fuzzy
+msgid "Key beep, volume, alert tones."
+msgstr "키음, 음량, 경보음."
+
+#: src/screens/groups.rs:219
+#, fuzzy
+msgid "And a flash while the screen is dark."
+msgstr "화면이 꺼진 동안 깜박임도."
+
+#: src/screens/groups.rs:220
+#, fuzzy
+msgid "Battery Save, Low Power Mode."
+msgstr "배터리 절약, 저전력 모드."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:220
+#, fuzzy
+msgctxt "rm08"
+msgid "None here: it runs on its supply."
+msgstr "없음: 외부 전원으로 동작."
+
+#: src/screens/groups.rs:221
+#, fuzzy
+msgid "Off after a time without key or signal."
+msgstr "키나 신호가 없으면 일정 시간 뒤 꺼짐."
+
+#: src/screens/groups.rs:222
+#, fuzzy
+msgid "An idle menu returns home."
+msgstr "방치된 메뉴는 홈으로 복귀."
+
+#: src/screens/groups.rs:225
+#, fuzzy
+msgid "Transmit stops after this; a beep says so."
+msgstr "이 시간 뒤 송신 중지; 비프음으로 알림."
+
+#: src/screens/groups.rs:226
+#, fuzzy
+msgid "Voice-operated transmit."
+msgstr "음성 작동 송신."
+
+#: src/screens/groups.rs:227
+#, fuzzy
+msgid "The radio's mic and a speaker mic, each its own."
+msgstr "본체 마이크와 스피커 마이크, 각각 따로."
+
+#: src/screens/groups.rs:228
+#, fuzzy
+msgid "A short tone as you let go of PTT."
+msgstr "PTT를 놓을 때 짧은 톤."
+
+#: src/screens/groups.rs:229
+#, fuzzy
+msgid "Dialer, memories, timing."
+msgstr "다이얼러, 메모리, 타이밍."
+
+#: src/screens/groups.rs:230
+#, fuzzy
+msgid "Your callsign, and CW ID."
+msgstr "호출부호와 CW ID."
+
+#: src/screens/groups.rs:231
+#, fuzzy
+msgid "For new channels and the VFO."
+msgstr "새 채널과 VFO용."
+
+#: src/screens/groups.rs:232
+#, fuzzy
+msgid "Subtone level, tail, Extend TX, Dry TX, audio filters."
+msgstr "서브톤 레벨, 테일, Extend TX, Dry TX, 오디오 필터."
+
+#: src/screens/groups.rs:235
+#, fuzzy
+msgid "Auto lock, key test, shortcuts, PTT B."
+msgstr "자동 잠금, 키 테스트, 단축키, PTT B."
+
+#: src/screens/groups.rs:236
+#, fuzzy
+msgid "Bluetooth, link status, cable port."
+msgstr "Bluetooth, 링크 상태, 케이블 포트."
+
+#: src/screens/groups.rs:237
+#, fuzzy
+msgid "PIN lock, channel-only mode, PIN."
+msgstr "PIN 잠금, 채널 전용 모드, PIN."
+
+#: src/screens/groups.rs:238
+#, fuzzy
+msgid "Your amateur bands and defaults."
+msgstr "아마추어 밴드와 기본값."
+
+#: src/screens/groups.rs:239
+#, fuzzy
+msgid "Decided by the chip as stock, or in software."
+msgstr "순정처럼 칩이 판단, 또는 소프트웨어로."
+
+#: src/screens/groups.rs:240
+#, fuzzy
+msgid "USB, LSB and CW in HF mode."
+msgstr "HF 모드의 USB, LSB, CW."
+
+#: src/screens/groups.rs:241
+#, fuzzy
+msgid "Run setup again, reset settings."
+msgstr "설정 마법사 재실행, 설정 초기화."
+
+#: src/screens/groups.rs:242
+#, fuzzy
+msgid "Version, identity, checks, battery."
+msgstr "버전, 식별 정보, 검사, 배터리."
+
+#: src/screens/groups.rs:243
+#, fuzzy
+msgid "Squelch, calibration, terminal colour, MCU clock."
+msgstr "스켈치, 교정, 터미널 색상, MCU 클럭."
+
+#: src/screens/groups.rs:253
+#, fuzzy
+msgid "# on home pauses watch this long."
+msgstr "홈에서 #로 워치를 멈추는 시간."
+
+#: src/screens/groups.rs:254
+#, fuzzy
+msgid "Scan up or down."
+msgstr "위 또는 아래로 스캔."
+
+#: src/screens/groups.rs:255
+#, fuzzy
+msgid "Also a channel's TX frequency."
+msgstr "채널의 TX 주파수도."
+
+#: src/screens/groups.rs:256
+#, fuzzy
+msgid "Where a stopped scan returns."
+msgstr "멈춘 스캔의 복귀 위치."
+
+#: src/screens/groups.rs:259
+#, fuzzy
+msgid "Tuning step."
+msgstr "튜닝 스텝."
+
+#: src/screens/groups.rs:260
+#, fuzzy
+msgid "Auto, or a fixed gain: 1 the most, 10 the least."
+msgstr "자동 또는 고정 게인: 1이 최대, 10이 최소."
+
+#: src/screens/groups.rs:261
+#, fuzzy
+msgid "A slot opening interrupts the broadcast."
+msgstr "슬롯에 신호가 오면 방송 중단."
+
+#: src/screens/groups.rs:265
+#, fuzzy
+msgid "Bars across; span is bars x step."
+msgstr "가로 막대 수; 범위는 막대 x 스텝."
+
+#: src/screens/groups.rs:266
+#, fuzzy
+msgid "Distance between bars."
+msgstr "막대 간격."
+
+#: src/screens/groups.rs:267
+#, fuzzy
+msgid "Time on each point."
+msgstr "각 지점의 시간."
+
+#: src/screens/groups.rs:268
+#, fuzzy
+msgid "Over the line: monitor or log."
+msgstr "선을 넘으면: 모니터 또는 기록."
+
+#: src/screens/groups.rs:269
+#, fuzzy
+msgid "History under the scope."
+msgstr "스코프 아래 기록."
+
+#: src/screens/groups.rs:270
+#, fuzzy
+msgid "Sweep around the active slot. Home: hold 1."
+msgstr "활성 슬롯 주변 스윕. 홈: 1 길게."
+
+#: src/screens/groups.rs:273
+#, fuzzy
+msgid "Pages heard, newest first."
+msgstr "들은 페이지, 최신순."
+
+#: src/screens/groups.rs:274
+#, fuzzy
+msgid "Pager mode: takes slot C from APRS."
+msgstr "페이저 모드: APRS에서 슬롯 C를 가져옴."
+
+#: src/screens/groups.rs:275
+#, fuzzy
+msgid "The pager channel, any baud; OK types it."
+msgstr "페이저 채널, 모든 보드; OK로 입력."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:275
+#, fuzzy
+msgctxt "rm08"
+msgid "The pager channel, any baud; Push or MENU types it."
+msgstr "페이저 채널, 모든 보드; Push나 MENU로 입력."
+
+#: src/screens/groups.rs:276
+#, fuzzy
+msgid "Only this capcode: OK types it, # clears it."
+msgstr "이 캡코드만: OK로 입력, #로 지우기."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:276
+#, fuzzy
+msgctxt "rm08"
+msgid "Only this capcode: Push or MENU types it, # clears it."
+msgstr "이 캡코드만: Push나 MENU로 입력, #로 지우기."
+
+#: src/screens/groups.rs:277
+#, fuzzy
+msgid "The channel's baud: ham paging is 1200."
+msgstr "채널의 보드: 아마추어 페이징은 1200."
+
+#: src/screens/groups.rs:278
+#, fuzzy
+msgid "Only pages from capcodes with a name."
+msgstr "이름 있는 캡코드의 페이지만."
+
+#: src/screens/groups.rs:281
+#, fuzzy
+msgid "Decode weather alerts."
+msgstr "기상 경보 디코드."
+
+#: src/screens/groups.rs:282
+#, fuzzy
+msgid "Up to 8 FIPS or CLC codes."
+msgstr "FIPS 또는 CLC 코드 8개까지."
+
+#: src/screens/groups.rs:285
+#, fuzzy
+msgid "0-15 after your callsign."
+msgstr "호출부호 뒤 0-15."
+
+#: src/screens/groups.rs:286
+#, fuzzy
+msgid "Your map symbol."
+msgstr "지도 심볼."
+
+#: src/screens/groups.rs:287
+#, fuzzy
+msgid "Up to 40 characters."
+msgstr "40자까지."
+
+#: src/screens/groups.rs:288
+#, fuzzy
+msgid "GPS, or always the fixed position."
+msgstr "GPS, 또는 항상 고정 위치."
+
+#: src/screens/groups.rs:289
+#, fuzzy
+msgid "Used without GPS."
+msgstr "GPS 없을 때 사용."
+
+#: src/screens/groups.rs:290
+#, fuzzy
+msgid "Digits dropped from your position."
+msgstr "위치에서 생략할 자릿수."
+
+#: src/screens/groups.rs:291
+#, fuzzy
+msgid "Short beacons with a status."
+msgstr "상태가 담긴 짧은 비컨."
+
+#: src/screens/groups.rs:294
+#, fuzzy
+msgid "Manual, timed or smart."
+msgstr "수동, 정시 또는 스마트."
+
+#: src/screens/groups.rs:295
+#, fuzzy
+msgid "Beacon after you talk."
+msgstr "말한 뒤 비컨."
+
+#: src/screens/groups.rs:296
+#, fuzzy
+msgid "Beacon and message power."
+msgstr "비컨과 메시지 출력."
+
+#: src/screens/groups.rs:297
+#, fuzzy
+msgid "Battery, temperature, power in the comment."
+msgstr "코멘트에 배터리, 온도, 출력."
+
+#: src/screens/groups.rs:298
+#, fuzzy
+msgid "How often timed beacons carry your beacon text."
+msgstr "정시 비컨에 비컨 문구를 넣는 빈도."
+
+#: src/screens/groups.rs:299
+#, fuzzy
+msgid "Walking, cycling, driving or your own speeds. OK opens it."
+msgstr "도보, 자전거, 차량 또는 사용자 속도. OK로 열기."
+
+#: src/screens/groups.rs:303
+#, fuzzy
+msgid "WIDE1-1, and your call if chosen."
+msgstr "WIDE1-1, 선택 시 내 호출부호도."
+
+#: src/screens/groups.rs:304
+#, fuzzy
+msgid "Delay before relaying, 0-5 s."
+msgstr "중계 전 지연, 0-5초."
+
+#: src/screens/groups.rs:307
+#, fuzzy
+msgid "The digipeater path; most use WIDE1-1,WIDE2-1."
+msgstr "디지피터 경로; 대부분 WIDE1-1,WIDE2-1."
+
+#: src/screens/groups.rs:308
+#, fuzzy
+msgid "Your own path, like WIDE2-2: OK types it."
+msgstr "사용자 경로, 예: WIDE2-2: OK로 입력."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:308
+#, fuzzy
+msgctxt "rm08"
+msgid "Your own path, like WIDE2-2: Push or MENU types it."
+msgstr "사용자 경로, 예: WIDE2-2: Push나 MENU로 입력."
+
+#: src/screens/groups.rs:309
+#, fuzzy
+msgid "Carrier before data."
+msgstr "데이터 전 캐리어."
+
+#: src/screens/groups.rs:310
+#, fuzzy
+msgid "How wide your packets swing; power is 0 5 6 3."
+msgstr "패킷 편이 폭; 출력은 0 5 6 3."
+
+#: src/screens/groups.rs:311
+#, fuzzy
+msgid "Error correction on what you send."
+msgstr "보내는 데이터의 오류 정정."
+
+#: src/screens/groups.rs:312
+#, fuzzy
+msgid "Mute packets and pages on the speaker."
+msgstr "스피커에서 패킷과 페이지 음소거."
+
+#: src/screens/groups.rs:313
+#, fuzzy
+msgid "Who gets more time when A or B shares C's VHF chip."
+msgstr "A나 B가 C의 VHF 칩을 공유할 때 우선순위."
+
+#: src/screens/groups.rs:314
+#, fuzzy
+msgid "Logs packets that failed to decode, with a likely sender."
+msgstr "디코드 실패 패킷을 추정 송신자와 함께 기록."
+
+#: src/screens/groups.rs:315
+#, fuzzy
+msgid "Replies while you're away. OK opens it: who, when and what."
+msgstr "부재 중 자동 응답. OK로 열기: 대상, 시점, 내용."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:315
+#, fuzzy
+msgctxt "rm08"
+msgid "Replies while you're away. Push opens it: who, when and what."
+msgstr "부재 중 자동 응답. Push로 열기: 대상, 시점, 내용."
+
+#: src/screens/groups.rs:320
+#, fuzzy
+msgid "The Colour theme's colour: Phosphor green, Amber, Ice, Neon and six more."
+msgstr "컬러 테마의 색: Phosphor green, Amber, Ice, Neon 외 6가지."
+
+#: src/screens/groups.rs:323
+#, fuzzy
+msgid "Bars or dBm."
+msgstr "막대 또는 dBm."
+
+#: src/screens/groups.rs:324
+#, fuzzy
+msgid "Off, callsign or text."
+msgstr "끔, 호출부호 또는 텍스트."
+
+#: src/screens/groups.rs:325
+#, fuzzy
+msgid "Logo, the owner card, or your picture after the logo."
+msgstr "로고, 소유자 카드, 또는 로고 뒤 내 사진."
+
+#: src/screens/groups.rs:326
+#, fuzzy
+msgid "How long your picture shows; any key skips it."
+msgstr "사진 표시 시간; 아무 키나 누르면 건너뜀."
+
+#: src/screens/groups.rs:327
+#, fuzzy
+msgid "8.33 kHz airband as ICAO name 118.010 or frequency 118.008."
+msgstr "8.33 kHz 항공 밴드를 ICAO 이름 118.010 또는 주파수 118.008로."
+
+#: src/screens/groups.rs:330
+#, fuzzy
+msgid "Backlight off after this."
+msgstr "이 시간 뒤 백라이트 끔."
+
+#: src/screens/groups.rs:331
+#, fuzzy
+msgid "1-10; night red keeps its own."
+msgstr "1-10; 나이트 레드는 별도 값."
+
+#: src/screens/groups.rs:332
+#, fuzzy
+msgid "Light up while transmitting."
+msgstr "송신 중 켜짐."
+
+#: src/screens/groups.rs:333
+#, fuzzy
+msgid "What wakes the screen."
+msgstr "화면을 깨우는 조건."
+
+#: src/screens/groups.rs:334
+#, fuzzy
+msgid "Off, with the screen, on key press, always."
+msgstr "끔, 화면과 함께, 키 누를 때, 항상."
+
+#: src/screens/groups.rs:335
+#, fuzzy
+msgid "At the timeout the screen dims instead of going dark."
+msgstr "타임아웃 시 꺼지지 않고 어두워짐."
+
+#: src/screens/groups.rs:336
+#, fuzzy
+msgid "With Dim on: how long dimmed before the screen goes dark."
+msgstr "감광 켜짐 시: 화면이 꺼지기 전 감광 시간."
+
+#: src/screens/groups.rs:339
+#, fuzzy
+msgid "Beep on key presses."
+msgstr "키 누를 때 비프음."
+
+#: src/screens/groups.rs:340
+#, fuzzy
+msgid "Low, mid, high or max."
+msgstr "낮음, 중간, 높음, 최대."
+
+#: src/screens/groups.rs:341
+#, fuzzy
+msgid "Tones for alerts."
+msgstr "경보 톤."
+
+#: src/screens/groups.rs:342
+#, fuzzy
+msgid "A tone on reaching a waypoint."
+msgstr "웨이포인트 도착 시 톤."
+
+#: src/screens/groups.rs:343
+#, fuzzy
+msgid "Sound for a message to you."
+msgstr "내게 온 메시지 소리."
+
+#: src/screens/groups.rs:344
+#, fuzzy
+msgid "How loud the message sound is."
+msgstr "메시지 소리 크기."
+
+#: src/screens/groups.rs:345
+#, fuzzy
+msgid "Tones on your speaker as you key up; never sent."
+msgstr "송신 시작 시 스피커 톤; 송출되지 않음."
+
+#: src/screens/groups.rs:346
+#, fuzzy
+msgid "Talk permit, relative to Beep volume, about 6 dB a step."
+msgstr "통화 허가음, 비프 음량 기준, 단계당 약 6 dB."
+
+#: src/screens/groups.rs:347
+#, fuzzy
+msgid "Off: received FM isn't gated: less pumping, some more hiss."
+msgstr "끔: 수신 FM 게이트 없음: 울렁임 감소, 잡음 약간 증가."
+
+#: src/screens/groups.rs:350
+#, fuzzy
+msgid "Receiver sleep: longer life, slower."
+msgstr "수신기 슬립: 오래 가지만 반응이 느림."
+
+#: src/screens/groups.rs:351
+#, fuzzy
+msgid "One VFO, everything else off. SIDE1+SIDE2 hold: leave."
+msgstr "VFO 하나, 나머지 모두 끔. SIDE1+SIDE2 길게: 종료."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:351
+#, fuzzy
+msgctxt "rm08"
+msgid "One VFO, everything else off. P1+P2 hold: leave."
+msgstr "VFO 하나, 나머지 모두 끔. P1+P2 길게: 종료."
+
+#: src/screens/groups.rs:352
+#, fuzzy
+msgid "Auto turns it on below this battery."
+msgstr "배터리가 이 아래면 자동으로 켜짐."
+
+#: src/screens/groups.rs:355
+#, fuzzy
+msgid "Transmit when you talk."
+msgstr "말하면 송신."
+
+#: src/screens/groups.rs:356
+#, fuzzy
+msgid "Higher needs a louder voice: 1 keys easiest."
+msgstr "높을수록 큰 목소리 필요: 1이 가장 쉽게 작동."
+
+#: src/screens/groups.rs:357
+#, fuzzy
+msgid "Hang time after speech."
+msgstr "말한 뒤 유지 시간."
+
+#: src/screens/groups.rs:361
+#, fuzzy
+msgid "1-12, higher is louder on air (10-12 for quiet mics)."
+msgstr "1-12, 높을수록 송신음 큼 (조용한 마이크는 10-12)."
+
+#: src/screens/groups.rs:362
+#, fuzzy
+msgid "A speaker mic's own gain: 1-12, higher is louder."
+msgstr "스피커 마이크 게인: 1-12, 높을수록 큼."
+
+#: src/screens/groups.rs:365
+#, fuzzy
+msgid "Type and send DTMF."
+msgstr "DTMF 입력 후 송신."
+
+#: src/screens/groups.rs:366
+#, fuzzy
+msgid "16 stored sequences."
+msgstr "저장된 시퀀스 16개."
+
+#: src/screens/groups.rs:367
+#, fuzzy
+msgid "Each tone and each gap."
+msgstr "각 톤과 간격."
+
+#: src/screens/groups.rs:368
+#, fuzzy
+msgid "Hear the digits you send."
+msgstr "보내는 숫자 듣기."
+
+#: src/screens/groups.rs:369
+#, fuzzy
+msgid "Wait after key-up so a repeater opens."
+msgstr "중계기가 열리도록 키 누른 뒤 대기."
+
+#: src/screens/groups.rs:372
+#, fuzzy
+msgid "For APRS, CW ID, power-on message."
+msgstr "APRS, CW ID, 시작 메시지용."
+
+#: src/screens/groups.rs:373
+#, fuzzy
+msgid "Send your callsign in CW."
+msgstr "호출부호를 CW로 송신."
+
+#: src/screens/groups.rs:376
+#, fuzzy
+msgid "CTCSS/DCS strength: raise for a deaf repeater."
+msgstr "CTCSS/DCS 세기: 반응 없는 중계기면 올림."
+
+#: src/screens/groups.rs:377
+#, fuzzy
+msgid "Receive, transmit or both."
+msgstr "수신, 송신 또는 둘 다."
+
+#: src/screens/groups.rs:378
+#, fuzzy
+msgid "55 Hz or a phase shift."
+msgstr "55 Hz 또는 위상 반전."
+
+#: src/screens/groups.rs:379
+#, fuzzy
+msgid "Transmit beyond the amateur bands."
+msgstr "아마추어 밴드 밖 송신."
+
+#: src/screens/groups.rs:380
+#, fuzzy
+msgid "Key with no RF out: bench tests."
+msgstr "RF 출력 없이 키: 벤치 테스트."
+
+#: src/screens/groups.rs:381
+#, fuzzy
+msgid "300 Hz cut on transmit. Off: more bass (not with a tone)."
+msgstr "송신 300 Hz 차단. 끔: 저음 증가 (톤 사용 시 제외)."
+
+#: src/screens/groups.rs:382
+#, fuzzy
+msgid "Treble lift on transmit, as FM expects. Off: flatter."
+msgstr "송신 고음 강조, FM 표준. 끔: 평탄."
+
+#: src/screens/groups.rs:383
+#, fuzzy
+msgid "300 Hz cut on receive. Off: more bass (not with a tone)."
+msgstr "수신 300 Hz 차단. 끔: 저음 증가 (톤 사용 시 제외)."
+
+#: src/screens/groups.rs:384
+#, fuzzy
+msgid "Treble cut on receive, as FM expects. Off: brighter."
+msgstr "수신 고음 감쇠, FM 표준. 끔: 더 밝음."
+
+#: src/screens/groups.rs:387
+#, fuzzy
+msgid "Lock the keys after a time."
+msgstr "일정 시간 뒤 키 잠금."
+
+#: src/screens/groups.rs:388
+#, fuzzy
+msgid "Each key's code, name and press."
+msgstr "각 키의 코드, 이름, 누름."
+
+#: src/screens/groups.rs:389
+#, fuzzy
+msgid "What holding each digit on home does."
+msgstr "홈에서 각 숫자 길게 누를 때 동작."
+
+#: src/screens/groups.rs:390
+#, fuzzy
+msgid "Slot B transmits on slot B; Off does nothing."
+msgstr "슬롯 B는 슬롯 B로 송신; 끔은 동작 없음."
+
+#: src/screens/groups.rs:393
+#, fuzzy
+msgid "The Bluetooth link to Ferrite Console."
+msgstr "Ferrite Console과의 Bluetooth 링크."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:393
+#, fuzzy
+msgctxt "rm08"
+msgid "The Bluetooth module on or off (also 0 3 9 1)."
+msgstr "Bluetooth 모듈 켬/끔 (0 3 9 1에도 있음)."
+
+#: src/screens/groups.rs:394
+#, fuzzy
+msgid "Cable and Bluetooth now."
+msgstr "현재 케이블과 Bluetooth."
+
+#: src/screens/groups.rs:395
+#, fuzzy
+msgid "Auto, link or terminal; KISS is 0 5 8."
+msgstr "자동, 링크 또는 터미널; KISS는 0 5 8."
+
+#: src/screens/groups.rs:398
+#, fuzzy
+msgid "Ask for the PIN at power on, or unlock too."
+msgstr "전원 켤 때 PIN 요청, 또는 잠금 해제 시에도."
+
+#: src/screens/groups.rs:399
+#, fuzzy
+msgid "Hide VFO and editing."
+msgstr "VFO와 편집 숨김."
+
+#: src/screens/groups.rs:400
+#, fuzzy
+msgid "Type a new PIN; the old one first."
+msgstr "새 PIN 입력; 먼저 이전 PIN."
+
+#: src/screens/groups.rs:403
+#, fuzzy
+msgid "The first-boot questions."
+msgstr "첫 부팅 질문."
+
+#: src/screens/groups.rs:404
+#, fuzzy
+msgid "Everything but calibration."
+msgstr "교정값 외 전부."
+
+#: src/screens/groups.rs:407
+#, fuzzy
+msgid "Thresholds per band."
+msgstr "밴드별 임계값."
+
+#: src/screens/groups.rs:408
+#, fuzzy
+msgid "The factory calibration, read only."
+msgstr "공장 교정값, 읽기 전용."
+
+#: src/screens/groups.rs:409
+#, fuzzy
+msgid "Fast only while needed, or always."
+msgstr "필요할 때만 고속, 또는 항상."
+
+#: src/screens/groups.rs:515
+#, fuzzy
+msgid "KISS waits. Bluetooth is off: 0 9 2 1."
+msgstr "KISS 대기 중. Bluetooth 꺼짐: 0 9 2 1."
+
+#: src/screens/groups.rs:1787
+#, fuzzy
+msgid "with that number"
+msgstr "해당 번호로"
+
+#: src/screens/hf.rs:620
+#, fuzzy
+msgid "AM below 18 MHz only"
+msgstr "AM은 18 MHz 미만만"
+
+#: src/screens/hf.rs:714
+#, fuzzy
+msgid "Knob step: AM 1-10 kHz."
+msgstr "다이얼 스텝: AM 1-10 kHz."
+
+#: src/screens/hf.rs:715
+#, fuzzy
+msgid "The receiver's filter."
+msgstr "수신기 필터."
+
+#: src/screens/hf.rs:717
+#, fuzzy
+msgid "The last 10 frequencies. # clears."
+msgstr "최근 주파수 10개. #로 지우기."
+
+#: src/screens/home/mod.rs:437
+#, fuzzy
+msgid "APRS, watch on"
+msgstr "APRS, 워치 켜짐"
+
+#: src/screens/home/mod.rs:439
+#, fuzzy
+msgid "# pauses it"
+msgstr "#로 일시정지"
+
+#: src/screens/home/mod.rs:760
+#, fuzzy
+msgid "V/M: channel"
+msgstr "V/M: 채널"
+
+#: src/ui/rm08/info.rs:82
+#, fuzzy
+msgid "Live: CPU is the share of the last 10 s the MCU was awake; RAM is the statics and the stack's peak since power-on; Clock is the MCU's speed now and its switches."
+msgstr "실시간: CPU는 최근 10초 중 MCU 작동 비율; RAM은 정적 영역과 전원 켠 뒤 스택 최대치; 클럭은 현재 MCU 속도와 전환 횟수."
+
+#: src/ui/rm08/info.rs:88
+#, fuzzy
+msgid "A failed check never stops receive. Transmit needs the MCU and calibration checks to pass."
+msgstr "검사에 실패해도 수신은 멈추지 않음. 송신은 MCU와 교정값 검사를 통과해야 함."
+
+#: src/ui/rm08/info.rs:107
+#, fuzzy
+msgid "Read only: Ferrite never writes the factory calibration. A failed check locks transmit on every band."
+msgstr "읽기 전용: Ferrite는 공장 교정값을 쓰지 않음. 검사 실패 시 모든 밴드 송신 잠금."
+
+#: src/ui/rm08/info.rs:113
+#, fuzzy
+msgid "Noise open, ceiling, RSSI open, glitch and hysteresis per band come from the calibration. Editing comes later."
+msgstr "노이즈 열림, 상한, RSSI 열림, 글리치, 히스테리시스는 밴드별 교정값에서. 편집은 추후 지원."
+
+#: src/ui/rm08/info.rs:119
+#, fuzzy
+msgid "Add it with Ferrite Console, from your stock backup or Radtel's update file. Without it HF mode has AM only."
+msgstr "Ferrite Console로 순정 백업이나 Radtel 업데이트 파일에서 추가. 없으면 HF 모드는 AM만."
+
+#: src/ui/rm08/info.rs:133
+#, fuzzy
+msgid "Callers connect to your callsign-SSID at 1200 baud to leave and read mail. Settings come with the packet station."
+msgstr "상대가 1200 보드로 내 호출부호-SSID에 접속해 메일을 남기고 읽음. 설정은 패킷 스테이션과 함께."
+
+#: src/ui/rt950/info.rs:106
+#, fuzzy
+msgid "Import it from your own stock firmware with the flasher (--ssb-from) or Ferrite Console. Without it HF mode has AM only."
+msgstr "플래셔 (--ssb-from)나 Ferrite Console로 내 순정 펌웨어에서 가져오기. 없으면 HF 모드는 AM만."
+
+#: src/ui/rt950xl/info.rs:75
+#, fuzzy
+msgid "CPU: the last 10 s. RAM: the most since power-on. Clock: its speed now, its switches."
+msgstr "CPU: 최근 10초. RAM: 전원 켠 뒤 최대. 클럭: 현재 속도, 전환 횟수."
+
+#: src/screens/link.rs:159
+#, fuzzy
+msgid "Ferrite Console connects by cable or Bluetooth."
+msgstr "Ferrite Console은 케이블 또는 Bluetooth로 연결."
+
+#: src/screens/map.rs:372
+#, fuzzy
+msgid "not while transmitting"
+msgstr "송신 중에는 불가"
+
+#: src/screens/map.rs:412
+#, fuzzy
+msgid "Slot A or B?"
+msgstr "슬롯 A 또는 B?"
+
+#: src/screens/msgs.rs:174
+#, fuzzy
+msgid "MENU 0 8 6 1"
+msgstr "MENU 0 8 6 1"
+
+#: src/screens/msgs.rs:177
+#, fuzzy
+msgid "4 messages sending"
+msgstr "메시지 4개 송신 중"
+
+#: src/screens/msgs.rs:183
+#, fuzzy
+msgid "try again"
+msgstr "다시 시도"
+
+#: src/screens/msgs.rs:982
+#, fuzzy
+msgid "the comment limit"
+msgstr "코멘트 한도"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/msgs.rs:982
+#, fuzzy
+msgctxt "rm08"
+msgid "comment limit"
+msgstr "코멘트 한도"
+
+#: src/screens/msgs.rs:984
+#, fuzzy
+msgid "the reply limit"
+msgstr "응답 한도"
+
+#: src/screens/msgs.rs:986
+#, fuzzy
+msgid "the APRS limit"
+msgstr "APRS 한도"
+
+#: src/screens/msgs.rs:1003
+#, fuzzy
+msgid "# to spell it"
+msgstr "#로 문자 입력"
+
+#: src/screens/msgs.rs:1175
+#, fuzzy
+msgid "no APRS"
+msgstr "APRS 없음"
+
+#: src/screens/msgs.rs:1179
+#, fuzzy
+msgid "add a recipient"
+msgstr "수신자 추가"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/msgs.rs:1179
+#, fuzzy
+msgctxt "rm08"
+msgid "add a callsign"
+msgstr "호출부호 추가"
+
+#: src/screens/msgs.rs:1179
+#, fuzzy
+msgid "write a message"
+msgstr "메시지 작성"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/msgs.rs:1179
+#, fuzzy
+msgctxt "rm08"
+msgid "type a message"
+msgstr "메시지 입력"
+
+#: src/screens/msgs.rs:1358
+#, fuzzy
+msgid "kept"
+msgstr "유지됨"
+
+#: src/screens/nav.rs:659
+#, fuzzy
+msgid "channel editor"
+msgstr "채널 편집기"
+
+#: src/screens/opts.rs:112
+#, fuzzy
+msgid "Clears the log's new count"
+msgstr "로그의 새 항목 수 지우기"
+
+#: src/screens/opts.rs:113
+#, fuzzy
+msgid "All events, unread ones too"
+msgstr "모든 이벤트, 읽지 않은 것 포함"
+
+#: src/screens/opts.rs:114
+#, fuzzy
+msgid "Pagers, DTMF, popups, weather"
+msgstr "페이저, DTMF, 팝업, 기상"
+
+#: src/screens/opts.rs:117
+#, fuzzy
+msgid "Recipient, then the text"
+msgstr "수신자, 그다음 본문"
+
+#: src/screens/opts.rs:118
+#, fuzzy
+msgid "The nine shown on an empty message"
+msgstr "빈 메시지에 표시되는 9개"
+
+#: src/screens/opts.rs:119
+#, fuzzy
+msgid "Saved stations and their names"
+msgstr "저장된 국과 이름"
+
+#: src/screens/opts.rs:120
+#, fuzzy
+msgid "Clears the unread count"
+msgstr "읽지 않은 수 지우기"
+
+#: src/screens/opts.rs:121
+#, fuzzy
+msgid "Inbox and sent, unread too"
+msgstr "받은함과 보낸함, 읽지 않은 것 포함"
+
+#: src/screens/opts.rs:122
+#, fuzzy
+msgid "Ringer, path, beacons"
+msgstr "벨소리, 경로, 비컨"
+
+#: src/screens/opts.rs:124
+#, fuzzy
+msgid "Tries after the first, until an ack"
+msgstr "첫 시도 후 ACK까지 재시도"
+
+#: src/screens/opts.rs:127
+#, fuzzy
+msgid "This one only, either way"
+msgstr "이것만, 양쪽 모두"
+
+#: src/screens/opts.rs:128
+#, fuzzy
+msgid "All with this station"
+msgstr "이 국과의 전부"
+
+#: src/screens/opts.rs:134
+#, fuzzy
+msgid "No more tries; it stays, cancelled"
+msgstr "재시도 중지; 취소됨으로 남음"
+
+#: src/screens/opts.rs:143
+#, fuzzy
+msgid "As a new message, tried afresh"
+msgstr "새 메시지로 다시 시도"
+
+#: src/screens/opts.rs:153
+#, fuzzy
+msgid "A waypoint at this fix"
+msgstr "이 측위 지점에 웨이포인트"
+
+#: src/screens/opts.rs:154
+#, fuzzy
+msgid "Distance and bearing to each"
+msgstr "각 지점까지 거리와 방위"
+
+#: src/screens/opts.rs:155
+#, fuzzy
+msgid "On or off, format, units, time zone"
+msgstr "켬/끔, 형식, 단위, 시간대"
+
+#: src/screens/opts.rs:157
+#, fuzzy
+msgid "Bars, step, speed, trigger, waterfall"
+msgstr "막대, 스텝, 속도, 트리거, 워터폴"
+
+#: src/screens/opts.rs:164
+#, fuzzy
+msgid "Inbox, sent and compose"
+msgstr "받은함, 보낸함, 작성"
+
+#: src/screens/opts.rs:165
+#, fuzzy
+msgid "Stations heard, newest first"
+msgstr "수신국, 최신순"
+
+#: src/screens/opts.rs:166
+#, fuzzy
+msgid "Your beacons and who repeated them"
+msgstr "내 비컨과 중계한 국"
+
+#: src/screens/opts.rs:167
+#, fuzzy
+msgid "Sends your position once (needs a callsign)"
+msgstr "위치를 한 번 송신 (호출부호 필요)"
+
+#: src/screens/opts.rs:168
+#, fuzzy
+msgid "Everything decoded and logged"
+msgstr "디코드하고 기록한 전부"
+
+#: src/screens/opts.rs:169
+#, fuzzy
+msgid "Stations return when heard"
+msgstr "다시 들리면 국이 돌아옴"
+
+#: src/screens/opts.rs:170
+#, fuzzy
+msgid "Beacon, path, symbol, frequency"
+msgstr "비컨, 경로, 심볼, 주파수"
+
+#: src/screens/opts.rs:172
+#, fuzzy
+msgid "Every packet heard lately, newest first"
+msgstr "최근 들은 모든 패킷, 최신순"
+
+#: src/screens/opts.rs:173
+#, fuzzy
+msgid "Stations and channels around you"
+msgstr "주변의 국과 채널"
+
+#: src/screens/opts.rs:177
+#, fuzzy
+msgid "Pages heard, newest first"
+msgstr "들은 페이지, 최신순"
+
+#: src/screens/opts.rs:179
+#, fuzzy
+msgid "Only this capcode; # in it clears"
+msgstr "이 캡코드만; # 입력 시 지움"
+
+#: src/screens/opts.rs:180
+#, fuzzy
+msgid "Decode, frequency, capcode"
+msgstr "디코드, 주파수, 캡코드"
+
+#: src/screens/opts.rs:182
+#, fuzzy
+msgid "Hidden channels stay reachable by number"
+msgstr "숨긴 채널도 번호로 사용 가능"
+
+#: src/screens/opts.rs:185
+#, fuzzy
+msgid "A waypoint at a square's centre: FN31pr"
+msgstr "그리드 중심에 웨이포인트: FN31pr"
+
+#: src/screens/opts.rs:186
+#, fuzzy
+msgid "Off, 50 m to 1 km from the one you go to"
+msgstr "끔, 목적지에서 50 m~1 km"
+
+#: src/screens/opts.rs:187
+#, fuzzy
+msgid "This waypoint, used when there's no fix"
+msgstr "이 웨이포인트, 측위 없을 때 사용"
+
+#: src/screens/opts.rs:188
+#, fuzzy
+msgid "Fix, satellites, grid square"
+msgstr "측위, 위성, 그리드 스퀘어"
+
+#: src/screens/opts.rs:189
+#, fuzzy
+msgid "This one; the rest move up"
+msgstr "이것; 나머지는 위로 이동"
+
+#: src/screens/opts.rs:192
+#, fuzzy
+msgid "Write this station a message"
+msgstr "이 국에 메시지 작성"
+
+#: src/screens/opts.rs:193
+#, fuzzy
+msgid "Its callsign and a name; renames a saved one"
+msgstr "호출부호와 이름; 저장된 것은 이름 변경"
+
+#: src/screens/opts.rs:194
+#, fuzzy
+msgid "Its last position, named with its callsign"
+msgstr "마지막 위치, 호출부호 이름으로"
+
+#: src/screens/opts.rs:197
+#, fuzzy
+msgid "Up to 12 characters"
+msgstr "12자까지"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/opts.rs:197
+#, fuzzy
+msgctxt "rm08"
+msgid "Up to 12 letters"
+msgstr "12자까지"
+
+#: src/screens/opts.rs:198
+#, fuzzy
+msgid "Contact goes; messages stay"
+msgstr "연락처는 삭제; 메시지는 유지"
+
+#: src/screens/opts.rs:199
+#, fuzzy
+msgid "Its page, when it is in the heard list"
+msgstr "수신국 목록에 있을 때 그 페이지"
+
+#: src/screens/opts.rs:468
+#, fuzzy
+msgid "waiting for GPS fix"
+msgstr "GPS 측위 대기 중"
+
+#: src/screens/opts.rs:470
+#, fuzzy
+msgid "done"
+msgstr "완료"
+
+#: src/screens/pin.rs:157
+#, fuzzy
+msgid "4 to 6 digits"
+msgstr "4~6자리"
+
+#: src/screens/pin.rs:164
+#, fuzzy
+msgid "type it again"
+msgstr "다시 입력"
+
+#: src/screens/posentry.rs:247
+#, fuzzy
+msgid "wait for a lock"
+msgstr "고정 대기"
+
+#: src/screens/posentry.rs:285
+#, fuzzy
+msgid "none"
+msgstr "없음"
+
+#: src/screens/posentry.rs:318
+#, fuzzy
+msgid "OK keeps the current GPS fix as the fixed position."
+msgstr "OK로 현재 GPS 측위를 고정 위치로 유지."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/posentry.rs:318
+#, fuzzy
+msgctxt "rm08"
+msgid "Push keeps the GPS fix."
+msgstr "Push로 GPS 측위 유지."
+
+#: src/screens/posentry.rs:320
+#, fuzzy
+msgid "OK types a grid square: its centre is used. # clears it."
+msgstr "OK로 그리드 스퀘어 입력: 중심 사용. #로 지우기."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/posentry.rs:320
+#, fuzzy
+msgctxt "rm08"
+msgid "Push types a grid square."
+msgstr "Push로 그리드 스퀘어 입력."
+
+#: src/screens/posentry.rs:322
+#, fuzzy
+msgid "Used when there is no GPS fix (APRS, Nearby). # clears it."
+msgstr "GPS 측위 없을 때 사용 (APRS, 근처). #로 지우기."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/posentry.rs:322
+#, fuzzy
+msgctxt "rm08"
+msgid "Used if no GPS fix. # clears"
+msgstr "측위 없을 때 사용. #로 지우기"
+
+#: src/ui/rm08/quick.rs:156
+#, fuzzy
+msgid "Your broadcast channels: OK plays one."
+msgstr "방송 채널: OK로 재생."
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/quick.rs:156
+#, fuzzy
+msgctxt "rm08"
+msgid "Your broadcast channels: Push or MENU plays one."
+msgstr "방송 채널: Push나 MENU로 재생."
+
+#: src/ui/rm08/quick.rs:157
+#, fuzzy
+msgid "Every setting, by group."
+msgstr "모든 설정, 그룹별."
+
+#: src/screens/samecodes.rs:99
+#, fuzzy
+msgid "six digits, not all 0"
+msgstr "6자리, 모두 0은 불가"
+
+#: src/ui/rm08/samecodes.rs:50
+#, fuzzy
+msgid "None set: every warning shows. Six digits each."
+msgstr "미설정: 모든 경보 표시. 각 6자리."
+
+#: src/ui/rm08/samecodes.rs:52
+#, fuzzy
+msgid "A warning shows when one of its areas is here."
+msgstr "대상 지역이 여기를 포함하면 경보 표시."
+
+#: src/screens/sat.rs:599
+#, fuzzy
+msgid "Both sides, or the 70 cm side only"
+msgstr "양쪽, 또는 70 cm 쪽만"
+
+#: src/screens/sat.rs:600
+#, fuzzy
+msgid "Low to start: a Yagi needs little"
+msgstr "낮게 시작: 야기는 조금이면 충분"
+
+#: src/screens/sat.rs:601
+#, fuzzy
+msgid "Half mutes the downlink while you talk"
+msgstr "Half는 말하는 동안 다운링크 음소거"
+
+#: src/screens/sat.rs:602
+#, fuzzy
+msgid "Which mode PTT and the page use"
+msgstr "PTT와 페이지가 쓰는 모드"
+
+#: src/screens/sat.rs:603
+#, fuzzy
+msgid "Downlink fine tune; OK sets it to 0"
+msgstr "다운링크 미세 조정; OK로 0"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/sat.rs:603
+#, fuzzy
+msgctxt "rm08"
+msgid "Downlink fine tune; Push or MENU sets it to 0"
+msgstr "다운링크 미세 조정; Push나 MENU로 0"
+
+#: src/screens/sat.rs:604
+#, fuzzy
+msgid "Every satellite: passes peaking lower aren't listed"
+msgstr "모든 위성: 더 낮은 패스는 표시 안 함"
+
+#: src/screens/save.rs:274
+#, fuzzy
+msgid "zone full (256)"
+msgstr "존 가득 참 (256)"
+
+#: src/ui/rm08/save.rs:76
+#, fuzzy
+msgid "OK: type the name. It can stay empty."
+msgstr "OK: 이름 입력. 비워 둬도 됨."
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/save.rs:76
+#, fuzzy
+msgctxt "rm08"
+msgid "Push or MENU: type the name. It can stay empty."
+msgstr "Push나 MENU: 이름 입력. 비워 둬도 됨."
+
+#: src/ui/rm08/save.rs:77
+#, fuzzy
+msgid "OK: type it. The shift follows the band."
+msgstr "OK: 입력. 시프트는 밴드를 따름."
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/save.rs:77
+#, fuzzy
+msgctxt "rm08"
+msgid "Push or MENU: type it. Shift follows the band."
+msgstr "Push나 MENU: 입력. 시프트는 밴드를 따름."
+
+#: src/ui/rm08/save.rs:78
+#, fuzzy
+msgid "Knob: the next free number."
+msgstr "다이얼: 다음 빈 번호."
+
+#: src/ui/rm08/save.rs:79
+#, fuzzy
+msgid "Knob: another zone, or none."
+msgstr "다이얼: 다른 존, 또는 없음."
+
+#: src/ui/rm08/save.rs:80
+#, fuzzy
+msgid "Knob: change it. #: back to the usual one."
+msgstr "다이얼: 변경. #: 기본값으로."
+
+#: src/ui/rm08/save.rs:81
+#, fuzzy
+msgid "OK saves it."
+msgstr "OK로 저장."
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/save.rs:81
+#, fuzzy
+msgctxt "rm08"
+msgid "Push or MENU saves it."
+msgstr "Push나 MENU로 저장."
+
+#: src/screens/scan.rs:260
+#, fuzzy
+msgid "48 per preset"
+msgstr "프리셋당 48개"
+
+#: src/screens/scan.rs:545
+#, fuzzy
+msgid "OK goes to that channel."
+msgstr "OK로 해당 채널로 이동."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/scan.rs:545
+#, fuzzy
+msgctxt "rm08"
+msgid "Push or MENU: go there."
+msgstr "Push나 MENU: 이동."
+
+#: src/screens/scan.rs:545
+#, fuzzy
+msgid "OK tunes the VFO there; hold 9 saves it."
+msgstr "OK로 VFO를 그 주파수로; 9 길게: 저장."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/scan.rs:545
+#, fuzzy
+msgctxt "rm08"
+msgid "Push: VFO; hold 9 saves it."
+msgstr "Push: VFO; 9 길게: 저장."
+
+#: src/screens/scan.rs:562
+#, fuzzy
+msgid "* skips it once"
+msgstr "*로 한 번 건너뛰기"
+
+#: src/screens/scan.rs:607
+#, fuzzy
+msgid "for this scan"
+msgstr "이 스캔에서"
+
+#: src/screens/scanlists.rs:50
+#, fuzzy
+msgid "Knob 100 kHz, left and right 1 MHz"
+msgstr "다이얼 100 kHz, 좌우 1 MHz"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/scanlists.rs:50
+#, fuzzy
+msgctxt "rm08"
+msgid "Knob 100 kHz, BAND 1 MHz up"
+msgstr "다이얼 100 kHz, BAND 1 MHz 위로"
+
+#: src/screens/scanlists.rs:52
+#, fuzzy
+msgid "The scan's step through the range"
+msgstr "범위 내 스캔 스텝"
+
+#: src/screens/scanlists.rs:53
+#, fuzzy
+msgid "FM wide, NFM narrow or AM (VFO-20)"
+msgstr "FM 와이드, NFM 내로우 또는 AM (VFO-20)"
+
+#: src/screens/scanlists.rs:54
+#, fuzzy
+msgid "Global follows MENU 0 1 2; or this range's own"
+msgstr "전역은 MENU 0 1 2를 따름; 또는 범위별 값"
+
+#: src/screens/scanlists.rs:55
+#, fuzzy
+msgid "Never stopped on (up to 48); * on a hit adds"
+msgstr "멈추지 않음 (최대 48개); 걸렸을 때 *로 추가"
+
+#: src/ui/rm08/scanlists.rs:88
+#, fuzzy
+msgid "Crosses 64 MHz: a scan of it is refused (SCAN-14)"
+msgstr "64 MHz를 넘음: 스캔 거부 (SCAN-14)"
+
+#: src/ui/rm08/scanlists.rs:90
+#, fuzzy
+msgid "Spans more than one band"
+msgstr "여러 밴드에 걸침"
+
+#: src/screens/scope.rs:404
+#, fuzzy
+msgid "SIDE1 at the marker"
+msgstr "마커 위치에서 SIDE1"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/scope.rs:404
+#, fuzzy
+msgctxt "rm08"
+msgid "P1 at the marker"
+msgstr "마커 위치에서 P1"
+
+#: src/screens/setup.rs:45
+#, fuzzy
+msgid "A few questions, one per page. Each has a default, so OK on every page gives a working radio. OK goes on, BACK goes back, # skips the rest (where you type, # changes the letters)."
+msgstr "몇 가지 질문, 한 페이지에 하나. 모두 기본값이 있어 매 페이지 OK만 눌러도 바로 사용 가능. OK는 다음, BACK은 이전, #는 나머지 건너뛰기 (입력 중에는 #로 문자 종류 변경)."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/setup.rs:45
+#, fuzzy
+msgctxt "rm08"
+msgid "A few questions, one per page. Each has a default, so Push or MENU on every page gives a working radio. Push or MENU goes on, EXIT goes back, # skips the rest (where you type, # changes the letters)."
+msgstr "몇 가지 질문, 한 페이지에 하나. 모두 기본값이 있어 매 페이지 Push나 MENU만 눌러도 사용 가능. Push나 MENU는 다음, EXIT는 이전, #는 나머지 건너뛰기 (입력 중 #는 문자 종류 변경)."
+
+#: src/screens/setup.rs:50
+#, fuzzy
+msgid "For APRS, CW ID and the power-on message. May be left empty (MENU 0 8 6 1)."
+msgstr "APRS, CW ID, 시작 메시지용. 비워 둬도 됨 (MENU 0 8 6 1)."
+
+#: src/screens/setup.rs:53
+#, fuzzy
+msgid "Where you may transmit, and defaults like weather alerts."
+msgstr "송신 가능한 범위와 기상 경보 등의 기본값."
+
+#: src/screens/setup.rs:56
+#, fuzzy
+msgid "Optional. Boot screen (MENU 0 7 3 3) can show it; later, edit it in Ferrite Console."
+msgstr "선택 사항. 부팅 화면 (MENU 0 7 3 3)에 표시 가능; 나중에 Ferrite Console에서 편집."
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/setup.rs:56
+#, fuzzy
+msgctxt "xl"
+msgid "Optional: the boot screen can show it (MENU 0 7 3 3); edit in Ferrite Console."
+msgstr "선택: 부팅 화면에 표시 가능 (MENU 0 7 3 3); Ferrite Console에서 편집."
+
+#: src/screens/setup.rs:59
+#, fuzzy
+msgid "Time zone, clock and units. The GPS sets the time once it has a fix."
+msgstr "시간대, 시계, 단위. GPS가 측위되면 시간을 맞춤."
+
+#: src/screens/setup.rs:60
+#, fuzzy
+msgid "What home shows, and the colours."
+msgstr "홈 표시 내용과 색상."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/setup.rs:60
+#, fuzzy
+msgctxt "rm08"
+msgid "Home's layout and colours."
+msgstr "홈 레이아웃과 색상."
+
+#: src/screens/setup.rs:63
+#, fuzzy
+msgid "The receivers sleep between checks: deeper lasts longer, but hears a call later."
+msgstr "수신기는 확인 사이에 슬립: 깊을수록 오래 가지만 호출을 늦게 들음."
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/setup.rs:63
+#, fuzzy
+msgctxt "xl"
+msgid "The receivers sleep: deeper lasts longer, hears later."
+msgstr "수신기 슬립: 깊을수록 오래, 늦게 들음."
+
+#: src/screens/setup.rs:84
+#, fuzzy
+msgid "Receivers always on: hears everything, shortest battery life."
+msgstr "수신기 항상 켬: 모두 들음, 배터리 가장 짧음."
+
+#: src/screens/setup.rs:85
+#, fuzzy
+msgid "On 300 ms, off 500 ms: a signal can be heard up to 0.5 s late."
+msgstr "켬 300 ms, 끔 500 ms: 신호를 최대 0.5초 늦게 들을 수 있음."
+
+#: src/screens/setup.rs:86
+#, fuzzy
+msgid "On 180 ms, off 700 ms: a signal can be heard up to 0.7 s late."
+msgstr "켬 180 ms, 끔 700 ms: 신호를 최대 0.7초 늦게 들을 수 있음."
+
+#: src/screens/setup.rs:87
+#, fuzzy
+msgid "On 180 ms, off 800 ms: a signal can be heard up to 0.8 s late."
+msgstr "켬 180 ms, 끔 800 ms: 신호를 최대 0.8초 늦게 들을 수 있음."
+
+#: src/screens/setup.rs:419
+#, fuzzy
+msgid "No callsign: automatic transmissions stay off. "
+msgstr "호출부호 없음: 자동 송신은 꺼진 상태. "
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/setup.rs:419
+#, fuzzy
+msgctxt "xl"
+msgid "No callsign: no automatic TX. "
+msgstr "호출부호 없음: 자동 TX 없음. "
+
+#: src/screens/setup.rs:421
+#, fuzzy
+msgid "Add channels with hold 9 on a VFO, or load them with Ferrite Console. Run setup again: MENU 0 9 7 1."
+msgstr "VFO에서 9 길게로 채널 추가, 또는 Ferrite Console로 불러오기. 설정 마법사 재실행: MENU 0 9 7 1."
+
+#. the RM-08's wording (its own key names)
+#: src/screens/setup.rs:421
+#, fuzzy
+msgctxt "rm08"
+msgid "Add channels: hold 9 on a VFO, or Ferrite Console."
+msgstr "채널 추가: VFO에서 9 길게, 또는 Ferrite Console."
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/setup.rs:421
+#, fuzzy
+msgctxt "xl"
+msgid "Add channels: hold 9 on a VFO, or Ferrite Console. Setup again: MENU 0 9 7 1."
+msgstr "채널 추가: VFO에서 9 길게, 또는 Ferrite Console. 재설정: MENU 0 9 7 1."
+
+#: src/ui/rm08/setup.rs:104
+#, fuzzy
+msgid "On: transmit outside the amateur bands too. Warns first."
+msgstr "켬: 아마추어 밴드 밖에서도 송신. 먼저 경고."
+
+#: src/ui/rm08/smartbeacon.rs:39
+#, fuzzy
+msgid "Slow rate under the slow speed, fast rate from the fast speed; a turn beacons sooner."
+msgstr "저속 이하는 느린 주기, 고속 이상은 빠른 주기; 방향 전환 시 더 빨리 비컨."
+
+#: src/ui/rm08/smartbeacon.rs:41
+#, fuzzy
+msgid "Used when the beacon mode is Smart."
+msgstr "비컨 모드가 스마트일 때 사용."
+
+#: src/screens/text.rs:402
+#, fuzzy
+msgid "up to 2097151"
+msgstr "2097151까지"
+
+#: src/screens/text.rs:409
+#, fuzzy
+msgid "like 202610081430"
+msgstr "예: 202610081430"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/text.rs:409
+#, fuzzy
+msgctxt "rm08"
+msgid "as 202610081430"
+msgstr "예: 202610081430"
+
+#: src/screens/text.rs:414
+#, fuzzy
+msgid "set"
+msgstr "설정됨"
+
+#: src/screens/text.rs:423
+#, fuzzy
+msgid "like WIDE1-1,WIDE2-1"
+msgstr "예: WIDE1-1,WIDE2-1"
+
+#: src/screens/text.rs:430
+#, fuzzy
+msgid "like FN31 or FN31PR"
+msgstr "예: FN31 또는 FN31PR"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/text.rs:430
+#, fuzzy
+msgctxt "rm08"
+msgid "like FN31PR"
+msgstr "예: FN31PR"
+
+#: src/screens/text.rs:440
+#, fuzzy
+msgid "no room"
+msgstr "공간 없음"
+
+#: src/ui/rm08/text.rs:53
+#, fuzzy
+msgid "Year, month, day, hour, minute: 202610081430. Local time."
+msgstr "년, 월, 일, 시, 분: 202610081430. 현지 시간."
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/text.rs:53
+#, fuzzy
+msgctxt "rm08"
+msgid "Local year, month, day, hour, minute: 202610081430."
+msgstr "현지 년, 월, 일, 시, 분: 202610081430."
+
+#: src/ui/rm08/text.rs:55
+#, fuzzy
+msgid "The capcode's digits. Empty keeps every capcode."
+msgstr "캡코드 숫자. 비우면 모든 캡코드."
+
+#: src/ui/rm08/text.rs:57
+#, fuzzy
+msgid "* alone: everyone. VE7*: every call starting VE7. Else one callsign-SSID."
+msgstr "*만: 모두. VE7*: VE7로 시작하는 모든 호출부호. 그 외 호출부호-SSID 하나."
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/text.rs:57
+#, fuzzy
+msgctxt "rm08"
+msgid "* is everyone; VE7* every VE7 call; or one callsign-SSID."
+msgstr "*는 모두; VE7*는 모든 VE7 호출부호; 또는 호출부호-SSID 하나."
+
+#: src/ui/rm08/text.rs:59
+#, fuzzy
+msgid "Like WIDE1-1,WIDE2-1: up to 2 entries, * between."
+msgstr "예: WIDE1-1,WIDE2-1: 최대 2개, 사이에 *."
+
+#: src/ui/rm08/text.rs:61
+#, fuzzy
+msgid "Tap a key again for its next letter. Capitals only."
+msgstr "같은 키를 다시 누르면 다음 글자. 대문자만."
+
+#: src/ui/rm08/text.rs:63
+#, fuzzy
+msgid "Tap a key again for its next letter; # changes case, * is a space."
+msgstr "같은 키를 다시 누르면 다음 글자; #은 대소문자, *는 공백."
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/text.rs:63
+#, fuzzy
+msgctxt "rm08"
+msgid "Tap again for the next letter; # changes case, * is a space."
+msgstr "다시 누르면 다음 글자; #은 대소문자, *는 공백."
+
+#: src/ui/rm08/tones.rs:79
+#, fuzzy
+msgid "Below: end tone and tail."
+msgstr "아래: 종료 톤과 테일."
+
+#: src/ui/rm08/tones.rs:79
+#, fuzzy
+msgid "RX and TX are set apart."
+msgstr "RX와 TX를 따로 설정."
+
+#: src/ui/rm08/tones.rs:150
+#, fuzzy
+msgid "This channel's end tone and tail removal."
+msgstr "이 채널의 종료 톤과 테일 제거."
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/tones.rs:150
+#, fuzzy
+msgctxt "rm08"
+msgid "Its end tone and tail."
+msgstr "종료 톤과 테일."
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/ui/rm08/tones.rs:150
+#, fuzzy
+msgctxt "xl"
+msgid "This channel's end tone and tail."
+msgstr "이 채널의 종료 톤과 테일."
+
+#: src/ui/rt950/tones.rs:72
+#, fuzzy
+msgid "RX and TX apart; further down, end tone and tail."
+msgstr "RX와 TX 따로; 그 아래 종료 톤과 테일."
+
+#: src/ui/rt950/tones.rs:72
+#, fuzzy
+msgid "RX and TX are set apart: any cross mode is a pair."
+msgstr "RX와 TX 따로 설정: 크로스 모드는 한 쌍."
+
+#: src/screens/transmit.rs:630
+#, fuzzy
+msgid "Region isn't set. To set it:"
+msgstr "지역이 설정되지 않았습니다. 설정 방법:"
+
+#: src/screens/transmit.rs:632
+#, fuzzy
+msgid "To allow any band the radio is calibrated for:"
+msgstr "무전기가 교정된 모든 밴드를 허용하려면:"
+
+#: src/screens/transmit.rs:634
+#, fuzzy
+msgid "{} MHz is outside the {} band in {} ({}-{})."
+msgstr "{} MHz는 {} 밴드 밖입니다 ({}, {}-{})."
+
+#: src/screens/transmit.rs:636
+#, fuzzy
+msgid "{} MHz is outside every band the radio is calibrated for."
+msgstr "{} MHz는 무전기가 교정된 모든 밴드 밖입니다."
+
+#: src/screens/transmit.rs:636
+#, fuzzy
+msgid "The calibration, read only:"
+msgstr "교정값, 읽기 전용:"
+
+#: src/screens/transmit.rs:637
+#, fuzzy
+msgid "This channel is receive only."
+msgstr "이 채널은 수신 전용입니다."
+
+#: src/screens/transmit.rs:640
+#, fuzzy
+msgid "Busy lockout: the channel is in use."
+msgstr "비지 록아웃: 채널 사용 중."
+
+#: src/screens/transmit.rs:641
+#, fuzzy
+msgid "The battery is below the transmit cut-off."
+msgstr "배터리가 송신 하한 미만입니다."
+
+#: src/screens/transmit.rs:641
+#, fuzzy
+msgid "Charge it or fit a fresh one. Its level:"
+msgstr "충전하거나 새 배터리로 교체하세요. 잔량:"
+
+#: src/screens/transmit.rs:647
+#, fuzzy
+msgid "Transmit is locked: the MCU isn't the one this radio has."
+msgstr "송신 잠김: MCU가 이 무전기의 것이 아닙니다."
+
+#: src/screens/transmit.rs:647
+#, fuzzy
+msgid "The check:"
+msgstr "검사:"
+
+#: src/screens/transmit.rs:648
+#, fuzzy
+msgid "Transmit is locked: the calibration is blank."
+msgstr "송신 잠김: 교정값이 비어 있습니다."
+
+#: src/screens/transmit.rs:652
+#, fuzzy
+msgid "Transmit is locked on this band: its calibration failed a check ({})."
+msgstr "이 밴드 송신 잠김: 교정값 검사 실패 ({})."
+
+#: src/screens/transmit.rs:652
+#, fuzzy
+msgid "The other bands transmit. The check:"
+msgstr "다른 밴드는 송신 가능. 검사:"
+
+#: src/screens/transmit.rs:657
+#, fuzzy
+msgid "Transmit is locked: a calibration value failed its check ({})."
+msgstr "송신 잠김: 교정값 검사 실패 ({})."
+
+#: src/screens/transmit.rs:660
+#, fuzzy
+msgid "Transmit is locked: the calibration couldn't be checked (the store isn't ready)."
+msgstr "송신 잠김: 교정값을 검사할 수 없음 (저장소 미준비)."
+
+#: src/screens/transmit.rs:660
+#, fuzzy
+msgid "Turn the radio off and on. The check:"
+msgstr "전원을 껐다 켜세요. 검사:"
+
+#: src/screens/transmit.rs:663
+#, fuzzy
+msgid "Transmit is locked: the calibration changed since Ferrite first read it."
+msgstr "송신 잠김: Ferrite가 처음 읽은 뒤 교정값이 바뀌었습니다."
+
+#: src/screens/transmit.rs:663
+#, fuzzy
+msgid "OK on About uses it as it is, if it checks out:"
+msgstr "About에서 OK를 누르면 검사 통과 시 그대로 사용:"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/transmit.rs:663
+#, fuzzy
+msgctxt "rm08"
+msgid "Push or MENU on About uses it if it checks out:"
+msgstr "About에서 Push나 MENU, 검사 통과 시 사용:"
+
+#: src/screens/transmit.rs:665
+#, fuzzy
+msgid "Transmit is locked: a calibration or hardware check failed."
+msgstr "송신 잠김: 교정 또는 하드웨어 검사 실패."
+
+#: src/screens/transmit.rs:665
+#, fuzzy
+msgid "Which check failed:"
+msgstr "실패한 검사:"
+
+#: src/screens/transmit.rs:668
+#, fuzzy
+msgid "Another transmission is in progress."
+msgstr "다른 송신이 진행 중입니다."
+
+#: src/screens/transmit.rs:669
+#, fuzzy
+msgid "Automatic transmit needs a callsign."
+msgstr "자동 송신에는 호출부호가 필요합니다."
+
+#: src/screens/transmit.rs:669
+#, fuzzy
+msgid "OK sets it, on its own page:"
+msgstr "OK로 전용 페이지에서 설정:"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/transmit.rs:669
+#, fuzzy
+msgctxt "rm08"
+msgid "Push or MENU sets it, on its own page:"
+msgstr "Push나 MENU로 전용 페이지에서 설정:"
+
+#: src/screens/transmit.rs:670
+#, fuzzy
+msgid "This build of Ferrite has no transmit code."
+msgstr "이 Ferrite 빌드에는 송신 코드가 없습니다."
+
+#: src/screens/transmit.rs:670
+#, fuzzy
+msgid "Flash a transmit build. The version:"
+msgstr "송신 빌드를 플래시하세요. 버전:"
+
+#: src/screens/transmit.rs:671
+#, fuzzy
+msgid "Receive only here: below 18 MHz, USB, LSB and CW are on the SI4732."
+msgstr "여기서는 수신만: 18 MHz 미만의 USB, LSB, CW는 SI4732."
+
+#: src/screens/transmit.rs:672
+#, fuzzy
+msgid "The crossband repeater is running. Any key on its screen stops it."
+msgstr "크로스밴드 중계기 동작 중. 화면에서 아무 키나 누르면 중지."
+
+#: src/screens/transmit.rs:674
+#, fuzzy
+msgid "Split TX needs the HF relay: not allowed with this RX frequency."
+msgstr "스플릿 TX는 HF 릴레이 필요: 이 RX 주파수에서는 불가."
+
+#: src/screens/transmit.rs:674
+#, fuzzy
+msgid "Keep RX and TX on the same side of 64 MHz."
+msgstr "RX와 TX를 64 MHz 같은 쪽에 두세요."
+
+#: src/screens/transmit.rs:676
+#, fuzzy
+msgid "AM is receive only: the radio has no AM modulator."
+msgstr "AM은 수신 전용: 이 무전기에는 AM 변조기가 없습니다."
+
+#: src/screens/transmit.rs:677
+#, fuzzy
+msgid "WFM is broadcast FM, receive only. For 25 kHz two-way FM pick FM, for 12.5 kHz NFM."
+msgstr "WFM은 방송 FM, 수신 전용. 25 kHz 양방향 FM은 FM, 12.5 kHz는 NFM 선택."
+
+#: src/screens/transmit.rs:678
+#, fuzzy
+msgid "An emergency frequency: only a person pressing PTT twice transmits here."
+msgstr "비상 주파수: 사람이 PTT를 두 번 눌러야만 송신."
+
+#: src/screens/transmit.rs:679
+#, fuzzy
+msgid "The timeout ended the last transmission. Release PTT, then press it again."
+msgstr "타임아웃으로 지난 송신이 끝났습니다. PTT를 놓았다가 다시 누르세요."
+
+#: src/screens/transmit.rs:680
+#, fuzzy
+msgid "The broadcast receiver was still playing at key-up. Release PTT, then press it again. (TX-24)"
+msgstr "키를 누를 때 방송 수신기가 재생 중이었습니다. PTT를 놓았다가 다시 누르세요. (TX-24)"
+
+#: src/screens/transmit.rs:681
+#, fuzzy
+msgid "Console is connected over the cable: PTT is off until it disconnects. (TX-52)"
+msgstr "Console이 케이블로 연결됨: 연결 해제까지 PTT 꺼짐. (TX-52)"
+
+#: src/screens/transmit.rs:682
+#, fuzzy
+msgid "PTT was held at power-on. Release every PTT, then press it again. (SAFE-14)"
+msgstr "전원 켤 때 PTT가 눌려 있었습니다. 모든 PTT를 놓았다가 다시 누르세요. (SAFE-14)"
+
+#: src/screens/transmit.rs:683
+#, fuzzy
+msgid "The transmitter is cooling after a long time keyed."
+msgstr "오래 송신해서 송신기 냉각 중."
+
+#: src/screens/transmit.rs:683
+#, fuzzy
+msgid "It transmits again in a few minutes. (TX-31)"
+msgstr "몇 분 뒤 다시 송신됩니다. (TX-31)"
+
+#: src/screens/zones.rs:626
+#, fuzzy
+msgid "In the set \"zones in scan all\" scans"
+msgstr "\"스캔할 존\" 세트에서 스캔"
+
+#: src/screens/zones.rs:627
+#, fuzzy
+msgid "Home's left and right stop on it (CHAN-11)"
+msgstr "홈의 좌우가 여기서 멈춤 (CHAN-11)"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/zones.rs:627
+#, fuzzy
+msgctxt "rm08"
+msgid "Home's BAND key stops on it"
+msgstr "홈의 BAND 키가 여기서 멈춤"
+
+#: src/screens/zones.rs:628
+#, fuzzy
+msgid "Nearest channel first, with a GPS fix"
+msgstr "가까운 채널 먼저, GPS 측위 시"
+
+#: src/screens/zones.rs:629
+#, fuzzy
+msgid "After a hit; the radio's rule unless set"
+msgstr "신호 후; 미설정 시 무전기 규칙"
+
+#: src/screens/zones.rs:630
+#, fuzzy
+msgid "Wait before resuming"
+msgstr "재개 전 대기"
+
+#: src/screens/zones.rs:631
+#, fuzzy
+msgid "Checked during scans (SCAN-12)"
+msgstr "스캔 중 확인 (SCAN-12)"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/zones.rs:631
+#, fuzzy
+msgctxt "rm08"
+msgid "Checked during scans"
+msgstr "스캔 중 확인"
+
+#: src/screens/zones.rs:925
+#, fuzzy
+msgid "in this zone"
+msgstr "이 존 안"
+
+#: src/screens/zones.rs:927
+#, fuzzy
+msgid "<18 MHz or hidden"
+msgstr "<18 MHz 또는 숨김"
+
+#: src/slot.rs:501
+#, fuzzy
+msgid "Audio opens above this level. Home: SIDE1 + knob."
+msgstr "이 레벨 이상이면 오디오 열림. 홈: SIDE1 + 다이얼."
+
+#. the RM-08's wording (its own key names)
+#: src/slot.rs:501
+#, fuzzy
+msgctxt "rm08"
+msgid "Audio opens above this level. Home: P1 + knob."
+msgstr "이 레벨 이상이면 오디오 열림. 홈: P1 + 다이얼."
+
+#: src/slot.rs:502
+#, fuzzy
+msgid "Transmit power on this slot. Home: hold 2."
+msgstr "이 슬롯의 송신 출력. 홈: 2 길게."
+
+#: src/slot.rs:503
+#, fuzzy
+msgid "The tone that opens squelch. Off: any carrier."
+msgstr "스켈치를 여는 톤. 끔: 모든 캐리어."
+
+#: src/slot.rs:504
+#, fuzzy
+msgid "CTCSS or DCS sent with TX. OK: RX and TX apart."
+msgstr "TX에 보내는 CTCSS 또는 DCS. OK: RX, TX 따로."
+
+#. the RM-08's wording (its own key names)
+#: src/slot.rs:504
+#, fuzzy
+msgctxt "rm08"
+msgid "CTCSS/DCS with TX. Push or MENU: RX, TX apart."
+msgstr "TX의 CTCSS/DCS. Push나 MENU: RX, TX 따로."
+
+#: src/slot.rs:505
+#, fuzzy
+msgid "Simplex, + or -, or Split: a TX freq. Hold 7."
+msgstr "심플렉스, + 또는 -, 또는 스플릿: TX 주파수. 7 길게."
+
+#: src/slot.rs:506
+#, fuzzy
+msgid "How far a VFO tunes. Home: hold 6."
+msgstr "VFO 튜닝 간격. 홈: 6 길게."
+
+#: src/slot.rs:507
+#, fuzzy
+msgid "Listen on two or three slots. Home: hold 4."
+msgstr "슬롯 2~3개 듣기. 홈: 4 길게."
+
+#: src/slot.rs:508
+#, fuzzy
+msgid "Save this VFO as a channel. Home: hold 9."
+msgstr "이 VFO를 채널로 저장. 홈: 9 길게."
+
+#: src/slot.rs:509
+#, fuzzy
+msgid "Edit this channel: name, zone, number, flags."
+msgstr "이 채널 편집: 이름, 존, 번호, 플래그."
+
+#: src/slot.rs:510
+#, fuzzy
+msgid "Receiver sleep: deeper saves more, hears later."
+msgstr "수신기 슬립: 깊을수록 절약, 늦게 들음."
+
+#: src/slot.rs:511
+#, fuzzy
+msgid "Everything else, in nine groups."
+msgstr "그 밖의 전부, 9개 그룹."
+
+#: src/slot.rs:512
+#, fuzzy
+msgid "FM, NFM, AM, NAM (8.33 kHz). WFM: broadcast RX."
+msgstr "FM, NFM, AM, NAM (8.33 kHz). WFM: 방송 수신."
+
+#: src/slot.rs:513
+#, fuzzy
+msgid "Refuse transmit while the channel is busy."
+msgstr "채널 사용 중에는 송신 거부."
+
+#: src/slot.rs:514
+#, fuzzy
+msgid "Listen on the repeater's input. Hold *, PTT A."
+msgstr "중계기 입력 듣기. * 길게, PTT A."
+
+#. the RM-08's wording (its own key names)
+#: src/slot.rs:514
+#, fuzzy
+msgctxt "rm08"
+msgid "Listen on the repeater's input. Hold *, then PTT."
+msgstr "중계기 입력 듣기. * 길게, 그다음 PTT."
+
+#: src/term/cmd.rs:374
+#, fuzzy
+msgid "{}: on or off"
+msgstr "{}: 켬 또는 끔"
+
+#: src/term/cmd.rs:390
+#, fuzzy
+msgid "{}: letters, digits and punctuation only"
+msgstr "{}: 문자, 숫자, 문장부호만"
+
+#: src/term/cmd.rs:393
+#, fuzzy
+msgid "{}: {} characters at most"
+msgstr "{}: 최대 {}자"
+
+#: src/term/cmd.rs:425
+#, fuzzy
+msgid "{}: a number from 1 to {}"
+msgstr "{}: 1~{} 사이 숫자"
+
+#: src/term/cmd.rs:433
+#, fuzzy
+msgid "{}: MHz from 0.15 to 1300, e.g. 146.52"
+msgstr "{}: 0.15~1300 MHz, 예: 146.52"
+
+#: src/term/cmd.rs:488
+#, fuzzy
+msgid "{}: lat,lon in degrees (45.42,-75.69), a grid square, or none"
+msgstr "{}: 위도,경도 (45.42,-75.69), 그리드 스퀘어 또는 none"
+
+#: src/term/cmd.rs:543
+#, fuzzy
+msgid "{}: off, a CTCSS tone (100.0) or a DCS code (D023N, D023I)"
+msgstr "{}: off, CTCSS 톤 (100.0) 또는 DCS 코드 (D023N, D023I)"
+
+#: src/term/cmd.rs:565
+#, fuzzy
+msgid "{}: {}.{} Hz is outside 60.0 to 260.0 Hz"
+msgstr "{}: {}.{} Hz는 60.0~260.0 Hz 범위 밖"
+
+#: src/term/cmd.rs:574
+#, fuzzy
+msgid "{}{}"
+msgstr "{}{}"
+
+#: src/term/cmd.rs:577
+#, fuzzy
+msgid "{}: {} takes {}"
+msgstr "{}: {}에는 {} 필요"
+
+#: src/term/cmd.rs:626
+#, fuzzy
+msgid "offset: simplex, or MHz with a sign, e.g. +5 or -0.6"
+msgstr "offset: simplex, 또는 부호 있는 MHz, 예: +5 또는 -0.6"
+
+#: src/term/cmd.rs:638
+#, fuzzy
+msgid "step: one of the radio's steps, e.g. 12.5kHz or 25kHz"
+msgstr "step: 무전기 스텝 중 하나, 예: 12.5kHz 또는 25kHz"
+
+#: src/term/cmd.rs:731
+#, fuzzy
+msgid "{}: no such field; help lists them"
+msgstr "{}: 해당 필드 없음; help로 목록 보기"
+
+#: src/term/cmd.rs:753
+#, fuzzy
+msgid "reverse: on or off"
+msgstr "reverse: on 또는 off"
+
+#: src/term/cmd.rs:771
+#, fuzzy
+msgid "{}: needs a value, e.g. {}=..."
+msgstr "{}: 값 필요, 예: {}=..."
+
+#: src/term/cmd.rs:813
+#, fuzzy
+msgid "zone: zone {} doesn't exist; the radio has {}"
+msgstr "zone: 존 {} 없음; 무전기에는 {}개"
+
+#: src/term/cmd.rs:822
+#, fuzzy
+msgid "squelch: global, or 0 to 9"
+msgstr "squelch: global, 또는 0~9"
+
+#: src/term/cmd.rs:888
+#, fuzzy
+msgid "ch {}: no such channel"
+msgstr "ch {}: 해당 채널 없음"
+
+#: src/term/cmd.rs:890
+#, fuzzy
+msgid "Channel {} is open in the radio's editor"
+msgstr "채널 {}이(가) 무전기 편집기에서 열려 있음"
+
+#: src/term/cmd.rs:902
+#, fuzzy
+msgid "ch: a name in quotes goes right after the number"
+msgstr "ch: 따옴표 친 이름은 번호 바로 뒤에"
+
+#: src/term/cmd.rs:929
+#, fuzzy
+msgid "pos: latitude,longitude, a grid square, or none"
+msgstr "pos: 위도,경도, 그리드 스퀘어 또는 none"
+
+#: src/term/cmd.rs:932
+#, fuzzy
+msgid "ch: one field at a time"
+msgstr "ch: 한 번에 필드 하나"
+
+#: src/term/cmd.rs:968
+#, fuzzy
+msgid "resume: radio, 1s to 10s, carrier or stop"
+msgstr "resume: radio, 1s~10s, carrier 또는 stop"
+
+#: src/term/cmd.rs:975
+#, fuzzy
+msgid "{}: radio, or 1s to {}s"
+msgstr "{}: radio, 또는 1s~{}s"
+
+#: src/term/cmd.rs:1011
+#, fuzzy
+msgid "{}: one name per {}"
+msgstr "{}: {}마다 이름 하나"
+
+#: src/term/cmd.rs:1013
+#, fuzzy
+msgid "{}: fields are key=value, e.g. {}"
+msgstr "{}: 필드는 key=value, 예: {}"
+
+#: src/term/cmd.rs:1022
+#, fuzzy
+msgid "{} {}: {}s are made in order; the radio has {}, so the next is {} {}"
+msgstr "{} {}: {}은(는) 순서대로 생성; 무전기에 {}개, 다음은 {} {}"
+
+#: src/term/cmd.rs:1033
+#, fuzzy
+msgid "{} {}: the radio is full or busy; try again"
+msgstr "{} {}: 무전기가 가득 찼거나 사용 중; 다시 시도"
+
+#: src/term/cmd.rs:1045
+#, fuzzy
+msgid "zone {}: its name in quotes, e.g. zone {} \"Repeaters\""
+msgstr "zone {}: 이름을 따옴표로, 예: zone {} \"Repeaters\""
+
+#: src/term/cmd.rs:1051
+#, fuzzy
+msgid "zone: no field {}; they are scan, shown, distance, resume, dwell, pri1, pri2"
+msgstr "zone: 필드 {} 없음; scan, shown, distance, resume, dwell, pri1, pri2"
+
+#: src/term/cmd.rs:1084
+#, fuzzy
+msgid "preset: its name in quotes, then start and end in MHz"
+msgstr "preset: 따옴표 친 이름, 그다음 시작과 끝 MHz"
+
+#: src/term/cmd.rs:1089
+#, fuzzy
+msgid "preset: the end must be above the start"
+msgstr "preset: 끝은 시작보다 위여야 함"
+
+#: src/term/cmd.rs:1109
+#, fuzzy
+msgid "preset: no field {}; they are step, mode, bw, resume"
+msgstr "preset: 필드 {} 없음; step, mode, bw, resume"
+
+#: src/term/cmd.rs:1138
+#, fuzzy
+msgid "quick: APRS can't carry {}"
+msgstr "quick: APRS로 {}을(를) 보낼 수 없음"
+
+#: src/term/cmd.rs:1236
+#, fuzzy
+msgid "Dry TX goes off only on the radio"
+msgstr "Dry TX는 무전기에서만 끌 수 있음"
+
+#: src/term/cmd.rs:1247
+#, fuzzy
+msgid "Line commands: not in this build."
+msgstr "라인 명령: 이 빌드에 없음."
+
+#: src/term/cmd.rs:1265
+#, fuzzy
+msgid "{} changes only on the radio"
+msgstr "{}은(는) 무전기에서만 변경"
+
+#: src/term/cmd.rs:1269
+#, fuzzy
+msgid "{} is open on the radio's menu"
+msgstr "{}이(가) 무전기 메뉴에서 열려 있음"
+
+#: src/term/cmd.rs:1272
+#, fuzzy
+msgid "{}: {}"
+msgstr "{}: {}"
+
+#: src/term/cmd.rs:1294
+#, fuzzy
+msgid "{} can't be set yet"
+msgstr "{}은(는) 아직 설정 불가"
+
+#: src/term/cmd.rs:1298
+#, fuzzy
+msgid "set needs a value, e.g. set 0 7 1 Dark"
+msgstr "set에는 값 필요, 예: set 0 7 1 Dark"
+
+#: src/term/cmd.rs:1311
+#, fuzzy
+msgid "{}: a capcode up to 2097151, or None"
+msgstr "{}: 2097151까지의 캡코드, 또는 None"
+
+#: src/term/cmd.rs:1319
+#, fuzzy
+msgid "{}: up to 40 characters (no #), or None"
+msgstr "{}: 40자까지 (# 불가), 또는 None"
+
+#: src/term/cmd.rs:1326
+#, fuzzy
+msgid "{}: a frequency in MHz, e.g. 145.495"
+msgstr "{}: MHz 단위 주파수, 예: 145.495"
+
+#: src/term/cmd.rs:1341
+#, fuzzy
+msgid "{}: one or two entries like WIDE1-1,WIDE2-1 (16 characters at most), or None"
+msgstr "{}: WIDE1-1,WIDE2-1 같은 항목 1~2개 (최대 16자), 또는 None"
+
+#: src/term/cmd.rs:1364
+#, fuzzy
+msgid "{}: no picture stored, {}"
+msgstr "{}: 저장된 사진 없음, {}"
+
+#: src/term/cmd.rs:1374
+#, fuzzy
+msgid "{}: not changed"
+msgstr "{}: 변경 없음"
+
+#: src/term/cmd.rs:1481
+#, fuzzy
+msgid "{}: not a setting changed from here"
+msgstr "{}: 여기서 변경하는 설정이 아님"
+
+#: src/term/cmd.rs:1567
+#, fuzzy
+msgid "sat add can't be in a load"
+msgstr "sat add는 load에 넣을 수 없음"
+
+#: src/term/cmd.rs:1570
+#, fuzzy
+msgid "sat del N: N as sat lists it, 1-32"
+msgstr "sat del N: N은 sat 목록 번호, 1-32"
+
+#: src/term/cmd.rs:1572
+#, fuzzy
+msgid "No satellite at {}"
+msgstr "{}에 위성 없음"
+
+#: src/term/cmd.rs:1576
+#, fuzzy
+msgid "busy: try again"
+msgstr "사용 중: 다시 시도"
+
+#: src/term/cmd.rs:1643
+#, fuzzy
+msgid "not a TLE: catalogue number"
+msgstr "TLE 아님: 카탈로그 번호"
+
+#: src/term/cmd.rs:1643
+#, fuzzy
+msgid "not a TLE: line 1"
+msgstr "TLE 아님: 1행"
+
+#: src/term/cmd.rs:1646
+#, fuzzy
+msgid "not a TLE: line 1, then line 2"
+msgstr "TLE 아님: 1행, 그다음 2행"
+
+#: src/term/cmd.rs:1651
+#, fuzzy
+msgid "not OMM CSV: CelesTrak's columns, NAME,ID,EPOCH,..."
+msgstr "OMM CSV 아님: CelesTrak 열, NAME,ID,EPOCH,..."
+
+#: src/term/cmd.rs:1662
+#, fuzzy
+msgid "32 satellites held: sat del N first"
+msgstr "위성 32개 보관 중: 먼저 sat del N"
+
+#: src/term/cmd.rs:1677
+#, fuzzy
+msgid "elements out of range"
+msgstr "궤도 요소가 범위 밖"
+
+#: src/term/cmd.rs:1680
+#, fuzzy
+msgid "busy: paste it again"
+msgstr "사용 중: 다시 붙여넣기"
+
+#: src/term/cmd.rs:1836
+#, fuzzy
+msgid "{} can't be in a load"
+msgstr "{}은(는) load에 넣을 수 없음"
+
+#: src/term/cmd.rs:1842
+#, fuzzy
+msgid "{}: not in this build: a bench-extra build has it"
+msgstr "{}: 이 빌드에 없음: bench-extra 빌드에 있음"
+
+#: src/term/cmd.rs:1843
+#, fuzzy
+msgid "{}: no such command; help lists them"
+msgstr "{}: 해당 명령 없음; help로 목록 보기"
+
+#: src/term/cmd.rs:1922
+#, fuzzy
+msgid "home: channel {} doesn't exist"
+msgstr "home: 채널 {} 없음"
+
+#: src/term/cmd.rs:1941
+#, fuzzy
+msgid "This deletes all {} channels. To go ahead, type: clear channels {}"
+msgstr "채널 {}개를 모두 삭제합니다. 진행하려면 입력: clear channels {}"
+
+#: src/term/cmd.rs:1952
+#, fuzzy
+msgid "{}: no such key; ui keys lists them"
+msgstr "{}: 해당 키 없음; ui keys로 목록 보기"
+
+#: src/term/cmd.rs:1964
+#, fuzzy
+msgid "key: {}"
+msgstr "key: {}"
+
+#: src/term/cmd.rs:1981
+#, fuzzy
+msgid "knob: {}"
+msgstr "knob: {}"
+
+#: src/term/cmd.rs:2023
+#, fuzzy
+msgid "xb start: already running; xb stop stops it"
+msgstr "xb start: 이미 동작 중; xb stop으로 중지"
+
+#: src/term/cmd.rs:2026
+#, fuzzy
+msgid "xb start: transmitting: send it after the unkey"
+msgstr "xb start: 송신 중: 키를 뗀 뒤 보내기"
+
+#: src/term/cmd.rs:2029
+#, fuzzy
+msgid "xb start: not now: the radio shows {}"
+msgstr "xb start: 지금은 불가: 무전기 화면 {}"
+
+#: src/term/cmd.rs:2032
+#, fuzzy
+msgid "xb start: channel-only mode (PIN-5): no repeater"
+msgstr "xb start: 채널 전용 모드 (PIN-5): 중계기 불가"
+
+#: src/term/cmd.rs:2040
+#, fuzzy
+msgid "xb start: can't start: {}"
+msgstr "xb start: 시작 불가: {}"
+
+#: src/term/cmd.rs:2045
+#, fuzzy
+msgid "xb stop: the repeater isn't running"
+msgstr "xb stop: 중계기가 동작 중이 아님"
+
+#: src/term/cmd.rs:2050
+#, fuzzy
+msgid "xb, xb start or xb stop: the crossband repeater"
+msgstr "xb, xb start 또는 xb stop: 크로스밴드 중계기"
+
+#: src/term/cmd.rs:2115
+#, fuzzy
+msgid "{}: not in this build: a bench build has it"
+msgstr "{}: 이 빌드에 없음: bench 빌드에 있음"
+
+#: src/term/cmd.rs:2178
+#, fuzzy
+msgid "refused: {}"
+msgstr "거부됨: {}"
+
+#: src/term/cmd.rs:2704
+#, fuzzy
+msgid "gps {}: not in this build: a bench build has it"
+msgstr "gps {}: 이 빌드에 없음: bench 빌드에 있음"
+
+#: src/term/cmd.rs:2705
+#, fuzzy
+msgid "gps alone: query, nmea and standby need a bench build"
+msgstr "gps만: query, nmea, standby는 bench 빌드 필요"
+
+#: src/term/cmd.rs:2861
+#, fuzzy
+msgid "reply: 1 to 16 bytes"
+msgstr "reply: 1~16 바이트"
+
+#: src/term/cmd.rs:2865
+#, fuzzy
+msgid "si: at most 8 command bytes"
+msgstr "si: 명령 바이트 최대 8개"
+
+#: src/term/cmd.rs:3171
+#, fuzzy
+msgid "{}: not a slot word; {}"
+msgstr "{}: 슬롯 단어 아님; {}"
+
+#: src/term/cmd.rs:3175
+#, fuzzy
+msgid "slot {}: {}"
+msgstr "slot {}: {}"
+
+#: src/term/cmd.rs:309
+#, fuzzy
+msgid "a name has no closing quote"
+msgstr "이름에 닫는 따옴표 없음"
+
+#: src/term/cmd.rs:573
+#, fuzzy
+msgid ": off, 100.0, D023N, or a mode and value (ctcss 100.0, dcs-n 023, dcs-i 023)"
+msgstr ": off, 100.0, D023N, 또는 모드와 값 (ctcss 100.0, dcs-n 023, dcs-i 023)"
+
+#: src/term/cmd.rs:853
+#, fuzzy
+msgid "zone: full (256 channels at most)"
+msgstr "zone: 가득 참 (최대 256채널)"
+
+#: src/term/cmd.rs:886
+#, fuzzy
+msgid "ch: which channel, e.g. ch 12"
+msgstr "ch: 채널 지정, 예: ch 12"
+
+#: src/term/cmd.rs:897
+#, fuzzy
+msgid "ch: the RX MHz after the name"
+msgstr "ch: 이름 뒤에 RX MHz"
+
+#: src/term/cmd.rs:1041
+#, fuzzy
+msgid "zone: which zone, e.g. zone 2 \"Repeaters\""
+msgstr "zone: 존 지정, 예: zone 2 \"Repeaters\""
+
+#: src/term/cmd.rs:1082
+#, fuzzy
+msgid "preset: which one, e.g. preset 1 \"2 m\" 144 148"
+msgstr "preset: 프리셋 지정, 예: preset 1 \"2 m\" 144 148"
+
+#: src/term/cmd.rs:1086
+#, fuzzy
+msgid "preset: the start in MHz after the name"
+msgstr "preset: 이름 뒤에 시작 MHz"
+
+#: src/term/cmd.rs:1087
+#, fuzzy
+msgid "preset: the end in MHz after the start"
+msgstr "preset: 시작 뒤에 끝 MHz"
+
+#: src/term/cmd.rs:1119
+#, fuzzy
+msgid "quick 3 \"On my way\", quick 3 factory, or quick 3 to show it"
+msgstr "quick 3 \"On my way\", quick 3 factory, 또는 quick 3으로 표시"
+
+#: src/term/cmd.rs:1154
+#, fuzzy
+msgid "a menu number from MENU, e.g. 0 7 1 (Theme)"
+msgstr "MENU의 메뉴 번호, 예: 0 7 1 (Theme)"
+
+#: src/term/cmd.rs:1478
+#, fuzzy
+msgid "choices: a menu number alone, e.g. choices 0 7 1"
+msgstr "choices: 메뉴 번호만, 예: choices 0 7 1"
+
+#: src/term/cmd.rs:1564
+#, fuzzy
+msgid "sat lists them; sat add pastes a TLE or OMM CSV; sat del N deletes one"
+msgstr "sat로 목록; sat add로 TLE나 OMM CSV 붙여넣기; sat del N으로 삭제"
+
+#: src/term/cmd.rs:1831
+#, fuzzy
+msgid "a command first; help lists them"
+msgstr "먼저 명령; help로 목록 보기"
+
+#: src/term/cmd.rs:1860
+#, fuzzy
+msgid "ui, ui keys, ui status or ui radio"
+msgstr "ui, ui keys, ui status 또는 ui radio"
+
+#: src/term/cmd.rs:1915
+#, fuzzy
+msgid "home: a channel number, or none"
+msgstr "home: 채널 번호, 또는 none"
+
+#: src/term/cmd.rs:1930
+#, fuzzy
+msgid "clear channels N: deletes every channel"
+msgstr "clear channels N: 모든 채널 삭제"
+
+#: src/term/cmd.rs:1940
+#, fuzzy
+msgid "There are no channels to delete"
+msgstr "삭제할 채널 없음"
+
+#: src/term/cmd.rs:1950
+#, fuzzy
+msgid "key NAME [long|down|up]: ui keys lists the names"
+msgstr "key NAME [long|down|up]: ui keys로 이름 목록"
+
+#: src/term/cmd.rs:1970
+#, fuzzy
+msgid "knob +N or -N: 1 to 20 steps, + clockwise"
+msgstr "knob +N 또는 -N: 1~20 스텝, +는 시계 방향"
+
+#: src/term/cmd.rs:2075
+#, fuzzy
+msgid "acars, acars feed [N] (the first N sample frames), acars clear, acars tune FREQ|off"
+msgstr "acars, acars feed [N] (처음 N개 샘플 프레임), acars clear, acars tune FREQ|off"
+
+#: src/term/cmd.rs:2076
+#, fuzzy
+msgid "acars: no ACARS list here"
+msgstr "acars: 여기에 ACARS 목록 없음"
+
+#: src/term/cmd.rs:2135
+#, fuzzy
+msgid "mem32 ADDR [WORDS]: hex address, word-aligned; up to 256 words"
+msgstr "mem32 ADDR [WORDS]: 16진 주소, 워드 정렬; 최대 256워드"
+
+#: src/term/cmd.rs:2135
+#, fuzzy
+msgid "mem ADDR [LEN]: hex address, up to 1024 bytes"
+msgstr "mem ADDR [LEN]: 16진 주소, 최대 1024바이트"
+
+#: src/term/cmd.rs:2154
+#, fuzzy
+msgid "bk CHIP REG [VALUE] (hex; 0 VHF, 1 UHF/HF), bk CHIP dump, bk settle|save|turns|spi|rxaf|rxif|hold"
+msgstr "bk CHIP REG [VALUE] (16진; 0 VHF, 1 UHF/HF), bk CHIP dump, bk settle|save|turns|spi|rxaf|rxif|hold"
+
+#: src/term/cmd.rs:2192
+#, fuzzy
+msgid "bk rxaf [HEX|off]: REG_2B 10:8 after FM tunes (400 HPF, 200 LPF, 100 de-emph off); 9xxx: route 9"
+msgstr "bk rxaf [HEX|off]: FM 튜닝 후 REG_2B 10:8 (400 HPF, 200 LPF, 100 디엠퍼시스 끔); 9xxx: 경로 9"
+
+#: src/term/cmd.rs:2210
+#, fuzzy
+msgid "bk rxif [HEX|off]: REG_43 after FM tunes (14:12 IF width, 11:9 weak, 5:4 BW; 5A20: 25 kHz data)"
+msgstr "bk rxif [HEX|off]: FM 튜닝 후 REG_43 (14:12 IF 폭, 11:9 약신호, 5:4 BW; 5A20: 25 kHz 데이터)"
+
+#: src/term/cmd.rs:2228
+#, fuzzy
+msgid "bk swap [A|B|C|off]: the slot on the other band's chip, a bench test"
+msgstr "bk swap [A|B|C|off]: 다른 밴드 칩의 슬롯, 벤치 테스트"
+
+#: src/term/cmd.rs:2246
+#, fuzzy
+msgid "bk hold [REG VALUE|off]: hex register (not 00) and value, both chips after FM tunes; up to four"
+msgstr "bk hold [REG VALUE|off]: 16진 레지스터 (00 제외)와 값, FM 튜닝 후 두 칩; 최대 4개"
+
+#: src/term/cmd.rs:2274
+#, fuzzy
+msgid "pin pa15|pc12|pc9|pb8|pe1|pe4 0|1|u|d (u, d: an input with a pull), until the next path step"
+msgstr "pin pa15|pc12|pc9|pb8|pe1|pe4 0|1|u|d (u, d: 풀 있는 입력), 다음 경로 전환까지"
+
+#: src/term/cmd.rs:2296
+#, fuzzy
+msgid "dac HZ [LEVEL] (HZ 100-5000, LEVEL 1-11), or dac off"
+msgstr "dac HZ [LEVEL] (HZ 100-5000, LEVEL 1-11), 또는 dac off"
+
+#: src/term/cmd.rs:2323
+#, fuzzy
+msgid "synthfsk cal MS SHIFT DEV, or synthfsk MS SUB SHIFT DEV G0 G1 G2 G3: while keyed, Dry TX only"
+msgstr "synthfsk cal MS SHIFT DEV, 또는 synthfsk MS SUB SHIFT DEV G0 G1 G2 G3: 송신 중, Dry TX만"
+
+#: src/term/cmd.rs:2356
+#, fuzzy
+msgid "meter [on|off]: receive audio levels, 50 Hz-12.5 kHz from ADC1 at 48 kHz, loudest 100 ms"
+msgstr "meter [on|off]: 수신 오디오 레벨, ADC1 48 kHz로 50 Hz-12.5 kHz, 100 ms 최대값"
+
+#: src/term/cmd.rs:2378
+#, fuzzy
+msgid "fsk [off], fsk rx|tx SPEED [N] [nocrc] [sync=HEX pre=N ptype=N inv scr base=fsk|ffsk]: SPEED 300-9600, ffsk1800, ffsk2400 or acars; tx N 1-999"
+msgstr "fsk [off], fsk rx|tx SPEED [N] [nocrc] [sync=HEX pre=N ptype=N inv scr base=fsk|ffsk]: SPEED 300-9600, ffsk1800, ffsk2400 또는 acars; tx N 1-999"
+
+#: src/term/cmd.rs:2425
+#, fuzzy
+msgid "txtest 4fsk|sweep|afsk[-bk]|fsk|gmsk B|g3ruh|suite|off [voice|flat|data] [bypass] [eq|eq8] [%]"
+msgstr "txtest 4fsk|sweep|afsk[-bk]|fsk|gmsk B|g3ruh|suite|off [voice|flat|data] [bypass] [eq|eq8] [%]"
+
+#: src/term/cmd.rs:2482
+#, fuzzy
+msgid "bk save [lp|normal|ON_MS OFF_MS [HOLD_S [RECENT_S]]]: on/off 10-5000 ms, hold/recent 0-3600 s"
+msgstr "bk save [lp|normal|ON_MS OFF_MS [HOLD_S [RECENT_S]]]: on/off 10-5000 ms, hold/recent 0-3600 s"
+
+#: src/term/cmd.rs:2526
+#, fuzzy
+msgid "lcd [idle|partial|sleep on|off] [fps 0-20] [bl|keys 0-100|normal] [hz 2000-60000|normal] [dither 0-50|normal] [paint old|new] [bus] [reset]"
+msgstr "lcd [idle|partial|sleep on|off] [fps 0-20] [bl|keys 0-100|normal] [hz 2000-60000|normal] [dither 0-50|normal] [paint old|new] [bus] [reset]"
+
+#: src/term/cmd.rs:2590
+#, fuzzy
+msgid "bk turns [reset]: each slot's turns on a chip and their ms"
+msgstr "bk turns [reset]: 슬롯별 칩 사용 횟수와 ms"
+
+#: src/term/cmd.rs:2619
+#, fuzzy
+msgid "bk spi [HALF [READS]] | bk spi use RD WR: the BK4829 bus's half SCK period, 1-5 us in tenths (2.5; 5 is stock's): a test of READS rounds, or the read and write speeds set"
+msgstr "bk spi [HALF [READS]] | bk spi use RD WR: BK4829 버스 SCK 반주기, 1-5 us, 0.1 단위 (2.5; 순정은 5): READS회 테스트, 또는 읽기/쓰기 속도 설정"
+
+#: src/term/cmd.rs:2650
+#, fuzzy
+msgid "bk settle [WAKE [SLEEP]]: ms, 0 to 20 (0 is stock's, no wait); bk settle alone shows them"
+msgstr "bk settle [WAKE [SLEEP]]: ms, 0~20 (순정은 0, 대기 없음); bk settle만 입력 시 표시"
+
+#: src/term/cmd.rs:2670
+#, fuzzy
+msgid "rx both, rx one, or rx to ask: both band receive selects held on (a bench test)"
+msgstr "rx both, rx one, 또는 rx로 조회: 두 밴드 수신 선택 켜둠 (벤치 테스트)"
+
+#: src/term/cmd.rs:2687
+#, fuzzy
+msgid "crash fault or crash hang: the radio restarts (a bench test of SAFE-8.1)"
+msgstr "crash fault 또는 crash hang: 무전기 재시작 (SAFE-8.1 벤치 테스트)"
+
+#: src/term/cmd.rs:2715
+#, fuzzy
+msgid "gps, gps query [0|1|2|4|6] (CAS06), gps nmea off|on (CAS03), gps standby N [quiet] (1-65535 s)"
+msgstr "gps, gps query [0|1|2|4|6] (CAS06), gps nmea off|on (CAS03), gps standby N [quiet] (1-65535 s)"
+
+#: src/term/cmd.rs:2798
+#, fuzzy
+msgid "bt AT, bt AT+HELP or bt AT+WORD? (queries only); bt stat; bt baud 9600; bt pace 20 50"
+msgstr "bt AT, bt AT+HELP 또는 bt AT+WORD? (조회만); bt stat; bt baud 9600; bt pace 20 50"
+
+#: src/term/cmd.rs:2841
+#, fuzzy
+msgid "si BYTES... [reply N], si prop P [V]: hex; the reply starts with the status byte"
+msgstr "si BYTES... [reply N], si prop P [V]: 16진; 응답은 상태 바이트부터"
+
+#: src/term/cmd.rs:3044
+#, fuzzy
+msgid "Commands: type : then one of these, and Enter. A dump is made of the same lines."
+msgstr "명령: : 입력 후 아래 중 하나와 Enter. 덤프도 같은 줄 형식."
+
+#: src/term/cmd.rs:3046
+#, fuzzy
+msgid "  set 0 7 1 Dark         a setting, by its number in the radio's menu"
+msgstr "  set 0 7 1 Dark         설정, 무전기 메뉴 번호로"
+
+#: src/term/cmd.rs:3047
+#, fuzzy
+msgid "  get 0 7 1   get        one setting; every setting not at its default"
+msgstr "  get 0 7 1   get        설정 하나; 기본값이 아닌 모든 설정"
+
+#: src/term/cmd.rs:3048
+#, fuzzy
+msgid "  choices 0 7 1          what a setting can be, one value a line; changes nothing"
+msgstr "  choices 0 7 1          설정 가능한 값, 한 줄에 하나; 변경 없음"
+
+#: src/term/cmd.rs:3049
+#, fuzzy
+msgid "  ch 12                  channel 12, as its ch line"
+msgstr "  ch 12                  채널 12, ch 줄 형식으로"
+
+#: src/term/cmd.rs:3050
+#, fuzzy
+msgid "  slot, slot A           the slots now; slot A 146.52 nfm high tone 100.0, slot A vfo,"
+msgstr "  slot, slot A           현재 슬롯; slot A 146.52 nfm high tone 100.0, slot A vfo,"
+
+#: src/term/cmd.rs:3051
+#, fuzzy
+msgid "                         slot B active, slot A offset off|-0.6, slot A split 446.0:"
+msgstr "                         slot B active, slot A offset off|-0.6, slot A split 446.0:"
+
+#: src/term/cmd.rs:3052
+#, fuzzy
+msgid "                         as the keys would (a channel slot: add vfo)"
+msgstr "                         키 조작과 같게 (채널 슬롯: vfo 추가)"
+
+#: src/term/cmd.rs:3053
+#, fuzzy
+msgid "                         slot A sql 4, slot A step 12.5kHz: its squelch, its VFO's step"
+msgstr "                         slot A sql 4, slot A step 12.5kHz: 스켈치, VFO 스텝"
+
+#: src/term/cmd.rs:3054
+#, fuzzy
+msgid "  ch 12 power high       one field: name rx offset tx mode bw tone rxtone txtone"
+msgstr "  ch 12 power high       필드 하나: name rx offset tx mode bw tone rxtone txtone"
+
+#: src/term/cmd.rs:3055
+#, fuzzy
+msgid "                         power zone step squelch busy reverse skip aprs rxonly hidden priority"
+msgstr "                         power zone step squelch busy reverse skip aprs rxonly hidden priority"
+
+#: src/term/cmd.rs:3056
+#, fuzzy
+msgid "  ch 12 \"Name\" 146.52 offset=+0.6 tone=100.0 ...   a whole channel"
+msgstr "  ch 12 \"Name\" 146.52 offset=+0.6 tone=100.0 ...   채널 전체"
+
+#: src/term/cmd.rs:3057
+#, fuzzy
+msgid "  ch 12 delete           delete channel 12"
+msgstr "  ch 12 delete           채널 12 삭제"
+
+#: src/term/cmd.rs:3058
+#, fuzzy
+msgid "  zone 2 \"Repeaters\"     a zone (made in order); fields scan shown resume ..."
+msgstr "  zone 2 \"Repeaters\"     존 (순서대로 생성); 필드 scan shown resume ..."
+
+#: src/term/cmd.rs:3059
+#, fuzzy
+msgid "  preset 1 \"2 m\" 144 148 a range preset; fields step mode bw"
+msgstr "  preset 1 \"2 m\" 144 148 범위 프리셋; 필드 step mode bw"
+
+#: src/term/cmd.rs:3060
+#, fuzzy
+msgid "  home 12   home none    the home channel"
+msgstr "  home 12   home none    홈 채널"
+
+#: src/term/cmd.rs:3061
+#, fuzzy
+msgid "  quick 3 \"On my way\"   quick message 3; quick 3 shows it, quick 3 factory resets it"
+msgstr "  quick 3 \"On my way\"   빠른 메시지 3; quick 3은 표시, quick 3 factory는 초기화"
+
+#: src/term/cmd.rs:3062
+#, fuzzy
+msgid "  dump                   everything, as these lines; save it with your terminal's log"
+msgstr "  dump                   전부를 이 줄 형식으로; 터미널 로그로 저장"
+
+#: src/term/cmd.rs:3063
+#, fuzzy
+msgid "  load                   read a dump back: send the file, it ends at the line end"
+msgstr "  load                   덤프 다시 읽기: 파일 전송, 줄 끝에서 종료"
+
+#: src/term/cmd.rs:3064
+#, fuzzy
+msgid "  sat                    the satellites; sat add pastes a TLE or OMM CSV, sat del N"
+msgstr "  sat                    위성; sat add로 TLE나 OMM CSV 붙여넣기, sat del N"
+
+#: src/term/cmd.rs:3065
+#, fuzzy
+msgid "  clear channels N       delete every channel (N: how many there are)"
+msgstr "  clear channels N       모든 채널 삭제 (N: 현재 개수)"
+
+#: src/term/cmd.rs:3066
+#, fuzzy
+msgid "  gps                    the GPS module's last GGA sentence, its age and heights"
+msgstr "  gps                    GPS 모듈의 마지막 GGA 문장, 경과 시간과 고도"
+
+#: src/term/cmd.rs:3067
+#, fuzzy
+msgid "  xb   xb start  xb stop the crossband repeater: its state; start it as its # does; stop it"
+msgstr "  xb   xb start  xb stop 크로스밴드 중계기: 상태; #처럼 시작; 중지"
+
+#: src/term/cmd.rs:3073
+#, fuzzy
+msgid "Bench builds only (bring-up, tx-bench; hex addresses, registers and values; Esc stops):"
+msgstr "bench 빌드만 (bring-up, tx-bench; 16진 주소, 레지스터, 값; Esc로 중지):"
+
+#: src/term/cmd.rs:3074
+#, fuzzy
+msgid "  mem 20000000 64        bytes of MCU memory (flash, RAM)"
+msgstr "  mem 20000000 64        MCU 메모리 바이트 (플래시, RAM)"
+
+#: src/term/cmd.rs:3075
+#, fuzzy
+msgid "  mem32 40010808 4       32-bit words: use this for peripheral registers"
+msgstr "  mem32 40010808 4       32비트 워드: 주변장치 레지스터용"
+
+#: src/term/cmd.rs:3076
+#, fuzzy
+msgid "  gpio                   ports A to E: input and output bits, 15 to 0"
+msgstr "  gpio                   포트 A~E: 입출력 비트, 15~0"
+
+#: src/term/cmd.rs:3077
+#, fuzzy
+msgid "  bk 0 30   bk 0 dump    a BK4829 register, or all of them (0 VHF, 1 UHF/HF)"
+msgstr "  bk 0 30   bk 0 dump    BK4829 레지스터 하나 또는 전부 (0 VHF, 1 UHF/HF)"
+
+#: src/term/cmd.rs:3078
+#, fuzzy
+msgid "  bk 1 47 6142           write one, then read it back (no TX/PA bits, no GPIO)"
+msgstr "  bk 1 47 6142           하나 쓰고 다시 읽기 (TX/PA 비트, GPIO 불가)"
+
+#: src/term/cmd.rs:3079
+#, fuzzy
+msgid "  si 10 00   si prop 4001 [0003]   an SI4732 command; get or set a property"
+msgstr "  si 10 00   si prop 4001 [0003]   SI4732 명령; 속성 읽기/쓰기"
+
+#: src/term/cmd.rs:3080
+#, fuzzy
+msgid "  bt AT+VERS?            ask the Bluetooth module (AT, AT+HELP, AT+WORD? only)"
+msgstr "  bt AT+VERS?            Bluetooth 모듈에 조회 (AT, AT+HELP, AT+WORD?만)"
+
+#. the RM-08's wording (its own key names)
+#: src/term/cmd.rs:3080
+#, fuzzy
+msgctxt "rm08"
+msgid "  bt   bt list   bt ver  the Bluetooth module: its state, devices found, version"
+msgstr "  bt   bt list   bt ver  Bluetooth 모듈: 상태, 찾은 기기, 버전"
+
+#: src/term/cmd.rs:3081
+#, fuzzy
+msgid "  bt stat, bt baud N     USART1's byte and error counts; its rate (the MCU's side)"
+msgstr "  bt stat, bt baud N     USART1 바이트와 오류 수; 속도 (MCU 쪽)"
+
+#. the RM-08's wording (its own key names)
+#: src/term/cmd.rs:3081
+#, fuzzy
+msgctxt "rm08"
+msgid "  bt search   bt stop   search for devices (30 s); stop searching"
+msgstr "  bt search   bt stop   기기 검색 (30초); 검색 중지"
+
+#: src/term/cmd.rs:3082
+#, fuzzy
+msgid "  bt pace B G            Bluetooth sends B-byte bursts G ms apart (RAM only)"
+msgstr "  bt pace B G            Bluetooth를 B바이트씩 G ms 간격으로 송신 (RAM만)"
+
+#. the RM-08's wording (its own key names)
+#: src/term/cmd.rs:3082
+#, fuzzy
+msgctxt "rm08"
+msgid "  bt conn N   bt disc   bt role emitter|receiver   connect, disconnect, role"
+msgstr "  bt conn N   bt disc   bt role emitter|receiver   연결, 연결 해제, 역할"
+
+#: src/term/cmd.rs:3083
+#, fuzzy
+msgid "  rx both   rx one       bench test: VHF and UHF receive selects both on, or one"
+msgstr "  rx both   rx one       벤치 테스트: VHF와 UHF 수신 선택 둘 다 켬, 또는 하나"
+
+#: src/term/cmd.rs:3084
+#, fuzzy
+msgid "  crash fault|hang       bench test: the radio restarts and says so (SAFE-8.1)"
+msgstr "  crash fault|hang       벤치 테스트: 무전기가 재시작하고 알림 (SAFE-8.1)"
+
+#: src/term/cmd.rs:3085
+#, fuzzy
+msgid "  bk settle 2 1          bench test: BK4829 wake and sleep waits, ms (0 stock's)"
+msgstr "  bk settle 2 1          벤치 테스트: BK4829 깨우기와 슬립 대기, ms (순정 0)"
+
+#: src/term/cmd.rs:3086
+#, fuzzy
+msgid "  gps query [0|1|2|4|6]  ask the GPS module (CAS06: 0 firmware, 1 hardware, 6 chip)"
+msgstr "  gps query [0|1|2|4|6]  GPS 모듈에 조회 (CAS06: 0 펌웨어, 1 하드웨어, 6 칩)"
+
+#: src/term/cmd.rs:3087
+#, fuzzy
+msgid "  gps nmea off   on      bench test: CAS03, all NMEA off (RAM only); on: Ferrite's set"
+msgstr "  gps nmea off   on      벤치 테스트: CAS03, 모든 NMEA 끔 (RAM만); on: Ferrite 설정"
+
+#: src/term/cmd.rs:3088
+#, fuzzy
+msgid "  gps standby 60         bench test: CAS12, the module asleep 60 s (cable log)"
+msgstr "  gps standby 60         벤치 테스트: CAS12, 모듈 60초 슬립 (케이블 로그)"
+
+#: src/term/cmd.rs:3089
+#, fuzzy
+msgid "  gps standby 60 quiet   bench test: NMEA off, CAS12; NMEA on after the wake or 63 s"
+msgstr "  gps standby 60 quiet   벤치 테스트: NMEA 끔, CAS12; 깨어나거나 63초 뒤 NMEA 켬"
+
+#: src/term/cmd.rs:3090
+#, fuzzy
+msgid "  mic                    bench test: 32 ms of the mic tap (PA0) at 8 kHz, summed up"
+msgstr "  mic                    벤치 테스트: 마이크 탭 (PA0) 8 kHz로 32 ms, 요약"
+
+#: src/term/cmd.rs:3091
+#, fuzzy
+msgid "  txtest 4fsk|sweep|afsk [voice|flat|data] [10-150]   bench test: that signal"
+msgstr "  txtest 4fsk|sweep|afsk [voice|flat|data] [10-150]   벤치 테스트: 그 신호를"
+
+#: src/term/cmd.rs:3092
+#, fuzzy
+msgid "                         at that % on the next PTT key-up until release (tx builds)"
+msgstr "                         그 %로 다음 PTT 키부터 놓을 때까지 (tx 빌드)"
+
+#: src/term/cmd.rs:3093
+#, fuzzy
+msgid "  txtest afsk-bk [10-150]  the same AFSK flags from the BK4829's tone generator"
+msgstr "  txtest afsk-bk [10-150]  같은 AFSK 플래그를 BK4829 톤 발생기로"
+
+#: src/term/cmd.rs:3094
+#, fuzzy
+msgid "  txtest fsk 2400 [rc]   PRBS9 NRZ at 300-9600 Bd, +-3 kHz; gmsk 4800: BT 0.5, h 0.5"
+msgstr "  txtest fsk 2400 [rc]   PRBS9 NRZ 300-9600 Bd, +-3 kHz; gmsk 4800: BT 0.5, h 0.5"
+
+#: src/term/cmd.rs:3095
+#, fuzzy
+msgid "  txtest g3ruh           9600 Bd packet's scrambled NRZ (txdata.py counts the errors)"
+msgstr "  txtest g3ruh           9600 Bd 패킷의 스크램블 NRZ (txdata.py가 오류 계수)"
+
+#: src/term/cmd.rs:3096
+#, fuzzy
+msgid "  txtest sweep data bypass eq   REG_47 bypass, limiter off; eq flat to 5 kHz, eq8 8 kHz"
+msgstr "  txtest sweep data bypass eq   REG_47 bypass, 리미터 끔; eq는 5 kHz까지 평탄, eq8은 8 kHz"
+
+#: src/term/cmd.rs:3097
+#, fuzzy
+msgid "  txtest suite           every transmit test in one key-up, 60 s (sdrsuite.py)"
+msgstr "  txtest suite           모든 송신 테스트를 한 번의 키로, 60초 (sdrsuite.py)"
+
+#: src/term/cmd.rs:3098
+#, fuzzy
+msgid "  bk rxaf 700   bk rxaf off   bench test: REG_2B 10:8 after every FM tune (RX filters)"
+msgstr "  bk rxaf 700   bk rxaf off   벤치 테스트: FM 튜닝마다 REG_2B 10:8 (RX 필터)"
+
+#: src/term/cmd.rs:3099
+#, fuzzy
+msgid "  bk rxif 5A20  bk rxif off   bench test: REG_43 after every FM tune (RX IF width)"
+msgstr "  bk rxif 5A20  bk rxif off   벤치 테스트: FM 튜닝마다 REG_43 (RX IF 폭)"
+
+#: src/term/cmd.rs:3100
+#, fuzzy
+msgid "  bk hold 73 4692   bk hold off   bench test: up to 4 registers after every FM tune"
+msgstr "  bk hold 73 4692   bk hold off   벤치 테스트: FM 튜닝마다 레지스터 최대 4개"
+
+#: src/term/cmd.rs:3101
+#, fuzzy
+msgid "  meter on       meter        bench test: RX audio levels 50 Hz-12.5 kHz at 48 kHz"
+msgstr "  meter on       meter        벤치 테스트: RX 오디오 레벨 50 Hz-12.5 kHz, 48 kHz"
+
+#: src/term/cmd.rs:3102
+#, fuzzy
+msgid "  acars feed [N]         the ACARS list: N sample messages heard now; acars clear; acars"
+msgstr "  acars feed [N]         ACARS 목록: 지금 들은 샘플 메시지 N개; acars clear; acars"
+
+#: src/term/cmd.rs:3107
+#, fuzzy
+msgid "  synthfsk 3000 4 2400 1290 10 40 70 100   bench test while keyed: 4FSK from tone 1's gain"
+msgstr "  synthfsk 3000 4 2400 1290 10 40 70 100   송신 중 벤치 테스트: 톤 1 게인으로 4FSK"
+
+#: src/term/cmd.rs:3108
+#, fuzzy
+msgid "  fsk rx 2400 [nocrc]    bench test: the BK4829's FSK modem on the active slot; fsk, fsk off"
+msgstr "  fsk rx 2400 [nocrc]    벤치 테스트: 활성 슬롯에서 BK4829 FSK 모뎀; fsk, fsk off"
+
+#: src/term/cmd.rs:3109
+#, fuzzy
+msgid "  fsk tx 2400 20         20 test frames at the next PTT key-up (Dry TX only; ffsk1800 ...)"
+msgstr "  fsk tx 2400 20         다음 PTT 키에 테스트 프레임 20개 (Dry TX만; ffsk1800 ...)"
+
+#: src/term/cmd.rs:3114
+#, fuzzy
+msgid "  The radio's own logic may rewrite a register you set (a tune, Battery Save)."
+msgstr "  무전기 자체 동작이 설정한 레지스터를 다시 쓸 수 있음 (튜닝, 배터리 절약)."
+
+#: src/term/cmd.rs:3120
+#, fuzzy
+msgid "Bench commands: mem mem32 gpio bk si bt rx mic txtest fsk, gps query|nmea|standby:"
+msgstr "bench 명령: mem mem32 gpio bk si bt rx mic txtest fsk, gps query|nmea|standby:"
+
+#: src/term/cmd.rs:3121
+#, fuzzy
+msgid "  not in this build; a bench build (bring-up, tx-bench) has them."
+msgstr "  이 빌드에 없음; bench 빌드 (bring-up, tx-bench)에 있음."
+
+#: src/term/cmd.rs:3130
+#, fuzzy
+msgid "slot A|B|C [vfo] [FREQ] [MODE] [POWER] [tone T] [offset N] [split TX] [sql N] [step S] [active]"
+msgstr "slot A|B|C [vfo] [FREQ] [MODE] [POWER] [tone T] [offset N] [split TX] [sql N] [step S] [active]"
+
+#: src/term/cmd.rs:3155
+#, fuzzy
+msgid "offset: off, or MHz with a sign, e.g. -0.6"
+msgstr "offset: off, 또는 부호 있는 MHz, 예: -0.6"
+
+#: src/term/cmd.rs:3158
+#, fuzzy
+msgid "sql: 0 to 9"
+msgstr "sql: 0~9"
+
+#: src/term/cmd.rs:3164
+#, fuzzy
+msgid "step: one of the radio's steps, e.g. 12.5kHz"
+msgstr "step: 무전기 스텝 중 하나, 예: 12.5kHz"
+
+#: src/term/cmd.rs:3167
+#, fuzzy
+msgid "split: the TX frequency in MHz"
+msgstr "split: TX 주파수 (MHz)"
+
+#: src/term/line.rs:508
+msgid ""
+"Paste satellites: a TLE (name, line 1, line 2) or OMM CSV lines. One with a catalogue number\r\n"
+"held gets the new elements; another is added. It ends at \"end\" or Ctrl-D; Ctrl-C stops.\r\n"
+"\r\n"
+msgstr ""
+
+#: src/term/line.rs:510
+msgid ""
+"Load: send the dump now. A bad line is skipped and named. It ends at \"end\" or Ctrl-D;\r\n"
+"Ctrl-C stops. Use XON/XOFF flow control, or a short delay per line.\r\n"
+"\r\n"
+msgstr ""
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:21
+#, fuzzy
+msgid "Headsets and speakers: search, connect, volume."
+msgstr "헤드셋과 스피커: 검색, 연결, 음량."
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:28
+#, fuzzy
+msgid "The Bluetooth module on or off (also 0 9 2 1)."
+msgstr "Bluetooth 모듈 켬/끔 (0 9 2 1에도 있음)."
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:29
+#, fuzzy
+msgid "Search, then Push on a device to connect."
+msgstr "검색 후 기기에서 Push로 연결."
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:30
+#, fuzzy
+msgid "Devices connected before: connect or forget."
+msgstr "이전에 연결한 기기: 연결 또는 삭제."
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:31
+#, fuzzy
+msgid "Drop the connected headset or speaker."
+msgstr "연결된 헤드셋이나 스피커 연결 해제."
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:32
+#, fuzzy
+msgid "The headset's level: 1 to 5."
+msgstr "헤드셋 음량: 1~5."
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:33
+#, fuzzy
+msgid "The headset mic's level: 1 to 6."
+msgstr "헤드셋 마이크 레벨: 1~6."
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:34
+#, fuzzy
+msgid "One at a time: a phone or PC app, or a headset or speaker."
+msgstr "한 번에 하나: 휴대폰이나 PC 앱, 또는 헤드셋이나 스피커."
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:35
+#, fuzzy
+msgid "On: a connected headset's PTT button transmits."
+msgstr "켬: 연결된 헤드셋의 PTT 버튼으로 송신."

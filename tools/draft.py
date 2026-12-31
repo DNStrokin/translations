@@ -1,0 +1,53 @@
+#!/usr/bin/env python3
+"""Help for AI drafts (never for reviewed text).
+
+  tools/draft.py dump CODE [FROM TO]   numbered untranslated entries as JSON lines: {"n", "ctx", "en", "note"}
+  tools/draft.py fill CODE FILE.json   FILE: {"N": "translation", ...}; writes each as msgstr, marked fuzzy
+
+Entries a person already reviewed (non-empty and not fuzzy) are never overwritten.
+"""
+import json, re, sys, os
+here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+def blocks(code):
+    text = open(os.path.join(here, f'radio/{code}.po'), encoding='utf-8').read()
+    return text.split('\n\n')
+
+def field(b, name):
+    m = re.search(rf'^{name} (".*")$', b, re.M)
+    return json.loads(m.group(1)) if m else None
+
+def esc(s):
+    return '"' + s.replace('\\', '\\\\').replace('"', '\\"').replace('\t', '\\t').replace('\r', '\\r').replace('\n', '\\n') + '"'
+
+def entries(bs):
+    return [(i, b) for i, b in enumerate(bs) if re.search(r'^msgid ".+"$', b, re.M)]
+
+def main():
+    cmd, code = sys.argv[1], sys.argv[2]
+    bs = blocks(code)
+    es = entries(bs)
+    if cmd == 'dump':
+        lo, hi = (int(sys.argv[3]), int(sys.argv[4])) if len(sys.argv) > 4 else (0, len(es))
+        for n, (i, b) in enumerate(es):
+            if lo <= n < hi and field(b, 'msgstr') == '':
+                note = ' '.join(l[3:] for l in b.splitlines() if l.startswith('#. '))
+                print(json.dumps({'n': n, 'ctx': field(b, 'msgctxt'), 'en': field(b, 'msgid'), 'note': note}, ensure_ascii=False))
+        return
+    tr = json.load(open(sys.argv[3], encoding='utf-8'))
+    done = 0
+    for n, (i, b) in enumerate(es):
+        if str(n) not in tr:
+            continue
+        if field(b, 'msgstr') and '#, fuzzy' not in b:
+            continue  # reviewed by a person: keep
+        lines = [l for l in b.splitlines() if not l.startswith('#, ') and not l.startswith('msgstr ')]
+        k = next(j for j, l in enumerate(lines) if not l.startswith('#'))
+        lines.insert(k, '#, fuzzy')
+        lines.append('msgstr ' + esc(tr[str(n)]))
+        bs[i] = '\n'.join(lines); done += 1
+    open(os.path.join(here, f'radio/{code}.po'), 'w', encoding='utf-8').write('\n\n'.join(bs))
+    print(f'{code}: {done} drafts written')
+
+if __name__ == '__main__':
+    main()

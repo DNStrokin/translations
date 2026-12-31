@@ -4110,7 +4110,7 @@ msgstr "O Ferrite Console é o aplicativo companheiro, no navegador em <a href=\
 #: src/manual/index.html:1304
 #, fuzzy
 msgid "Over Bluetooth it does Live View, channels and zones, settings and APRS. Firmware updates and Listen need the cable. Chapter 10 covers it all."
-msgstr "Por Bluetooth ele faz a Visualização ao vivo, canais e zonas, ajustes e APRS. Atualizações de firmware e Ouvir precisam do cabo. O capítulo 10 cobre tudo."
+msgstr "Por Bluetooth ele faz Ao vivo, canais e zonas, ajustes e APRS. Atualizações de firmware e Ouvir precisam do cabo. O capítulo 10 cobre tudo."
 
 #: src/manual/index.html:1304
 #, fuzzy

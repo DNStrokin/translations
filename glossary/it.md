@@ -13,7 +13,7 @@ Molti concetti sono presi dall'italiano tecnico standard.
 4. **Lunghezza dei testi.** Lo schermo è largo 240 pixel: non superare la lunghezza dell'inglese se possibile. Una sola azione o informazione per frase.
 5. **Uso degli articoli.** Solo nelle frasi, non nelle etichette e negli elenchi.
 6. **Abbreviazioni ammesse.** RX, TX, freq, mic, msg, max, auto, sx, dx. Altre solo se il testo non ci sta.
-7. **Maiuscole, punteggiatura e numeri.** Maiuscole e punteggiatura come nell'inglese. Decimali con la virgola: "8,33 kHz".
+7. **Maiuscole, punteggiatura e numeri.** Maiuscole e punteggiatura come nell'inglese. Decimali con il punto, come li mostra la radio: "8.33 kHz".
 8. **Verifica del contesto.** La stessa parola inglese può avere significati ambigui che richiedono contesto fuori dalla matrice di traduzione tipo "range" qui sotto. Ogni testo riporta file e riga del codice (`#: src/...`) in [FerriteFW/ferrite](https://github.com/FerriteFW/ferrite) in modo da poter controllare con più contesto.
 
 ## Elementi invariati

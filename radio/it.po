@@ -679,7 +679,7 @@ msgstr "Tieni 1-4 per A-D. Tieni Push o MENU: salva."
 #: src/screens/entry.rs:569
 #, fuzzy
 msgid "0.15 to 64 MHz"
-msgstr "Da 0,15 a 64 MHz"
+msgstr "Da 0.15 a 64 MHz"
 
 #: src/screens/entry.rs:590
 #, fuzzy
@@ -712,19 +712,19 @@ msgstr "Digita il numero del canale, poi Push o MENU."
 
 #: src/screens/entry.rs:754
 msgid "The repeater offset in MHz: 7*6 is 7.6. Up makes it +, Down -; OK keeps it."
-msgstr "Lo shift del ponte in MHz: 7*6 è 7,6. Su lo fa +, Giù -; OK lo salva."
+msgstr "Lo shift del ponte in MHz: 7*6 è 7.6. Su lo fa +, Giù -; OK lo salva."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/entry.rs:754
 msgctxt "rm08"
 msgid "The repeater offset in MHz: 7*6 is 7.6. Up makes it +, Down -; Push or MENU keeps it."
-msgstr "Lo shift del ponte in MHz: 7*6 è 7,6. Su lo fa +, Giù -; Push o MENU lo salva."
+msgstr "Lo shift del ponte in MHz: 7*6 è 7.6. Su lo fa +, Giù -; Push o MENU lo salva."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/entry.rs:754
 msgctxt "xl"
 msgid "In MHz: 7*6 is 7.6. Up makes it +, Down -; OK keeps it."
-msgstr "In MHz: 7*6 è 7,6. Su: +, Giù: -; OK salva."
+msgstr "In MHz: 7*6 è 7.6. Su: +, Giù: -; OK salva."
 
 #: src/screens/entry.rs:755
 msgid "Transmit here whatever RX is on. OK or * keeps it; BACK keeps the old shift."
@@ -1042,7 +1042,7 @@ msgstr "Cosa mostra la home."
 #: src/screens/groups.rs:216
 #, fuzzy
 msgid "S-meter, power-on message, boot screen, airband 8.33 kHz names."
-msgstr "S-meter, messaggio accensione, schermata avvio, nomi airband 8,33 kHz."
+msgstr "S-meter, messaggio accensione, schermata avvio, nomi airband 8.33 kHz."
 
 #: src/screens/groups.rs:217
 #, fuzzy
@@ -1433,7 +1433,7 @@ msgstr "Quanto resta la tua foto; un tasto la salta."
 #: src/screens/groups.rs:327
 #, fuzzy
 msgid "8.33 kHz airband as ICAO name 118.010 or frequency 118.008."
-msgstr "Airband 8,33 kHz come nome ICAO 118.010 o frequenza 118.008."
+msgstr "Airband 8.33 kHz come nome ICAO 118.010 o frequenza 118.008."
 
 #: src/screens/groups.rs:330
 #, fuzzy
@@ -2463,17 +2463,17 @@ msgstr "Ricevitori sempre accesi: sente tutto, batteria più breve."
 #: src/screens/setup.rs:85
 #, fuzzy
 msgid "On 300 ms, off 500 ms: a signal can be heard up to 0.5 s late."
-msgstr "On 300 ms, off 500 ms: un segnale può arrivare fino a 0,5 s in ritardo."
+msgstr "On 300 ms, off 500 ms: un segnale può arrivare fino a 0.5 s in ritardo."
 
 #: src/screens/setup.rs:86
 #, fuzzy
 msgid "On 180 ms, off 700 ms: a signal can be heard up to 0.7 s late."
-msgstr "On 180 ms, off 700 ms: un segnale può arrivare fino a 0,7 s in ritardo."
+msgstr "On 180 ms, off 700 ms: un segnale può arrivare fino a 0.7 s in ritardo."
 
 #: src/screens/setup.rs:87
 #, fuzzy
 msgid "On 180 ms, off 800 ms: a signal can be heard up to 0.8 s late."
-msgstr "On 180 ms, off 800 ms: un segnale può arrivare fino a 0,8 s in ritardo."
+msgstr "On 180 ms, off 800 ms: un segnale può arrivare fino a 0.8 s in ritardo."
 
 #: src/screens/setup.rs:419
 #, fuzzy
@@ -2816,7 +2816,7 @@ msgstr "AM è solo RX: la radio non ha modulatore AM."
 #: src/screens/transmit.rs:677
 #, fuzzy
 msgid "WFM is broadcast FM, receive only. For 25 kHz two-way FM pick FM, for 12.5 kHz NFM."
-msgstr "WFM è FM broadcast, solo RX. Per FM bidirezionale a 25 kHz scegli FM, a 12,5 kHz NFM."
+msgstr "WFM è FM broadcast, solo RX. Per FM bidirezionale a 25 kHz scegli FM, a 12.5 kHz NFM."
 
 #: src/screens/transmit.rs:678
 #, fuzzy
@@ -2979,7 +2979,7 @@ msgstr "Tutto il resto, in nove gruppi."
 #: src/slot.rs:512
 #, fuzzy
 msgid "FM, NFM, AM, NAM (8.33 kHz). WFM: broadcast RX."
-msgstr "FM, NFM, AM, NAM (8,33 kHz). WFM: RX broadcast."
+msgstr "FM, NFM, AM, NAM (8.33 kHz). WFM: RX broadcast."
 
 #: src/slot.rs:513
 #, fuzzy

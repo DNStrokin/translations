@@ -27,6 +27,7 @@ msgstr "L'audio s'ouvre au-dessus de ce niveau."
 
 ## Sending your changes
 
+- **Easiest: the site.** https://ferritefw.github.io/translations/ — click a translation to edit it, ✓ Correct to approve a draft, then Send. One GitHub issue opens, filled in; tick the agreement box and submit. A bot prepares the change and a maintainer merges it.
 - **In the browser:** open your `.po` file on GitHub, press the pencil icon, edit, and choose "Propose changes". GitHub opens the pull request for you.
 - **With git:** fork, edit, and open a pull request. Run `python3 tools/check.py` first: it must report 0 errors.
 - Small pull requests are fine: a hundred texts at a time is easier to check than eight hundred.

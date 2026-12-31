@@ -8,7 +8,7 @@ Help put Ferrite, the free firmware for the Radtel RT-950 Pro and RM-08, into yo
 
 ## How you can help
 
-1. **Review your language** (the biggest help). Open `radio/<code>.po`, read the drafts, fix what's wrong and remove the `#, fuzzy` line above each one you've checked. See [CONTRIBUTING.md](CONTRIBUTING.md).
+1. **Review your language** (the biggest help) on **https://ferritefw.github.io/translations/**: click a translation to fix it, or press ✓ Correct on a draft that reads right, then press Send. It opens one GitHub issue with everything filled in, and your changes go in from there. No git, no files.
 2. **Fix one wording.** Spotted a bad word on your radio? [Report it](https://github.com/FerriteFW/translations/issues/new?template=wording.yml). No git needed.
 3. **Become a language's reviewer.** [Say hello](https://github.com/FerriteFW/translations/issues/new?template=reviewer.yml) and we'll add you to the list.
 

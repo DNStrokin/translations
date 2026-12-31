@@ -1,0 +1,68 @@
+name: suggestions
+# An issue sent from the translations site (title "Translation suggestions: ...", a ```json block) becomes a pull
+# request against radio/<lang>.po, once its contributor-agreement box is ticked. Nothing ships until a maintainer merges.
+on:
+  issues:
+    types: [opened, edited]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: suggestion-${{ github.event.issue.number }}
+  cancel-in-progress: true
+jobs:
+  apply:
+    if: startsWith(github.event.issue.title, 'Translation suggestions') && github.event.issue.state == 'open'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Read the issue
+        id: read
+        env:
+          BODY: ${{ github.event.issue.body }}
+        run: |
+          printf '%s' "$BODY" > "$RUNNER_TEMP/body.md"
+          if grep -qiE '^- \[x\] I agree to the contributor agreement' "$RUNNER_TEMP/body.md"; then echo "cla=yes" >> "$GITHUB_OUTPUT"; else echo "cla=no" >> "$GITHUB_OUTPUT"; fi
+      - name: Ask for the agreement
+        if: steps.read.outputs.cla == 'no'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          N: ${{ github.event.issue.number }}
+        run: |
+          gh issue comment "$N" --repo "$GITHUB_REPOSITORY" --body "Thank you! Before we can use these, please edit this issue and tick the contributor agreement box (change \`- [ ]\` to \`- [x]\`). A pull request is made as soon as it's ticked." || true
+      - name: Apply and check
+        id: apply
+        if: steps.read.outputs.cla == 'yes'
+        run: |
+          python3 tools/apply.py "$RUNNER_TEMP/body.md" | tee "$RUNNER_TEMP/applied.txt"
+          python3 tools/check.py
+          echo "summary=$(cat "$RUNNER_TEMP/applied.txt")" >> "$GITHUB_OUTPUT"
+      - name: Push a branch
+        if: steps.read.outputs.cla == 'yes'
+        env:
+          N: ${{ github.event.issue.number }}
+          WHO: ${{ github.event.issue.user.login }}
+          WHO_ID: ${{ github.event.issue.user.id }}
+          TITLE: ${{ github.event.issue.title }}
+          SUMMARY: ${{ steps.apply.outputs.summary }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "suggestion/issue-$N"
+          git add radio/*.po
+          git commit -m "$TITLE (#$N)" -m "From @$WHO on the translations site: $SUMMARY" -m "Co-authored-by: $WHO <$WHO_ID+$WHO@users.noreply.github.com>"
+          git push -f origin "suggestion/issue-$N"
+      - name: Link it
+        if: steps.read.outputs.cla == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          N: ${{ github.event.issue.number }}
+          SUMMARY: ${{ steps.apply.outputs.summary }}
+          T: ${{ github.event.issue.title }}
+        run: |
+          URL="https://github.com/$GITHUB_REPOSITORY/compare/main...suggestion/issue-$N?expand=1&title=$(python3 -c 'import urllib.parse,os;print(urllib.parse.quote(os.environ["T"]))')&body=Closes%20%23$N"
+          gh issue comment "$N" --repo "$GITHUB_REPOSITORY" --body "Thank you! Your changes are ready ($SUMMARY). A maintainer reviews them here: [open the pull request]($URL)." || true
+        shell: bash

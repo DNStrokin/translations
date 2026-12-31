@@ -36,7 +36,54 @@ main{max-width:1100px;margin:auto;padding:8px 24px 48px}
 .tag{border-radius:10px;padding:0 8px;font-size:12px;font-weight:600}.tag.r{color:var(--ok);border:1px solid var(--ok)}
 .tag.d{color:var(--draft);border:1px solid var(--draft)}.tag.m{color:var(--miss);border:1px solid var(--miss)}.tag.l{color:var(--warn);border:1px solid var(--warn)}
 .count{color:var(--mut);font-size:13px}
+.tr{cursor:text;border-radius:6px;padding:2px 6px;margin:-2px -6px}.tr:hover{background:var(--card)}
+.tr textarea{width:100%;min-height:3.2em;font:inherit;padding:6px 8px;border:1px solid var(--acc);border-radius:6px;background:var(--bg);color:var(--fg)}
+.row.changed{background:linear-gradient(90deg,transparent,rgba(37,99,235,.08))}.row.changed .tr::after{content:" ✎ changed";color:var(--acc);font-size:12px}
+.act{display:flex;gap:6px;margin-top:6px}.act button,.bar2 button{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:6px;padding:2px 10px;cursor:pointer}
+.act .ok{border-color:var(--ok);color:var(--ok)}.bar2 .send{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}
+.bar2{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);padding:10px 24px;display:none;gap:10px;align-items:center;justify-content:center;z-index:3}
+.bar2.on{display:flex}main{padding-bottom:80px}
 @media (max-width:700px){.row{grid-template-columns:1fr}}
+"""
+
+JS = r"""
+<div class="bar2" id="bar"><span id="cnt"></span><button id="clr">Clear</button><button class="send" id="send">Send to GitHub</button></div>
+<script>
+const LANG='__LANG__',NAME='__NAME__',REPO='__REPO__',KEY='ferrite-tr-'+LANG;
+let f='all',pend=JSON.parse(localStorage.getItem(KEY)||'{}');
+const rows=[...document.querySelectorAll('.row')],q=document.getElementById('q'),n=document.getElementById('n'),bar=document.getElementById('bar');
+function save(){localStorage.setItem(KEY,JSON.stringify(pend));const c=Object.keys(pend).length;bar.classList.toggle('on',c>0);
+ document.getElementById('cnt').textContent=c+(c==1?' change':' changes')+' ready to send';}
+function show(r){const p=pend[r.dataset.k],t=r.querySelector('.tr');if(t.querySelector('textarea'))return;
+ const v=p?p.tr:r.dataset.t;t.textContent=v||'(English shows)';t.classList.toggle('missing',!v);r.classList.toggle('changed',!!p);
+ let a=r.querySelector('.act');if(a)a.remove();a=document.createElement('div');a.className='act';
+ if(r.dataset.s=='d'&&!p){const b=document.createElement('button');b.className='ok';b.textContent='✓ Correct';b.title='This draft reads right';
+  b.onclick=e=>{e.stopPropagation();pend[r.dataset.k]={tr:r.dataset.t,ok:true};save();show(r)};a.appendChild(b)}
+ if(p){const b=document.createElement('button');b.textContent='Undo';b.onclick=e=>{e.stopPropagation();delete pend[r.dataset.k];save();show(r)};a.appendChild(b)}
+ if(a.children.length)r.querySelector('.tr').after(a);}
+function edit(r){const t=r.querySelector('.tr');if(t.querySelector('textarea'))return;const p=pend[r.dataset.k];
+ const ta=document.createElement('textarea');ta.value=p?p.tr:r.dataset.t;t.textContent='';t.classList.remove('missing');t.appendChild(ta);ta.focus();
+ const done=keep=>{const v=ta.value;t.textContent='';if(keep&&v.trim()&&(v!==r.dataset.t||r.dataset.s!='r'))pend[r.dataset.k]={tr:v,ok:true};save();show(r)};
+ ta.onkeydown=e=>{if(e.key=='Escape'){e.preventDefault();done(false)}if(e.key=='Enter'&&!e.shiftKey){e.preventDefault();done(true)}};
+ ta.onblur=()=>done(true);}
+rows.forEach(r=>{r.querySelector('.tr').onclick=()=>edit(r);show(r)});
+function go(){const s=q.value.toLowerCase();let k=0;for(const r of rows){const ok=(f=='all'||(f=='l'?r.dataset.l=='1':r.dataset.s==f))
+ &&(!s||r.textContent.toLowerCase().includes(s));r.style.display=ok?'':'none';k+=ok}n.textContent=k+' texts'}
+document.querySelectorAll('.tools button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tools button').forEach(x=>x.classList.remove('on'));
+ b.classList.add('on');f=b.dataset.f;go()});q.oninput=go;go();save();
+document.getElementById('clr').onclick=()=>{if(confirm('Drop your '+Object.keys(pend).length+' unsent changes?')){pend={};save();rows.forEach(show)}};
+document.getElementById('send').onclick=async()=>{
+ const changes=Object.entries(pend).map(([k,v])=>{const [ctx,en]=JSON.parse(k);return {ctx,en,tr:v.tr,ok:v.ok}});
+ const json=JSON.stringify({lang:LANG,changes},null,1);
+ const body='Suggestions for '+NAME+' from the translations site.\n\n- [ ] I agree to the contributor agreement (https://github.com/FerriteFW/ferrite/blob/main/CLA.md) for these and later translations.\n\nTick the box above, then press **Submit**. A pull request is made from this issue for you.\n\n```json\n'+json+'\n```\n';
+ const title='Translation suggestions: '+NAME+' ('+changes.length+')';
+ let url=REPO+'/issues/new?labels=suggestion&title='+encodeURIComponent(title)+'&body='+encodeURIComponent(body);
+ if(url.length>7500){try{await navigator.clipboard.writeText(body)}catch(e){}
+  alert('That is a lot of changes, thank you! They have been copied: paste them into the issue that opens (Ctrl+V / Cmd+V).');
+  url=REPO+'/issues/new?labels=suggestion&title='+encodeURIComponent(title)+'&body='+encodeURIComponent('(paste here)');}
+ window.open(url,'_blank');
+ setTimeout(()=>{if(confirm('Sent? Clear your changes from this browser?')){pend={};save();rows.forEach(show)}},1500);};
+</script>
 """
 
 def page(title, body, extra=''):
@@ -86,9 +133,10 @@ def build():
             if ctx == 'xl': info.append('<span>Ferrite XL (big text): keep it short</span>')
             if note and ctx is None: info.append(f'<span>{html.escape(note)}</span>')
             info.append(f'<span>shows from <code>{html.escape(ref)}</code></span>')
-            info.append(f'<a href="{REPO}/edit/main/radio/{code}.po#L{ln}" title="Line {ln}">edit (line {ln})</a>')
-            rows.append(f'<div class="row" data-s="{state}" data-l="{int(long_)}"><div class="en">{html.escape(en)}</div>'
-                        f'<div class="tr{" missing" if not tr else ""}">{html.escape(tr) if tr else "(English shows)"}</div>'
+            key = html.escape(json.dumps([ctx, en], ensure_ascii=False), quote=True)
+            rows.append(f'<div class="row" data-s="{state}" data-l="{int(long_)}" data-k="{key}" data-t="{html.escape(tr, quote=True)}">'
+                        f'<div class="en">{html.escape(en)}</div>'
+                        f'<div class="tr{" missing" if not tr else ""}" title="Click to edit">{html.escape(tr) if tr else "(English shows)"}</div>'
                         f'<div class="info">{"".join(info)}</div></div>')
         pr, pd = 100 * rev / total, 100 * dr / total
         who = f'Reviewer: <a href="https://github.com/{maint}">@{maint}</a>' if maint else '<span class="want">Native speaker wanted</span>'
@@ -96,18 +144,16 @@ def build():
         body = (f'<header><p><a href="index.html">← All languages</a></p><h1>{html.escape(name)} <span class="count">{code}</span></h1>'
                 f'<p>{rev} reviewed · {dr} AI drafts to review · {total - rev - dr} not translated · {who}{later}</p>'
                 f'<div class="bar"><i class="r" style="width:{pr:.1f}%"></i><i class="d" style="width:{pd:.1f}%"></i></div></header>'
-                f'<main><div class="help">To fix a text: press its <b>edit</b> link (GitHub opens the file at that line), correct it, '
-                f'and delete the <code>#, fuzzy</code> line above it once you have checked it. Keep <code>{{}}</code>, key names and '
-                f'menu paths. More in <a href="{REPO}/blob/main/CONTRIBUTING.md">the guide</a>.</div>'
+                f'<main><div class="help"><b>Click any translation to fix it</b>, or press <b>✓ Correct</b> on a draft that reads right. '
+                f'Your changes are kept in this browser; when you are done, press <b>Send</b> at the bottom: it opens one GitHub issue '
+                f'with everything filled in (a free GitHub account is all you need), and a pull request is made from it for you. '
+                f'Keep <code>{{}}</code>, key names (MENU, OK, PTT...) and menu paths like <code>MENU 0 7 2</code>. '
+                f'Short is good: the screen is 240 pixels wide.</div>'
                 f'<div class="tools"><button data-f="all" class="on">All</button><button data-f="d">Needs review</button>'
                 f'<button data-f="r">Reviewed</button><button data-f="m">Not translated</button><button data-f="l">Too long?</button>'
                 f'<input id="q" type="search" placeholder="Search English or {html.escape(name)}"><span class="count" id="n"></span></div>'
                 f'{"".join(rows)}</main>')
-        js = ("<script>let f='all';const rows=[...document.querySelectorAll('.row')],q=document.getElementById('q'),n=document.getElementById('n');"
-              "function go(){const s=q.value.toLowerCase();let k=0;for(const r of rows){const ok=(f=='all'||(f=='l'?r.dataset.l=='1':r.dataset.s==f))"
-              "&&(!s||r.textContent.toLowerCase().includes(s));r.style.display=ok?'':'none';k+=ok}n.textContent=k+' texts'}"
-              "document.querySelectorAll('.tools button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tools button').forEach(x=>x.classList.remove('on'));"
-              "b.classList.add('on');f=b.dataset.f;go()});q.oninput=go;go()</script>")
+        js = JS.replace('__LANG__', code).replace('__NAME__', html.escape(name)).replace('__REPO__', REPO)
         open(os.path.join(OUT, f'{code}.html'), 'w', encoding='utf-8').write(page(f'Ferrite in {name}', body, js))
         cards.append(f'<a class="card" href="{code}.html"><h2>{html.escape(name)}</h2><span class="code">{code} · {html.escape(script)}</span>'
                      f'<div class="bar"><i class="r" style="width:{pr:.1f}%"></i><i class="d" style="width:{pd:.1f}%"></i></div>'

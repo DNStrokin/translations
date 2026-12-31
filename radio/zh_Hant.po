@@ -1,0 +1,4050 @@
+# Ferrite radio texts: Chinese (Traditional).
+# Drafts are marked fuzzy until a native speaker reviews them.
+msgid ""
+msgstr ""
+"Project-Id-Version: Ferrite radio\n"
+"MIME-Version: 1.0\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_Hant\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"X-Max-Bytes: 255\n"
+
+#: src/aprs.rs:936
+#, fuzzy
+msgid "slot C restored"
+msgstr "槽位C已還原"
+
+#: src/aprs.rs:1201
+#, fuzzy
+msgid "restored"
+msgstr "已還原"
+
+#: src/link.rs:1319
+#, fuzzy
+msgid "receive-only build: no transmit"
+msgstr "僅接收版本：無法發射"
+
+#: src/link.rs:1323
+#, fuzzy
+msgid "KISS on: one engine at a time"
+msgstr "KISS已開：一次只能用一個引擎"
+
+#: src/link.rs:1326
+#, fuzzy
+msgid "Hybrid mode off: subscribe to frames first"
+msgstr "混合模式已關：請先訂閱訊框"
+
+#: src/link.rs:1331
+#, fuzzy
+msgid "Low Power Mode: nothing is sent"
+msgstr "低功耗模式：不傳送任何內容"
+
+#: src/link.rs:2209
+#, fuzzy
+msgid "name: printable ASCII only"
+msgstr "名稱：僅限可列印ASCII"
+
+#: src/link.rs:2212
+#, fuzzy
+msgid "zone: no such zone"
+msgstr "區域：無此區域"
+
+#: src/link.rs:2222
+#, fuzzy
+msgid "mode or step out of range"
+msgstr "模式或步進超出範圍"
+
+#: src/link.rs:2245
+#, fuzzy
+msgid "position: latitude -90 to 90, longitude -180 to 180"
+msgstr "位置：緯度-90至90，經度-180至180"
+
+#: src/link.rs:2269
+#, fuzzy
+msgid "name: 1 to 16 printable characters"
+msgstr "名稱：1至16個可列印字元"
+
+#: src/link.rs:2271
+#, fuzzy
+msgid "resume out of range"
+msgstr "恢復超出範圍"
+
+#: src/link.rs:2275
+#, fuzzy
+msgid "priority channel out of range"
+msgstr "優先頻道超出範圍"
+
+#: src/link.rs:2297
+#, fuzzy
+msgid "start and end: 18 to 1300 MHz, end above start"
+msgstr "起訖：18至1300 MHz，終點高於起點"
+
+#: src/link.rs:2300
+#, fuzzy
+msgid "step or mode out of range"
+msgstr "步進或模式超出範圍"
+
+#: src/link.rs:2316
+#, fuzzy
+msgid "callsign: capitals, digits and -, 3 to 9"
+msgstr "呼號：大寫字母、數字和-，3至9個"
+
+#: src/link.rs:2330
+#, fuzzy
+msgid "1016 contacts"
+msgstr "1016個聯絡人"
+
+#: src/link/lists.rs:201
+#, fuzzy
+msgid "quick message: up to 67 printable characters, no | ~ {"
+msgstr "快速訊息：最多67個可列印字元，不含| ~ {"
+
+#: src/link/lists.rs:222
+#, fuzzy
+msgid "source: 0 marked, 1 APRS, 2 link, 3 grid"
+msgstr "來源：0標記，1 APRS，2連結，3網格"
+
+#: src/link/lists.rs:225
+#, fuzzy
+msgid "2032 waypoints"
+msgstr "2032個航點"
+
+#: src/link/lists.rs:240
+#, fuzzy
+msgid "symbols: 1 to 16 of 0-9 A-D * #"
+msgstr "符號：1至16個0-9 A-D * #"
+
+#: src/link/lists.rs:241
+#, fuzzy
+msgid "name: up to 10 printable characters"
+msgstr "名稱：最多10個可列印字元"
+
+#: src/link/lists.rs:267
+#, fuzzy
+msgid "capcode: named already"
+msgstr "呼叫碼：已命名"
+
+#: src/link/lists.rs:283
+#, fuzzy
+msgid "48 skipped frequencies at most"
+msgstr "最多跳過48個頻率"
+
+#: src/link/lists.rs:287
+#, fuzzy
+msgid "skip: within the range's start and end"
+msgstr "跳過：須在範圍起訖之內"
+
+#: src/link/lists.rs:290
+#, fuzzy
+msgid "skip: each frequency once"
+msgstr "跳過：每個頻率一次"
+
+#: src/link/scope.rs:79
+#, fuzzy
+msgid "the scope is on the other port"
+msgstr "頻譜已在另一埠開啟"
+
+#: src/link/scope.rs:82
+#, fuzzy
+msgid "transmitting: no scope while keyed"
+msgstr "發射中：無法用頻譜"
+
+#: src/link/scope.rs:85
+#, fuzzy
+msgid "channel-only mode: no scope (PIN-5)"
+msgstr "僅頻道模式：無頻譜（PIN-5）"
+
+#: src/link/scope.rs:90
+#, fuzzy
+msgid "Low Power Mode: no scope (PWR-24.4)"
+msgstr "低功耗模式：無頻譜（PWR-24.4）"
+
+#: src/link/scope.rs:93
+#, fuzzy
+msgid "a scan is running: stop the scan first"
+msgstr "正在掃描：請先停止掃描"
+
+#: src/link/scope.rs:96
+#, fuzzy
+msgid "another mode has the receiver: leave it first"
+msgstr "其他模式佔用接收機：請先離開"
+
+#: src/link/scope.rs:100
+#, fuzzy
+msgid "the radio is in a menu: home first"
+msgstr "無線電在選單中：請先回主畫面"
+
+#: src/link/scope.rs:103
+#, fuzzy
+msgid "centre: 18-630 or 756-1300 MHz"
+msgstr "中心：18-630或756-1300 MHz"
+
+#: src/link/scope.rs:108
+#, fuzzy
+msgid "step: a tuning step from 5 kHz"
+msgstr "步進：5 kHz起的調諧步進"
+
+#: src/link/scope.rs:112
+#, fuzzy
+msgid "bars: 30, 60, 120 or 240"
+msgstr "柱數：30、60、120或240"
+
+#: src/link/scope.rs:140
+#, fuzzy
+msgid "opened over the link"
+msgstr "已透過連結開啟"
+
+#: src/link/sub.rs:180
+#, fuzzy
+msgid "Hybrid mode is on the other port"
+msgstr "混合模式在另一埠"
+
+#: src/link/sub.rs:724
+#, fuzzy
+msgid "No callsign: MENU 0 8 6 1"
+msgstr "無呼號：MENU 0 8 6 1"
+
+#: src/link/sub.rs:727
+#, fuzzy
+msgid "Callsign over 6: APRS can't carry it"
+msgstr "呼號超過6碼：APRS無法承載"
+
+#: src/link/sub.rs:734
+#, fuzzy
+msgid "to: 1-9 capitals, digits and -"
+msgstr "收件人：1-9個大寫字母、數字和-"
+
+#: src/link/sub.rs:737
+#, fuzzy
+msgid "message: 1-67 printable characters, no | ~ {"
+msgstr "訊息：1-67個可列印字元，不含| ~ {"
+
+#: src/link/sub.rs:854
+#, fuzzy
+msgid "custom path: one or two entries like WIDE2-2"
+msgstr "自訂路徑：一或兩項，如WIDE2-2"
+
+#: src/link/sub.rs:867
+#, fuzzy
+msgid "message sound or symbol out of range"
+msgstr "訊息提示音或符號超出範圍"
+
+#: src/link/sub.rs:870
+#, fuzzy
+msgid "TX delay: 10-100 (in 10 ms); Deviation: 0-2"
+msgstr "TX延遲：10-100（單位10 ms）；頻偏：0-2"
+
+#: src/link/sub.rs:873
+#, fuzzy
+msgid "comment: up to 40 characters"
+msgstr "註解：最多40個字元"
+
+#: src/link/sub.rs:876
+#, fuzzy
+msgid "ambiguity, Mic-E or telemetry out of range"
+msgstr "模糊度、Mic-E或遙測超出範圍"
+
+#: src/link/sub.rs:887
+#, fuzzy
+msgid "smart beaconing: preset 0-3; each value in range, the slow speed under the fast"
+msgstr "智慧信標：預設0-3；各值在範圍內，慢速低於快速"
+
+#: src/link/sub.rs:895
+#, fuzzy
+msgid "message retries: 0-4"
+msgstr "訊息重試：0-4"
+
+#: src/link/sub.rs:901
+#, fuzzy
+msgid "text rate: 0-3 (all, every 2nd, 4th or 8th)"
+msgstr "文字頻率：0-3（全部、每2、4或8次）"
+
+#: src/link/sub.rs:914
+#, fuzzy
+msgid "auto reply: on/off and a delay of 0-3"
+msgstr "自動回覆：開/關及0-3的延遲"
+
+#: src/link/sub.rs:917
+#, fuzzy
+msgid "auto reply to: capitals, digits, - and *, up to 9"
+msgstr "自動回覆對象：大寫字母、數字、-和*，最多9個"
+
+#: src/link/sub.rs:920
+#, fuzzy
+msgid "auto reply: up to 45 printable characters"
+msgstr "自動回覆：最多45個可列印字元"
+
+#: src/link/sub.rs:932
+#, fuzzy
+msgid "frequency: APRS takes 64-300 or 430-440 MHz"
+msgstr "頻率：APRS用64-300或430-440 MHz"
+
+#: src/link/sub.rs:939
+#, fuzzy
+msgid "beacon mode out of range"
+msgstr "信標模式超出範圍"
+
+#: src/link/sub.rs:942
+#, fuzzy
+msgid "power or beacon after voice out of range"
+msgstr "功率或語音後信標超出範圍"
+
+#: src/link/sub.rs:945
+#, fuzzy
+msgid "path: none, WIDE1-1, WIDE1-1,WIDE2-1, APRSAT, ARISS, or custom once set"
+msgstr "路徑：none、WIDE1-1、WIDE1-1,WIDE2-1、APRSAT、ARISS，或已設的自訂"
+
+#: src/link/sub.rs:948
+#, fuzzy
+msgid "digipeater out of range"
+msgstr "數位中繼超出範圍"
+
+#: src/link/sub.rs:951
+#, fuzzy
+msgid "SSID: 0-15"
+msgstr "SSID：0-15"
+
+#: src/link/sub.rs:954
+#, fuzzy
+msgid "FX.25: 0 (off), 16, 32 or 64 check bytes"
+msgstr "FX.25：0（關）、16、32或64檢查位元組"
+
+#: src/local.rs:213
+#, fuzzy
+msgid "no position"
+msgstr "無位置"
+
+#: src/local.rs:215
+#, fuzzy
+msgid "no channels in range"
+msgstr "範圍內無頻道"
+
+#: src/screens/advanced.rs:46
+#, fuzzy
+msgid "Watch, resume, priority, ranges, skips."
+msgstr "守聽、恢復、優先、範圍、跳過。"
+
+#: src/screens/advanced.rs:47
+#, fuzzy
+msgid "Browse channels and zones, add a repeater."
+msgstr "瀏覽頻道和區域，新增中繼台。"
+
+#: src/screens/advanced.rs:48
+#, fuzzy
+msgid "FM, scope, counter, HF, crossband, tones, ACARS."
+msgstr "FM、頻譜、頻率計、HF、跨頻段、亞音、ACARS。"
+
+#: src/screens/advanced.rs:49
+#, fuzzy
+msgid "Event log, pagers, DTMF, weather alerts."
+msgstr "事件記錄、呼叫器、DTMF、天氣警報。"
+
+#: src/screens/advanced.rs:50
+#, fuzzy
+msgid "Heard, messages, beacons, your station."
+msgstr "已收聽、訊息、信標、本台。"
+
+#: src/screens/advanced.rs:51
+#, fuzzy
+msgid "GPS, position, units, time zone, clock."
+msgstr "GPS、位置、單位、時區、時鐘。"
+
+#: src/screens/advanced.rs:52
+#, fuzzy
+msgid "Theme, layout, backlight, sounds, power."
+msgstr "主題、版面、背光、聲音、電源。"
+
+#: src/screens/advanced.rs:53
+#, fuzzy
+msgid "Timeout, VOX, mic gain, DTMF, callsign, ID."
+msgstr "逾時、VOX、麥克風增益、DTMF、呼號、ID。"
+
+#: src/screens/advanced.rs:54
+#, fuzzy
+msgid "Keys, links, PIN, region, receiver, reset."
+msgstr "按鍵、連結、PIN、地區、接收機、重設。"
+
+#: src/screens/autoreply.rs:108
+#, fuzzy
+msgid "On, but no message yet: nothing is sent."
+msgstr "已開，但尚無訊息：不傳送。"
+
+#: src/screens/autoreply.rs:110
+#, fuzzy
+msgid "One reply per station, then none for 30 min."
+msgstr "每台回覆一次，之後30分鐘內不再回覆。"
+
+#: src/screens/browse.rs:49
+#, fuzzy
+msgid "Its settings, in place on the active slot"
+msgstr "其設定，就地套用於目前槽位"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/browse.rs:49
+#, fuzzy
+msgctxt "rm08"
+msgid "Its settings, on the active slot"
+msgstr "其設定，套用於目前槽位"
+
+#: src/screens/browse.rs:50
+#, fuzzy
+msgid "Up to 16 characters"
+msgstr "最多16個字元"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/browse.rs:50
+#, fuzzy
+msgctxt "rm08"
+msgid "Up to 16 letters"
+msgstr "最多16個字母"
+
+#: src/screens/browse.rs:51
+#, fuzzy
+msgid "To another zone, or none"
+msgstr "移到另一區域，或無"
+
+#: src/screens/browse.rs:52
+#, fuzzy
+msgid "Changes its place in its zone"
+msgstr "變更其在區域中的位置"
+
+#: src/screens/browse.rs:53
+#, fuzzy
+msgid "The active slot goes to this channel"
+msgstr "目前槽位切到此頻道"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/browse.rs:53
+#, fuzzy
+msgctxt "rm08"
+msgid "The active slot goes to it"
+msgstr "目前槽位切到它"
+
+#: src/screens/browse.rs:54
+#, fuzzy
+msgid "Left out of every scan"
+msgstr "不參與任何掃描"
+
+#: src/screens/browse.rs:55
+#, fuzzy
+msgid "Out of the lists; still there by number"
+msgstr "不在清單中；仍可依編號叫用"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/browse.rs:55
+#, fuzzy
+msgctxt "rm08"
+msgid "Out of lists; kept by number"
+msgstr "不在清單；依編號保留"
+
+#: src/screens/browse.rs:56
+#, fuzzy
+msgid "Asks first"
+msgstr "先詢問"
+
+#: src/screens/browse.rs:332
+#, fuzzy
+msgid "back in scans"
+msgstr "恢復掃描"
+
+#: src/screens/browse.rs:332
+#, fuzzy
+msgid "skipped in scans"
+msgstr "掃描時跳過"
+
+#: src/screens/browse.rs:339
+#, fuzzy
+msgid "hidden in lists"
+msgstr "清單中隱藏"
+
+#: src/screens/browse.rs:339
+#, fuzzy
+msgid "shown in lists"
+msgstr "清單中顯示"
+
+#: src/screens/browse.rs:354
+#, fuzzy
+msgid "256 channels at most"
+msgstr "最多256個頻道"
+
+#: src/screens/browse.rs:455
+#, fuzzy
+msgid "pick A or B"
+msgstr "選A或B"
+
+#: src/ui/rm08/browse.rs:170
+#, fuzzy
+msgid "A zone's channels, by number"
+msgstr "區域內頻道，依編號"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/browse.rs:170
+#, fuzzy
+msgctxt "rm08"
+msgid "A zone's channels in order"
+msgstr "區域內頻道，依順序"
+
+#: src/ui/rm08/browse.rs:172
+#, fuzzy
+msgid "Every channel, zoned or not"
+msgstr "所有頻道，含未分區"
+
+#: src/ui/rm08/browse.rs:173
+#, fuzzy
+msgid "Channels heard lately, from the event log"
+msgstr "最近收聽的頻道，來自事件記錄"
+
+#: src/ui/rm08/browse.rs:174
+#, fuzzy
+msgid "Channels with a position, nearest first"
+msgstr "有位置的頻道，最近優先"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/browse.rs:174
+#, fuzzy
+msgctxt "rm08"
+msgid "Channels with a place, nearest first"
+msgstr "有位置的頻道，最近優先"
+
+#: src/ui/rm08/browse.rs:175
+#, fuzzy
+msgid "Saved FM stations: the FM screen's OK"
+msgstr "已存FM電台：FM畫面的OK"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/browse.rs:175
+#, fuzzy
+msgctxt "rm08"
+msgid "FM stations saved with Push or MENU on the FM screen"
+msgstr "在FM畫面用Push或MENU儲存的FM電台"
+
+#: src/ui/rm08/browse.rs:176
+#, fuzzy
+msgid "Every channel on this band"
+msgstr "此頻段的所有頻道"
+
+#: src/ui/rm08/browse.rs:196
+#, fuzzy
+msgid "Knob picks the zone; OK moves it"
+msgstr "旋鈕選區域；OK移動"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/browse.rs:196
+#, fuzzy
+msgctxt "rm08"
+msgid "Knob picks the zone; Push or MENU moves it"
+msgstr "旋鈕選區域；Push或MENU移動"
+
+#: src/ui/rm08/browse.rs:197
+#, fuzzy
+msgid "Knob steps 1, left and right 10; OK sets it"
+msgstr "旋鈕步進1，左右鍵10；OK設定"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/browse.rs:197
+#, fuzzy
+msgctxt "rm08"
+msgid "Knob steps 1, BAND 10 up; Push or MENU sets it"
+msgstr "旋鈕步進1，BAND加10；Push或MENU設定"
+
+#: src/screens/confirm.rs:83
+#, fuzzy
+msgid "Every setting and the PIN, channels, zones, range presets, the home channel, messages, the event log, waypoints. Setup runs again."
+msgstr "所有設定和PIN、頻道、區域、範圍預設、主頻道、訊息、事件記錄、航點。將重新執行設定精靈。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/confirm.rs:83
+#, fuzzy
+msgctxt "rm08"
+msgid "Settings, PIN, channels, zones, ranges, messages, event log, home channel, waypoints. Setup runs again."
+msgstr "設定、PIN、頻道、區域、範圍、訊息、事件記錄、主頻道、航點。將重新執行設定精靈。"
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/confirm.rs:83
+#, fuzzy
+msgctxt "xl"
+msgid "Every setting and the PIN, channels, zones, ranges, home channel, messages, event log, waypoints. Setup runs again."
+msgstr "所有設定和PIN、頻道、區域、範圍、主頻道、訊息、事件記錄、航點。重新執行設定精靈。"
+
+#: src/screens/confirm.rs:84
+#, fuzzy
+msgid "Calibration, the SSB patch, the bootloader."
+msgstr "校準資料、SSB修補、開機載入程式。"
+
+#: src/screens/confirm.rs:87
+#, fuzzy
+msgid "Every other channel, and the zone it was in."
+msgstr "其他所有頻道，以及原所在區域。"
+
+#: src/screens/confirm.rs:88
+#, fuzzy
+msgid "Its channels: they move to no zone and stay in All."
+msgstr "其頻道：移出區域，仍在「全部」中。"
+
+#: src/screens/confirm.rs:89
+#, fuzzy
+msgid "Its skipped frequencies too."
+msgstr "連同其跳過的頻率。"
+
+#: src/screens/confirm.rs:89
+#, fuzzy
+msgid "Every other range preset, and the channels."
+msgstr "其他所有範圍預設，以及頻道。"
+
+#: src/screens/confirm.rs:90
+#, fuzzy
+msgid "The channels and frequencies themselves, and the range presets."
+msgstr "頻道和頻率本身，以及範圍預設。"
+
+#: src/screens/confirm.rs:91
+#, fuzzy
+msgid "The HF VFOs and your channels."
+msgstr "HF VFO和你的頻道。"
+
+#: src/screens/confirm.rs:92
+#, fuzzy
+msgid "The RX tone is already set. BACK leaves TX as it is."
+msgstr "RX亞音已設。BACK維持TX不變。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/confirm.rs:92
+#, fuzzy
+msgctxt "rm08"
+msgid "The RX tone is already set. EXIT leaves TX as it is."
+msgstr "RX亞音已設。EXIT維持TX不變。"
+
+#: src/screens/confirm.rs:95
+#, fuzzy
+msgid "Ferrite's record of it. It changed since Ferrite first read it: another firmware may have written it."
+msgstr "Ferrite記錄的副本。自Ferrite首次讀取後已變動：可能被其他韌體寫過。"
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/confirm.rs:95
+#, fuzzy
+msgctxt "xl"
+msgid "Ferrite's record of it: another firmware may have changed it since."
+msgstr "Ferrite記錄的副本：之後可能被其他韌體改過。"
+
+#: src/screens/confirm.rs:96
+#, fuzzy
+msgid "The calibration, read only. Each value is checked first: it is used only if all of them pass."
+msgstr "校準資料，唯讀。每個值先檢查：全部通過才使用。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/confirm.rs:96
+#, fuzzy
+msgctxt "rm08"
+msgid "The calibration, read only, used only if all checks pass."
+msgstr "校準資料，唯讀，全部檢查通過才使用。"
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/confirm.rs:96
+#, fuzzy
+msgctxt "xl"
+msgid "The calibration, read only, used only if every value passes its check."
+msgstr "校準資料，唯讀，每個值都通過檢查才使用。"
+
+#: src/screens/confirm.rs:101
+#, fuzzy
+msgid "The VFO's frequency and settings: the channel's take their place."
+msgstr "VFO的頻率和設定：由頻道的取代。"
+
+#: src/screens/confirm.rs:102
+#, fuzzy
+msgid "The channel, untouched: V/M goes back to it."
+msgstr "頻道不變：V/M可返回。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/confirm.rs:102
+#, fuzzy
+msgctxt "rm08"
+msgid "The channel; V/M: back to it."
+msgstr "頻道；V/M：返回。"
+
+#: src/screens/confirm.rs:172
+#, fuzzy
+msgid "cleared"
+msgstr "已清除"
+
+#: src/screens/confirm.rs:212
+#, fuzzy
+msgid "in the channel"
+msgstr "在頻道中"
+
+#: src/screens/contacts.rs:294
+#, fuzzy
+msgid "none selected"
+msgstr "未選取"
+
+#: src/screens/contacts.rs:305
+#, fuzzy
+msgid "deleted"
+msgstr "已刪除"
+
+#: src/screens/contacts.rs:305
+#, fuzzy
+msgid "not deleted"
+msgstr "未刪除"
+
+#: src/screens/contacts.rs:307
+#, fuzzy
+msgid "nothing selected"
+msgstr "未選取任何項目"
+
+#: src/screens/contacts.rs:331
+#, fuzzy
+msgid "like VE3KPW-9"
+msgstr "如VE3KPW-9"
+
+#: src/screens/contacts.rs:342
+#, fuzzy
+msgid "delete one first"
+msgstr "請先刪除一個"
+
+#: src/screens/dtmf.rs:55
+#, fuzzy
+msgid "type digits first"
+msgstr "請先輸入數字"
+
+#: src/screens/dtmf.rs:76
+#, fuzzy
+msgid "all 16 are used"
+msgstr "16個已用完"
+
+#: src/screens/dtmf.rs:182
+#, fuzzy
+msgid "OK opens one; # names it; * clears it."
+msgstr "OK開啟；#命名；*清除。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/dtmf.rs:182
+#, fuzzy
+msgctxt "rm08"
+msgid "Push: open, # name, * clear"
+msgstr "Push：開啟，#命名，*清除"
+
+#: src/screens/dtmf.rs:218
+#, fuzzy
+msgid "Hold 1-4 for A-D. Hold MENU keeps it as a memory."
+msgstr "長按1-4為A-D。長按MENU存為記憶。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/dtmf.rs:218
+#, fuzzy
+msgctxt "rm08"
+msgid "Hold 1-4 for A-D. Hold Push or MENU: save it."
+msgstr "長按1-4為A-D。長按Push或MENU：儲存。"
+
+#: src/screens/entry.rs:569
+#, fuzzy
+msgid "0.15 to 64 MHz"
+msgstr "0.15至64 MHz"
+
+#: src/screens/entry.rs:590
+#, fuzzy
+msgid "10 kHz to 100 MHz"
+msgstr "10 kHz至100 MHz"
+
+#: src/screens/entry.rs:752
+#, fuzzy
+msgid "The point comes after 3 digits; * types it, * again enters (52*525*)."
+msgstr "3位後自動加小數點；*輸入小數點，再按*確認（52*525*）。"
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/entry.rs:752
+#, fuzzy
+msgctxt "xl"
+msgid "The point comes by itself; * types it, * again enters."
+msgstr "小數點自動加；*輸入，再按*確認。"
+
+#: src/screens/entry.rs:753
+#, fuzzy
+msgid "Type the channel number, then OK."
+msgstr "輸入頻道號，然後OK。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/entry.rs:753
+#, fuzzy
+msgctxt "rm08"
+msgid "Type the channel number, then Push or MENU."
+msgstr "輸入頻道號，然後Push或MENU。"
+
+#: src/screens/entry.rs:754
+#, fuzzy
+msgid "The repeater offset in MHz: 7*6 is 7.6. Up makes it +, Down -; OK keeps it."
+msgstr "中繼台頻差（MHz）：7*6即7.6。上為+，下為-；OK儲存。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/entry.rs:754
+#, fuzzy
+msgctxt "rm08"
+msgid "The repeater offset in MHz: 7*6 is 7.6. Up makes it +, Down -; Push or MENU keeps it."
+msgstr "中繼台頻差（MHz）：7*6即7.6。上為+，下為-；Push或MENU儲存。"
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/entry.rs:754
+#, fuzzy
+msgctxt "xl"
+msgid "In MHz: 7*6 is 7.6. Up makes it +, Down -; OK keeps it."
+msgstr "MHz：7*6即7.6。上+，下-；OK儲存。"
+
+#: src/screens/entry.rs:755
+#, fuzzy
+msgid "Transmit here whatever RX is on. OK or * keeps it; BACK keeps the old shift."
+msgstr "無論RX在哪，都在此發射。OK或*儲存；BACK保留原頻差。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/entry.rs:755
+#, fuzzy
+msgctxt "rm08"
+msgid "Transmit here whatever RX is on. Push, MENU or * keeps it; EXIT keeps the old shift."
+msgstr "無論RX在哪，都在此發射。Push、MENU或*儲存；EXIT保留原頻差。"
+
+#: src/screens/entry.rs:756
+#, fuzzy
+msgid "* is the point, then * or OK keeps it. BACK deletes."
+msgstr "*為小數點，再按*或OK儲存。BACK刪除。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/entry.rs:756
+#, fuzzy
+msgctxt "rm08"
+msgid "* is the point, then *, Push or MENU keeps it. EXIT deletes."
+msgstr "*為小數點，再按*、Push或MENU儲存。EXIT刪除。"
+
+#: src/screens/fm.rs:12
+#, fuzzy
+msgid "Tuning step: 50, 100 or 200 kHz."
+msgstr "調諧步進：50、100或200 kHz。"
+
+#: src/screens/fm.rs:13
+#, fuzzy
+msgid "Automatic gain, or a fixed gain."
+msgstr "自動增益或固定增益。"
+
+#: src/screens/fm.rs:14
+#, fuzzy
+msgid "Slots keep watching; one opening interrupts."
+msgstr "槽位持續守聽；任一開啟即中斷。"
+
+#: src/screens/fm.rs:15
+#, fuzzy
+msgid "End the broadcast after a time."
+msgstr "定時結束廣播。"
+
+#: src/screens/gps.rs:110
+#, fuzzy
+msgid "here"
+msgstr "此處"
+
+#: src/screens/gps.rs:114
+#, fuzzy
+msgid "can't mark here"
+msgstr "此處無法標記"
+
+#: src/screens/groups.rs:86
+#, fuzzy
+msgid "Plain log on the cable at power on."
+msgstr "開機時在傳輸線上輸出純文字記錄。"
+
+#: src/screens/groups.rs:153
+#, fuzzy
+msgid "Which slots are heard besides the active one."
+msgstr "除目前槽位外還收聽哪些槽位。"
+
+#: src/screens/groups.rs:154
+#, fuzzy
+msgid "When a stopped scan moves on."
+msgstr "停住的掃描何時繼續。"
+
+#: src/screens/groups.rs:155
+#, fuzzy
+msgid "Look at the priority channels."
+msgstr "查看優先頻道。"
+
+#: src/screens/groups.rs:156
+#, fuzzy
+msgid "Named ranges to scan."
+msgstr "要掃描的命名範圍。"
+
+#: src/screens/groups.rs:157
+#, fuzzy
+msgid "Frequencies * skipped in this scan."
+msgstr "本次掃描中用*跳過的頻率。"
+
+#: src/screens/groups.rs:158
+#, fuzzy
+msgid "VHF and UHF at once. Pauses Watch; more battery."
+msgstr "同時接收VHF和UHF。暫停守聽；較耗電。"
+
+#: src/screens/groups.rs:159
+#, fuzzy
+msgid "Pause time, direction, scan inputs, return to."
+msgstr "停留時間、方向、掃描來源、返回至。"
+
+#: src/screens/groups.rs:162
+#, fuzzy
+msgid "Zones, all channels, nearby, recent."
+msgstr "區域、全部頻道、附近、最近。"
+
+#: src/screens/groups.rs:163
+#, fuzzy
+msgid "Frequency, shift, tone, name."
+msgstr "頻率、頻差、亞音、名稱。"
+
+#: src/screens/groups.rs:164
+#, fuzzy
+msgid "Name, scan options, priority channels."
+msgstr "名稱、掃描選項、優先頻道。"
+
+#: src/screens/groups.rs:165
+#, fuzzy
+msgid "Name, number or frequency on home."
+msgstr "主畫面顯示名稱、編號或頻率。"
+
+#: src/screens/groups.rs:166
+#, fuzzy
+msgid "Channels this near to you, nearest first (GPS or 0 6 9)."
+msgstr "此距離內的頻道，最近優先（GPS或0 6 9）。"
+
+#: src/screens/groups.rs:167
+#, fuzzy
+msgid "Step, AGC, radio monitor, sleep timer."
+msgstr "步進、AGC、無線電監聽、睡眠定時。"
+
+#: src/screens/groups.rs:170
+#, fuzzy
+msgid "Bars, step, speed, trigger, waterfall."
+msgstr "柱數、步進、速度、觸發、瀑布圖。"
+
+#: src/screens/groups.rs:171
+#, fuzzy
+msgid "Find a nearby transmitter's frequency."
+msgstr "尋找附近發射機的頻率。"
+
+#: src/screens/groups.rs:172
+#, fuzzy
+msgid "Below 64 MHz. Everything else pauses."
+msgstr "64 MHz以下。其他功能暫停。"
+
+#: src/screens/groups.rs:173
+#, fuzzy
+msgid "Repeat one slot's band on another's."
+msgstr "把一個槽位的頻段轉發到另一個。"
+
+#: src/screens/groups.rs:174
+#, fuzzy
+msgid "Find the CTCSS or DCS in use."
+msgstr "尋找正在使用的CTCSS或DCS。"
+
+#: src/screens/groups.rs:175
+#, fuzzy
+msgid "Passes, pointing and Doppler for FM satellites."
+msgstr "FM衛星的過境、指向和都卜勒。"
+
+#: src/screens/groups.rs:176
+#, fuzzy
+msgid "Receive and send pictures."
+msgstr "接收和傳送圖片。"
+
+#: src/screens/groups.rs:177
+#, fuzzy
+msgid "Aircraft data messages (on trial)."
+msgstr "飛機資料訊息（試用）。"
+
+#: src/screens/groups.rs:181
+#, fuzzy
+msgid "Every decode and alert."
+msgstr "所有解碼和警報。"
+
+#: src/screens/groups.rs:182
+#, fuzzy
+msgid "Pager frequency and capcode filter."
+msgstr "呼叫器頻率和呼叫碼過濾。"
+
+#: src/screens/groups.rs:183
+#, fuzzy
+msgid "DTMF digits heard, on the slot's card."
+msgstr "收到的DTMF數字，顯示在槽位卡片上。"
+
+#: src/screens/groups.rs:184
+#, fuzzy
+msgid "A 3 s toast for each decode."
+msgstr "每次解碼跳出3秒提示。"
+
+#: src/screens/groups.rs:185
+#, fuzzy
+msgid "SAME and your location codes."
+msgstr "SAME和你的位置代碼。"
+
+#: src/screens/groups.rs:186
+#, fuzzy
+msgid "A repeater's Morse ID on the card. Uses more battery."
+msgstr "卡片上顯示中繼台的摩斯ID。較耗電。"
+
+#: src/screens/groups.rs:187
+#, fuzzy
+msgid "The signal level, big, with its peak and history."
+msgstr "大字顯示訊號強度，含峰值和歷史。"
+
+#: src/screens/groups.rs:188
+#, fuzzy
+msgid "APRS messages to you: a card over home, or a 3 s toast."
+msgstr "發給你的APRS訊息：主畫面卡片或3秒提示。"
+
+#: src/screens/groups.rs:191
+#, fuzzy
+msgid "Stations heard, newest first."
+msgstr "已收聽的電台，最新在前。"
+
+#: src/screens/groups.rs:192
+#, fuzzy
+msgid "Messages sent to you and by you."
+msgstr "收發的訊息。"
+
+#: src/screens/groups.rs:193
+#, fuzzy
+msgid "Off, Tracker (beacons only), On, KISS or Pager."
+msgstr "關、追蹤器（僅信標）、開、KISS或呼叫器。"
+
+#: src/screens/groups.rs:194
+#, fuzzy
+msgid "OK types it; # the region's."
+msgstr "OK輸入；#用地區預設。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:194
+#, fuzzy
+msgctxt "rm08"
+msgid "Push or MENU types it; # the region's."
+msgstr "Push或MENU輸入；#用地區預設。"
+
+#: src/screens/groups.rs:195
+#, fuzzy
+msgid "SSID, symbol, comment, position."
+msgstr "SSID、符號、註解、位置。"
+
+#: src/screens/groups.rs:196
+#, fuzzy
+msgid "When to beacon: manual, timed, smart."
+msgstr "何時發信標：手動、定時、智慧。"
+
+#: src/screens/groups.rs:197
+#, fuzzy
+msgid "Relay others' packets."
+msgstr "轉發他人的封包。"
+
+#: src/screens/groups.rs:199
+#, fuzzy
+msgid "Where 0 5 3's KISS goes: cable or Bluetooth."
+msgstr "0 5 3的KISS輸出到：傳輸線或Bluetooth。"
+
+#: src/screens/groups.rs:200
+#, fuzzy
+msgid "Path, TX delay and level, FX.25."
+msgstr "路徑、TX延遲和電平、FX.25。"
+
+#: src/screens/groups.rs:203
+#, fuzzy
+msgid "Off, Auto (when needed) or On."
+msgstr "關、自動（需要時）或開。"
+
+#: src/screens/groups.rs:204
+#, fuzzy
+msgid "Fix, satellites, position, grid."
+msgstr "定位、衛星、位置、網格。"
+
+#: src/screens/groups.rs:205
+#, fuzzy
+msgid "Decimal, DDM, DMS or grid square."
+msgstr "十進位、DDM、DMS或網格。"
+
+#: src/screens/groups.rs:206
+#, fuzzy
+msgid "Distance, altitude and speed units."
+msgstr "距離、高度和速度單位。"
+
+#: src/screens/groups.rs:207
+#, fuzzy
+msgid "The clock's offset from UTC."
+msgstr "時鐘與UTC的時差。"
+
+#: src/screens/groups.rs:208
+#, fuzzy
+msgid "12 or 24 h, from GPS; OK sets it by hand."
+msgstr "12或24小時制，取自GPS；OK手動設定。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:208
+#, fuzzy
+msgctxt "rm08"
+msgid "12 or 24 h, from GPS; Push or MENU sets it by hand."
+msgstr "12或24小時制，取自GPS；Push或MENU手動設定。"
+
+#: src/screens/groups.rs:209
+#, fuzzy
+msgid "Marked places; go to one."
+msgstr "已標記的地點；可前往。"
+
+#: src/screens/groups.rs:210
+#, fuzzy
+msgid "GPS off while receiving, transmitting or both."
+msgstr "接收、發射或兩者時關閉GPS。"
+
+#: src/screens/groups.rs:211
+#, fuzzy
+msgid "Used when there is no fix."
+msgstr "無定位時使用。"
+
+#: src/screens/groups.rs:214
+#, fuzzy
+msgid "Dark, daylight, night red, cyberpunk or colour."
+msgstr "暗色、日光、夜間紅、賽博龐克或彩色。"
+
+#: src/screens/groups.rs:215
+#, fuzzy
+msgid "What home shows."
+msgstr "主畫面顯示內容。"
+
+#: src/screens/groups.rs:216
+#, fuzzy
+msgid "S-meter, power-on message, boot screen, airband 8.33 kHz names."
+msgstr "S表、開機訊息、開機畫面、航空頻段8.33 kHz名稱。"
+
+#: src/screens/groups.rs:217
+#, fuzzy
+msgid "Timeout, brightness, wake, dim."
+msgstr "逾時、亮度、喚醒、調暗。"
+
+#: src/screens/groups.rs:218
+#, fuzzy
+msgid "Key beep, volume, alert tones."
+msgstr "按鍵音、音量、提示音。"
+
+#: src/screens/groups.rs:219
+#, fuzzy
+msgid "And a flash while the screen is dark."
+msgstr "螢幕熄滅時閃爍提示。"
+
+#: src/screens/groups.rs:220
+#, fuzzy
+msgid "Battery Save, Low Power Mode."
+msgstr "省電、低功耗模式。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:220
+#, fuzzy
+msgctxt "rm08"
+msgid "None here: it runs on its supply."
+msgstr "無：由外部電源供電。"
+
+#: src/screens/groups.rs:221
+#, fuzzy
+msgid "Off after a time without key or signal."
+msgstr "無按鍵或訊號一段時間後關機。"
+
+#: src/screens/groups.rs:222
+#, fuzzy
+msgid "An idle menu returns home."
+msgstr "閒置的選單返回主畫面。"
+
+#: src/screens/groups.rs:225
+#, fuzzy
+msgid "Transmit stops after this; a beep says so."
+msgstr "超過此時長停止發射並響起提示。"
+
+#: src/screens/groups.rs:226
+#, fuzzy
+msgid "Voice-operated transmit."
+msgstr "聲控發射。"
+
+#: src/screens/groups.rs:227
+#, fuzzy
+msgid "The radio's mic and a speaker mic, each its own."
+msgstr "機身麥克風和手持麥克風，各自獨立。"
+
+#: src/screens/groups.rs:228
+#, fuzzy
+msgid "A short tone as you let go of PTT."
+msgstr "放開PTT時發出短音。"
+
+#: src/screens/groups.rs:229
+#, fuzzy
+msgid "Dialer, memories, timing."
+msgstr "撥號、記憶、時序。"
+
+#: src/screens/groups.rs:230
+#, fuzzy
+msgid "Your callsign, and CW ID."
+msgstr "你的呼號和CW ID。"
+
+#: src/screens/groups.rs:231
+#, fuzzy
+msgid "For new channels and the VFO."
+msgstr "用於新頻道和VFO。"
+
+#: src/screens/groups.rs:232
+#, fuzzy
+msgid "Subtone level, tail, Extend TX, Dry TX, audio filters."
+msgstr "亞音電平、尾音、延長TX、Dry TX、音訊濾波。"
+
+#: src/screens/groups.rs:235
+#, fuzzy
+msgid "Auto lock, key test, shortcuts, PTT B."
+msgstr "自動鎖定、按鍵測試、快捷鍵、PTT B。"
+
+#: src/screens/groups.rs:236
+#, fuzzy
+msgid "Bluetooth, link status, cable port."
+msgstr "Bluetooth、連結狀態、傳輸線埠。"
+
+#: src/screens/groups.rs:237
+#, fuzzy
+msgid "PIN lock, channel-only mode, PIN."
+msgstr "PIN鎖、僅頻道模式、PIN。"
+
+#: src/screens/groups.rs:238
+#, fuzzy
+msgid "Your amateur bands and defaults."
+msgstr "你的業餘頻段和預設值。"
+
+#: src/screens/groups.rs:239
+#, fuzzy
+msgid "Decided by the chip as stock, or in software."
+msgstr "依原廠由晶片判定，或由軟體判定。"
+
+#: src/screens/groups.rs:240
+#, fuzzy
+msgid "USB, LSB and CW in HF mode."
+msgstr "HF模式下的USB、LSB和CW。"
+
+#: src/screens/groups.rs:241
+#, fuzzy
+msgid "Run setup again, reset settings."
+msgstr "重新執行設定精靈，重設設定。"
+
+#: src/screens/groups.rs:242
+#, fuzzy
+msgid "Version, identity, checks, battery."
+msgstr "版本、識別、檢查、電池。"
+
+#: src/screens/groups.rs:243
+#, fuzzy
+msgid "Squelch, calibration, terminal colour, MCU clock."
+msgstr "靜噪、校準、終端機顏色、MCU時脈。"
+
+#: src/screens/groups.rs:253
+#, fuzzy
+msgid "# on home pauses watch this long."
+msgstr "主畫面按#暫停守聽的時長。"
+
+#: src/screens/groups.rs:254
+#, fuzzy
+msgid "Scan up or down."
+msgstr "向上或向下掃描。"
+
+#: src/screens/groups.rs:255
+#, fuzzy
+msgid "Also a channel's TX frequency."
+msgstr "也包括頻道的TX頻率。"
+
+#: src/screens/groups.rs:256
+#, fuzzy
+msgid "Where a stopped scan returns."
+msgstr "停住的掃描返回到哪裡。"
+
+#: src/screens/groups.rs:259
+#, fuzzy
+msgid "Tuning step."
+msgstr "調諧步進。"
+
+#: src/screens/groups.rs:260
+#, fuzzy
+msgid "Auto, or a fixed gain: 1 the most, 10 the least."
+msgstr "自動或固定增益：1最大，10最小。"
+
+#: src/screens/groups.rs:261
+#, fuzzy
+msgid "A slot opening interrupts the broadcast."
+msgstr "槽位開啟時中斷廣播。"
+
+#: src/screens/groups.rs:265
+#, fuzzy
+msgid "Bars across; span is bars x step."
+msgstr "橫向柱數；跨度=柱數×步進。"
+
+#: src/screens/groups.rs:266
+#, fuzzy
+msgid "Distance between bars."
+msgstr "柱間距。"
+
+#: src/screens/groups.rs:267
+#, fuzzy
+msgid "Time on each point."
+msgstr "每個點的停留時間。"
+
+#: src/screens/groups.rs:268
+#, fuzzy
+msgid "Over the line: monitor or log."
+msgstr "超過門檻：監聽或記錄。"
+
+#: src/screens/groups.rs:269
+#, fuzzy
+msgid "History under the scope."
+msgstr "頻譜下方的歷史。"
+
+#: src/screens/groups.rs:270
+#, fuzzy
+msgid "Sweep around the active slot. Home: hold 1."
+msgstr "在目前槽位周圍掃頻。主畫面：長按1。"
+
+#: src/screens/groups.rs:273
+#, fuzzy
+msgid "Pages heard, newest first."
+msgstr "收到的呼叫，最新在前。"
+
+#: src/screens/groups.rs:274
+#, fuzzy
+msgid "Pager mode: takes slot C from APRS."
+msgstr "呼叫器模式：從APRS接管槽位C。"
+
+#: src/screens/groups.rs:275
+#, fuzzy
+msgid "The pager channel, any baud; OK types it."
+msgstr "呼叫器頻道，任意鮑率；OK輸入。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:275
+#, fuzzy
+msgctxt "rm08"
+msgid "The pager channel, any baud; Push or MENU types it."
+msgstr "呼叫器頻道，任意鮑率；Push或MENU輸入。"
+
+#: src/screens/groups.rs:276
+#, fuzzy
+msgid "Only this capcode: OK types it, # clears it."
+msgstr "僅此呼叫碼：OK輸入，#清除。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:276
+#, fuzzy
+msgctxt "rm08"
+msgid "Only this capcode: Push or MENU types it, # clears it."
+msgstr "僅此呼叫碼：Push或MENU輸入，#清除。"
+
+#: src/screens/groups.rs:277
+#, fuzzy
+msgid "The channel's baud: ham paging is 1200."
+msgstr "頻道鮑率：業餘呼叫為1200。"
+
+#: src/screens/groups.rs:278
+#, fuzzy
+msgid "Only pages from capcodes with a name."
+msgstr "僅顯示已命名呼叫碼的呼叫。"
+
+#: src/screens/groups.rs:281
+#, fuzzy
+msgid "Decode weather alerts."
+msgstr "解碼天氣警報。"
+
+#: src/screens/groups.rs:282
+#, fuzzy
+msgid "Up to 8 FIPS or CLC codes."
+msgstr "最多8個FIPS或CLC代碼。"
+
+#: src/screens/groups.rs:285
+#, fuzzy
+msgid "0-15 after your callsign."
+msgstr "呼號後的0-15。"
+
+#: src/screens/groups.rs:286
+#, fuzzy
+msgid "Your map symbol."
+msgstr "你的地圖符號。"
+
+#: src/screens/groups.rs:287
+#, fuzzy
+msgid "Up to 40 characters."
+msgstr "最多40個字元。"
+
+#: src/screens/groups.rs:288
+#, fuzzy
+msgid "GPS, or always the fixed position."
+msgstr "GPS，或一律用固定位置。"
+
+#: src/screens/groups.rs:289
+#, fuzzy
+msgid "Used without GPS."
+msgstr "無GPS時使用。"
+
+#: src/screens/groups.rs:290
+#, fuzzy
+msgid "Digits dropped from your position."
+msgstr "位置中捨去的位數。"
+
+#: src/screens/groups.rs:291
+#, fuzzy
+msgid "Short beacons with a status."
+msgstr "帶狀態的短信標。"
+
+#: src/screens/groups.rs:294
+#, fuzzy
+msgid "Manual, timed or smart."
+msgstr "手動、定時或智慧。"
+
+#: src/screens/groups.rs:295
+#, fuzzy
+msgid "Beacon after you talk."
+msgstr "通話後發信標。"
+
+#: src/screens/groups.rs:296
+#, fuzzy
+msgid "Beacon and message power."
+msgstr "信標和訊息的功率。"
+
+#: src/screens/groups.rs:297
+#, fuzzy
+msgid "Battery, temperature, power in the comment."
+msgstr "註解中附帶電池、溫度、功率。"
+
+#: src/screens/groups.rs:298
+#, fuzzy
+msgid "How often timed beacons carry your beacon text."
+msgstr "定時信標多久附帶一次信標文字。"
+
+#: src/screens/groups.rs:299
+#, fuzzy
+msgid "Walking, cycling, driving or your own speeds. OK opens it."
+msgstr "步行、騎車、開車或自訂速度。OK開啟。"
+
+#: src/screens/groups.rs:303
+#, fuzzy
+msgid "WIDE1-1, and your call if chosen."
+msgstr "WIDE1-1，以及所選的你的呼號。"
+
+#: src/screens/groups.rs:304
+#, fuzzy
+msgid "Delay before relaying, 0-5 s."
+msgstr "轉發前延遲，0-5秒。"
+
+#: src/screens/groups.rs:307
+#, fuzzy
+msgid "The digipeater path; most use WIDE1-1,WIDE2-1."
+msgstr "數位中繼路徑；多數用WIDE1-1,WIDE2-1。"
+
+#: src/screens/groups.rs:308
+#, fuzzy
+msgid "Your own path, like WIDE2-2: OK types it."
+msgstr "自訂路徑，如WIDE2-2：OK輸入。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:308
+#, fuzzy
+msgctxt "rm08"
+msgid "Your own path, like WIDE2-2: Push or MENU types it."
+msgstr "自訂路徑，如WIDE2-2：Push或MENU輸入。"
+
+#: src/screens/groups.rs:309
+#, fuzzy
+msgid "Carrier before data."
+msgstr "資料前的載波。"
+
+#: src/screens/groups.rs:310
+#, fuzzy
+msgid "How wide your packets swing; power is 0 5 6 3."
+msgstr "封包的頻偏大小；功率見0 5 6 3。"
+
+#: src/screens/groups.rs:311
+#, fuzzy
+msgid "Error correction on what you send."
+msgstr "傳送資料的錯誤更正。"
+
+#: src/screens/groups.rs:312
+#, fuzzy
+msgid "Mute packets and pages on the speaker."
+msgstr "喇叭靜音封包和呼叫。"
+
+#: src/screens/groups.rs:313
+#, fuzzy
+msgid "Who gets more time when A or B shares C's VHF chip."
+msgstr "A或B與C共用VHF晶片時誰獲得更多時間。"
+
+#: src/screens/groups.rs:314
+#, fuzzy
+msgid "Logs packets that failed to decode, with a likely sender."
+msgstr "記錄解碼失敗的封包及可能的傳送者。"
+
+#: src/screens/groups.rs:315
+#, fuzzy
+msgid "Replies while you're away. OK opens it: who, when and what."
+msgstr "離開時自動回覆。OK開啟：對象、時機和內容。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:315
+#, fuzzy
+msgctxt "rm08"
+msgid "Replies while you're away. Push opens it: who, when and what."
+msgstr "離開時自動回覆。Push開啟：對象、時機和內容。"
+
+#: src/screens/groups.rs:320
+#, fuzzy
+msgid "The Colour theme's colour: Phosphor green, Amber, Ice, Neon and six more."
+msgstr "彩色主題的顏色：螢光綠、琥珀、冰藍、霓虹等十種。"
+
+#: src/screens/groups.rs:323
+#, fuzzy
+msgid "Bars or dBm."
+msgstr "柱狀或dBm。"
+
+#: src/screens/groups.rs:324
+#, fuzzy
+msgid "Off, callsign or text."
+msgstr "關、呼號或文字。"
+
+#: src/screens/groups.rs:325
+#, fuzzy
+msgid "Logo, the owner card, or your picture after the logo."
+msgstr "標誌、機主卡片，或標誌後顯示你的圖片。"
+
+#: src/screens/groups.rs:326
+#, fuzzy
+msgid "How long your picture shows; any key skips it."
+msgstr "你的圖片顯示時長；任意鍵跳過。"
+
+#: src/screens/groups.rs:327
+#, fuzzy
+msgid "8.33 kHz airband as ICAO name 118.010 or frequency 118.008."
+msgstr "8.33 kHz航空頻段顯示ICAO名稱118.010或頻率118.008。"
+
+#: src/screens/groups.rs:330
+#, fuzzy
+msgid "Backlight off after this."
+msgstr "超過此時長關背光。"
+
+#: src/screens/groups.rs:331
+#, fuzzy
+msgid "1-10; night red keeps its own."
+msgstr "1-10；夜間紅單獨設定。"
+
+#: src/screens/groups.rs:332
+#, fuzzy
+msgid "Light up while transmitting."
+msgstr "發射時點亮。"
+
+#: src/screens/groups.rs:333
+#, fuzzy
+msgid "What wakes the screen."
+msgstr "何時喚醒螢幕。"
+
+#: src/screens/groups.rs:334
+#, fuzzy
+msgid "Off, with the screen, on key press, always."
+msgstr "關、隨螢幕、按鍵時、常亮。"
+
+#: src/screens/groups.rs:335
+#, fuzzy
+msgid "At the timeout the screen dims instead of going dark."
+msgstr "逾時後螢幕調暗而非熄滅。"
+
+#: src/screens/groups.rs:336
+#, fuzzy
+msgid "With Dim on: how long dimmed before the screen goes dark."
+msgstr "調暗開啟時：調暗多久後熄螢幕。"
+
+#: src/screens/groups.rs:339
+#, fuzzy
+msgid "Beep on key presses."
+msgstr "按鍵時響聲。"
+
+#: src/screens/groups.rs:340
+#, fuzzy
+msgid "Low, mid, high or max."
+msgstr "低、中、高或最大。"
+
+#: src/screens/groups.rs:341
+#, fuzzy
+msgid "Tones for alerts."
+msgstr "警報提示音。"
+
+#: src/screens/groups.rs:342
+#, fuzzy
+msgid "A tone on reaching a waypoint."
+msgstr "抵達航點時響聲。"
+
+#: src/screens/groups.rs:343
+#, fuzzy
+msgid "Sound for a message to you."
+msgstr "收到訊息時的提示音。"
+
+#: src/screens/groups.rs:344
+#, fuzzy
+msgid "How loud the message sound is."
+msgstr "訊息提示音的音量。"
+
+#: src/screens/groups.rs:345
+#, fuzzy
+msgid "Tones on your speaker as you key up; never sent."
+msgstr "按下發射時喇叭上的提示音；不送出。"
+
+#: src/screens/groups.rs:346
+#, fuzzy
+msgid "Talk permit, relative to Beep volume, about 6 dB a step."
+msgstr "通話許可音，相對按鍵音音量，每級約6 dB。"
+
+#: src/screens/groups.rs:347
+#, fuzzy
+msgid "Off: received FM isn't gated: less pumping, some more hiss."
+msgstr "關：接收FM不做閘控：起伏較小，底噪稍多。"
+
+#: src/screens/groups.rs:350
+#, fuzzy
+msgid "Receiver sleep: longer life, slower."
+msgstr "接收機休眠：續航較長，反應較慢。"
+
+#: src/screens/groups.rs:351
+#, fuzzy
+msgid "One VFO, everything else off. SIDE1+SIDE2 hold: leave."
+msgstr "單VFO，其餘全關。長按SIDE1+SIDE2：離開。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:351
+#, fuzzy
+msgctxt "rm08"
+msgid "One VFO, everything else off. P1+P2 hold: leave."
+msgstr "單VFO，其餘全關。長按P1+P2：離開。"
+
+#: src/screens/groups.rs:352
+#, fuzzy
+msgid "Auto turns it on below this battery."
+msgstr "電量低於此值時自動開啟。"
+
+#: src/screens/groups.rs:355
+#, fuzzy
+msgid "Transmit when you talk."
+msgstr "說話即發射。"
+
+#: src/screens/groups.rs:356
+#, fuzzy
+msgid "Higher needs a louder voice: 1 keys easiest."
+msgstr "越高需越大聲：1最易觸發。"
+
+#: src/screens/groups.rs:357
+#, fuzzy
+msgid "Hang time after speech."
+msgstr "語音後的保持時間。"
+
+#: src/screens/groups.rs:361
+#, fuzzy
+msgid "1-12, higher is louder on air (10-12 for quiet mics)."
+msgstr "1-12，越高發射越響（安靜的麥克風用10-12）。"
+
+#: src/screens/groups.rs:362
+#, fuzzy
+msgid "A speaker mic's own gain: 1-12, higher is louder."
+msgstr "手持麥克風的獨立增益：1-12，越高越響。"
+
+#: src/screens/groups.rs:365
+#, fuzzy
+msgid "Type and send DTMF."
+msgstr "輸入並傳送DTMF。"
+
+#: src/screens/groups.rs:366
+#, fuzzy
+msgid "16 stored sequences."
+msgstr "16組儲存序列。"
+
+#: src/screens/groups.rs:367
+#, fuzzy
+msgid "Each tone and each gap."
+msgstr "每個音和每個間隔。"
+
+#: src/screens/groups.rs:368
+#, fuzzy
+msgid "Hear the digits you send."
+msgstr "監聽送出的數字。"
+
+#: src/screens/groups.rs:369
+#, fuzzy
+msgid "Wait after key-up so a repeater opens."
+msgstr "按下後等待，讓中繼台開啟。"
+
+#: src/screens/groups.rs:372
+#, fuzzy
+msgid "For APRS, CW ID, power-on message."
+msgstr "用於APRS、CW ID、開機訊息。"
+
+#: src/screens/groups.rs:373
+#, fuzzy
+msgid "Send your callsign in CW."
+msgstr "用CW傳送你的呼號。"
+
+#: src/screens/groups.rs:376
+#, fuzzy
+msgid "CTCSS/DCS strength: raise for a deaf repeater."
+msgstr "CTCSS/DCS強度：中繼台不靈敏時調高。"
+
+#: src/screens/groups.rs:377
+#, fuzzy
+msgid "Receive, transmit or both."
+msgstr "接收、發射或兩者。"
+
+#: src/screens/groups.rs:378
+#, fuzzy
+msgid "55 Hz or a phase shift."
+msgstr "55 Hz或相移。"
+
+#: src/screens/groups.rs:379
+#, fuzzy
+msgid "Transmit beyond the amateur bands."
+msgstr "在業餘頻段外發射。"
+
+#: src/screens/groups.rs:380
+#, fuzzy
+msgid "Key with no RF out: bench tests."
+msgstr "按下但無射頻輸出：測試台測試。"
+
+#: src/screens/groups.rs:381
+#, fuzzy
+msgid "300 Hz cut on transmit. Off: more bass (not with a tone)."
+msgstr "發射時300 Hz低切。關：低音較多（有亞音時無效）。"
+
+#: src/screens/groups.rs:382
+#, fuzzy
+msgid "Treble lift on transmit, as FM expects. Off: flatter."
+msgstr "發射時預強調，FM標準。關：較平直。"
+
+#: src/screens/groups.rs:383
+#, fuzzy
+msgid "300 Hz cut on receive. Off: more bass (not with a tone)."
+msgstr "接收時300 Hz低切。關：低音較多（有亞音時無效）。"
+
+#: src/screens/groups.rs:384
+#, fuzzy
+msgid "Treble cut on receive, as FM expects. Off: brighter."
+msgstr "接收時去強調，FM標準。關：較明亮。"
+
+#: src/screens/groups.rs:387
+#, fuzzy
+msgid "Lock the keys after a time."
+msgstr "一段時間後鎖鍵。"
+
+#: src/screens/groups.rs:388
+#, fuzzy
+msgid "Each key's code, name and press."
+msgstr "每個鍵的代碼、名稱和按下狀態。"
+
+#: src/screens/groups.rs:389
+#, fuzzy
+msgid "What holding each digit on home does."
+msgstr "主畫面長按各數字鍵的功能。"
+
+#: src/screens/groups.rs:390
+#, fuzzy
+msgid "Slot B transmits on slot B; Off does nothing."
+msgstr "槽位B在槽位B發射；關則無作用。"
+
+#: src/screens/groups.rs:393
+#, fuzzy
+msgid "The Bluetooth link to Ferrite Console."
+msgstr "連接Ferrite Console的Bluetooth連結。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:393
+#, fuzzy
+msgctxt "rm08"
+msgid "The Bluetooth module on or off (also 0 3 9 1)."
+msgstr "Bluetooth模組開或關（也可0 3 9 1）。"
+
+#: src/screens/groups.rs:394
+#, fuzzy
+msgid "Cable and Bluetooth now."
+msgstr "傳輸線和Bluetooth目前狀態。"
+
+#: src/screens/groups.rs:395
+#, fuzzy
+msgid "Auto, link or terminal; KISS is 0 5 8."
+msgstr "自動、連結或終端機；KISS見0 5 8。"
+
+#: src/screens/groups.rs:398
+#, fuzzy
+msgid "Ask for the PIN at power on, or unlock too."
+msgstr "開機時要求PIN，或解鎖時也要求。"
+
+#: src/screens/groups.rs:399
+#, fuzzy
+msgid "Hide VFO and editing."
+msgstr "隱藏VFO和編輯。"
+
+#: src/screens/groups.rs:400
+#, fuzzy
+msgid "Type a new PIN; the old one first."
+msgstr "輸入新PIN；先輸入舊PIN。"
+
+#: src/screens/groups.rs:403
+#, fuzzy
+msgid "The first-boot questions."
+msgstr "首次開機的問題。"
+
+#: src/screens/groups.rs:404
+#, fuzzy
+msgid "Everything but calibration."
+msgstr "除校準外的全部。"
+
+#: src/screens/groups.rs:407
+#, fuzzy
+msgid "Thresholds per band."
+msgstr "各頻段門檻。"
+
+#: src/screens/groups.rs:408
+#, fuzzy
+msgid "The factory calibration, read only."
+msgstr "出廠校準資料，唯讀。"
+
+#: src/screens/groups.rs:409
+#, fuzzy
+msgid "Fast only while needed, or always."
+msgstr "僅需要時高速，或一律高速。"
+
+#: src/screens/groups.rs:515
+#, fuzzy
+msgid "KISS waits. Bluetooth is off: 0 9 2 1."
+msgstr "KISS等待中。Bluetooth已關：0 9 2 1。"
+
+#: src/screens/groups.rs:1787
+#, fuzzy
+msgid "with that number"
+msgstr "使用該編號"
+
+#: src/screens/hf.rs:620
+#, fuzzy
+msgid "AM below 18 MHz only"
+msgstr "AM僅限18 MHz以下"
+
+#: src/screens/hf.rs:714
+#, fuzzy
+msgid "Knob step: AM 1-10 kHz."
+msgstr "旋鈕步進：AM 1-10 kHz。"
+
+#: src/screens/hf.rs:715
+#, fuzzy
+msgid "The receiver's filter."
+msgstr "接收機濾波器。"
+
+#: src/screens/hf.rs:717
+#, fuzzy
+msgid "The last 10 frequencies. # clears."
+msgstr "最近10個頻率。#清除。"
+
+#: src/screens/home/mod.rs:437
+#, fuzzy
+msgid "APRS, watch on"
+msgstr "APRS，守聽開"
+
+#: src/screens/home/mod.rs:439
+#, fuzzy
+msgid "# pauses it"
+msgstr "#暫停"
+
+#: src/screens/home/mod.rs:760
+#, fuzzy
+msgid "V/M: channel"
+msgstr "V/M：頻道"
+
+#: src/ui/rm08/info.rs:82
+#, fuzzy
+msgid "Live: CPU is the share of the last 10 s the MCU was awake; RAM is the statics and the stack's peak since power-on; Clock is the MCU's speed now and its switches."
+msgstr "即時：CPU為最近10秒MCU喚醒的比例；RAM為靜態區和開機以來的堆疊峰值；時脈為MCU目前速度及切換次數。"
+
+#: src/ui/rm08/info.rs:88
+#, fuzzy
+msgid "A failed check never stops receive. Transmit needs the MCU and calibration checks to pass."
+msgstr "檢查失敗不影響接收。發射需MCU和校準檢查通過。"
+
+#: src/ui/rm08/info.rs:107
+#, fuzzy
+msgid "Read only: Ferrite never writes the factory calibration. A failed check locks transmit on every band."
+msgstr "唯讀：Ferrite從不寫入出廠校準。檢查失敗將鎖定所有頻段的發射。"
+
+#: src/ui/rm08/info.rs:113
+#, fuzzy
+msgid "Noise open, ceiling, RSSI open, glitch and hysteresis per band come from the calibration. Editing comes later."
+msgstr "各頻段的雜訊開啟、上限、RSSI開啟、突波和遲滯取自校準資料。編輯功能日後提供。"
+
+#: src/ui/rm08/info.rs:119
+#, fuzzy
+msgid "Add it with Ferrite Console, from your stock backup or Radtel's update file. Without it HF mode has AM only."
+msgstr "用Ferrite Console從原廠備份或Radtel更新檔加入。沒有它HF模式僅有AM。"
+
+#: src/ui/rm08/info.rs:133
+#, fuzzy
+msgid "Callers connect to your callsign-SSID at 1200 baud to leave and read mail. Settings come with the packet station."
+msgstr "呼叫方以1200鮑連線你的呼號-SSID留言和讀信。設定隨封包電台提供。"
+
+#: src/ui/rt950/info.rs:106
+#, fuzzy
+msgid "Import it from your own stock firmware with the flasher (--ssb-from) or Ferrite Console. Without it HF mode has AM only."
+msgstr "用燒錄工具（--ssb-from）或Ferrite Console從你自己的原廠韌體匯入。沒有它HF模式僅有AM。"
+
+#: src/ui/rt950xl/info.rs:75
+#, fuzzy
+msgid "CPU: the last 10 s. RAM: the most since power-on. Clock: its speed now, its switches."
+msgstr "CPU：最近10秒。RAM：開機以來最大值。時脈：目前速度及切換。"
+
+#: src/screens/link.rs:159
+#, fuzzy
+msgid "Ferrite Console connects by cable or Bluetooth."
+msgstr "Ferrite Console透過傳輸線或Bluetooth連線。"
+
+#: src/screens/map.rs:372
+#, fuzzy
+msgid "not while transmitting"
+msgstr "發射時不可"
+
+#: src/screens/map.rs:412
+#, fuzzy
+msgid "Slot A or B?"
+msgstr "槽位A還是B？"
+
+#: src/screens/msgs.rs:174
+#, fuzzy
+msgid "MENU 0 8 6 1"
+msgstr "MENU 0 8 6 1"
+
+#: src/screens/msgs.rs:177
+#, fuzzy
+msgid "4 messages sending"
+msgstr "4則訊息傳送中"
+
+#: src/screens/msgs.rs:183
+#, fuzzy
+msgid "try again"
+msgstr "請再試一次"
+
+#: src/screens/msgs.rs:982
+#, fuzzy
+msgid "the comment limit"
+msgstr "註解上限"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/msgs.rs:982
+#, fuzzy
+msgctxt "rm08"
+msgid "comment limit"
+msgstr "註解上限"
+
+#: src/screens/msgs.rs:984
+#, fuzzy
+msgid "the reply limit"
+msgstr "回覆上限"
+
+#: src/screens/msgs.rs:986
+#, fuzzy
+msgid "the APRS limit"
+msgstr "APRS上限"
+
+#: src/screens/msgs.rs:1003
+#, fuzzy
+msgid "# to spell it"
+msgstr "按#拼寫"
+
+#: src/screens/msgs.rs:1175
+#, fuzzy
+msgid "no APRS"
+msgstr "無APRS"
+
+#: src/screens/msgs.rs:1179
+#, fuzzy
+msgid "add a recipient"
+msgstr "新增收件人"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/msgs.rs:1179
+#, fuzzy
+msgctxt "rm08"
+msgid "add a callsign"
+msgstr "新增呼號"
+
+#: src/screens/msgs.rs:1179
+#, fuzzy
+msgid "write a message"
+msgstr "撰寫訊息"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/msgs.rs:1179
+#, fuzzy
+msgctxt "rm08"
+msgid "type a message"
+msgstr "輸入訊息"
+
+#: src/screens/msgs.rs:1358
+#, fuzzy
+msgid "kept"
+msgstr "已保留"
+
+#: src/screens/nav.rs:659
+#, fuzzy
+msgid "channel editor"
+msgstr "頻道編輯器"
+
+#: src/screens/opts.rs:112
+#, fuzzy
+msgid "Clears the log's new count"
+msgstr "清除記錄的新項目計數"
+
+#: src/screens/opts.rs:113
+#, fuzzy
+msgid "All events, unread ones too"
+msgstr "所有事件，含未讀"
+
+#: src/screens/opts.rs:114
+#, fuzzy
+msgid "Pagers, DTMF, popups, weather"
+msgstr "呼叫器、DTMF、彈出視窗、天氣"
+
+#: src/screens/opts.rs:117
+#, fuzzy
+msgid "Recipient, then the text"
+msgstr "先收件人，再內文"
+
+#: src/screens/opts.rs:118
+#, fuzzy
+msgid "The nine shown on an empty message"
+msgstr "空訊息時顯示的九則"
+
+#: src/screens/opts.rs:119
+#, fuzzy
+msgid "Saved stations and their names"
+msgstr "已存電台及其名稱"
+
+#: src/screens/opts.rs:120
+#, fuzzy
+msgid "Clears the unread count"
+msgstr "清除未讀計數"
+
+#: src/screens/opts.rs:121
+#, fuzzy
+msgid "Inbox and sent, unread too"
+msgstr "收件匣和寄件備份，含未讀"
+
+#: src/screens/opts.rs:122
+#, fuzzy
+msgid "Ringer, path, beacons"
+msgstr "鈴聲、路徑、信標"
+
+#: src/screens/opts.rs:124
+#, fuzzy
+msgid "Tries after the first, until an ack"
+msgstr "首次之後的重試，直到收到確認"
+
+#: src/screens/opts.rs:127
+#, fuzzy
+msgid "This one only, either way"
+msgstr "僅此一則，收發皆可"
+
+#: src/screens/opts.rs:128
+#, fuzzy
+msgid "All with this station"
+msgstr "與此電台的全部"
+
+#: src/screens/opts.rs:134
+#, fuzzy
+msgid "No more tries; it stays, cancelled"
+msgstr "不再重試；保留為已取消"
+
+#: src/screens/opts.rs:143
+#, fuzzy
+msgid "As a new message, tried afresh"
+msgstr "作為新訊息重新傳送"
+
+#: src/screens/opts.rs:153
+#, fuzzy
+msgid "A waypoint at this fix"
+msgstr "在此定位點建航點"
+
+#: src/screens/opts.rs:154
+#, fuzzy
+msgid "Distance and bearing to each"
+msgstr "到各點的距離和方位"
+
+#: src/screens/opts.rs:155
+#, fuzzy
+msgid "On or off, format, units, time zone"
+msgstr "開關、格式、單位、時區"
+
+#: src/screens/opts.rs:157
+#, fuzzy
+msgid "Bars, step, speed, trigger, waterfall"
+msgstr "柱數、步進、速度、觸發、瀑布圖"
+
+#: src/screens/opts.rs:164
+#, fuzzy
+msgid "Inbox, sent and compose"
+msgstr "收件匣、寄件備份和撰寫"
+
+#: src/screens/opts.rs:165
+#, fuzzy
+msgid "Stations heard, newest first"
+msgstr "已收聽的電台，最新在前"
+
+#: src/screens/opts.rs:166
+#, fuzzy
+msgid "Your beacons and who repeated them"
+msgstr "你的信標及轉發者"
+
+#: src/screens/opts.rs:167
+#, fuzzy
+msgid "Sends your position once (needs a callsign)"
+msgstr "傳送一次位置（需呼號）"
+
+#: src/screens/opts.rs:168
+#, fuzzy
+msgid "Everything decoded and logged"
+msgstr "所有已解碼和記錄的內容"
+
+#: src/screens/opts.rs:169
+#, fuzzy
+msgid "Stations return when heard"
+msgstr "再次收到時電台會重現"
+
+#: src/screens/opts.rs:170
+#, fuzzy
+msgid "Beacon, path, symbol, frequency"
+msgstr "信標、路徑、符號、頻率"
+
+#: src/screens/opts.rs:172
+#, fuzzy
+msgid "Every packet heard lately, newest first"
+msgstr "最近收到的所有封包，最新在前"
+
+#: src/screens/opts.rs:173
+#, fuzzy
+msgid "Stations and channels around you"
+msgstr "周圍的電台和頻道"
+
+#: src/screens/opts.rs:177
+#, fuzzy
+msgid "Pages heard, newest first"
+msgstr "收到的呼叫，最新在前"
+
+#: src/screens/opts.rs:179
+#, fuzzy
+msgid "Only this capcode; # in it clears"
+msgstr "僅此呼叫碼；輸入#清除"
+
+#: src/screens/opts.rs:180
+#, fuzzy
+msgid "Decode, frequency, capcode"
+msgstr "解碼、頻率、呼叫碼"
+
+#: src/screens/opts.rs:182
+#, fuzzy
+msgid "Hidden channels stay reachable by number"
+msgstr "隱藏的頻道仍可依編號叫用"
+
+#: src/screens/opts.rs:185
+#, fuzzy
+msgid "A waypoint at a square's centre: FN31pr"
+msgstr "在網格中心建航點：FN31pr"
+
+#: src/screens/opts.rs:186
+#, fuzzy
+msgid "Off, 50 m to 1 km from the one you go to"
+msgstr "關，或距目標50公尺至1公里"
+
+#: src/screens/opts.rs:187
+#, fuzzy
+msgid "This waypoint, used when there's no fix"
+msgstr "無定位時使用此航點"
+
+#: src/screens/opts.rs:188
+#, fuzzy
+msgid "Fix, satellites, grid square"
+msgstr "定位、衛星、網格"
+
+#: src/screens/opts.rs:189
+#, fuzzy
+msgid "This one; the rest move up"
+msgstr "刪除此項；其餘上移"
+
+#: src/screens/opts.rs:192
+#, fuzzy
+msgid "Write this station a message"
+msgstr "給此電台寫訊息"
+
+#: src/screens/opts.rs:193
+#, fuzzy
+msgid "Its callsign and a name; renames a saved one"
+msgstr "其呼號和名稱；重新命名已存的"
+
+#: src/screens/opts.rs:194
+#, fuzzy
+msgid "Its last position, named with its callsign"
+msgstr "其最後位置，以呼號命名"
+
+#: src/screens/opts.rs:197
+#, fuzzy
+msgid "Up to 12 characters"
+msgstr "最多12個字元"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/opts.rs:197
+#, fuzzy
+msgctxt "rm08"
+msgid "Up to 12 letters"
+msgstr "最多12個字母"
+
+#: src/screens/opts.rs:198
+#, fuzzy
+msgid "Contact goes; messages stay"
+msgstr "刪除聯絡人；訊息保留"
+
+#: src/screens/opts.rs:199
+#, fuzzy
+msgid "Its page, when it is in the heard list"
+msgstr "其頁面（在已收聽清單中時）"
+
+#: src/screens/opts.rs:468
+#, fuzzy
+msgid "waiting for GPS fix"
+msgstr "等待GPS定位"
+
+#: src/screens/opts.rs:470
+#, fuzzy
+msgid "done"
+msgstr "完成"
+
+#: src/screens/pin.rs:157
+#, fuzzy
+msgid "4 to 6 digits"
+msgstr "4至6位數字"
+
+#: src/screens/pin.rs:164
+#, fuzzy
+msgid "type it again"
+msgstr "請再輸入一次"
+
+#: src/screens/posentry.rs:247
+#, fuzzy
+msgid "wait for a lock"
+msgstr "請等待鎖定"
+
+#: src/screens/posentry.rs:285
+#, fuzzy
+msgid "none"
+msgstr "無"
+
+#: src/screens/posentry.rs:318
+#, fuzzy
+msgid "OK keeps the current GPS fix as the fixed position."
+msgstr "OK將目前GPS定位存為固定位置。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/posentry.rs:318
+#, fuzzy
+msgctxt "rm08"
+msgid "Push keeps the GPS fix."
+msgstr "Push儲存GPS定位。"
+
+#: src/screens/posentry.rs:320
+#, fuzzy
+msgid "OK types a grid square: its centre is used. # clears it."
+msgstr "OK輸入網格：使用其中心。#清除。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/posentry.rs:320
+#, fuzzy
+msgctxt "rm08"
+msgid "Push types a grid square."
+msgstr "Push輸入網格。"
+
+#: src/screens/posentry.rs:322
+#, fuzzy
+msgid "Used when there is no GPS fix (APRS, Nearby). # clears it."
+msgstr "無GPS定位時使用（APRS、附近）。#清除。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/posentry.rs:322
+#, fuzzy
+msgctxt "rm08"
+msgid "Used if no GPS fix. # clears"
+msgstr "無GPS定位時使用。#清除"
+
+#: src/ui/rm08/quick.rs:156
+#, fuzzy
+msgid "Your broadcast channels: OK plays one."
+msgstr "你的廣播頻道：OK播放。"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/quick.rs:156
+#, fuzzy
+msgctxt "rm08"
+msgid "Your broadcast channels: Push or MENU plays one."
+msgstr "你的廣播頻道：Push或MENU播放。"
+
+#: src/ui/rm08/quick.rs:157
+#, fuzzy
+msgid "Every setting, by group."
+msgstr "所有設定，依群組。"
+
+#: src/screens/samecodes.rs:99
+#, fuzzy
+msgid "six digits, not all 0"
+msgstr "六位數字，不能全為0"
+
+#: src/ui/rm08/samecodes.rs:50
+#, fuzzy
+msgid "None set: every warning shows. Six digits each."
+msgstr "未設定：顯示所有警報。每個六位數字。"
+
+#: src/ui/rm08/samecodes.rs:52
+#, fuzzy
+msgid "A warning shows when one of its areas is here."
+msgstr "其區域包含此處時顯示警報。"
+
+#: src/screens/sat.rs:599
+#, fuzzy
+msgid "Both sides, or the 70 cm side only"
+msgstr "雙邊，或僅70 cm邊"
+
+#: src/screens/sat.rs:600
+#, fuzzy
+msgid "Low to start: a Yagi needs little"
+msgstr "先用低功率：八木天線所需很少"
+
+#: src/screens/sat.rs:601
+#, fuzzy
+msgid "Half mutes the downlink while you talk"
+msgstr "半雙工：你說話時靜音下行"
+
+#: src/screens/sat.rs:602
+#, fuzzy
+msgid "Which mode PTT and the page use"
+msgstr "PTT和頁面使用的模式"
+
+#: src/screens/sat.rs:603
+#, fuzzy
+msgid "Downlink fine tune; OK sets it to 0"
+msgstr "下行微調；OK歸0"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/sat.rs:603
+#, fuzzy
+msgctxt "rm08"
+msgid "Downlink fine tune; Push or MENU sets it to 0"
+msgstr "下行微調；Push或MENU歸0"
+
+#: src/screens/sat.rs:604
+#, fuzzy
+msgid "Every satellite: passes peaking lower aren't listed"
+msgstr "所有衛星：最高仰角較低的過境不列出"
+
+#: src/screens/save.rs:274
+#, fuzzy
+msgid "zone full (256)"
+msgstr "區域已滿（256）"
+
+#: src/ui/rm08/save.rs:76
+#, fuzzy
+msgid "OK: type the name. It can stay empty."
+msgstr "OK：輸入名稱。可留空。"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/save.rs:76
+#, fuzzy
+msgctxt "rm08"
+msgid "Push or MENU: type the name. It can stay empty."
+msgstr "Push或MENU：輸入名稱。可留空。"
+
+#: src/ui/rm08/save.rs:77
+#, fuzzy
+msgid "OK: type it. The shift follows the band."
+msgstr "OK：輸入。頻差隨頻段。"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/save.rs:77
+#, fuzzy
+msgctxt "rm08"
+msgid "Push or MENU: type it. Shift follows the band."
+msgstr "Push或MENU：輸入。頻差隨頻段。"
+
+#: src/ui/rm08/save.rs:78
+#, fuzzy
+msgid "Knob: the next free number."
+msgstr "旋鈕：下一個空閒編號。"
+
+#: src/ui/rm08/save.rs:79
+#, fuzzy
+msgid "Knob: another zone, or none."
+msgstr "旋鈕：另一區域，或無。"
+
+#: src/ui/rm08/save.rs:80
+#, fuzzy
+msgid "Knob: change it. #: back to the usual one."
+msgstr "旋鈕：修改。#：恢復常用值。"
+
+#: src/ui/rm08/save.rs:81
+#, fuzzy
+msgid "OK saves it."
+msgstr "OK儲存。"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/save.rs:81
+#, fuzzy
+msgctxt "rm08"
+msgid "Push or MENU saves it."
+msgstr "Push或MENU儲存。"
+
+#: src/screens/scan.rs:260
+#, fuzzy
+msgid "48 per preset"
+msgstr "每個預設48個"
+
+#: src/screens/scan.rs:545
+#, fuzzy
+msgid "OK goes to that channel."
+msgstr "OK前往該頻道。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/scan.rs:545
+#, fuzzy
+msgctxt "rm08"
+msgid "Push or MENU: go there."
+msgstr "Push或MENU：前往。"
+
+#: src/screens/scan.rs:545
+#, fuzzy
+msgid "OK tunes the VFO there; hold 9 saves it."
+msgstr "OK將VFO調到該處；長按9儲存。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/scan.rs:545
+#, fuzzy
+msgctxt "rm08"
+msgid "Push: VFO; hold 9 saves it."
+msgstr "Push：VFO；長按9儲存。"
+
+#: src/screens/scan.rs:562
+#, fuzzy
+msgid "* skips it once"
+msgstr "*跳過一次"
+
+#: src/screens/scan.rs:607
+#, fuzzy
+msgid "for this scan"
+msgstr "本次掃描"
+
+#: src/screens/scanlists.rs:50
+#, fuzzy
+msgid "Knob 100 kHz, left and right 1 MHz"
+msgstr "旋鈕100 kHz，左右鍵1 MHz"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/scanlists.rs:50
+#, fuzzy
+msgctxt "rm08"
+msgid "Knob 100 kHz, BAND 1 MHz up"
+msgstr "旋鈕100 kHz，BAND加1 MHz"
+
+#: src/screens/scanlists.rs:52
+#, fuzzy
+msgid "The scan's step through the range"
+msgstr "掃描範圍內的步進"
+
+#: src/screens/scanlists.rs:53
+#, fuzzy
+msgid "FM wide, NFM narrow or AM (VFO-20)"
+msgstr "FM寬頻、NFM窄頻或AM（VFO-20）"
+
+#: src/screens/scanlists.rs:54
+#, fuzzy
+msgid "Global follows MENU 0 1 2; or this range's own"
+msgstr "全域跟隨MENU 0 1 2；或此範圍自設"
+
+#: src/screens/scanlists.rs:55
+#, fuzzy
+msgid "Never stopped on (up to 48); * on a hit adds"
+msgstr "永不停留（最多48個）；命中時按*加入"
+
+#: src/ui/rm08/scanlists.rs:88
+#, fuzzy
+msgid "Crosses 64 MHz: a scan of it is refused (SCAN-14)"
+msgstr "跨越64 MHz：拒絕掃描（SCAN-14）"
+
+#: src/ui/rm08/scanlists.rs:90
+#, fuzzy
+msgid "Spans more than one band"
+msgstr "跨越多個頻段"
+
+#: src/screens/scope.rs:404
+#, fuzzy
+msgid "SIDE1 at the marker"
+msgstr "標記處按SIDE1"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/scope.rs:404
+#, fuzzy
+msgctxt "rm08"
+msgid "P1 at the marker"
+msgstr "標記處按P1"
+
+#: src/screens/setup.rs:45
+#, fuzzy
+msgid "A few questions, one per page. Each has a default, so OK on every page gives a working radio. OK goes on, BACK goes back, # skips the rest (where you type, # changes the letters)."
+msgstr "幾個問題，每頁一個。都有預設值，每頁按OK即可得到可用的無線電。OK前進，BACK返回，#跳過其餘（輸入時#切換字母）。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/setup.rs:45
+#, fuzzy
+msgctxt "rm08"
+msgid "A few questions, one per page. Each has a default, so Push or MENU on every page gives a working radio. Push or MENU goes on, EXIT goes back, # skips the rest (where you type, # changes the letters)."
+msgstr "幾個問題，每頁一個。都有預設值，每頁按Push或MENU即可得到可用的無線電。Push或MENU前進，EXIT返回，#跳過其餘（輸入時#切換字母）。"
+
+#: src/screens/setup.rs:50
+#, fuzzy
+msgid "For APRS, CW ID and the power-on message. May be left empty (MENU 0 8 6 1)."
+msgstr "用於APRS、CW ID和開機訊息。可留空（MENU 0 8 6 1）。"
+
+#: src/screens/setup.rs:53
+#, fuzzy
+msgid "Where you may transmit, and defaults like weather alerts."
+msgstr "允許發射的範圍，以及天氣警報等預設值。"
+
+#: src/screens/setup.rs:56
+#, fuzzy
+msgid "Optional. Boot screen (MENU 0 7 3 3) can show it; later, edit it in Ferrite Console."
+msgstr "選用。開機畫面（MENU 0 7 3 3）可顯示；日後可在Ferrite Console中編輯。"
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/setup.rs:56
+#, fuzzy
+msgctxt "xl"
+msgid "Optional: the boot screen can show it (MENU 0 7 3 3); edit in Ferrite Console."
+msgstr "選用：開機畫面可顯示（MENU 0 7 3 3）；在Ferrite Console編輯。"
+
+#: src/screens/setup.rs:59
+#, fuzzy
+msgid "Time zone, clock and units. The GPS sets the time once it has a fix."
+msgstr "時區、時鐘和單位。GPS定位後自動設定時間。"
+
+#: src/screens/setup.rs:60
+#, fuzzy
+msgid "What home shows, and the colours."
+msgstr "主畫面顯示內容和顏色。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/setup.rs:60
+#, fuzzy
+msgctxt "rm08"
+msgid "Home's layout and colours."
+msgstr "主畫面版面和顏色。"
+
+#: src/screens/setup.rs:63
+#, fuzzy
+msgid "The receivers sleep between checks: deeper lasts longer, but hears a call later."
+msgstr "接收機在檢測間休眠：越深越省電，但聽到呼叫越晚。"
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/setup.rs:63
+#, fuzzy
+msgctxt "xl"
+msgid "The receivers sleep: deeper lasts longer, hears later."
+msgstr "接收機休眠：越深越省電，聽到越晚。"
+
+#: src/screens/setup.rs:84
+#, fuzzy
+msgid "Receivers always on: hears everything, shortest battery life."
+msgstr "接收機常開：全部收聽，續航最短。"
+
+#: src/screens/setup.rs:85
+#, fuzzy
+msgid "On 300 ms, off 500 ms: a signal can be heard up to 0.5 s late."
+msgstr "開300 ms，關500 ms：訊號最多晚0.5秒聽到。"
+
+#: src/screens/setup.rs:86
+#, fuzzy
+msgid "On 180 ms, off 700 ms: a signal can be heard up to 0.7 s late."
+msgstr "開180 ms，關700 ms：訊號最多晚0.7秒聽到。"
+
+#: src/screens/setup.rs:87
+#, fuzzy
+msgid "On 180 ms, off 800 ms: a signal can be heard up to 0.8 s late."
+msgstr "開180 ms，關800 ms：訊號最多晚0.8秒聽到。"
+
+#: src/screens/setup.rs:419
+#, fuzzy
+msgid "No callsign: automatic transmissions stay off. "
+msgstr "無呼號：自動發射維持關閉。 "
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/setup.rs:419
+#, fuzzy
+msgctxt "xl"
+msgid "No callsign: no automatic TX. "
+msgstr "無呼號：無自動TX。 "
+
+#: src/screens/setup.rs:421
+#, fuzzy
+msgid "Add channels with hold 9 on a VFO, or load them with Ferrite Console. Run setup again: MENU 0 9 7 1."
+msgstr "在VFO上長按9加入頻道，或用Ferrite Console載入。重新執行設定：MENU 0 9 7 1。"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/setup.rs:421
+#, fuzzy
+msgctxt "rm08"
+msgid "Add channels: hold 9 on a VFO, or Ferrite Console."
+msgstr "加入頻道：在VFO上長按9，或用Ferrite Console。"
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/setup.rs:421
+#, fuzzy
+msgctxt "xl"
+msgid "Add channels: hold 9 on a VFO, or Ferrite Console. Setup again: MENU 0 9 7 1."
+msgstr "加入頻道：在VFO上長按9，或用Ferrite Console。重新設定：MENU 0 9 7 1。"
+
+#: src/ui/rm08/setup.rs:104
+#, fuzzy
+msgid "On: transmit outside the amateur bands too. Warns first."
+msgstr "開：也可在業餘頻段外發射。會先警告。"
+
+#: src/ui/rm08/smartbeacon.rs:39
+#, fuzzy
+msgid "Slow rate under the slow speed, fast rate from the fast speed; a turn beacons sooner."
+msgstr "低於慢速用慢速率，高於快速用快速率；轉彎會提前發信標。"
+
+#: src/ui/rm08/smartbeacon.rs:41
+#, fuzzy
+msgid "Used when the beacon mode is Smart."
+msgstr "信標模式為智慧時使用。"
+
+#: src/screens/text.rs:402
+#, fuzzy
+msgid "up to 2097151"
+msgstr "最大2097151"
+
+#: src/screens/text.rs:409
+#, fuzzy
+msgid "like 202610081430"
+msgstr "如202610081430"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/text.rs:409
+#, fuzzy
+msgctxt "rm08"
+msgid "as 202610081430"
+msgstr "如202610081430"
+
+#: src/screens/text.rs:414
+#, fuzzy
+msgid "set"
+msgstr "已設定"
+
+#: src/screens/text.rs:423
+#, fuzzy
+msgid "like WIDE1-1,WIDE2-1"
+msgstr "如WIDE1-1,WIDE2-1"
+
+#: src/screens/text.rs:430
+#, fuzzy
+msgid "like FN31 or FN31PR"
+msgstr "如FN31或FN31PR"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/text.rs:430
+#, fuzzy
+msgctxt "rm08"
+msgid "like FN31PR"
+msgstr "如FN31PR"
+
+#: src/screens/text.rs:440
+#, fuzzy
+msgid "no room"
+msgstr "沒有空間"
+
+#: src/ui/rm08/text.rs:53
+#, fuzzy
+msgid "Year, month, day, hour, minute: 202610081430. Local time."
+msgstr "年月日時分：202610081430。當地時間。"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/text.rs:53
+#, fuzzy
+msgctxt "rm08"
+msgid "Local year, month, day, hour, minute: 202610081430."
+msgstr "當地年月日時分：202610081430。"
+
+#: src/ui/rm08/text.rs:55
+#, fuzzy
+msgid "The capcode's digits. Empty keeps every capcode."
+msgstr "呼叫碼的數字。留空保留所有呼叫碼。"
+
+#: src/ui/rm08/text.rs:57
+#, fuzzy
+msgid "* alone: everyone. VE7*: every call starting VE7. Else one callsign-SSID."
+msgstr "僅*：所有人。VE7*：所有VE7開頭的呼號。否則為單一呼號-SSID。"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/text.rs:57
+#, fuzzy
+msgctxt "rm08"
+msgid "* is everyone; VE7* every VE7 call; or one callsign-SSID."
+msgstr "*為所有人；VE7*為所有VE7呼號；或單一呼號-SSID。"
+
+#: src/ui/rm08/text.rs:59
+#, fuzzy
+msgid "Like WIDE1-1,WIDE2-1: up to 2 entries, * between."
+msgstr "如WIDE1-1,WIDE2-1：最多2項，用*分隔。"
+
+#: src/ui/rm08/text.rs:61
+#, fuzzy
+msgid "Tap a key again for its next letter. Capitals only."
+msgstr "再按同一鍵切換下一個字母。僅大寫。"
+
+#: src/ui/rm08/text.rs:63
+#, fuzzy
+msgid "Tap a key again for its next letter; # changes case, * is a space."
+msgstr "再按同一鍵切換下一個字母；#切換大小寫，*為空格。"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/text.rs:63
+#, fuzzy
+msgctxt "rm08"
+msgid "Tap again for the next letter; # changes case, * is a space."
+msgstr "再按切換下一字母；#切換大小寫，*為空格。"
+
+#: src/ui/rm08/tones.rs:79
+#, fuzzy
+msgid "Below: end tone and tail."
+msgstr "下方：尾音和消尾。"
+
+#: src/ui/rm08/tones.rs:79
+#, fuzzy
+msgid "RX and TX are set apart."
+msgstr "RX和TX分別設定。"
+
+#: src/ui/rm08/tones.rs:150
+#, fuzzy
+msgid "This channel's end tone and tail removal."
+msgstr "此頻道的尾音和消尾。"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/tones.rs:150
+#, fuzzy
+msgctxt "rm08"
+msgid "Its end tone and tail."
+msgstr "其尾音和消尾。"
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/ui/rm08/tones.rs:150
+#, fuzzy
+msgctxt "xl"
+msgid "This channel's end tone and tail."
+msgstr "此頻道的尾音和消尾。"
+
+#: src/ui/rt950/tones.rs:72
+#, fuzzy
+msgid "RX and TX apart; further down, end tone and tail."
+msgstr "RX和TX分設；下方為尾音和消尾。"
+
+#: src/ui/rt950/tones.rs:72
+#, fuzzy
+msgid "RX and TX are set apart: any cross mode is a pair."
+msgstr "RX和TX分設：任何交叉模式皆成對。"
+
+#: src/screens/transmit.rs:630
+#, fuzzy
+msgid "Region isn't set. To set it:"
+msgstr "地區未設定。設定方式："
+
+#: src/screens/transmit.rs:632
+#, fuzzy
+msgid "To allow any band the radio is calibrated for:"
+msgstr "允許無線電已校準的任何頻段："
+
+#: src/screens/transmit.rs:634
+#, fuzzy
+msgid "{} MHz is outside the {} band in {} ({}-{})."
+msgstr "{} MHz超出{}頻段（{}，{}-{}）。"
+
+#: src/screens/transmit.rs:636
+#, fuzzy
+msgid "{} MHz is outside every band the radio is calibrated for."
+msgstr "{} MHz超出無線電已校準的所有頻段。"
+
+#: src/screens/transmit.rs:636
+#, fuzzy
+msgid "The calibration, read only:"
+msgstr "校準資料，唯讀："
+
+#: src/screens/transmit.rs:637
+#, fuzzy
+msgid "This channel is receive only."
+msgstr "此頻道僅接收。"
+
+#: src/screens/transmit.rs:640
+#, fuzzy
+msgid "Busy lockout: the channel is in use."
+msgstr "遇忙禁發：頻道正被佔用。"
+
+#: src/screens/transmit.rs:641
+#, fuzzy
+msgid "The battery is below the transmit cut-off."
+msgstr "電池低於發射截止電壓。"
+
+#: src/screens/transmit.rs:641
+#, fuzzy
+msgid "Charge it or fit a fresh one. Its level:"
+msgstr "請充電或換新電池。目前電量："
+
+#: src/screens/transmit.rs:647
+#, fuzzy
+msgid "Transmit is locked: the MCU isn't the one this radio has."
+msgstr "發射已鎖定：MCU與本機不符。"
+
+#: src/screens/transmit.rs:647
+#, fuzzy
+msgid "The check:"
+msgstr "檢查項目："
+
+#: src/screens/transmit.rs:648
+#, fuzzy
+msgid "Transmit is locked: the calibration is blank."
+msgstr "發射已鎖定：校準資料為空。"
+
+#: src/screens/transmit.rs:652
+#, fuzzy
+msgid "Transmit is locked on this band: its calibration failed a check ({})."
+msgstr "此頻段發射已鎖定：校準檢查失敗（{}）。"
+
+#: src/screens/transmit.rs:652
+#, fuzzy
+msgid "The other bands transmit. The check:"
+msgstr "其他頻段可發射。檢查項目："
+
+#: src/screens/transmit.rs:657
+#, fuzzy
+msgid "Transmit is locked: a calibration value failed its check ({})."
+msgstr "發射已鎖定：某校準值檢查失敗（{}）。"
+
+#: src/screens/transmit.rs:660
+#, fuzzy
+msgid "Transmit is locked: the calibration couldn't be checked (the store isn't ready)."
+msgstr "發射已鎖定：無法檢查校準（儲存區未就緒）。"
+
+#: src/screens/transmit.rs:660
+#, fuzzy
+msgid "Turn the radio off and on. The check:"
+msgstr "請關機再開機。檢查項目："
+
+#: src/screens/transmit.rs:663
+#, fuzzy
+msgid "Transmit is locked: the calibration changed since Ferrite first read it."
+msgstr "發射已鎖定：校準資料自Ferrite首次讀取後已變動。"
+
+#: src/screens/transmit.rs:663
+#, fuzzy
+msgid "OK on About uses it as it is, if it checks out:"
+msgstr "在「關於」中按OK，若檢查通過則照原樣使用："
+
+#. the RM-08's wording (its own key names)
+#: src/screens/transmit.rs:663
+#, fuzzy
+msgctxt "rm08"
+msgid "Push or MENU on About uses it if it checks out:"
+msgstr "在「關於」中按Push或MENU，檢查通過即使用："
+
+#: src/screens/transmit.rs:665
+#, fuzzy
+msgid "Transmit is locked: a calibration or hardware check failed."
+msgstr "發射已鎖定：校準或硬體檢查失敗。"
+
+#: src/screens/transmit.rs:665
+#, fuzzy
+msgid "Which check failed:"
+msgstr "失敗的檢查項目："
+
+#: src/screens/transmit.rs:668
+#, fuzzy
+msgid "Another transmission is in progress."
+msgstr "另一發射正在進行。"
+
+#: src/screens/transmit.rs:669
+#, fuzzy
+msgid "Automatic transmit needs a callsign."
+msgstr "自動發射需要呼號。"
+
+#: src/screens/transmit.rs:669
+#, fuzzy
+msgid "OK sets it, on its own page:"
+msgstr "按OK在其頁面設定："
+
+#. the RM-08's wording (its own key names)
+#: src/screens/transmit.rs:669
+#, fuzzy
+msgctxt "rm08"
+msgid "Push or MENU sets it, on its own page:"
+msgstr "按Push或MENU在其頁面設定："
+
+#: src/screens/transmit.rs:670
+#, fuzzy
+msgid "This build of Ferrite has no transmit code."
+msgstr "此Ferrite版本不含發射程式碼。"
+
+#: src/screens/transmit.rs:670
+#, fuzzy
+msgid "Flash a transmit build. The version:"
+msgstr "請燒錄發射版本。目前版本："
+
+#: src/screens/transmit.rs:671
+#, fuzzy
+msgid "Receive only here: below 18 MHz, USB, LSB and CW are on the SI4732."
+msgstr "此處僅接收：18 MHz以下USB、LSB和CW由SI4732處理。"
+
+#: src/screens/transmit.rs:672
+#, fuzzy
+msgid "The crossband repeater is running. Any key on its screen stops it."
+msgstr "跨頻段中繼執行中。在其畫面按任意鍵停止。"
+
+#: src/screens/transmit.rs:674
+#, fuzzy
+msgid "Split TX needs the HF relay: not allowed with this RX frequency."
+msgstr "異頻TX需HF繼電器：此RX頻率不允許。"
+
+#: src/screens/transmit.rs:674
+#, fuzzy
+msgid "Keep RX and TX on the same side of 64 MHz."
+msgstr "RX和TX須在64 MHz同側。"
+
+#: src/screens/transmit.rs:676
+#, fuzzy
+msgid "AM is receive only: the radio has no AM modulator."
+msgstr "AM僅接收：無線電無AM調變器。"
+
+#: src/screens/transmit.rs:677
+#, fuzzy
+msgid "WFM is broadcast FM, receive only. For 25 kHz two-way FM pick FM, for 12.5 kHz NFM."
+msgstr "WFM為廣播FM，僅接收。25 kHz雙向FM請選FM，12.5 kHz選NFM。"
+
+#: src/screens/transmit.rs:678
+#, fuzzy
+msgid "An emergency frequency: only a person pressing PTT twice transmits here."
+msgstr "緊急頻率：只有人工連按兩次PTT才發射。"
+
+#: src/screens/transmit.rs:679
+#, fuzzy
+msgid "The timeout ended the last transmission. Release PTT, then press it again."
+msgstr "上次發射已逾時結束。放開PTT後再按。"
+
+#: src/screens/transmit.rs:680
+#, fuzzy
+msgid "The broadcast receiver was still playing at key-up. Release PTT, then press it again. (TX-24)"
+msgstr "按下時廣播接收仍在播放。放開PTT後再按。（TX-24）"
+
+#: src/screens/transmit.rs:681
+#, fuzzy
+msgid "Console is connected over the cable: PTT is off until it disconnects. (TX-52)"
+msgstr "Console透過傳輸線連線：中斷前PTT關閉。（TX-52）"
+
+#: src/screens/transmit.rs:682
+#, fuzzy
+msgid "PTT was held at power-on. Release every PTT, then press it again. (SAFE-14)"
+msgstr "開機時按著PTT。放開所有PTT後再按。（SAFE-14）"
+
+#: src/screens/transmit.rs:683
+#, fuzzy
+msgid "The transmitter is cooling after a long time keyed."
+msgstr "長時間發射後發射機正在冷卻。"
+
+#: src/screens/transmit.rs:683
+#, fuzzy
+msgid "It transmits again in a few minutes. (TX-31)"
+msgstr "幾分鐘後可再次發射。（TX-31）"
+
+#: src/screens/zones.rs:626
+#, fuzzy
+msgid "In the set \"zones in scan all\" scans"
+msgstr "在「全部掃描包含的區域」組中"
+
+#: src/screens/zones.rs:627
+#, fuzzy
+msgid "Home's left and right stop on it (CHAN-11)"
+msgstr "主畫面左右鍵會停在此（CHAN-11）"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/zones.rs:627
+#, fuzzy
+msgctxt "rm08"
+msgid "Home's BAND key stops on it"
+msgstr "主畫面BAND鍵會停在此"
+
+#: src/screens/zones.rs:628
+#, fuzzy
+msgid "Nearest channel first, with a GPS fix"
+msgstr "有GPS定位時最近的頻道優先"
+
+#: src/screens/zones.rs:629
+#, fuzzy
+msgid "After a hit; the radio's rule unless set"
+msgstr "命中後；未設時用無線電規則"
+
+#: src/screens/zones.rs:630
+#, fuzzy
+msgid "Wait before resuming"
+msgstr "恢復前等待"
+
+#: src/screens/zones.rs:631
+#, fuzzy
+msgid "Checked during scans (SCAN-12)"
+msgstr "掃描時檢查（SCAN-12）"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/zones.rs:631
+#, fuzzy
+msgctxt "rm08"
+msgid "Checked during scans"
+msgstr "掃描時檢查"
+
+#: src/screens/zones.rs:925
+#, fuzzy
+msgid "in this zone"
+msgstr "在此區域"
+
+#: src/screens/zones.rs:927
+#, fuzzy
+msgid "<18 MHz or hidden"
+msgstr "<18 MHz或隱藏"
+
+#: src/slot.rs:501
+#, fuzzy
+msgid "Audio opens above this level. Home: SIDE1 + knob."
+msgstr "高於此電平開啟音訊。主畫面：SIDE1+旋鈕。"
+
+#. the RM-08's wording (its own key names)
+#: src/slot.rs:501
+#, fuzzy
+msgctxt "rm08"
+msgid "Audio opens above this level. Home: P1 + knob."
+msgstr "高於此電平開啟音訊。主畫面：P1+旋鈕。"
+
+#: src/slot.rs:502
+#, fuzzy
+msgid "Transmit power on this slot. Home: hold 2."
+msgstr "此槽位的發射功率。主畫面：長按2。"
+
+#: src/slot.rs:503
+#, fuzzy
+msgid "The tone that opens squelch. Off: any carrier."
+msgstr "開啟靜噪的亞音。關：任何載波。"
+
+#: src/slot.rs:504
+#, fuzzy
+msgid "CTCSS or DCS sent with TX. OK: RX and TX apart."
+msgstr "隨TX送出的CTCSS或DCS。OK：RX和TX分設。"
+
+#. the RM-08's wording (its own key names)
+#: src/slot.rs:504
+#, fuzzy
+msgctxt "rm08"
+msgid "CTCSS/DCS with TX. Push or MENU: RX, TX apart."
+msgstr "隨TX的CTCSS/DCS。Push或MENU：RX、TX分設。"
+
+#: src/slot.rs:505
+#, fuzzy
+msgid "Simplex, + or -, or Split: a TX freq. Hold 7."
+msgstr "單工、+或-，或異頻：TX頻率。長按7。"
+
+#: src/slot.rs:506
+#, fuzzy
+msgid "How far a VFO tunes. Home: hold 6."
+msgstr "VFO調諧的步長。主畫面：長按6。"
+
+#: src/slot.rs:507
+#, fuzzy
+msgid "Listen on two or three slots. Home: hold 4."
+msgstr "守聽兩或三個槽位。主畫面：長按4。"
+
+#: src/slot.rs:508
+#, fuzzy
+msgid "Save this VFO as a channel. Home: hold 9."
+msgstr "將此VFO存為頻道。主畫面：長按9。"
+
+#: src/slot.rs:509
+#, fuzzy
+msgid "Edit this channel: name, zone, number, flags."
+msgstr "編輯此頻道：名稱、區域、編號、旗標。"
+
+#: src/slot.rs:510
+#, fuzzy
+msgid "Receiver sleep: deeper saves more, hears later."
+msgstr "接收機休眠：越深越省電，聽到越晚。"
+
+#: src/slot.rs:511
+#, fuzzy
+msgid "Everything else, in nine groups."
+msgstr "其他所有設定，分九組。"
+
+#: src/slot.rs:512
+#, fuzzy
+msgid "FM, NFM, AM, NAM (8.33 kHz). WFM: broadcast RX."
+msgstr "FM、NFM、AM、NAM（8.33 kHz）。WFM：廣播接收。"
+
+#: src/slot.rs:513
+#, fuzzy
+msgid "Refuse transmit while the channel is busy."
+msgstr "頻道忙時拒絕發射。"
+
+#: src/slot.rs:514
+#, fuzzy
+msgid "Listen on the repeater's input. Hold *, PTT A."
+msgstr "收聽中繼台的上行。長按*，PTT A。"
+
+#. the RM-08's wording (its own key names)
+#: src/slot.rs:514
+#, fuzzy
+msgctxt "rm08"
+msgid "Listen on the repeater's input. Hold *, then PTT."
+msgstr "收聽中繼台的上行。長按*，然後PTT。"
+
+#: src/term/cmd.rs:374
+#, fuzzy
+msgid "{}: on or off"
+msgstr "{}：開或關"
+
+#: src/term/cmd.rs:390
+#, fuzzy
+msgid "{}: letters, digits and punctuation only"
+msgstr "{}：僅限字母、數字和標點"
+
+#: src/term/cmd.rs:393
+#, fuzzy
+msgid "{}: {} characters at most"
+msgstr "{}：最多{}個字元"
+
+#: src/term/cmd.rs:425
+#, fuzzy
+msgid "{}: a number from 1 to {}"
+msgstr "{}：1至{}的數字"
+
+#: src/term/cmd.rs:433
+#, fuzzy
+msgid "{}: MHz from 0.15 to 1300, e.g. 146.52"
+msgstr "{}：0.15至1300 MHz，如146.52"
+
+#: src/term/cmd.rs:488
+#, fuzzy
+msgid "{}: lat,lon in degrees (45.42,-75.69), a grid square, or none"
+msgstr "{}：經緯度（45.42,-75.69）、網格或none"
+
+#: src/term/cmd.rs:543
+#, fuzzy
+msgid "{}: off, a CTCSS tone (100.0) or a DCS code (D023N, D023I)"
+msgstr "{}：off、CTCSS亞音（100.0）或DCS碼（D023N、D023I）"
+
+#: src/term/cmd.rs:565
+#, fuzzy
+msgid "{}: {}.{} Hz is outside 60.0 to 260.0 Hz"
+msgstr "{}：{}.{} Hz不在60.0至260.0 Hz內"
+
+#: src/term/cmd.rs:574
+#, fuzzy
+msgid "{}{}"
+msgstr "{}{}"
+
+#: src/term/cmd.rs:577
+#, fuzzy
+msgid "{}: {} takes {}"
+msgstr "{}：{}需要{}"
+
+#: src/term/cmd.rs:626
+#, fuzzy
+msgid "offset: simplex, or MHz with a sign, e.g. +5 or -0.6"
+msgstr "offset：simplex，或帶正負號的MHz，如+5或-0.6"
+
+#: src/term/cmd.rs:638
+#, fuzzy
+msgid "step: one of the radio's steps, e.g. 12.5kHz or 25kHz"
+msgstr "step：無線電支援的步進之一，如12.5kHz或25kHz"
+
+#: src/term/cmd.rs:731
+#, fuzzy
+msgid "{}: no such field; help lists them"
+msgstr "{}：無此欄位；help會列出"
+
+#: src/term/cmd.rs:753
+#, fuzzy
+msgid "reverse: on or off"
+msgstr "reverse：on或off"
+
+#: src/term/cmd.rs:771
+#, fuzzy
+msgid "{}: needs a value, e.g. {}=..."
+msgstr "{}：需要一個值，如{}=..."
+
+#: src/term/cmd.rs:813
+#, fuzzy
+msgid "zone: zone {} doesn't exist; the radio has {}"
+msgstr "zone：區域{}不存在；無線電有{}個"
+
+#: src/term/cmd.rs:822
+#, fuzzy
+msgid "squelch: global, or 0 to 9"
+msgstr "squelch：global，或0至9"
+
+#: src/term/cmd.rs:888
+#, fuzzy
+msgid "ch {}: no such channel"
+msgstr "ch {}：無此頻道"
+
+#: src/term/cmd.rs:890
+#, fuzzy
+msgid "Channel {} is open in the radio's editor"
+msgstr "頻道{}正在無線電編輯器中開啟"
+
+#: src/term/cmd.rs:902
+#, fuzzy
+msgid "ch: a name in quotes goes right after the number"
+msgstr "ch：帶引號的名稱緊接編號之後"
+
+#: src/term/cmd.rs:929
+#, fuzzy
+msgid "pos: latitude,longitude, a grid square, or none"
+msgstr "pos：緯度,經度、網格或none"
+
+#: src/term/cmd.rs:932
+#, fuzzy
+msgid "ch: one field at a time"
+msgstr "ch：一次一個欄位"
+
+#: src/term/cmd.rs:968
+#, fuzzy
+msgid "resume: radio, 1s to 10s, carrier or stop"
+msgstr "resume：radio、1s至10s、carrier或stop"
+
+#: src/term/cmd.rs:975
+#, fuzzy
+msgid "{}: radio, or 1s to {}s"
+msgstr "{}：radio，或1s至{}s"
+
+#: src/term/cmd.rs:1011
+#, fuzzy
+msgid "{}: one name per {}"
+msgstr "{}：每個{}一個名稱"
+
+#: src/term/cmd.rs:1013
+#, fuzzy
+msgid "{}: fields are key=value, e.g. {}"
+msgstr "{}：欄位格式為key=value，如{}"
+
+#: src/term/cmd.rs:1022
+#, fuzzy
+msgid "{} {}: {}s are made in order; the radio has {}, so the next is {} {}"
+msgstr "{} {}：{}依序建立；無線電已有{}個，下一個是{} {}"
+
+#: src/term/cmd.rs:1033
+#, fuzzy
+msgid "{} {}: the radio is full or busy; try again"
+msgstr "{} {}：無線電已滿或忙碌；請再試一次"
+
+#: src/term/cmd.rs:1045
+#, fuzzy
+msgid "zone {}: its name in quotes, e.g. zone {} \"Repeaters\""
+msgstr "zone {}：名稱加引號，如zone {} \"Repeaters\""
+
+#: src/term/cmd.rs:1051
+#, fuzzy
+msgid "zone: no field {}; they are scan, shown, distance, resume, dwell, pri1, pri2"
+msgstr "zone：無欄位{}；可用scan、shown、distance、resume、dwell、pri1、pri2"
+
+#: src/term/cmd.rs:1084
+#, fuzzy
+msgid "preset: its name in quotes, then start and end in MHz"
+msgstr "preset：名稱加引號，然後起訖MHz"
+
+#: src/term/cmd.rs:1089
+#, fuzzy
+msgid "preset: the end must be above the start"
+msgstr "preset：終點須高於起點"
+
+#: src/term/cmd.rs:1109
+#, fuzzy
+msgid "preset: no field {}; they are step, mode, bw, resume"
+msgstr "preset：無欄位{}；可用step、mode、bw、resume"
+
+#: src/term/cmd.rs:1138
+#, fuzzy
+msgid "quick: APRS can't carry {}"
+msgstr "quick：APRS無法承載{}"
+
+#: src/term/cmd.rs:1236
+#, fuzzy
+msgid "Dry TX goes off only on the radio"
+msgstr "Dry TX只能在無線電上關閉"
+
+#: src/term/cmd.rs:1247
+#, fuzzy
+msgid "Line commands: not in this build."
+msgstr "行命令：此版本不支援。"
+
+#: src/term/cmd.rs:1265
+#, fuzzy
+msgid "{} changes only on the radio"
+msgstr "{}只能在無線電上修改"
+
+#: src/term/cmd.rs:1269
+#, fuzzy
+msgid "{} is open on the radio's menu"
+msgstr "{}正在無線電選單中開啟"
+
+#: src/term/cmd.rs:1272
+#, fuzzy
+msgid "{}: {}"
+msgstr "{}：{}"
+
+#: src/term/cmd.rs:1294
+#, fuzzy
+msgid "{} can't be set yet"
+msgstr "{}暫時無法設定"
+
+#: src/term/cmd.rs:1298
+#, fuzzy
+msgid "set needs a value, e.g. set 0 7 1 Dark"
+msgstr "set需要一個值，如set 0 7 1 Dark"
+
+#: src/term/cmd.rs:1311
+#, fuzzy
+msgid "{}: a capcode up to 2097151, or None"
+msgstr "{}：最大2097151的呼叫碼，或None"
+
+#: src/term/cmd.rs:1319
+#, fuzzy
+msgid "{}: up to 40 characters (no #), or None"
+msgstr "{}：最多40個字元（不含#），或None"
+
+#: src/term/cmd.rs:1326
+#, fuzzy
+msgid "{}: a frequency in MHz, e.g. 145.495"
+msgstr "{}：MHz頻率，如145.495"
+
+#: src/term/cmd.rs:1341
+#, fuzzy
+msgid "{}: one or two entries like WIDE1-1,WIDE2-1 (16 characters at most), or None"
+msgstr "{}：一或兩項，如WIDE1-1,WIDE2-1（最多16個字元），或None"
+
+#: src/term/cmd.rs:1364
+#, fuzzy
+msgid "{}: no picture stored, {}"
+msgstr "{}：未儲存圖片，{}"
+
+#: src/term/cmd.rs:1374
+#, fuzzy
+msgid "{}: not changed"
+msgstr "{}：未變更"
+
+#: src/term/cmd.rs:1481
+#, fuzzy
+msgid "{}: not a setting changed from here"
+msgstr "{}：無法在此處變更的設定"
+
+#: src/term/cmd.rs:1567
+#, fuzzy
+msgid "sat add can't be in a load"
+msgstr "sat add不能用於載入"
+
+#: src/term/cmd.rs:1570
+#, fuzzy
+msgid "sat del N: N as sat lists it, 1-32"
+msgstr "sat del N：N為sat清單中的序號，1-32"
+
+#: src/term/cmd.rs:1572
+#, fuzzy
+msgid "No satellite at {}"
+msgstr "{}處無衛星"
+
+#: src/term/cmd.rs:1576
+#, fuzzy
+msgid "busy: try again"
+msgstr "忙碌：請再試一次"
+
+#: src/term/cmd.rs:1643
+#, fuzzy
+msgid "not a TLE: catalogue number"
+msgstr "不是TLE：衛星編號"
+
+#: src/term/cmd.rs:1643
+#, fuzzy
+msgid "not a TLE: line 1"
+msgstr "不是TLE：第1行"
+
+#: src/term/cmd.rs:1646
+#, fuzzy
+msgid "not a TLE: line 1, then line 2"
+msgstr "不是TLE：先第1行，再第2行"
+
+#: src/term/cmd.rs:1651
+#, fuzzy
+msgid "not OMM CSV: CelesTrak's columns, NAME,ID,EPOCH,..."
+msgstr "不是OMM CSV：需CelesTrak的欄位，NAME,ID,EPOCH,..."
+
+#: src/term/cmd.rs:1662
+#, fuzzy
+msgid "32 satellites held: sat del N first"
+msgstr "已存32顆衛星：請先sat del N"
+
+#: src/term/cmd.rs:1677
+#, fuzzy
+msgid "elements out of range"
+msgstr "軌道根數超出範圍"
+
+#: src/term/cmd.rs:1680
+#, fuzzy
+msgid "busy: paste it again"
+msgstr "忙碌：請再貼上一次"
+
+#: src/term/cmd.rs:1836
+#, fuzzy
+msgid "{} can't be in a load"
+msgstr "{}不能用於載入"
+
+#: src/term/cmd.rs:1842
+#, fuzzy
+msgid "{}: not in this build: a bench-extra build has it"
+msgstr "{}：此版本不含：bench-extra版本才有"
+
+#: src/term/cmd.rs:1843
+#, fuzzy
+msgid "{}: no such command; help lists them"
+msgstr "{}：無此命令；help會列出"
+
+#: src/term/cmd.rs:1922
+#, fuzzy
+msgid "home: channel {} doesn't exist"
+msgstr "home：頻道{}不存在"
+
+#: src/term/cmd.rs:1941
+#, fuzzy
+msgid "This deletes all {} channels. To go ahead, type: clear channels {}"
+msgstr "將刪除全部{}個頻道。確認請輸入：clear channels {}"
+
+#: src/term/cmd.rs:1952
+#, fuzzy
+msgid "{}: no such key; ui keys lists them"
+msgstr "{}：無此按鍵；ui keys會列出"
+
+#: src/term/cmd.rs:1964
+#, fuzzy
+msgid "key: {}"
+msgstr "key：{}"
+
+#: src/term/cmd.rs:1981
+#, fuzzy
+msgid "knob: {}"
+msgstr "knob：{}"
+
+#: src/term/cmd.rs:2023
+#, fuzzy
+msgid "xb start: already running; xb stop stops it"
+msgstr "xb start：已在執行；xb stop停止"
+
+#: src/term/cmd.rs:2026
+#, fuzzy
+msgid "xb start: transmitting: send it after the unkey"
+msgstr "xb start：發射中：放開後再傳送"
+
+#: src/term/cmd.rs:2029
+#, fuzzy
+msgid "xb start: not now: the radio shows {}"
+msgstr "xb start：現在不行：無線電正在顯示{}"
+
+#: src/term/cmd.rs:2032
+#, fuzzy
+msgid "xb start: channel-only mode (PIN-5): no repeater"
+msgstr "xb start：僅頻道模式（PIN-5）：無中繼"
+
+#: src/term/cmd.rs:2040
+#, fuzzy
+msgid "xb start: can't start: {}"
+msgstr "xb start：無法啟動：{}"
+
+#: src/term/cmd.rs:2045
+#, fuzzy
+msgid "xb stop: the repeater isn't running"
+msgstr "xb stop：中繼未在執行"
+
+#: src/term/cmd.rs:2050
+#, fuzzy
+msgid "xb, xb start or xb stop: the crossband repeater"
+msgstr "xb、xb start或xb stop：跨頻段中繼"
+
+#: src/term/cmd.rs:2115
+#, fuzzy
+msgid "{}: not in this build: a bench build has it"
+msgstr "{}：此版本不含：bench版本才有"
+
+#: src/term/cmd.rs:2178
+#, fuzzy
+msgid "refused: {}"
+msgstr "已拒絕：{}"
+
+#: src/term/cmd.rs:2704
+#, fuzzy
+msgid "gps {}: not in this build: a bench build has it"
+msgstr "gps {}：此版本不含：bench版本才有"
+
+#: src/term/cmd.rs:2705
+#, fuzzy
+msgid "gps alone: query, nmea and standby need a bench build"
+msgstr "僅gps：query、nmea和standby需bench版本"
+
+#: src/term/cmd.rs:2861
+#, fuzzy
+msgid "reply: 1 to 16 bytes"
+msgstr "reply：1至16位元組"
+
+#: src/term/cmd.rs:2865
+#, fuzzy
+msgid "si: at most 8 command bytes"
+msgstr "si：最多8個命令位元組"
+
+#: src/term/cmd.rs:3171
+#, fuzzy
+msgid "{}: not a slot word; {}"
+msgstr "{}：不是槽位關鍵字；{}"
+
+#: src/term/cmd.rs:3175
+#, fuzzy
+msgid "slot {}: {}"
+msgstr "slot {}：{}"
+
+#: src/term/cmd.rs:309
+#, fuzzy
+msgid "a name has no closing quote"
+msgstr "名稱缺少右引號"
+
+#: src/term/cmd.rs:573
+#, fuzzy
+msgid ": off, 100.0, D023N, or a mode and value (ctcss 100.0, dcs-n 023, dcs-i 023)"
+msgstr "：off、100.0、D023N，或模式加值（ctcss 100.0、dcs-n 023、dcs-i 023）"
+
+#: src/term/cmd.rs:853
+#, fuzzy
+msgid "zone: full (256 channels at most)"
+msgstr "zone：已滿（最多256個頻道）"
+
+#: src/term/cmd.rs:886
+#, fuzzy
+msgid "ch: which channel, e.g. ch 12"
+msgstr "ch：哪個頻道，如ch 12"
+
+#: src/term/cmd.rs:897
+#, fuzzy
+msgid "ch: the RX MHz after the name"
+msgstr "ch：名稱後接RX MHz"
+
+#: src/term/cmd.rs:1041
+#, fuzzy
+msgid "zone: which zone, e.g. zone 2 \"Repeaters\""
+msgstr "zone：哪個區域，如zone 2 \"Repeaters\""
+
+#: src/term/cmd.rs:1082
+#, fuzzy
+msgid "preset: which one, e.g. preset 1 \"2 m\" 144 148"
+msgstr "preset：哪個預設，如preset 1 \"2 m\" 144 148"
+
+#: src/term/cmd.rs:1086
+#, fuzzy
+msgid "preset: the start in MHz after the name"
+msgstr "preset：名稱後接起點MHz"
+
+#: src/term/cmd.rs:1087
+#, fuzzy
+msgid "preset: the end in MHz after the start"
+msgstr "preset：起點後接終點MHz"
+
+#: src/term/cmd.rs:1119
+#, fuzzy
+msgid "quick 3 \"On my way\", quick 3 factory, or quick 3 to show it"
+msgstr "quick 3 \"On my way\"、quick 3 factory，或quick 3顯示"
+
+#: src/term/cmd.rs:1154
+#, fuzzy
+msgid "a menu number from MENU, e.g. 0 7 1 (Theme)"
+msgstr "MENU中的選單編號，如0 7 1（主題）"
+
+#: src/term/cmd.rs:1478
+#, fuzzy
+msgid "choices: a menu number alone, e.g. choices 0 7 1"
+msgstr "choices：僅選單編號，如choices 0 7 1"
+
+#: src/term/cmd.rs:1564
+#, fuzzy
+msgid "sat lists them; sat add pastes a TLE or OMM CSV; sat del N deletes one"
+msgstr "sat列出衛星；sat add貼上TLE或OMM CSV；sat del N刪除一顆"
+
+#: src/term/cmd.rs:1831
+#, fuzzy
+msgid "a command first; help lists them"
+msgstr "請先輸入命令；help會列出"
+
+#: src/term/cmd.rs:1860
+#, fuzzy
+msgid "ui, ui keys, ui status or ui radio"
+msgstr "ui、ui keys、ui status或ui radio"
+
+#: src/term/cmd.rs:1915
+#, fuzzy
+msgid "home: a channel number, or none"
+msgstr "home：頻道編號，或none"
+
+#: src/term/cmd.rs:1930
+#, fuzzy
+msgid "clear channels N: deletes every channel"
+msgstr "clear channels N：刪除所有頻道"
+
+#: src/term/cmd.rs:1940
+#, fuzzy
+msgid "There are no channels to delete"
+msgstr "沒有可刪除的頻道"
+
+#: src/term/cmd.rs:1950
+#, fuzzy
+msgid "key NAME [long|down|up]: ui keys lists the names"
+msgstr "key NAME [long|down|up]：ui keys列出名稱"
+
+#: src/term/cmd.rs:1970
+#, fuzzy
+msgid "knob +N or -N: 1 to 20 steps, + clockwise"
+msgstr "knob +N或-N：1至20步，+為順時針"
+
+#: src/term/cmd.rs:2075
+#, fuzzy
+msgid "acars, acars feed [N] (the first N sample frames), acars clear, acars tune FREQ|off"
+msgstr "acars、acars feed [N]（前N個樣本訊框）、acars clear、acars tune FREQ|off"
+
+#: src/term/cmd.rs:2076
+#, fuzzy
+msgid "acars: no ACARS list here"
+msgstr "acars：此處無ACARS清單"
+
+#: src/term/cmd.rs:2135
+#, fuzzy
+msgid "mem32 ADDR [WORDS]: hex address, word-aligned; up to 256 words"
+msgstr "mem32 ADDR [WORDS]：十六進位位址，字組對齊；最多256字組"
+
+#: src/term/cmd.rs:2135
+#, fuzzy
+msgid "mem ADDR [LEN]: hex address, up to 1024 bytes"
+msgstr "mem ADDR [LEN]：十六進位位址，最多1024位元組"
+
+#: src/term/cmd.rs:2154
+#, fuzzy
+msgid "bk CHIP REG [VALUE] (hex; 0 VHF, 1 UHF/HF), bk CHIP dump, bk settle|save|turns|spi|rxaf|rxif|hold"
+msgstr "bk CHIP REG [VALUE]（十六進位；0 VHF，1 UHF/HF），bk CHIP dump，bk settle|save|turns|spi|rxaf|rxif|hold"
+
+#: src/term/cmd.rs:2192
+#, fuzzy
+msgid "bk rxaf [HEX|off]: REG_2B 10:8 after FM tunes (400 HPF, 200 LPF, 100 de-emph off); 9xxx: route 9"
+msgstr "bk rxaf [HEX|off]：FM調諧後寫REG_2B 10:8（400 HPF、200 LPF、100去強調關）；9xxx：路由9"
+
+#: src/term/cmd.rs:2210
+#, fuzzy
+msgid "bk rxif [HEX|off]: REG_43 after FM tunes (14:12 IF width, 11:9 weak, 5:4 BW; 5A20: 25 kHz data)"
+msgstr "bk rxif [HEX|off]：FM調諧後寫REG_43（14:12 IF頻寬，11:9弱訊號，5:4 BW；5A20：25 kHz資料）"
+
+#: src/term/cmd.rs:2228
+msgid "bk swap [A|B|C|off]: the slot on the other band's chip, a bench test"
+msgstr ""
+
+#: src/term/cmd.rs:2246
+msgid "bk hold [REG VALUE|off]: hex register (not 00) and value, both chips after FM tunes; up to four"
+msgstr ""
+
+#: src/term/cmd.rs:2274
+msgid "pin pa15|pc12|pc9|pb8|pe1|pe4 0|1|u|d (u, d: an input with a pull), until the next path step"
+msgstr ""
+
+#: src/term/cmd.rs:2296
+msgid "dac HZ [LEVEL] (HZ 100-5000, LEVEL 1-11), or dac off"
+msgstr ""
+
+#: src/term/cmd.rs:2323
+msgid "synthfsk cal MS SHIFT DEV, or synthfsk MS SUB SHIFT DEV G0 G1 G2 G3: while keyed, Dry TX only"
+msgstr ""
+
+#: src/term/cmd.rs:2356
+msgid "meter [on|off]: receive audio levels, 50 Hz-12.5 kHz from ADC1 at 48 kHz, loudest 100 ms"
+msgstr ""
+
+#: src/term/cmd.rs:2378
+msgid "fsk [off], fsk rx|tx SPEED [N] [nocrc] [sync=HEX pre=N ptype=N inv scr base=fsk|ffsk]: SPEED 300-9600, ffsk1800, ffsk2400 or acars; tx N 1-999"
+msgstr ""
+
+#: src/term/cmd.rs:2425
+msgid "txtest 4fsk|sweep|afsk[-bk]|fsk|gmsk B|g3ruh|suite|off [voice|flat|data] [bypass] [eq|eq8] [%]"
+msgstr ""
+
+#: src/term/cmd.rs:2482
+msgid "bk save [lp|normal|ON_MS OFF_MS [HOLD_S [RECENT_S]]]: on/off 10-5000 ms, hold/recent 0-3600 s"
+msgstr ""
+
+#: src/term/cmd.rs:2526
+msgid "lcd [idle|partial|sleep on|off] [fps 0-20] [bl|keys 0-100|normal] [hz 2000-60000|normal] [dither 0-50|normal] [paint old|new] [bus] [reset]"
+msgstr ""
+
+#: src/term/cmd.rs:2590
+msgid "bk turns [reset]: each slot's turns on a chip and their ms"
+msgstr ""
+
+#: src/term/cmd.rs:2619
+msgid "bk spi [HALF [READS]] | bk spi use RD WR: the BK4829 bus's half SCK period, 1-5 us in tenths (2.5; 5 is stock's): a test of READS rounds, or the read and write speeds set"
+msgstr ""
+
+#: src/term/cmd.rs:2650
+msgid "bk settle [WAKE [SLEEP]]: ms, 0 to 20 (0 is stock's, no wait); bk settle alone shows them"
+msgstr ""
+
+#: src/term/cmd.rs:2670
+msgid "rx both, rx one, or rx to ask: both band receive selects held on (a bench test)"
+msgstr ""
+
+#: src/term/cmd.rs:2687
+msgid "crash fault or crash hang: the radio restarts (a bench test of SAFE-8.1)"
+msgstr ""
+
+#: src/term/cmd.rs:2715
+msgid "gps, gps query [0|1|2|4|6] (CAS06), gps nmea off|on (CAS03), gps standby N [quiet] (1-65535 s)"
+msgstr ""
+
+#: src/term/cmd.rs:2798
+msgid "bt AT, bt AT+HELP or bt AT+WORD? (queries only); bt stat; bt baud 9600; bt pace 20 50"
+msgstr ""
+
+#: src/term/cmd.rs:2841
+msgid "si BYTES... [reply N], si prop P [V]: hex; the reply starts with the status byte"
+msgstr ""
+
+#: src/term/cmd.rs:3044
+msgid "Commands: type : then one of these, and Enter. A dump is made of the same lines."
+msgstr ""
+
+#: src/term/cmd.rs:3046
+msgid "  set 0 7 1 Dark         a setting, by its number in the radio's menu"
+msgstr ""
+
+#: src/term/cmd.rs:3047
+msgid "  get 0 7 1   get        one setting; every setting not at its default"
+msgstr ""
+
+#: src/term/cmd.rs:3048
+msgid "  choices 0 7 1          what a setting can be, one value a line; changes nothing"
+msgstr ""
+
+#: src/term/cmd.rs:3049
+msgid "  ch 12                  channel 12, as its ch line"
+msgstr ""
+
+#: src/term/cmd.rs:3050
+msgid "  slot, slot A           the slots now; slot A 146.52 nfm high tone 100.0, slot A vfo,"
+msgstr ""
+
+#: src/term/cmd.rs:3051
+msgid "                         slot B active, slot A offset off|-0.6, slot A split 446.0:"
+msgstr ""
+
+#: src/term/cmd.rs:3052
+msgid "                         as the keys would (a channel slot: add vfo)"
+msgstr ""
+
+#: src/term/cmd.rs:3053
+msgid "                         slot A sql 4, slot A step 12.5kHz: its squelch, its VFO's step"
+msgstr ""
+
+#: src/term/cmd.rs:3054
+msgid "  ch 12 power high       one field: name rx offset tx mode bw tone rxtone txtone"
+msgstr ""
+
+#: src/term/cmd.rs:3055
+msgid "                         power zone step squelch busy reverse skip aprs rxonly hidden priority"
+msgstr ""
+
+#: src/term/cmd.rs:3056
+msgid "  ch 12 \"Name\" 146.52 offset=+0.6 tone=100.0 ...   a whole channel"
+msgstr ""
+
+#: src/term/cmd.rs:3057
+msgid "  ch 12 delete           delete channel 12"
+msgstr ""
+
+#: src/term/cmd.rs:3058
+msgid "  zone 2 \"Repeaters\"     a zone (made in order); fields scan shown resume ..."
+msgstr ""
+
+#: src/term/cmd.rs:3059
+msgid "  preset 1 \"2 m\" 144 148 a range preset; fields step mode bw"
+msgstr ""
+
+#: src/term/cmd.rs:3060
+msgid "  home 12   home none    the home channel"
+msgstr ""
+
+#: src/term/cmd.rs:3061
+msgid "  quick 3 \"On my way\"   quick message 3; quick 3 shows it, quick 3 factory resets it"
+msgstr ""
+
+#: src/term/cmd.rs:3062
+msgid "  dump                   everything, as these lines; save it with your terminal's log"
+msgstr ""
+
+#: src/term/cmd.rs:3063
+msgid "  load                   read a dump back: send the file, it ends at the line end"
+msgstr ""
+
+#: src/term/cmd.rs:3064
+msgid "  sat                    the satellites; sat add pastes a TLE or OMM CSV, sat del N"
+msgstr ""
+
+#: src/term/cmd.rs:3065
+msgid "  clear channels N       delete every channel (N: how many there are)"
+msgstr ""
+
+#: src/term/cmd.rs:3066
+msgid "  gps                    the GPS module's last GGA sentence, its age and heights"
+msgstr ""
+
+#: src/term/cmd.rs:3067
+msgid "  xb   xb start  xb stop the crossband repeater: its state; start it as its # does; stop it"
+msgstr ""
+
+#: src/term/cmd.rs:3073
+msgid "Bench builds only (bring-up, tx-bench; hex addresses, registers and values; Esc stops):"
+msgstr ""
+
+#: src/term/cmd.rs:3074
+msgid "  mem 20000000 64        bytes of MCU memory (flash, RAM)"
+msgstr ""
+
+#: src/term/cmd.rs:3075
+msgid "  mem32 40010808 4       32-bit words: use this for peripheral registers"
+msgstr ""
+
+#: src/term/cmd.rs:3076
+msgid "  gpio                   ports A to E: input and output bits, 15 to 0"
+msgstr ""
+
+#: src/term/cmd.rs:3077
+msgid "  bk 0 30   bk 0 dump    a BK4829 register, or all of them (0 VHF, 1 UHF/HF)"
+msgstr ""
+
+#: src/term/cmd.rs:3078
+msgid "  bk 1 47 6142           write one, then read it back (no TX/PA bits, no GPIO)"
+msgstr ""
+
+#: src/term/cmd.rs:3079
+msgid "  si 10 00   si prop 4001 [0003]   an SI4732 command; get or set a property"
+msgstr ""
+
+#: src/term/cmd.rs:3080
+msgid "  bt AT+VERS?            ask the Bluetooth module (AT, AT+HELP, AT+WORD? only)"
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/term/cmd.rs:3080
+msgctxt "rm08"
+msgid "  bt   bt list   bt ver  the Bluetooth module: its state, devices found, version"
+msgstr ""
+
+#: src/term/cmd.rs:3081
+msgid "  bt stat, bt baud N     USART1's byte and error counts; its rate (the MCU's side)"
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/term/cmd.rs:3081
+msgctxt "rm08"
+msgid "  bt search   bt stop   search for devices (30 s); stop searching"
+msgstr ""
+
+#: src/term/cmd.rs:3082
+msgid "  bt pace B G            Bluetooth sends B-byte bursts G ms apart (RAM only)"
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/term/cmd.rs:3082
+msgctxt "rm08"
+msgid "  bt conn N   bt disc   bt role emitter|receiver   connect, disconnect, role"
+msgstr ""
+
+#: src/term/cmd.rs:3083
+msgid "  rx both   rx one       bench test: VHF and UHF receive selects both on, or one"
+msgstr ""
+
+#: src/term/cmd.rs:3084
+msgid "  crash fault|hang       bench test: the radio restarts and says so (SAFE-8.1)"
+msgstr ""
+
+#: src/term/cmd.rs:3085
+msgid "  bk settle 2 1          bench test: BK4829 wake and sleep waits, ms (0 stock's)"
+msgstr ""
+
+#: src/term/cmd.rs:3086
+msgid "  gps query [0|1|2|4|6]  ask the GPS module (CAS06: 0 firmware, 1 hardware, 6 chip)"
+msgstr ""
+
+#: src/term/cmd.rs:3087
+msgid "  gps nmea off   on      bench test: CAS03, all NMEA off (RAM only); on: Ferrite's set"
+msgstr ""
+
+#: src/term/cmd.rs:3088
+msgid "  gps standby 60         bench test: CAS12, the module asleep 60 s (cable log)"
+msgstr ""
+
+#: src/term/cmd.rs:3089
+msgid "  gps standby 60 quiet   bench test: NMEA off, CAS12; NMEA on after the wake or 63 s"
+msgstr ""
+
+#: src/term/cmd.rs:3090
+msgid "  mic                    bench test: 32 ms of the mic tap (PA0) at 8 kHz, summed up"
+msgstr ""
+
+#: src/term/cmd.rs:3091
+msgid "  txtest 4fsk|sweep|afsk [voice|flat|data] [10-150]   bench test: that signal"
+msgstr ""
+
+#: src/term/cmd.rs:3092
+msgid "                         at that % on the next PTT key-up until release (tx builds)"
+msgstr ""
+
+#: src/term/cmd.rs:3093
+msgid "  txtest afsk-bk [10-150]  the same AFSK flags from the BK4829's tone generator"
+msgstr ""
+
+#: src/term/cmd.rs:3094
+msgid "  txtest fsk 2400 [rc]   PRBS9 NRZ at 300-9600 Bd, +-3 kHz; gmsk 4800: BT 0.5, h 0.5"
+msgstr ""
+
+#: src/term/cmd.rs:3095
+msgid "  txtest g3ruh           9600 Bd packet's scrambled NRZ (txdata.py counts the errors)"
+msgstr ""
+
+#: src/term/cmd.rs:3096
+msgid "  txtest sweep data bypass eq   REG_47 bypass, limiter off; eq flat to 5 kHz, eq8 8 kHz"
+msgstr ""
+
+#: src/term/cmd.rs:3097
+msgid "  txtest suite           every transmit test in one key-up, 60 s (sdrsuite.py)"
+msgstr ""
+
+#: src/term/cmd.rs:3098
+msgid "  bk rxaf 700   bk rxaf off   bench test: REG_2B 10:8 after every FM tune (RX filters)"
+msgstr ""
+
+#: src/term/cmd.rs:3099
+msgid "  bk rxif 5A20  bk rxif off   bench test: REG_43 after every FM tune (RX IF width)"
+msgstr ""
+
+#: src/term/cmd.rs:3100
+msgid "  bk hold 73 4692   bk hold off   bench test: up to 4 registers after every FM tune"
+msgstr ""
+
+#: src/term/cmd.rs:3101
+msgid "  meter on       meter        bench test: RX audio levels 50 Hz-12.5 kHz at 48 kHz"
+msgstr ""
+
+#: src/term/cmd.rs:3102
+msgid "  acars feed [N]         the ACARS list: N sample messages heard now; acars clear; acars"
+msgstr ""
+
+#: src/term/cmd.rs:3107
+msgid "  synthfsk 3000 4 2400 1290 10 40 70 100   bench test while keyed: 4FSK from tone 1's gain"
+msgstr ""
+
+#: src/term/cmd.rs:3108
+msgid "  fsk rx 2400 [nocrc]    bench test: the BK4829's FSK modem on the active slot; fsk, fsk off"
+msgstr ""
+
+#: src/term/cmd.rs:3109
+msgid "  fsk tx 2400 20         20 test frames at the next PTT key-up (Dry TX only; ffsk1800 ...)"
+msgstr ""
+
+#: src/term/cmd.rs:3114
+msgid "  The radio's own logic may rewrite a register you set (a tune, Battery Save)."
+msgstr ""
+
+#: src/term/cmd.rs:3120
+msgid "Bench commands: mem mem32 gpio bk si bt rx mic txtest fsk, gps query|nmea|standby:"
+msgstr ""
+
+#: src/term/cmd.rs:3121
+msgid "  not in this build; a bench build (bring-up, tx-bench) has them."
+msgstr ""
+
+#: src/term/cmd.rs:3130
+msgid "slot A|B|C [vfo] [FREQ] [MODE] [POWER] [tone T] [offset N] [split TX] [sql N] [step S] [active]"
+msgstr ""
+
+#: src/term/cmd.rs:3155
+msgid "offset: off, or MHz with a sign, e.g. -0.6"
+msgstr ""
+
+#: src/term/cmd.rs:3158
+msgid "sql: 0 to 9"
+msgstr ""
+
+#: src/term/cmd.rs:3164
+msgid "step: one of the radio's steps, e.g. 12.5kHz"
+msgstr ""
+
+#: src/term/cmd.rs:3167
+msgid "split: the TX frequency in MHz"
+msgstr ""
+
+#: src/term/line.rs:508
+msgid "Paste satellites: a TLE (name, line 1, line 2) or OMM CSV lines. One with a catalogue number\r\nheld gets the new elements; another is added. It ends at \"end\" or Ctrl-D; Ctrl-C stops.\r\n\r\n"
+msgstr ""
+
+#: src/term/line.rs:510
+msgid "Load: send the dump now. A bad line is skipped and named. It ends at \"end\" or Ctrl-D;\r\nCtrl-C stops. Use XON/XOFF flow control, or a short delay per line.\r\n\r\n"
+msgstr ""
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:21
+msgid "Headsets and speakers: search, connect, volume."
+msgstr ""
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:28
+msgid "The Bluetooth module on or off (also 0 9 2 1)."
+msgstr ""
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:29
+msgid "Search, then Push on a device to connect."
+msgstr ""
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:30
+msgid "Devices connected before: connect or forget."
+msgstr ""
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:31
+msgid "Drop the connected headset or speaker."
+msgstr ""
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:32
+msgid "The headset's level: 1 to 5."
+msgstr ""
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:33
+msgid "The headset mic's level: 1 to 6."
+msgstr ""
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:34
+msgid "One at a time: a phone or PC app, or a headset or speaker."
+msgstr ""
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:35
+msgid "On: a connected headset's PTT button transmits."
+msgstr ""
+

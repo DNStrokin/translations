@@ -23,3 +23,12 @@ ru	Russian	Cyrillic	waits for fonts
 uk	Ukrainian	Cyrillic	waits for fonts	
 ja	Japanese	Kana and kanji	waits for fonts	
 ko	Korean	Hangul	waits for fonts	
+zh_Hans	Chinese (Simplified)	Han	waits for fonts	
+zh_Hant	Chinese (Traditional)	Han	waits for fonts	
+id	Indonesian	Latin	ASCII	
+ca	Catalan	Latin	Latin-1	
+lt	Lithuanian	Latin	Latin Extended-A	
+lv	Latvian	Latin	Latin Extended-A	
+et	Estonian	Latin	Latin-1 + š ž	
+bg	Bulgarian	Cyrillic	waits for fonts	
+sr	Serbian (Cyrillic)	Cyrillic	waits for fonts	

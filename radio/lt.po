@@ -1,0 +1,3450 @@
+# Ferrite radio texts: Lithuanian.
+# Drafts are marked fuzzy until a native speaker reviews them.
+msgid ""
+msgstr ""
+"Project-Id-Version: Ferrite radio\n"
+"MIME-Version: 1.0\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: lt\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"X-Max-Bytes: 255\n"
+
+#: src/aprs.rs:936
+#, fuzzy
+msgid "slot C restored"
+msgstr "lizdas C atkurtas"
+
+#: src/aprs.rs:1201
+#, fuzzy
+msgid "restored"
+msgstr "atkurta"
+
+#: src/link.rs:1319
+#, fuzzy
+msgid "receive-only build: no transmit"
+msgstr "tik priėmimo versija: be siuntimo"
+
+#: src/link.rs:1323
+#, fuzzy
+msgid "KISS on: one engine at a time"
+msgstr "KISS įjungtas: tik vienas variklis"
+
+#: src/link.rs:1326
+#, fuzzy
+msgid "Hybrid mode off: subscribe to frames first"
+msgstr "Hibridinis režimas išj.: pirma užsakykite kadrus"
+
+#: src/link.rs:1331
+#, fuzzy
+msgid "Low Power Mode: nothing is sent"
+msgstr "Taupymo režimas: nieko nesiunčiama"
+
+#: src/link.rs:2209
+#, fuzzy
+msgid "name: printable ASCII only"
+msgstr "vardas: tik spausdinami ASCII"
+
+#: src/link.rs:2212
+#, fuzzy
+msgid "zone: no such zone"
+msgstr "zona: tokios zonos nėra"
+
+#: src/link.rs:2222
+#, fuzzy
+msgid "mode or step out of range"
+msgstr "režimas ar žingsnis už ribų"
+
+#: src/link.rs:2245
+#, fuzzy
+msgid "position: latitude -90 to 90, longitude -180 to 180"
+msgstr "padėtis: platuma -90 iki 90, ilguma -180 iki 180"
+
+#: src/link.rs:2269
+#, fuzzy
+msgid "name: 1 to 16 printable characters"
+msgstr "vardas: 1–16 spausdinamų simbolių"
+
+#: src/link.rs:2271
+#, fuzzy
+msgid "resume out of range"
+msgstr "tęsimas už ribų"
+
+#: src/link.rs:2275
+#, fuzzy
+msgid "priority channel out of range"
+msgstr "prioritetinis kanalas už ribų"
+
+#: src/link.rs:2297
+#, fuzzy
+msgid "start and end: 18 to 1300 MHz, end above start"
+msgstr "pradžia ir pabaiga: 18–1300 MHz, pabaiga virš pradžios"
+
+#: src/link.rs:2300
+#, fuzzy
+msgid "step or mode out of range"
+msgstr "žingsnis ar režimas už ribų"
+
+#: src/link.rs:2316
+#, fuzzy
+msgid "callsign: capitals, digits and -, 3 to 9"
+msgstr "šaukinys: didžiosios, skaitmenys ir -, 3–9"
+
+#: src/link.rs:2330
+#, fuzzy
+msgid "1016 contacts"
+msgstr "1016 kontaktų"
+
+#: src/link/lists.rs:201
+#, fuzzy
+msgid "quick message: up to 67 printable characters, no | ~ {"
+msgstr "greita žinutė: iki 67 spausdinamų simbolių, be | ~ {"
+
+#: src/link/lists.rs:222
+#, fuzzy
+msgid "source: 0 marked, 1 APRS, 2 link, 3 grid"
+msgstr "šaltinis: 0 pažymėtas, 1 APRS, 2 ryšys, 3 lokatorius"
+
+#: src/link/lists.rs:225
+#, fuzzy
+msgid "2032 waypoints"
+msgstr "2032 maršruto taškai"
+
+#: src/link/lists.rs:240
+#, fuzzy
+msgid "symbols: 1 to 16 of 0-9 A-D * #"
+msgstr "simboliai: 1–16 iš 0-9 A-D * #"
+
+#: src/link/lists.rs:241
+#, fuzzy
+msgid "name: up to 10 printable characters"
+msgstr "vardas: iki 10 spausdinamų simbolių"
+
+#: src/link/lists.rs:267
+#, fuzzy
+msgid "capcode: named already"
+msgstr "capcode: jau pavadintas"
+
+#: src/link/lists.rs:283
+#, fuzzy
+msgid "48 skipped frequencies at most"
+msgstr "daugiausia 48 praleisti dažniai"
+
+#: src/link/lists.rs:287
+#, fuzzy
+msgid "skip: within the range's start and end"
+msgstr "praleisti: tarp srities pradžios ir pabaigos"
+
+#: src/link/lists.rs:290
+#, fuzzy
+msgid "skip: each frequency once"
+msgstr "praleisti: kiekvieną dažnį kartą"
+
+#: src/link/scope.rs:79
+#, fuzzy
+msgid "the scope is on the other port"
+msgstr "spektras kitame prievade"
+
+#: src/link/scope.rs:82
+#, fuzzy
+msgid "transmitting: no scope while keyed"
+msgstr "siunčiama: siuntimo metu spektro nėra"
+
+#: src/link/scope.rs:85
+#, fuzzy
+msgid "channel-only mode: no scope (PIN-5)"
+msgstr "tik kanalų režimas: spektro nėra (PIN-5)"
+
+#: src/link/scope.rs:90
+#, fuzzy
+msgid "Low Power Mode: no scope (PWR-24.4)"
+msgstr "Taupymo režimas: spektro nėra (PWR-24.4)"
+
+#: src/link/scope.rs:93
+#, fuzzy
+msgid "a scan is running: stop the scan first"
+msgstr "vyksta skenavimas: pirma jį sustabdykite"
+
+#: src/link/scope.rs:96
+#, fuzzy
+msgid "another mode has the receiver: leave it first"
+msgstr "imtuvą užėmė kitas režimas: pirma išeikite"
+
+#: src/link/scope.rs:100
+#, fuzzy
+msgid "the radio is in a menu: home first"
+msgstr "radija meniu: pirma į pradžią"
+
+#: src/link/scope.rs:103
+#, fuzzy
+msgid "centre: 18-630 or 756-1300 MHz"
+msgstr "centras: 18-630 arba 756-1300 MHz"
+
+#: src/link/scope.rs:108
+#, fuzzy
+msgid "step: a tuning step from 5 kHz"
+msgstr "žingsnis: derinimo žingsnis nuo 5 kHz"
+
+#: src/link/scope.rs:112
+#, fuzzy
+msgid "bars: 30, 60, 120 or 240"
+msgstr "stulpeliai: 30, 60, 120 arba 240"
+
+#: src/link/scope.rs:140
+#, fuzzy
+msgid "opened over the link"
+msgstr "atidaryta per ryšį"
+
+#: src/link/sub.rs:180
+#, fuzzy
+msgid "Hybrid mode is on the other port"
+msgstr "Hibridinis režimas kitame prievade"
+
+#: src/link/sub.rs:724
+#, fuzzy
+msgid "No callsign: MENU 0 8 6 1"
+msgstr "Nėra šaukinio: MENU 0 8 6 1"
+
+#: src/link/sub.rs:727
+#, fuzzy
+msgid "Callsign over 6: APRS can't carry it"
+msgstr "Šaukinys virš 6: APRS jo neperduoda"
+
+#: src/link/sub.rs:734
+#, fuzzy
+msgid "to: 1-9 capitals, digits and -"
+msgstr "kam: 1-9 didžiosios, skaitmenys ir -"
+
+#: src/link/sub.rs:737
+#, fuzzy
+msgid "message: 1-67 printable characters, no | ~ {"
+msgstr "žinutė: 1-67 spausdinami simboliai, be | ~ {"
+
+#: src/link/sub.rs:854
+#, fuzzy
+msgid "custom path: one or two entries like WIDE2-2"
+msgstr "savas kelias: vienas ar du įrašai kaip WIDE2-2"
+
+#: src/link/sub.rs:867
+#, fuzzy
+msgid "message sound or symbol out of range"
+msgstr "žinutės garsas ar simbolis už ribų"
+
+#: src/link/sub.rs:870
+#, fuzzy
+msgid "TX delay: 10-100 (in 10 ms); Deviation: 0-2"
+msgstr "TX delsa: 10-100 (po 10 ms); Deviacija: 0-2"
+
+#: src/link/sub.rs:873
+#, fuzzy
+msgid "comment: up to 40 characters"
+msgstr "komentaras: iki 40 simbolių"
+
+#: src/link/sub.rs:876
+#, fuzzy
+msgid "ambiguity, Mic-E or telemetry out of range"
+msgstr "neapibrėžtis, Mic-E ar telemetrija už ribų"
+
+#: src/link/sub.rs:887
+#, fuzzy
+msgid "smart beaconing: preset 0-3; each value in range, the slow speed under the fast"
+msgstr "išmanusis švyturys: profilis 0-3; reikšmės ribose, lėtas greitis mažesnis už greitą"
+
+#: src/link/sub.rs:895
+#, fuzzy
+msgid "message retries: 0-4"
+msgstr "žinutės kartojimai: 0-4"
+
+#: src/link/sub.rs:901
+#, fuzzy
+msgid "text rate: 0-3 (all, every 2nd, 4th or 8th)"
+msgstr "teksto dažnis: 0-3 (visi, kas 2-as, 4-as ar 8-as)"
+
+#: src/link/sub.rs:914
+#, fuzzy
+msgid "auto reply: on/off and a delay of 0-3"
+msgstr "auto atsakymas: on/off ir delsa 0-3"
+
+#: src/link/sub.rs:917
+#, fuzzy
+msgid "auto reply to: capitals, digits, - and *, up to 9"
+msgstr "auto atsakymas kam: didžiosios, skaitmenys, - ir *, iki 9"
+
+#: src/link/sub.rs:920
+#, fuzzy
+msgid "auto reply: up to 45 printable characters"
+msgstr "auto atsakymas: iki 45 spausdinamų simbolių"
+
+#: src/link/sub.rs:932
+#, fuzzy
+msgid "frequency: APRS takes 64-300 or 430-440 MHz"
+msgstr "dažnis: APRS naudoja 64-300 arba 430-440 MHz"
+
+#: src/link/sub.rs:939
+#, fuzzy
+msgid "beacon mode out of range"
+msgstr "švyturio režimas už ribų"
+
+#: src/link/sub.rs:942
+#, fuzzy
+msgid "power or beacon after voice out of range"
+msgstr "galia ar švyturys po balso už ribų"
+
+#: src/link/sub.rs:945
+#, fuzzy
+msgid "path: none, WIDE1-1, WIDE1-1,WIDE2-1, APRSAT, ARISS, or custom once set"
+msgstr "kelias: none, WIDE1-1, WIDE1-1,WIDE2-1, APRSAT, ARISS arba custom, kai nustatytas"
+
+#: src/link/sub.rs:948
+#, fuzzy
+msgid "digipeater out of range"
+msgstr "digipeater už ribų"
+
+#: src/link/sub.rs:951
+#, fuzzy
+msgid "SSID: 0-15"
+msgstr "SSID: 0-15"
+
+#: src/link/sub.rs:954
+#, fuzzy
+msgid "FX.25: 0 (off), 16, 32 or 64 check bytes"
+msgstr "FX.25: 0 (išj.), 16, 32 arba 64 kontroliniai baitai"
+
+#: src/local.rs:213
+#, fuzzy
+msgid "no position"
+msgstr "padėties nėra"
+
+#: src/local.rs:215
+#, fuzzy
+msgid "no channels in range"
+msgstr "srityje kanalų nėra"
+
+#: src/screens/advanced.rs:46
+#, fuzzy
+msgid "Watch, resume, priority, ranges, skips."
+msgstr "Stebėjimas, tęsimas, prioritetas, sritys, praleidimai."
+
+#: src/screens/advanced.rs:47
+#, fuzzy
+msgid "Browse channels and zones, add a repeater."
+msgstr "Kanalai ir zonos, pridėti retransliatorių."
+
+#: src/screens/advanced.rs:48
+#, fuzzy
+msgid "FM, scope, counter, HF, crossband, tones, ACARS."
+msgstr "FM, spektras, skaitiklis, HF, kryžminis, tonai, ACARS."
+
+#: src/screens/advanced.rs:49
+#, fuzzy
+msgid "Event log, pagers, DTMF, weather alerts."
+msgstr "Įvykių žurnalas, peidžeriai, DTMF, orų įspėjimai."
+
+#: src/screens/advanced.rs:50
+#, fuzzy
+msgid "Heard, messages, beacons, your station."
+msgstr "Girdėti, žinutės, švyturiai, jūsų stotis."
+
+#: src/screens/advanced.rs:51
+#, fuzzy
+msgid "GPS, position, units, time zone, clock."
+msgstr "GPS, padėtis, vienetai, laiko juosta, laikrodis."
+
+#: src/screens/advanced.rs:52
+#, fuzzy
+msgid "Theme, layout, backlight, sounds, power."
+msgstr "Tema, išdėstymas, apšvietimas, garsai, maitinimas."
+
+#: src/screens/advanced.rs:53
+#, fuzzy
+msgid "Timeout, VOX, mic gain, DTMF, callsign, ID."
+msgstr "Laiko riba, VOX, mikrofono stiprinimas, DTMF, šaukinys, ID."
+
+#: src/screens/advanced.rs:54
+#, fuzzy
+msgid "Keys, links, PIN, region, receiver, reset."
+msgstr "Klavišai, ryšiai, PIN, regionas, imtuvas, atstata."
+
+#: src/screens/autoreply.rs:108
+#, fuzzy
+msgid "On, but no message yet: nothing is sent."
+msgstr "Įjungta, bet žinutės nėra: nieko nesiunčiama."
+
+#: src/screens/autoreply.rs:110
+#, fuzzy
+msgid "One reply per station, then none for 30 min."
+msgstr "Vienas atsakymas stočiai, tada 30 min. nieko."
+
+#: src/screens/browse.rs:49
+#, fuzzy
+msgid "Its settings, in place on the active slot"
+msgstr "Jo nustatymai, vietoje aktyviame lizde"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/browse.rs:49
+#, fuzzy
+msgctxt "rm08"
+msgid "Its settings, on the active slot"
+msgstr "Jo nustatymai aktyviame lizde"
+
+#: src/screens/browse.rs:50
+#, fuzzy
+msgid "Up to 16 characters"
+msgstr "Iki 16 simbolių"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/browse.rs:50
+#, fuzzy
+msgctxt "rm08"
+msgid "Up to 16 letters"
+msgstr "Iki 16 raidžių"
+
+#: src/screens/browse.rs:51
+#, fuzzy
+msgid "To another zone, or none"
+msgstr "Į kitą zoną arba jokią"
+
+#: src/screens/browse.rs:52
+#, fuzzy
+msgid "Changes its place in its zone"
+msgstr "Keičia vietą savo zonoje"
+
+#: src/screens/browse.rs:53
+#, fuzzy
+msgid "The active slot goes to this channel"
+msgstr "Aktyvus lizdas pereina į šį kanalą"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/browse.rs:53
+#, fuzzy
+msgctxt "rm08"
+msgid "The active slot goes to it"
+msgstr "Aktyvus lizdas pereina į jį"
+
+#: src/screens/browse.rs:54
+#, fuzzy
+msgid "Left out of every scan"
+msgstr "Praleidžiamas visuose skenavimuose"
+
+#: src/screens/browse.rs:55
+#, fuzzy
+msgid "Out of the lists; still there by number"
+msgstr "Ne sąrašuose; pasiekiamas numeriu"
+
+#. the RM-08's wording (its own key names)
+#: src/screens/browse.rs:55
+#, fuzzy
+msgctxt "rm08"
+msgid "Out of lists; kept by number"
+msgstr "Ne sąrašuose; liko numeriu"
+
+#: src/screens/browse.rs:56
+#, fuzzy
+msgid "Asks first"
+msgstr "Pirma klausia"
+
+#: src/screens/browse.rs:332
+#, fuzzy
+msgid "back in scans"
+msgstr "vėl skenuojamas"
+
+#: src/screens/browse.rs:332
+#, fuzzy
+msgid "skipped in scans"
+msgstr "praleidžiamas skenuojant"
+
+#: src/screens/browse.rs:339
+#, fuzzy
+msgid "hidden in lists"
+msgstr "paslėptas sąrašuose"
+
+#: src/screens/browse.rs:339
+#, fuzzy
+msgid "shown in lists"
+msgstr "rodomas sąrašuose"
+
+#: src/screens/browse.rs:354
+#, fuzzy
+msgid "256 channels at most"
+msgstr "daugiausia 256 kanalai"
+
+#: src/screens/browse.rs:455
+#, fuzzy
+msgid "pick A or B"
+msgstr "rinkitės A arba B"
+
+#: src/ui/rm08/browse.rs:170
+#, fuzzy
+msgid "A zone's channels, by number"
+msgstr "Zonos kanalai pagal numerį"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/browse.rs:170
+#, fuzzy
+msgctxt "rm08"
+msgid "A zone's channels in order"
+msgstr "Zonos kanalai iš eilės"
+
+#: src/ui/rm08/browse.rs:172
+#, fuzzy
+msgid "Every channel, zoned or not"
+msgstr "Visi kanalai, su zona ar be"
+
+#: src/ui/rm08/browse.rs:173
+#, fuzzy
+msgid "Channels heard lately, from the event log"
+msgstr "Neseniai girdėti kanalai, iš įvykių žurnalo"
+
+#: src/ui/rm08/browse.rs:174
+#, fuzzy
+msgid "Channels with a position, nearest first"
+msgstr "Kanalai su padėtimi, artimiausi pirma"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/browse.rs:174
+#, fuzzy
+msgctxt "rm08"
+msgid "Channels with a place, nearest first"
+msgstr "Kanalai su vieta, artimiausi pirma"
+
+#: src/ui/rm08/browse.rs:175
+#, fuzzy
+msgid "Saved FM stations: the FM screen's OK"
+msgstr "Išsaugotos FM stotys: FM ekrano OK"
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/browse.rs:175
+#, fuzzy
+msgctxt "rm08"
+msgid "FM stations saved with Push or MENU on the FM screen"
+msgstr "FM stotys, išsaugotos Push arba MENU FM ekrane"
+
+#: src/ui/rm08/browse.rs:176
+#, fuzzy
+msgid "Every channel on this band"
+msgstr "Visi šios juostos kanalai"
+
+#: src/ui/rm08/browse.rs:196
+msgid "Knob picks the zone; OK moves it"
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/browse.rs:196
+msgctxt "rm08"
+msgid "Knob picks the zone; Push or MENU moves it"
+msgstr ""
+
+#: src/ui/rm08/browse.rs:197
+msgid "Knob steps 1, left and right 10; OK sets it"
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/browse.rs:197
+msgctxt "rm08"
+msgid "Knob steps 1, BAND 10 up; Push or MENU sets it"
+msgstr ""
+
+#: src/screens/confirm.rs:83
+msgid "Every setting and the PIN, channels, zones, range presets, the home channel, messages, the event log, waypoints. Setup runs again."
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/confirm.rs:83
+msgctxt "rm08"
+msgid "Settings, PIN, channels, zones, ranges, messages, event log, home channel, waypoints. Setup runs again."
+msgstr ""
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/confirm.rs:83
+msgctxt "xl"
+msgid "Every setting and the PIN, channels, zones, ranges, home channel, messages, event log, waypoints. Setup runs again."
+msgstr ""
+
+#: src/screens/confirm.rs:84
+msgid "Calibration, the SSB patch, the bootloader."
+msgstr ""
+
+#: src/screens/confirm.rs:87
+msgid "Every other channel, and the zone it was in."
+msgstr ""
+
+#: src/screens/confirm.rs:88
+msgid "Its channels: they move to no zone and stay in All."
+msgstr ""
+
+#: src/screens/confirm.rs:89
+msgid "Its skipped frequencies too."
+msgstr ""
+
+#: src/screens/confirm.rs:89
+msgid "Every other range preset, and the channels."
+msgstr ""
+
+#: src/screens/confirm.rs:90
+msgid "The channels and frequencies themselves, and the range presets."
+msgstr ""
+
+#: src/screens/confirm.rs:91
+msgid "The HF VFOs and your channels."
+msgstr ""
+
+#: src/screens/confirm.rs:92
+msgid "The RX tone is already set. BACK leaves TX as it is."
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/confirm.rs:92
+msgctxt "rm08"
+msgid "The RX tone is already set. EXIT leaves TX as it is."
+msgstr ""
+
+#: src/screens/confirm.rs:95
+msgid "Ferrite's record of it. It changed since Ferrite first read it: another firmware may have written it."
+msgstr ""
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/confirm.rs:95
+msgctxt "xl"
+msgid "Ferrite's record of it: another firmware may have changed it since."
+msgstr ""
+
+#: src/screens/confirm.rs:96
+msgid "The calibration, read only. Each value is checked first: it is used only if all of them pass."
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/confirm.rs:96
+msgctxt "rm08"
+msgid "The calibration, read only, used only if all checks pass."
+msgstr ""
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/confirm.rs:96
+msgctxt "xl"
+msgid "The calibration, read only, used only if every value passes its check."
+msgstr ""
+
+#: src/screens/confirm.rs:101
+msgid "The VFO's frequency and settings: the channel's take their place."
+msgstr ""
+
+#: src/screens/confirm.rs:102
+msgid "The channel, untouched: V/M goes back to it."
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/confirm.rs:102
+msgctxt "rm08"
+msgid "The channel; V/M: back to it."
+msgstr ""
+
+#: src/screens/confirm.rs:172
+msgid "cleared"
+msgstr ""
+
+#: src/screens/confirm.rs:212
+msgid "in the channel"
+msgstr ""
+
+#: src/screens/contacts.rs:294
+msgid "none selected"
+msgstr ""
+
+#: src/screens/contacts.rs:305
+msgid "deleted"
+msgstr ""
+
+#: src/screens/contacts.rs:305
+msgid "not deleted"
+msgstr ""
+
+#: src/screens/contacts.rs:307
+msgid "nothing selected"
+msgstr ""
+
+#: src/screens/contacts.rs:331
+msgid "like VE3KPW-9"
+msgstr ""
+
+#: src/screens/contacts.rs:342
+msgid "delete one first"
+msgstr ""
+
+#: src/screens/dtmf.rs:55
+msgid "type digits first"
+msgstr ""
+
+#: src/screens/dtmf.rs:76
+msgid "all 16 are used"
+msgstr ""
+
+#: src/screens/dtmf.rs:182
+msgid "OK opens one; # names it; * clears it."
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/dtmf.rs:182
+msgctxt "rm08"
+msgid "Push: open, # name, * clear"
+msgstr ""
+
+#: src/screens/dtmf.rs:218
+msgid "Hold 1-4 for A-D. Hold MENU keeps it as a memory."
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/dtmf.rs:218
+msgctxt "rm08"
+msgid "Hold 1-4 for A-D. Hold Push or MENU: save it."
+msgstr ""
+
+#: src/screens/entry.rs:569
+msgid "0.15 to 64 MHz"
+msgstr ""
+
+#: src/screens/entry.rs:590
+msgid "10 kHz to 100 MHz"
+msgstr ""
+
+#: src/screens/entry.rs:752
+msgid "The point comes after 3 digits; * types it, * again enters (52*525*)."
+msgstr ""
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/entry.rs:752
+msgctxt "xl"
+msgid "The point comes by itself; * types it, * again enters."
+msgstr ""
+
+#: src/screens/entry.rs:753
+msgid "Type the channel number, then OK."
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/entry.rs:753
+msgctxt "rm08"
+msgid "Type the channel number, then Push or MENU."
+msgstr ""
+
+#: src/screens/entry.rs:754
+msgid "The repeater offset in MHz: 7*6 is 7.6. Up makes it +, Down -; OK keeps it."
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/entry.rs:754
+msgctxt "rm08"
+msgid "The repeater offset in MHz: 7*6 is 7.6. Up makes it +, Down -; Push or MENU keeps it."
+msgstr ""
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/entry.rs:754
+msgctxt "xl"
+msgid "In MHz: 7*6 is 7.6. Up makes it +, Down -; OK keeps it."
+msgstr ""
+
+#: src/screens/entry.rs:755
+msgid "Transmit here whatever RX is on. OK or * keeps it; BACK keeps the old shift."
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/entry.rs:755
+msgctxt "rm08"
+msgid "Transmit here whatever RX is on. Push, MENU or * keeps it; EXIT keeps the old shift."
+msgstr ""
+
+#: src/screens/entry.rs:756
+msgid "* is the point, then * or OK keeps it. BACK deletes."
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/entry.rs:756
+msgctxt "rm08"
+msgid "* is the point, then *, Push or MENU keeps it. EXIT deletes."
+msgstr ""
+
+#: src/screens/fm.rs:12
+msgid "Tuning step: 50, 100 or 200 kHz."
+msgstr ""
+
+#: src/screens/fm.rs:13
+msgid "Automatic gain, or a fixed gain."
+msgstr ""
+
+#: src/screens/fm.rs:14
+msgid "Slots keep watching; one opening interrupts."
+msgstr ""
+
+#: src/screens/fm.rs:15
+msgid "End the broadcast after a time."
+msgstr ""
+
+#: src/screens/gps.rs:110
+msgid "here"
+msgstr ""
+
+#: src/screens/gps.rs:114
+msgid "can't mark here"
+msgstr ""
+
+#: src/screens/groups.rs:86
+msgid "Plain log on the cable at power on."
+msgstr ""
+
+#: src/screens/groups.rs:153
+msgid "Which slots are heard besides the active one."
+msgstr ""
+
+#: src/screens/groups.rs:154
+msgid "When a stopped scan moves on."
+msgstr ""
+
+#: src/screens/groups.rs:155
+msgid "Look at the priority channels."
+msgstr ""
+
+#: src/screens/groups.rs:156
+msgid "Named ranges to scan."
+msgstr ""
+
+#: src/screens/groups.rs:157
+msgid "Frequencies * skipped in this scan."
+msgstr ""
+
+#: src/screens/groups.rs:158
+msgid "VHF and UHF at once. Pauses Watch; more battery."
+msgstr ""
+
+#: src/screens/groups.rs:159
+msgid "Pause time, direction, scan inputs, return to."
+msgstr ""
+
+#: src/screens/groups.rs:162
+msgid "Zones, all channels, nearby, recent."
+msgstr ""
+
+#: src/screens/groups.rs:163
+msgid "Frequency, shift, tone, name."
+msgstr ""
+
+#: src/screens/groups.rs:164
+msgid "Name, scan options, priority channels."
+msgstr ""
+
+#: src/screens/groups.rs:165
+msgid "Name, number or frequency on home."
+msgstr ""
+
+#: src/screens/groups.rs:166
+msgid "Channels this near to you, nearest first (GPS or 0 6 9)."
+msgstr ""
+
+#: src/screens/groups.rs:167
+msgid "Step, AGC, radio monitor, sleep timer."
+msgstr ""
+
+#: src/screens/groups.rs:170
+msgid "Bars, step, speed, trigger, waterfall."
+msgstr ""
+
+#: src/screens/groups.rs:171
+msgid "Find a nearby transmitter's frequency."
+msgstr ""
+
+#: src/screens/groups.rs:172
+msgid "Below 64 MHz. Everything else pauses."
+msgstr ""
+
+#: src/screens/groups.rs:173
+msgid "Repeat one slot's band on another's."
+msgstr ""
+
+#: src/screens/groups.rs:174
+msgid "Find the CTCSS or DCS in use."
+msgstr ""
+
+#: src/screens/groups.rs:175
+msgid "Passes, pointing and Doppler for FM satellites."
+msgstr ""
+
+#: src/screens/groups.rs:176
+msgid "Receive and send pictures."
+msgstr ""
+
+#: src/screens/groups.rs:177
+msgid "Aircraft data messages (on trial)."
+msgstr ""
+
+#: src/screens/groups.rs:181
+msgid "Every decode and alert."
+msgstr ""
+
+#: src/screens/groups.rs:182
+msgid "Pager frequency and capcode filter."
+msgstr ""
+
+#: src/screens/groups.rs:183
+msgid "DTMF digits heard, on the slot's card."
+msgstr ""
+
+#: src/screens/groups.rs:184
+msgid "A 3 s toast for each decode."
+msgstr ""
+
+#: src/screens/groups.rs:185
+msgid "SAME and your location codes."
+msgstr ""
+
+#: src/screens/groups.rs:186
+msgid "A repeater's Morse ID on the card. Uses more battery."
+msgstr ""
+
+#: src/screens/groups.rs:187
+msgid "The signal level, big, with its peak and history."
+msgstr ""
+
+#: src/screens/groups.rs:188
+msgid "APRS messages to you: a card over home, or a 3 s toast."
+msgstr ""
+
+#: src/screens/groups.rs:191
+msgid "Stations heard, newest first."
+msgstr ""
+
+#: src/screens/groups.rs:192
+msgid "Messages sent to you and by you."
+msgstr ""
+
+#: src/screens/groups.rs:193
+msgid "Off, Tracker (beacons only), On, KISS or Pager."
+msgstr ""
+
+#: src/screens/groups.rs:194
+msgid "OK types it; # the region's."
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:194
+msgctxt "rm08"
+msgid "Push or MENU types it; # the region's."
+msgstr ""
+
+#: src/screens/groups.rs:195
+msgid "SSID, symbol, comment, position."
+msgstr ""
+
+#: src/screens/groups.rs:196
+msgid "When to beacon: manual, timed, smart."
+msgstr ""
+
+#: src/screens/groups.rs:197
+msgid "Relay others' packets."
+msgstr ""
+
+#: src/screens/groups.rs:199
+msgid "Where 0 5 3's KISS goes: cable or Bluetooth."
+msgstr ""
+
+#: src/screens/groups.rs:200
+msgid "Path, TX delay and level, FX.25."
+msgstr ""
+
+#: src/screens/groups.rs:203
+msgid "Off, Auto (when needed) or On."
+msgstr ""
+
+#: src/screens/groups.rs:204
+msgid "Fix, satellites, position, grid."
+msgstr ""
+
+#: src/screens/groups.rs:205
+msgid "Decimal, DDM, DMS or grid square."
+msgstr ""
+
+#: src/screens/groups.rs:206
+msgid "Distance, altitude and speed units."
+msgstr ""
+
+#: src/screens/groups.rs:207
+msgid "The clock's offset from UTC."
+msgstr ""
+
+#: src/screens/groups.rs:208
+msgid "12 or 24 h, from GPS; OK sets it by hand."
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:208
+msgctxt "rm08"
+msgid "12 or 24 h, from GPS; Push or MENU sets it by hand."
+msgstr ""
+
+#: src/screens/groups.rs:209
+msgid "Marked places; go to one."
+msgstr ""
+
+#: src/screens/groups.rs:210
+msgid "GPS off while receiving, transmitting or both."
+msgstr ""
+
+#: src/screens/groups.rs:211
+msgid "Used when there is no fix."
+msgstr ""
+
+#: src/screens/groups.rs:214
+msgid "Dark, daylight, night red, cyberpunk or colour."
+msgstr ""
+
+#: src/screens/groups.rs:215
+msgid "What home shows."
+msgstr ""
+
+#: src/screens/groups.rs:216
+msgid "S-meter, power-on message, boot screen, airband 8.33 kHz names."
+msgstr ""
+
+#: src/screens/groups.rs:217
+msgid "Timeout, brightness, wake, dim."
+msgstr ""
+
+#: src/screens/groups.rs:218
+msgid "Key beep, volume, alert tones."
+msgstr ""
+
+#: src/screens/groups.rs:219
+msgid "And a flash while the screen is dark."
+msgstr ""
+
+#: src/screens/groups.rs:220
+msgid "Battery Save, Low Power Mode."
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:220
+msgctxt "rm08"
+msgid "None here: it runs on its supply."
+msgstr ""
+
+#: src/screens/groups.rs:221
+msgid "Off after a time without key or signal."
+msgstr ""
+
+#: src/screens/groups.rs:222
+msgid "An idle menu returns home."
+msgstr ""
+
+#: src/screens/groups.rs:225
+msgid "Transmit stops after this; a beep says so."
+msgstr ""
+
+#: src/screens/groups.rs:226
+msgid "Voice-operated transmit."
+msgstr ""
+
+#: src/screens/groups.rs:227
+msgid "The radio's mic and a speaker mic, each its own."
+msgstr ""
+
+#: src/screens/groups.rs:228
+msgid "A short tone as you let go of PTT."
+msgstr ""
+
+#: src/screens/groups.rs:229
+msgid "Dialer, memories, timing."
+msgstr ""
+
+#: src/screens/groups.rs:230
+msgid "Your callsign, and CW ID."
+msgstr ""
+
+#: src/screens/groups.rs:231
+msgid "For new channels and the VFO."
+msgstr ""
+
+#: src/screens/groups.rs:232
+msgid "Subtone level, tail, Extend TX, Dry TX, audio filters."
+msgstr ""
+
+#: src/screens/groups.rs:235
+msgid "Auto lock, key test, shortcuts, PTT B."
+msgstr ""
+
+#: src/screens/groups.rs:236
+msgid "Bluetooth, link status, cable port."
+msgstr ""
+
+#: src/screens/groups.rs:237
+msgid "PIN lock, channel-only mode, PIN."
+msgstr ""
+
+#: src/screens/groups.rs:238
+msgid "Your amateur bands and defaults."
+msgstr ""
+
+#: src/screens/groups.rs:239
+msgid "Decided by the chip as stock, or in software."
+msgstr ""
+
+#: src/screens/groups.rs:240
+msgid "USB, LSB and CW in HF mode."
+msgstr ""
+
+#: src/screens/groups.rs:241
+msgid "Run setup again, reset settings."
+msgstr ""
+
+#: src/screens/groups.rs:242
+msgid "Version, identity, checks, battery."
+msgstr ""
+
+#: src/screens/groups.rs:243
+msgid "Squelch, calibration, terminal colour, MCU clock."
+msgstr ""
+
+#: src/screens/groups.rs:253
+msgid "# on home pauses watch this long."
+msgstr ""
+
+#: src/screens/groups.rs:254
+msgid "Scan up or down."
+msgstr ""
+
+#: src/screens/groups.rs:255
+msgid "Also a channel's TX frequency."
+msgstr ""
+
+#: src/screens/groups.rs:256
+msgid "Where a stopped scan returns."
+msgstr ""
+
+#: src/screens/groups.rs:259
+msgid "Tuning step."
+msgstr ""
+
+#: src/screens/groups.rs:260
+msgid "Auto, or a fixed gain: 1 the most, 10 the least."
+msgstr ""
+
+#: src/screens/groups.rs:261
+msgid "A slot opening interrupts the broadcast."
+msgstr ""
+
+#: src/screens/groups.rs:265
+msgid "Bars across; span is bars x step."
+msgstr ""
+
+#: src/screens/groups.rs:266
+msgid "Distance between bars."
+msgstr ""
+
+#: src/screens/groups.rs:267
+msgid "Time on each point."
+msgstr ""
+
+#: src/screens/groups.rs:268
+msgid "Over the line: monitor or log."
+msgstr ""
+
+#: src/screens/groups.rs:269
+msgid "History under the scope."
+msgstr ""
+
+#: src/screens/groups.rs:270
+msgid "Sweep around the active slot. Home: hold 1."
+msgstr ""
+
+#: src/screens/groups.rs:273
+msgid "Pages heard, newest first."
+msgstr ""
+
+#: src/screens/groups.rs:274
+msgid "Pager mode: takes slot C from APRS."
+msgstr ""
+
+#: src/screens/groups.rs:275
+msgid "The pager channel, any baud; OK types it."
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:275
+msgctxt "rm08"
+msgid "The pager channel, any baud; Push or MENU types it."
+msgstr ""
+
+#: src/screens/groups.rs:276
+msgid "Only this capcode: OK types it, # clears it."
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:276
+msgctxt "rm08"
+msgid "Only this capcode: Push or MENU types it, # clears it."
+msgstr ""
+
+#: src/screens/groups.rs:277
+msgid "The channel's baud: ham paging is 1200."
+msgstr ""
+
+#: src/screens/groups.rs:278
+msgid "Only pages from capcodes with a name."
+msgstr ""
+
+#: src/screens/groups.rs:281
+msgid "Decode weather alerts."
+msgstr ""
+
+#: src/screens/groups.rs:282
+msgid "Up to 8 FIPS or CLC codes."
+msgstr ""
+
+#: src/screens/groups.rs:285
+msgid "0-15 after your callsign."
+msgstr ""
+
+#: src/screens/groups.rs:286
+msgid "Your map symbol."
+msgstr ""
+
+#: src/screens/groups.rs:287
+msgid "Up to 40 characters."
+msgstr ""
+
+#: src/screens/groups.rs:288
+msgid "GPS, or always the fixed position."
+msgstr ""
+
+#: src/screens/groups.rs:289
+msgid "Used without GPS."
+msgstr ""
+
+#: src/screens/groups.rs:290
+msgid "Digits dropped from your position."
+msgstr ""
+
+#: src/screens/groups.rs:291
+msgid "Short beacons with a status."
+msgstr ""
+
+#: src/screens/groups.rs:294
+msgid "Manual, timed or smart."
+msgstr ""
+
+#: src/screens/groups.rs:295
+msgid "Beacon after you talk."
+msgstr ""
+
+#: src/screens/groups.rs:296
+msgid "Beacon and message power."
+msgstr ""
+
+#: src/screens/groups.rs:297
+msgid "Battery, temperature, power in the comment."
+msgstr ""
+
+#: src/screens/groups.rs:298
+msgid "How often timed beacons carry your beacon text."
+msgstr ""
+
+#: src/screens/groups.rs:299
+msgid "Walking, cycling, driving or your own speeds. OK opens it."
+msgstr ""
+
+#: src/screens/groups.rs:303
+msgid "WIDE1-1, and your call if chosen."
+msgstr ""
+
+#: src/screens/groups.rs:304
+msgid "Delay before relaying, 0-5 s."
+msgstr ""
+
+#: src/screens/groups.rs:307
+msgid "The digipeater path; most use WIDE1-1,WIDE2-1."
+msgstr ""
+
+#: src/screens/groups.rs:308
+msgid "Your own path, like WIDE2-2: OK types it."
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:308
+msgctxt "rm08"
+msgid "Your own path, like WIDE2-2: Push or MENU types it."
+msgstr ""
+
+#: src/screens/groups.rs:309
+msgid "Carrier before data."
+msgstr ""
+
+#: src/screens/groups.rs:310
+msgid "How wide your packets swing; power is 0 5 6 3."
+msgstr ""
+
+#: src/screens/groups.rs:311
+msgid "Error correction on what you send."
+msgstr ""
+
+#: src/screens/groups.rs:312
+msgid "Mute packets and pages on the speaker."
+msgstr ""
+
+#: src/screens/groups.rs:313
+msgid "Who gets more time when A or B shares C's VHF chip."
+msgstr ""
+
+#: src/screens/groups.rs:314
+msgid "Logs packets that failed to decode, with a likely sender."
+msgstr ""
+
+#: src/screens/groups.rs:315
+msgid "Replies while you're away. OK opens it: who, when and what."
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:315
+msgctxt "rm08"
+msgid "Replies while you're away. Push opens it: who, when and what."
+msgstr ""
+
+#: src/screens/groups.rs:320
+msgid "The Colour theme's colour: Phosphor green, Amber, Ice, Neon and six more."
+msgstr ""
+
+#: src/screens/groups.rs:323
+msgid "Bars or dBm."
+msgstr ""
+
+#: src/screens/groups.rs:324
+msgid "Off, callsign or text."
+msgstr ""
+
+#: src/screens/groups.rs:325
+msgid "Logo, the owner card, or your picture after the logo."
+msgstr ""
+
+#: src/screens/groups.rs:326
+msgid "How long your picture shows; any key skips it."
+msgstr ""
+
+#: src/screens/groups.rs:327
+msgid "8.33 kHz airband as ICAO name 118.010 or frequency 118.008."
+msgstr ""
+
+#: src/screens/groups.rs:330
+msgid "Backlight off after this."
+msgstr ""
+
+#: src/screens/groups.rs:331
+msgid "1-10; night red keeps its own."
+msgstr ""
+
+#: src/screens/groups.rs:332
+msgid "Light up while transmitting."
+msgstr ""
+
+#: src/screens/groups.rs:333
+msgid "What wakes the screen."
+msgstr ""
+
+#: src/screens/groups.rs:334
+msgid "Off, with the screen, on key press, always."
+msgstr ""
+
+#: src/screens/groups.rs:335
+msgid "At the timeout the screen dims instead of going dark."
+msgstr ""
+
+#: src/screens/groups.rs:336
+msgid "With Dim on: how long dimmed before the screen goes dark."
+msgstr ""
+
+#: src/screens/groups.rs:339
+msgid "Beep on key presses."
+msgstr ""
+
+#: src/screens/groups.rs:340
+msgid "Low, mid, high or max."
+msgstr ""
+
+#: src/screens/groups.rs:341
+msgid "Tones for alerts."
+msgstr ""
+
+#: src/screens/groups.rs:342
+msgid "A tone on reaching a waypoint."
+msgstr ""
+
+#: src/screens/groups.rs:343
+msgid "Sound for a message to you."
+msgstr ""
+
+#: src/screens/groups.rs:344
+msgid "How loud the message sound is."
+msgstr ""
+
+#: src/screens/groups.rs:345
+msgid "Tones on your speaker as you key up; never sent."
+msgstr ""
+
+#: src/screens/groups.rs:346
+msgid "Talk permit, relative to Beep volume, about 6 dB a step."
+msgstr ""
+
+#: src/screens/groups.rs:347
+msgid "Off: received FM isn't gated: less pumping, some more hiss."
+msgstr ""
+
+#: src/screens/groups.rs:350
+msgid "Receiver sleep: longer life, slower."
+msgstr ""
+
+#: src/screens/groups.rs:351
+msgid "One VFO, everything else off. SIDE1+SIDE2 hold: leave."
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:351
+msgctxt "rm08"
+msgid "One VFO, everything else off. P1+P2 hold: leave."
+msgstr ""
+
+#: src/screens/groups.rs:352
+msgid "Auto turns it on below this battery."
+msgstr ""
+
+#: src/screens/groups.rs:355
+msgid "Transmit when you talk."
+msgstr ""
+
+#: src/screens/groups.rs:356
+msgid "Higher needs a louder voice: 1 keys easiest."
+msgstr ""
+
+#: src/screens/groups.rs:357
+msgid "Hang time after speech."
+msgstr ""
+
+#: src/screens/groups.rs:361
+msgid "1-12, higher is louder on air (10-12 for quiet mics)."
+msgstr ""
+
+#: src/screens/groups.rs:362
+msgid "A speaker mic's own gain: 1-12, higher is louder."
+msgstr ""
+
+#: src/screens/groups.rs:365
+msgid "Type and send DTMF."
+msgstr ""
+
+#: src/screens/groups.rs:366
+msgid "16 stored sequences."
+msgstr ""
+
+#: src/screens/groups.rs:367
+msgid "Each tone and each gap."
+msgstr ""
+
+#: src/screens/groups.rs:368
+msgid "Hear the digits you send."
+msgstr ""
+
+#: src/screens/groups.rs:369
+msgid "Wait after key-up so a repeater opens."
+msgstr ""
+
+#: src/screens/groups.rs:372
+msgid "For APRS, CW ID, power-on message."
+msgstr ""
+
+#: src/screens/groups.rs:373
+msgid "Send your callsign in CW."
+msgstr ""
+
+#: src/screens/groups.rs:376
+msgid "CTCSS/DCS strength: raise for a deaf repeater."
+msgstr ""
+
+#: src/screens/groups.rs:377
+msgid "Receive, transmit or both."
+msgstr ""
+
+#: src/screens/groups.rs:378
+msgid "55 Hz or a phase shift."
+msgstr ""
+
+#: src/screens/groups.rs:379
+msgid "Transmit beyond the amateur bands."
+msgstr ""
+
+#: src/screens/groups.rs:380
+msgid "Key with no RF out: bench tests."
+msgstr ""
+
+#: src/screens/groups.rs:381
+msgid "300 Hz cut on transmit. Off: more bass (not with a tone)."
+msgstr ""
+
+#: src/screens/groups.rs:382
+msgid "Treble lift on transmit, as FM expects. Off: flatter."
+msgstr ""
+
+#: src/screens/groups.rs:383
+msgid "300 Hz cut on receive. Off: more bass (not with a tone)."
+msgstr ""
+
+#: src/screens/groups.rs:384
+msgid "Treble cut on receive, as FM expects. Off: brighter."
+msgstr ""
+
+#: src/screens/groups.rs:387
+msgid "Lock the keys after a time."
+msgstr ""
+
+#: src/screens/groups.rs:388
+msgid "Each key's code, name and press."
+msgstr ""
+
+#: src/screens/groups.rs:389
+msgid "What holding each digit on home does."
+msgstr ""
+
+#: src/screens/groups.rs:390
+msgid "Slot B transmits on slot B; Off does nothing."
+msgstr ""
+
+#: src/screens/groups.rs:393
+msgid "The Bluetooth link to Ferrite Console."
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/groups.rs:393
+msgctxt "rm08"
+msgid "The Bluetooth module on or off (also 0 3 9 1)."
+msgstr ""
+
+#: src/screens/groups.rs:394
+msgid "Cable and Bluetooth now."
+msgstr ""
+
+#: src/screens/groups.rs:395
+msgid "Auto, link or terminal; KISS is 0 5 8."
+msgstr ""
+
+#: src/screens/groups.rs:398
+msgid "Ask for the PIN at power on, or unlock too."
+msgstr ""
+
+#: src/screens/groups.rs:399
+msgid "Hide VFO and editing."
+msgstr ""
+
+#: src/screens/groups.rs:400
+msgid "Type a new PIN; the old one first."
+msgstr ""
+
+#: src/screens/groups.rs:403
+msgid "The first-boot questions."
+msgstr ""
+
+#: src/screens/groups.rs:404
+msgid "Everything but calibration."
+msgstr ""
+
+#: src/screens/groups.rs:407
+msgid "Thresholds per band."
+msgstr ""
+
+#: src/screens/groups.rs:408
+msgid "The factory calibration, read only."
+msgstr ""
+
+#: src/screens/groups.rs:409
+msgid "Fast only while needed, or always."
+msgstr ""
+
+#: src/screens/groups.rs:515
+msgid "KISS waits. Bluetooth is off: 0 9 2 1."
+msgstr ""
+
+#: src/screens/groups.rs:1787
+msgid "with that number"
+msgstr ""
+
+#: src/screens/hf.rs:620
+msgid "AM below 18 MHz only"
+msgstr ""
+
+#: src/screens/hf.rs:714
+msgid "Knob step: AM 1-10 kHz."
+msgstr ""
+
+#: src/screens/hf.rs:715
+msgid "The receiver's filter."
+msgstr ""
+
+#: src/screens/hf.rs:717
+msgid "The last 10 frequencies. # clears."
+msgstr ""
+
+#: src/screens/home/mod.rs:437
+msgid "APRS, watch on"
+msgstr ""
+
+#: src/screens/home/mod.rs:439
+msgid "# pauses it"
+msgstr ""
+
+#: src/screens/home/mod.rs:760
+msgid "V/M: channel"
+msgstr ""
+
+#: src/ui/rm08/info.rs:82
+msgid "Live: CPU is the share of the last 10 s the MCU was awake; RAM is the statics and the stack's peak since power-on; Clock is the MCU's speed now and its switches."
+msgstr ""
+
+#: src/ui/rm08/info.rs:88
+msgid "A failed check never stops receive. Transmit needs the MCU and calibration checks to pass."
+msgstr ""
+
+#: src/ui/rm08/info.rs:107
+msgid "Read only: Ferrite never writes the factory calibration. A failed check locks transmit on every band."
+msgstr ""
+
+#: src/ui/rm08/info.rs:113
+msgid "Noise open, ceiling, RSSI open, glitch and hysteresis per band come from the calibration. Editing comes later."
+msgstr ""
+
+#: src/ui/rm08/info.rs:119
+msgid "Add it with Ferrite Console, from your stock backup or Radtel's update file. Without it HF mode has AM only."
+msgstr ""
+
+#: src/ui/rm08/info.rs:133
+msgid "Callers connect to your callsign-SSID at 1200 baud to leave and read mail. Settings come with the packet station."
+msgstr ""
+
+#: src/ui/rt950/info.rs:106
+msgid "Import it from your own stock firmware with the flasher (--ssb-from) or Ferrite Console. Without it HF mode has AM only."
+msgstr ""
+
+#: src/ui/rt950xl/info.rs:75
+msgid "CPU: the last 10 s. RAM: the most since power-on. Clock: its speed now, its switches."
+msgstr ""
+
+#: src/screens/link.rs:159
+msgid "Ferrite Console connects by cable or Bluetooth."
+msgstr ""
+
+#: src/screens/map.rs:372
+msgid "not while transmitting"
+msgstr ""
+
+#: src/screens/map.rs:412
+msgid "Slot A or B?"
+msgstr ""
+
+#: src/screens/msgs.rs:174
+msgid "MENU 0 8 6 1"
+msgstr ""
+
+#: src/screens/msgs.rs:177
+msgid "4 messages sending"
+msgstr ""
+
+#: src/screens/msgs.rs:183
+msgid "try again"
+msgstr ""
+
+#: src/screens/msgs.rs:982
+msgid "the comment limit"
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/msgs.rs:982
+msgctxt "rm08"
+msgid "comment limit"
+msgstr ""
+
+#: src/screens/msgs.rs:984
+msgid "the reply limit"
+msgstr ""
+
+#: src/screens/msgs.rs:986
+msgid "the APRS limit"
+msgstr ""
+
+#: src/screens/msgs.rs:1003
+msgid "# to spell it"
+msgstr ""
+
+#: src/screens/msgs.rs:1175
+msgid "no APRS"
+msgstr ""
+
+#: src/screens/msgs.rs:1179
+msgid "add a recipient"
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/msgs.rs:1179
+msgctxt "rm08"
+msgid "add a callsign"
+msgstr ""
+
+#: src/screens/msgs.rs:1179
+msgid "write a message"
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/msgs.rs:1179
+msgctxt "rm08"
+msgid "type a message"
+msgstr ""
+
+#: src/screens/msgs.rs:1358
+msgid "kept"
+msgstr ""
+
+#: src/screens/nav.rs:659
+msgid "channel editor"
+msgstr ""
+
+#: src/screens/opts.rs:112
+msgid "Clears the log's new count"
+msgstr ""
+
+#: src/screens/opts.rs:113
+msgid "All events, unread ones too"
+msgstr ""
+
+#: src/screens/opts.rs:114
+msgid "Pagers, DTMF, popups, weather"
+msgstr ""
+
+#: src/screens/opts.rs:117
+msgid "Recipient, then the text"
+msgstr ""
+
+#: src/screens/opts.rs:118
+msgid "The nine shown on an empty message"
+msgstr ""
+
+#: src/screens/opts.rs:119
+msgid "Saved stations and their names"
+msgstr ""
+
+#: src/screens/opts.rs:120
+msgid "Clears the unread count"
+msgstr ""
+
+#: src/screens/opts.rs:121
+msgid "Inbox and sent, unread too"
+msgstr ""
+
+#: src/screens/opts.rs:122
+msgid "Ringer, path, beacons"
+msgstr ""
+
+#: src/screens/opts.rs:124
+msgid "Tries after the first, until an ack"
+msgstr ""
+
+#: src/screens/opts.rs:127
+msgid "This one only, either way"
+msgstr ""
+
+#: src/screens/opts.rs:128
+msgid "All with this station"
+msgstr ""
+
+#: src/screens/opts.rs:134
+msgid "No more tries; it stays, cancelled"
+msgstr ""
+
+#: src/screens/opts.rs:143
+msgid "As a new message, tried afresh"
+msgstr ""
+
+#: src/screens/opts.rs:153
+msgid "A waypoint at this fix"
+msgstr ""
+
+#: src/screens/opts.rs:154
+msgid "Distance and bearing to each"
+msgstr ""
+
+#: src/screens/opts.rs:155
+msgid "On or off, format, units, time zone"
+msgstr ""
+
+#: src/screens/opts.rs:157
+msgid "Bars, step, speed, trigger, waterfall"
+msgstr ""
+
+#: src/screens/opts.rs:164
+msgid "Inbox, sent and compose"
+msgstr ""
+
+#: src/screens/opts.rs:165
+msgid "Stations heard, newest first"
+msgstr ""
+
+#: src/screens/opts.rs:166
+msgid "Your beacons and who repeated them"
+msgstr ""
+
+#: src/screens/opts.rs:167
+msgid "Sends your position once (needs a callsign)"
+msgstr ""
+
+#: src/screens/opts.rs:168
+msgid "Everything decoded and logged"
+msgstr ""
+
+#: src/screens/opts.rs:169
+msgid "Stations return when heard"
+msgstr ""
+
+#: src/screens/opts.rs:170
+msgid "Beacon, path, symbol, frequency"
+msgstr ""
+
+#: src/screens/opts.rs:172
+msgid "Every packet heard lately, newest first"
+msgstr ""
+
+#: src/screens/opts.rs:173
+msgid "Stations and channels around you"
+msgstr ""
+
+#: src/screens/opts.rs:177
+msgid "Pages heard, newest first"
+msgstr ""
+
+#: src/screens/opts.rs:179
+msgid "Only this capcode; # in it clears"
+msgstr ""
+
+#: src/screens/opts.rs:180
+msgid "Decode, frequency, capcode"
+msgstr ""
+
+#: src/screens/opts.rs:182
+msgid "Hidden channels stay reachable by number"
+msgstr ""
+
+#: src/screens/opts.rs:185
+msgid "A waypoint at a square's centre: FN31pr"
+msgstr ""
+
+#: src/screens/opts.rs:186
+msgid "Off, 50 m to 1 km from the one you go to"
+msgstr ""
+
+#: src/screens/opts.rs:187
+msgid "This waypoint, used when there's no fix"
+msgstr ""
+
+#: src/screens/opts.rs:188
+msgid "Fix, satellites, grid square"
+msgstr ""
+
+#: src/screens/opts.rs:189
+msgid "This one; the rest move up"
+msgstr ""
+
+#: src/screens/opts.rs:192
+msgid "Write this station a message"
+msgstr ""
+
+#: src/screens/opts.rs:193
+msgid "Its callsign and a name; renames a saved one"
+msgstr ""
+
+#: src/screens/opts.rs:194
+msgid "Its last position, named with its callsign"
+msgstr ""
+
+#: src/screens/opts.rs:197
+msgid "Up to 12 characters"
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/opts.rs:197
+msgctxt "rm08"
+msgid "Up to 12 letters"
+msgstr ""
+
+#: src/screens/opts.rs:198
+msgid "Contact goes; messages stay"
+msgstr ""
+
+#: src/screens/opts.rs:199
+msgid "Its page, when it is in the heard list"
+msgstr ""
+
+#: src/screens/opts.rs:468
+msgid "waiting for GPS fix"
+msgstr ""
+
+#: src/screens/opts.rs:470
+msgid "done"
+msgstr ""
+
+#: src/screens/pin.rs:157
+msgid "4 to 6 digits"
+msgstr ""
+
+#: src/screens/pin.rs:164
+msgid "type it again"
+msgstr ""
+
+#: src/screens/posentry.rs:247
+msgid "wait for a lock"
+msgstr ""
+
+#: src/screens/posentry.rs:285
+msgid "none"
+msgstr ""
+
+#: src/screens/posentry.rs:318
+msgid "OK keeps the current GPS fix as the fixed position."
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/posentry.rs:318
+msgctxt "rm08"
+msgid "Push keeps the GPS fix."
+msgstr ""
+
+#: src/screens/posentry.rs:320
+msgid "OK types a grid square: its centre is used. # clears it."
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/posentry.rs:320
+msgctxt "rm08"
+msgid "Push types a grid square."
+msgstr ""
+
+#: src/screens/posentry.rs:322
+msgid "Used when there is no GPS fix (APRS, Nearby). # clears it."
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/posentry.rs:322
+msgctxt "rm08"
+msgid "Used if no GPS fix. # clears"
+msgstr ""
+
+#: src/ui/rm08/quick.rs:156
+msgid "Your broadcast channels: OK plays one."
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/quick.rs:156
+msgctxt "rm08"
+msgid "Your broadcast channels: Push or MENU plays one."
+msgstr ""
+
+#: src/ui/rm08/quick.rs:157
+msgid "Every setting, by group."
+msgstr ""
+
+#: src/screens/samecodes.rs:99
+msgid "six digits, not all 0"
+msgstr ""
+
+#: src/ui/rm08/samecodes.rs:50
+msgid "None set: every warning shows. Six digits each."
+msgstr ""
+
+#: src/ui/rm08/samecodes.rs:52
+msgid "A warning shows when one of its areas is here."
+msgstr ""
+
+#: src/screens/sat.rs:599
+msgid "Both sides, or the 70 cm side only"
+msgstr ""
+
+#: src/screens/sat.rs:600
+msgid "Low to start: a Yagi needs little"
+msgstr ""
+
+#: src/screens/sat.rs:601
+msgid "Half mutes the downlink while you talk"
+msgstr ""
+
+#: src/screens/sat.rs:602
+msgid "Which mode PTT and the page use"
+msgstr ""
+
+#: src/screens/sat.rs:603
+msgid "Downlink fine tune; OK sets it to 0"
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/sat.rs:603
+msgctxt "rm08"
+msgid "Downlink fine tune; Push or MENU sets it to 0"
+msgstr ""
+
+#: src/screens/sat.rs:604
+msgid "Every satellite: passes peaking lower aren't listed"
+msgstr ""
+
+#: src/screens/save.rs:274
+msgid "zone full (256)"
+msgstr ""
+
+#: src/ui/rm08/save.rs:76
+msgid "OK: type the name. It can stay empty."
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/save.rs:76
+msgctxt "rm08"
+msgid "Push or MENU: type the name. It can stay empty."
+msgstr ""
+
+#: src/ui/rm08/save.rs:77
+msgid "OK: type it. The shift follows the band."
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/save.rs:77
+msgctxt "rm08"
+msgid "Push or MENU: type it. Shift follows the band."
+msgstr ""
+
+#: src/ui/rm08/save.rs:78
+msgid "Knob: the next free number."
+msgstr ""
+
+#: src/ui/rm08/save.rs:79
+msgid "Knob: another zone, or none."
+msgstr ""
+
+#: src/ui/rm08/save.rs:80
+msgid "Knob: change it. #: back to the usual one."
+msgstr ""
+
+#: src/ui/rm08/save.rs:81
+msgid "OK saves it."
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/save.rs:81
+msgctxt "rm08"
+msgid "Push or MENU saves it."
+msgstr ""
+
+#: src/screens/scan.rs:260
+msgid "48 per preset"
+msgstr ""
+
+#: src/screens/scan.rs:545
+msgid "OK goes to that channel."
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/scan.rs:545
+msgctxt "rm08"
+msgid "Push or MENU: go there."
+msgstr ""
+
+#: src/screens/scan.rs:545
+msgid "OK tunes the VFO there; hold 9 saves it."
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/scan.rs:545
+msgctxt "rm08"
+msgid "Push: VFO; hold 9 saves it."
+msgstr ""
+
+#: src/screens/scan.rs:562
+msgid "* skips it once"
+msgstr ""
+
+#: src/screens/scan.rs:607
+msgid "for this scan"
+msgstr ""
+
+#: src/screens/scanlists.rs:50
+msgid "Knob 100 kHz, left and right 1 MHz"
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/scanlists.rs:50
+msgctxt "rm08"
+msgid "Knob 100 kHz, BAND 1 MHz up"
+msgstr ""
+
+#: src/screens/scanlists.rs:52
+msgid "The scan's step through the range"
+msgstr ""
+
+#: src/screens/scanlists.rs:53
+msgid "FM wide, NFM narrow or AM (VFO-20)"
+msgstr ""
+
+#: src/screens/scanlists.rs:54
+msgid "Global follows MENU 0 1 2; or this range's own"
+msgstr ""
+
+#: src/screens/scanlists.rs:55
+msgid "Never stopped on (up to 48); * on a hit adds"
+msgstr ""
+
+#: src/ui/rm08/scanlists.rs:88
+msgid "Crosses 64 MHz: a scan of it is refused (SCAN-14)"
+msgstr ""
+
+#: src/ui/rm08/scanlists.rs:90
+msgid "Spans more than one band"
+msgstr ""
+
+#: src/screens/scope.rs:404
+msgid "SIDE1 at the marker"
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/scope.rs:404
+msgctxt "rm08"
+msgid "P1 at the marker"
+msgstr ""
+
+#: src/screens/setup.rs:45
+msgid "A few questions, one per page. Each has a default, so OK on every page gives a working radio. OK goes on, BACK goes back, # skips the rest (where you type, # changes the letters)."
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/setup.rs:45
+msgctxt "rm08"
+msgid "A few questions, one per page. Each has a default, so Push or MENU on every page gives a working radio. Push or MENU goes on, EXIT goes back, # skips the rest (where you type, # changes the letters)."
+msgstr ""
+
+#: src/screens/setup.rs:50
+msgid "For APRS, CW ID and the power-on message. May be left empty (MENU 0 8 6 1)."
+msgstr ""
+
+#: src/screens/setup.rs:53
+msgid "Where you may transmit, and defaults like weather alerts."
+msgstr ""
+
+#: src/screens/setup.rs:56
+msgid "Optional. Boot screen (MENU 0 7 3 3) can show it; later, edit it in Ferrite Console."
+msgstr ""
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/setup.rs:56
+msgctxt "xl"
+msgid "Optional: the boot screen can show it (MENU 0 7 3 3); edit in Ferrite Console."
+msgstr ""
+
+#: src/screens/setup.rs:59
+msgid "Time zone, clock and units. The GPS sets the time once it has a fix."
+msgstr ""
+
+#: src/screens/setup.rs:60
+msgid "What home shows, and the colours."
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/setup.rs:60
+msgctxt "rm08"
+msgid "Home's layout and colours."
+msgstr ""
+
+#: src/screens/setup.rs:63
+msgid "The receivers sleep between checks: deeper lasts longer, but hears a call later."
+msgstr ""
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/setup.rs:63
+msgctxt "xl"
+msgid "The receivers sleep: deeper lasts longer, hears later."
+msgstr ""
+
+#: src/screens/setup.rs:84
+msgid "Receivers always on: hears everything, shortest battery life."
+msgstr ""
+
+#: src/screens/setup.rs:85
+msgid "On 300 ms, off 500 ms: a signal can be heard up to 0.5 s late."
+msgstr ""
+
+#: src/screens/setup.rs:86
+msgid "On 180 ms, off 700 ms: a signal can be heard up to 0.7 s late."
+msgstr ""
+
+#: src/screens/setup.rs:87
+msgid "On 180 ms, off 800 ms: a signal can be heard up to 0.8 s late."
+msgstr ""
+
+#: src/screens/setup.rs:419
+msgid "No callsign: automatic transmissions stay off. "
+msgstr ""
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/setup.rs:419
+msgctxt "xl"
+msgid "No callsign: no automatic TX. "
+msgstr ""
+
+#: src/screens/setup.rs:421
+msgid "Add channels with hold 9 on a VFO, or load them with Ferrite Console. Run setup again: MENU 0 9 7 1."
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/setup.rs:421
+msgctxt "rm08"
+msgid "Add channels: hold 9 on a VFO, or Ferrite Console."
+msgstr ""
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/screens/setup.rs:421
+msgctxt "xl"
+msgid "Add channels: hold 9 on a VFO, or Ferrite Console. Setup again: MENU 0 9 7 1."
+msgstr ""
+
+#: src/ui/rm08/setup.rs:104
+msgid "On: transmit outside the amateur bands too. Warns first."
+msgstr ""
+
+#: src/ui/rm08/smartbeacon.rs:39
+msgid "Slow rate under the slow speed, fast rate from the fast speed; a turn beacons sooner."
+msgstr ""
+
+#: src/ui/rm08/smartbeacon.rs:41
+msgid "Used when the beacon mode is Smart."
+msgstr ""
+
+#: src/screens/text.rs:402
+msgid "up to 2097151"
+msgstr ""
+
+#: src/screens/text.rs:409
+msgid "like 202610081430"
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/text.rs:409
+msgctxt "rm08"
+msgid "as 202610081430"
+msgstr ""
+
+#: src/screens/text.rs:414
+msgid "set"
+msgstr ""
+
+#: src/screens/text.rs:423
+msgid "like WIDE1-1,WIDE2-1"
+msgstr ""
+
+#: src/screens/text.rs:430
+msgid "like FN31 or FN31PR"
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/text.rs:430
+msgctxt "rm08"
+msgid "like FN31PR"
+msgstr ""
+
+#: src/screens/text.rs:440
+msgid "no room"
+msgstr ""
+
+#: src/ui/rm08/text.rs:53
+msgid "Year, month, day, hour, minute: 202610081430. Local time."
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/text.rs:53
+msgctxt "rm08"
+msgid "Local year, month, day, hour, minute: 202610081430."
+msgstr ""
+
+#: src/ui/rm08/text.rs:55
+msgid "The capcode's digits. Empty keeps every capcode."
+msgstr ""
+
+#: src/ui/rm08/text.rs:57
+msgid "* alone: everyone. VE7*: every call starting VE7. Else one callsign-SSID."
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/text.rs:57
+msgctxt "rm08"
+msgid "* is everyone; VE7* every VE7 call; or one callsign-SSID."
+msgstr ""
+
+#: src/ui/rm08/text.rs:59
+msgid "Like WIDE1-1,WIDE2-1: up to 2 entries, * between."
+msgstr ""
+
+#: src/ui/rm08/text.rs:61
+msgid "Tap a key again for its next letter. Capitals only."
+msgstr ""
+
+#: src/ui/rm08/text.rs:63
+msgid "Tap a key again for its next letter; # changes case, * is a space."
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/text.rs:63
+msgctxt "rm08"
+msgid "Tap again for the next letter; # changes case, * is a space."
+msgstr ""
+
+#: src/ui/rm08/tones.rs:79
+msgid "Below: end tone and tail."
+msgstr ""
+
+#: src/ui/rm08/tones.rs:79
+msgid "RX and TX are set apart."
+msgstr ""
+
+#: src/ui/rm08/tones.rs:150
+msgid "This channel's end tone and tail removal."
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/ui/rm08/tones.rs:150
+msgctxt "rm08"
+msgid "Its end tone and tail."
+msgstr ""
+
+#. Ferrite XL's shorter wording (16 px text)
+#: src/ui/rm08/tones.rs:150
+msgctxt "xl"
+msgid "This channel's end tone and tail."
+msgstr ""
+
+#: src/ui/rt950/tones.rs:72
+msgid "RX and TX apart; further down, end tone and tail."
+msgstr ""
+
+#: src/ui/rt950/tones.rs:72
+msgid "RX and TX are set apart: any cross mode is a pair."
+msgstr ""
+
+#: src/screens/transmit.rs:630
+msgid "Region isn't set. To set it:"
+msgstr ""
+
+#: src/screens/transmit.rs:632
+msgid "To allow any band the radio is calibrated for:"
+msgstr ""
+
+#: src/screens/transmit.rs:634
+msgid "{} MHz is outside the {} band in {} ({}-{})."
+msgstr ""
+
+#: src/screens/transmit.rs:636
+msgid "{} MHz is outside every band the radio is calibrated for."
+msgstr ""
+
+#: src/screens/transmit.rs:636
+msgid "The calibration, read only:"
+msgstr ""
+
+#: src/screens/transmit.rs:637
+msgid "This channel is receive only."
+msgstr ""
+
+#: src/screens/transmit.rs:640
+msgid "Busy lockout: the channel is in use."
+msgstr ""
+
+#: src/screens/transmit.rs:641
+msgid "The battery is below the transmit cut-off."
+msgstr ""
+
+#: src/screens/transmit.rs:641
+msgid "Charge it or fit a fresh one. Its level:"
+msgstr ""
+
+#: src/screens/transmit.rs:647
+msgid "Transmit is locked: the MCU isn't the one this radio has."
+msgstr ""
+
+#: src/screens/transmit.rs:647
+msgid "The check:"
+msgstr ""
+
+#: src/screens/transmit.rs:648
+msgid "Transmit is locked: the calibration is blank."
+msgstr ""
+
+#: src/screens/transmit.rs:652
+msgid "Transmit is locked on this band: its calibration failed a check ({})."
+msgstr ""
+
+#: src/screens/transmit.rs:652
+msgid "The other bands transmit. The check:"
+msgstr ""
+
+#: src/screens/transmit.rs:657
+msgid "Transmit is locked: a calibration value failed its check ({})."
+msgstr ""
+
+#: src/screens/transmit.rs:660
+msgid "Transmit is locked: the calibration couldn't be checked (the store isn't ready)."
+msgstr ""
+
+#: src/screens/transmit.rs:660
+msgid "Turn the radio off and on. The check:"
+msgstr ""
+
+#: src/screens/transmit.rs:663
+msgid "Transmit is locked: the calibration changed since Ferrite first read it."
+msgstr ""
+
+#: src/screens/transmit.rs:663
+msgid "OK on About uses it as it is, if it checks out:"
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/transmit.rs:663
+msgctxt "rm08"
+msgid "Push or MENU on About uses it if it checks out:"
+msgstr ""
+
+#: src/screens/transmit.rs:665
+msgid "Transmit is locked: a calibration or hardware check failed."
+msgstr ""
+
+#: src/screens/transmit.rs:665
+msgid "Which check failed:"
+msgstr ""
+
+#: src/screens/transmit.rs:668
+msgid "Another transmission is in progress."
+msgstr ""
+
+#: src/screens/transmit.rs:669
+msgid "Automatic transmit needs a callsign."
+msgstr ""
+
+#: src/screens/transmit.rs:669
+msgid "OK sets it, on its own page:"
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/transmit.rs:669
+msgctxt "rm08"
+msgid "Push or MENU sets it, on its own page:"
+msgstr ""
+
+#: src/screens/transmit.rs:670
+msgid "This build of Ferrite has no transmit code."
+msgstr ""
+
+#: src/screens/transmit.rs:670
+msgid "Flash a transmit build. The version:"
+msgstr ""
+
+#: src/screens/transmit.rs:671
+msgid "Receive only here: below 18 MHz, USB, LSB and CW are on the SI4732."
+msgstr ""
+
+#: src/screens/transmit.rs:672
+msgid "The crossband repeater is running. Any key on its screen stops it."
+msgstr ""
+
+#: src/screens/transmit.rs:674
+msgid "Split TX needs the HF relay: not allowed with this RX frequency."
+msgstr ""
+
+#: src/screens/transmit.rs:674
+msgid "Keep RX and TX on the same side of 64 MHz."
+msgstr ""
+
+#: src/screens/transmit.rs:676
+msgid "AM is receive only: the radio has no AM modulator."
+msgstr ""
+
+#: src/screens/transmit.rs:677
+msgid "WFM is broadcast FM, receive only. For 25 kHz two-way FM pick FM, for 12.5 kHz NFM."
+msgstr ""
+
+#: src/screens/transmit.rs:678
+msgid "An emergency frequency: only a person pressing PTT twice transmits here."
+msgstr ""
+
+#: src/screens/transmit.rs:679
+msgid "The timeout ended the last transmission. Release PTT, then press it again."
+msgstr ""
+
+#: src/screens/transmit.rs:680
+msgid "The broadcast receiver was still playing at key-up. Release PTT, then press it again. (TX-24)"
+msgstr ""
+
+#: src/screens/transmit.rs:681
+msgid "Console is connected over the cable: PTT is off until it disconnects. (TX-52)"
+msgstr ""
+
+#: src/screens/transmit.rs:682
+msgid "PTT was held at power-on. Release every PTT, then press it again. (SAFE-14)"
+msgstr ""
+
+#: src/screens/transmit.rs:683
+msgid "The transmitter is cooling after a long time keyed."
+msgstr ""
+
+#: src/screens/transmit.rs:683
+msgid "It transmits again in a few minutes. (TX-31)"
+msgstr ""
+
+#: src/screens/zones.rs:626
+msgid "In the set \"zones in scan all\" scans"
+msgstr ""
+
+#: src/screens/zones.rs:627
+msgid "Home's left and right stop on it (CHAN-11)"
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/zones.rs:627
+msgctxt "rm08"
+msgid "Home's BAND key stops on it"
+msgstr ""
+
+#: src/screens/zones.rs:628
+msgid "Nearest channel first, with a GPS fix"
+msgstr ""
+
+#: src/screens/zones.rs:629
+msgid "After a hit; the radio's rule unless set"
+msgstr ""
+
+#: src/screens/zones.rs:630
+msgid "Wait before resuming"
+msgstr ""
+
+#: src/screens/zones.rs:631
+msgid "Checked during scans (SCAN-12)"
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/screens/zones.rs:631
+msgctxt "rm08"
+msgid "Checked during scans"
+msgstr ""
+
+#: src/screens/zones.rs:925
+msgid "in this zone"
+msgstr ""
+
+#: src/screens/zones.rs:927
+msgid "<18 MHz or hidden"
+msgstr ""
+
+#: src/slot.rs:501
+msgid "Audio opens above this level. Home: SIDE1 + knob."
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/slot.rs:501
+msgctxt "rm08"
+msgid "Audio opens above this level. Home: P1 + knob."
+msgstr ""
+
+#: src/slot.rs:502
+msgid "Transmit power on this slot. Home: hold 2."
+msgstr ""
+
+#: src/slot.rs:503
+msgid "The tone that opens squelch. Off: any carrier."
+msgstr ""
+
+#: src/slot.rs:504
+msgid "CTCSS or DCS sent with TX. OK: RX and TX apart."
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/slot.rs:504
+msgctxt "rm08"
+msgid "CTCSS/DCS with TX. Push or MENU: RX, TX apart."
+msgstr ""
+
+#: src/slot.rs:505
+msgid "Simplex, + or -, or Split: a TX freq. Hold 7."
+msgstr ""
+
+#: src/slot.rs:506
+msgid "How far a VFO tunes. Home: hold 6."
+msgstr ""
+
+#: src/slot.rs:507
+msgid "Listen on two or three slots. Home: hold 4."
+msgstr ""
+
+#: src/slot.rs:508
+msgid "Save this VFO as a channel. Home: hold 9."
+msgstr ""
+
+#: src/slot.rs:509
+msgid "Edit this channel: name, zone, number, flags."
+msgstr ""
+
+#: src/slot.rs:510
+msgid "Receiver sleep: deeper saves more, hears later."
+msgstr ""
+
+#: src/slot.rs:511
+msgid "Everything else, in nine groups."
+msgstr ""
+
+#: src/slot.rs:512
+msgid "FM, NFM, AM, NAM (8.33 kHz). WFM: broadcast RX."
+msgstr ""
+
+#: src/slot.rs:513
+msgid "Refuse transmit while the channel is busy."
+msgstr ""
+
+#: src/slot.rs:514
+msgid "Listen on the repeater's input. Hold *, PTT A."
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/slot.rs:514
+msgctxt "rm08"
+msgid "Listen on the repeater's input. Hold *, then PTT."
+msgstr ""
+
+#: src/term/cmd.rs:374
+msgid "{}: on or off"
+msgstr ""
+
+#: src/term/cmd.rs:390
+msgid "{}: letters, digits and punctuation only"
+msgstr ""
+
+#: src/term/cmd.rs:393
+msgid "{}: {} characters at most"
+msgstr ""
+
+#: src/term/cmd.rs:425
+msgid "{}: a number from 1 to {}"
+msgstr ""
+
+#: src/term/cmd.rs:433
+msgid "{}: MHz from 0.15 to 1300, e.g. 146.52"
+msgstr ""
+
+#: src/term/cmd.rs:488
+msgid "{}: lat,lon in degrees (45.42,-75.69), a grid square, or none"
+msgstr ""
+
+#: src/term/cmd.rs:543
+msgid "{}: off, a CTCSS tone (100.0) or a DCS code (D023N, D023I)"
+msgstr ""
+
+#: src/term/cmd.rs:565
+msgid "{}: {}.{} Hz is outside 60.0 to 260.0 Hz"
+msgstr ""
+
+#: src/term/cmd.rs:574
+msgid "{}{}"
+msgstr ""
+
+#: src/term/cmd.rs:577
+msgid "{}: {} takes {}"
+msgstr ""
+
+#: src/term/cmd.rs:626
+msgid "offset: simplex, or MHz with a sign, e.g. +5 or -0.6"
+msgstr ""
+
+#: src/term/cmd.rs:638
+msgid "step: one of the radio's steps, e.g. 12.5kHz or 25kHz"
+msgstr ""
+
+#: src/term/cmd.rs:731
+msgid "{}: no such field; help lists them"
+msgstr ""
+
+#: src/term/cmd.rs:753
+msgid "reverse: on or off"
+msgstr ""
+
+#: src/term/cmd.rs:771
+msgid "{}: needs a value, e.g. {}=..."
+msgstr ""
+
+#: src/term/cmd.rs:813
+msgid "zone: zone {} doesn't exist; the radio has {}"
+msgstr ""
+
+#: src/term/cmd.rs:822
+msgid "squelch: global, or 0 to 9"
+msgstr ""
+
+#: src/term/cmd.rs:888
+msgid "ch {}: no such channel"
+msgstr ""
+
+#: src/term/cmd.rs:890
+msgid "Channel {} is open in the radio's editor"
+msgstr ""
+
+#: src/term/cmd.rs:902
+msgid "ch: a name in quotes goes right after the number"
+msgstr ""
+
+#: src/term/cmd.rs:929
+msgid "pos: latitude,longitude, a grid square, or none"
+msgstr ""
+
+#: src/term/cmd.rs:932
+msgid "ch: one field at a time"
+msgstr ""
+
+#: src/term/cmd.rs:968
+msgid "resume: radio, 1s to 10s, carrier or stop"
+msgstr ""
+
+#: src/term/cmd.rs:975
+msgid "{}: radio, or 1s to {}s"
+msgstr ""
+
+#: src/term/cmd.rs:1011
+msgid "{}: one name per {}"
+msgstr ""
+
+#: src/term/cmd.rs:1013
+msgid "{}: fields are key=value, e.g. {}"
+msgstr ""
+
+#: src/term/cmd.rs:1022
+msgid "{} {}: {}s are made in order; the radio has {}, so the next is {} {}"
+msgstr ""
+
+#: src/term/cmd.rs:1033
+msgid "{} {}: the radio is full or busy; try again"
+msgstr ""
+
+#: src/term/cmd.rs:1045
+msgid "zone {}: its name in quotes, e.g. zone {} \"Repeaters\""
+msgstr ""
+
+#: src/term/cmd.rs:1051
+msgid "zone: no field {}; they are scan, shown, distance, resume, dwell, pri1, pri2"
+msgstr ""
+
+#: src/term/cmd.rs:1084
+msgid "preset: its name in quotes, then start and end in MHz"
+msgstr ""
+
+#: src/term/cmd.rs:1089
+msgid "preset: the end must be above the start"
+msgstr ""
+
+#: src/term/cmd.rs:1109
+msgid "preset: no field {}; they are step, mode, bw, resume"
+msgstr ""
+
+#: src/term/cmd.rs:1138
+msgid "quick: APRS can't carry {}"
+msgstr ""
+
+#: src/term/cmd.rs:1236
+msgid "Dry TX goes off only on the radio"
+msgstr ""
+
+#: src/term/cmd.rs:1247
+msgid "Line commands: not in this build."
+msgstr ""
+
+#: src/term/cmd.rs:1265
+msgid "{} changes only on the radio"
+msgstr ""
+
+#: src/term/cmd.rs:1269
+msgid "{} is open on the radio's menu"
+msgstr ""
+
+#: src/term/cmd.rs:1272
+msgid "{}: {}"
+msgstr ""
+
+#: src/term/cmd.rs:1294
+msgid "{} can't be set yet"
+msgstr ""
+
+#: src/term/cmd.rs:1298
+msgid "set needs a value, e.g. set 0 7 1 Dark"
+msgstr ""
+
+#: src/term/cmd.rs:1311
+msgid "{}: a capcode up to 2097151, or None"
+msgstr ""
+
+#: src/term/cmd.rs:1319
+msgid "{}: up to 40 characters (no #), or None"
+msgstr ""
+
+#: src/term/cmd.rs:1326
+msgid "{}: a frequency in MHz, e.g. 145.495"
+msgstr ""
+
+#: src/term/cmd.rs:1341
+msgid "{}: one or two entries like WIDE1-1,WIDE2-1 (16 characters at most), or None"
+msgstr ""
+
+#: src/term/cmd.rs:1364
+msgid "{}: no picture stored, {}"
+msgstr ""
+
+#: src/term/cmd.rs:1374
+msgid "{}: not changed"
+msgstr ""
+
+#: src/term/cmd.rs:1481
+msgid "{}: not a setting changed from here"
+msgstr ""
+
+#: src/term/cmd.rs:1567
+msgid "sat add can't be in a load"
+msgstr ""
+
+#: src/term/cmd.rs:1570
+msgid "sat del N: N as sat lists it, 1-32"
+msgstr ""
+
+#: src/term/cmd.rs:1572
+msgid "No satellite at {}"
+msgstr ""
+
+#: src/term/cmd.rs:1576
+msgid "busy: try again"
+msgstr ""
+
+#: src/term/cmd.rs:1643
+msgid "not a TLE: catalogue number"
+msgstr ""
+
+#: src/term/cmd.rs:1643
+msgid "not a TLE: line 1"
+msgstr ""
+
+#: src/term/cmd.rs:1646
+msgid "not a TLE: line 1, then line 2"
+msgstr ""
+
+#: src/term/cmd.rs:1651
+msgid "not OMM CSV: CelesTrak's columns, NAME,ID,EPOCH,..."
+msgstr ""
+
+#: src/term/cmd.rs:1662
+msgid "32 satellites held: sat del N first"
+msgstr ""
+
+#: src/term/cmd.rs:1677
+msgid "elements out of range"
+msgstr ""
+
+#: src/term/cmd.rs:1680
+msgid "busy: paste it again"
+msgstr ""
+
+#: src/term/cmd.rs:1836
+msgid "{} can't be in a load"
+msgstr ""
+
+#: src/term/cmd.rs:1842
+msgid "{}: not in this build: a bench-extra build has it"
+msgstr ""
+
+#: src/term/cmd.rs:1843
+msgid "{}: no such command; help lists them"
+msgstr ""
+
+#: src/term/cmd.rs:1922
+msgid "home: channel {} doesn't exist"
+msgstr ""
+
+#: src/term/cmd.rs:1941
+msgid "This deletes all {} channels. To go ahead, type: clear channels {}"
+msgstr ""
+
+#: src/term/cmd.rs:1952
+msgid "{}: no such key; ui keys lists them"
+msgstr ""
+
+#: src/term/cmd.rs:1964
+msgid "key: {}"
+msgstr ""
+
+#: src/term/cmd.rs:1981
+msgid "knob: {}"
+msgstr ""
+
+#: src/term/cmd.rs:2023
+msgid "xb start: already running; xb stop stops it"
+msgstr ""
+
+#: src/term/cmd.rs:2026
+msgid "xb start: transmitting: send it after the unkey"
+msgstr ""
+
+#: src/term/cmd.rs:2029
+msgid "xb start: not now: the radio shows {}"
+msgstr ""
+
+#: src/term/cmd.rs:2032
+msgid "xb start: channel-only mode (PIN-5): no repeater"
+msgstr ""
+
+#: src/term/cmd.rs:2040
+msgid "xb start: can't start: {}"
+msgstr ""
+
+#: src/term/cmd.rs:2045
+msgid "xb stop: the repeater isn't running"
+msgstr ""
+
+#: src/term/cmd.rs:2050
+msgid "xb, xb start or xb stop: the crossband repeater"
+msgstr ""
+
+#: src/term/cmd.rs:2115
+msgid "{}: not in this build: a bench build has it"
+msgstr ""
+
+#: src/term/cmd.rs:2178
+msgid "refused: {}"
+msgstr ""
+
+#: src/term/cmd.rs:2704
+msgid "gps {}: not in this build: a bench build has it"
+msgstr ""
+
+#: src/term/cmd.rs:2705
+msgid "gps alone: query, nmea and standby need a bench build"
+msgstr ""
+
+#: src/term/cmd.rs:2861
+msgid "reply: 1 to 16 bytes"
+msgstr ""
+
+#: src/term/cmd.rs:2865
+msgid "si: at most 8 command bytes"
+msgstr ""
+
+#: src/term/cmd.rs:3171
+msgid "{}: not a slot word; {}"
+msgstr ""
+
+#: src/term/cmd.rs:3175
+msgid "slot {}: {}"
+msgstr ""
+
+#: src/term/cmd.rs:309
+msgid "a name has no closing quote"
+msgstr ""
+
+#: src/term/cmd.rs:573
+msgid ": off, 100.0, D023N, or a mode and value (ctcss 100.0, dcs-n 023, dcs-i 023)"
+msgstr ""
+
+#: src/term/cmd.rs:853
+msgid "zone: full (256 channels at most)"
+msgstr ""
+
+#: src/term/cmd.rs:886
+msgid "ch: which channel, e.g. ch 12"
+msgstr ""
+
+#: src/term/cmd.rs:897
+msgid "ch: the RX MHz after the name"
+msgstr ""
+
+#: src/term/cmd.rs:1041
+msgid "zone: which zone, e.g. zone 2 \"Repeaters\""
+msgstr ""
+
+#: src/term/cmd.rs:1082
+msgid "preset: which one, e.g. preset 1 \"2 m\" 144 148"
+msgstr ""
+
+#: src/term/cmd.rs:1086
+msgid "preset: the start in MHz after the name"
+msgstr ""
+
+#: src/term/cmd.rs:1087
+msgid "preset: the end in MHz after the start"
+msgstr ""
+
+#: src/term/cmd.rs:1119
+msgid "quick 3 \"On my way\", quick 3 factory, or quick 3 to show it"
+msgstr ""
+
+#: src/term/cmd.rs:1154
+msgid "a menu number from MENU, e.g. 0 7 1 (Theme)"
+msgstr ""
+
+#: src/term/cmd.rs:1478
+msgid "choices: a menu number alone, e.g. choices 0 7 1"
+msgstr ""
+
+#: src/term/cmd.rs:1564
+msgid "sat lists them; sat add pastes a TLE or OMM CSV; sat del N deletes one"
+msgstr ""
+
+#: src/term/cmd.rs:1831
+msgid "a command first; help lists them"
+msgstr ""
+
+#: src/term/cmd.rs:1860
+msgid "ui, ui keys, ui status or ui radio"
+msgstr ""
+
+#: src/term/cmd.rs:1915
+msgid "home: a channel number, or none"
+msgstr ""
+
+#: src/term/cmd.rs:1930
+msgid "clear channels N: deletes every channel"
+msgstr ""
+
+#: src/term/cmd.rs:1940
+msgid "There are no channels to delete"
+msgstr ""
+
+#: src/term/cmd.rs:1950
+msgid "key NAME [long|down|up]: ui keys lists the names"
+msgstr ""
+
+#: src/term/cmd.rs:1970
+msgid "knob +N or -N: 1 to 20 steps, + clockwise"
+msgstr ""
+
+#: src/term/cmd.rs:2075
+msgid "acars, acars feed [N] (the first N sample frames), acars clear, acars tune FREQ|off"
+msgstr ""
+
+#: src/term/cmd.rs:2076
+msgid "acars: no ACARS list here"
+msgstr ""
+
+#: src/term/cmd.rs:2135
+msgid "mem32 ADDR [WORDS]: hex address, word-aligned; up to 256 words"
+msgstr ""
+
+#: src/term/cmd.rs:2135
+msgid "mem ADDR [LEN]: hex address, up to 1024 bytes"
+msgstr ""
+
+#: src/term/cmd.rs:2154
+msgid "bk CHIP REG [VALUE] (hex; 0 VHF, 1 UHF/HF), bk CHIP dump, bk settle|save|turns|spi|rxaf|rxif|hold"
+msgstr ""
+
+#: src/term/cmd.rs:2192
+msgid "bk rxaf [HEX|off]: REG_2B 10:8 after FM tunes (400 HPF, 200 LPF, 100 de-emph off); 9xxx: route 9"
+msgstr ""
+
+#: src/term/cmd.rs:2210
+msgid "bk rxif [HEX|off]: REG_43 after FM tunes (14:12 IF width, 11:9 weak, 5:4 BW; 5A20: 25 kHz data)"
+msgstr ""
+
+#: src/term/cmd.rs:2228
+msgid "bk swap [A|B|C|off]: the slot on the other band's chip, a bench test"
+msgstr ""
+
+#: src/term/cmd.rs:2246
+msgid "bk hold [REG VALUE|off]: hex register (not 00) and value, both chips after FM tunes; up to four"
+msgstr ""
+
+#: src/term/cmd.rs:2274
+msgid "pin pa15|pc12|pc9|pb8|pe1|pe4 0|1|u|d (u, d: an input with a pull), until the next path step"
+msgstr ""
+
+#: src/term/cmd.rs:2296
+msgid "dac HZ [LEVEL] (HZ 100-5000, LEVEL 1-11), or dac off"
+msgstr ""
+
+#: src/term/cmd.rs:2323
+msgid "synthfsk cal MS SHIFT DEV, or synthfsk MS SUB SHIFT DEV G0 G1 G2 G3: while keyed, Dry TX only"
+msgstr ""
+
+#: src/term/cmd.rs:2356
+msgid "meter [on|off]: receive audio levels, 50 Hz-12.5 kHz from ADC1 at 48 kHz, loudest 100 ms"
+msgstr ""
+
+#: src/term/cmd.rs:2378
+msgid "fsk [off], fsk rx|tx SPEED [N] [nocrc] [sync=HEX pre=N ptype=N inv scr base=fsk|ffsk]: SPEED 300-9600, ffsk1800, ffsk2400 or acars; tx N 1-999"
+msgstr ""
+
+#: src/term/cmd.rs:2425
+msgid "txtest 4fsk|sweep|afsk[-bk]|fsk|gmsk B|g3ruh|suite|off [voice|flat|data] [bypass] [eq|eq8] [%]"
+msgstr ""
+
+#: src/term/cmd.rs:2482
+msgid "bk save [lp|normal|ON_MS OFF_MS [HOLD_S [RECENT_S]]]: on/off 10-5000 ms, hold/recent 0-3600 s"
+msgstr ""
+
+#: src/term/cmd.rs:2526
+msgid "lcd [idle|partial|sleep on|off] [fps 0-20] [bl|keys 0-100|normal] [hz 2000-60000|normal] [dither 0-50|normal] [paint old|new] [bus] [reset]"
+msgstr ""
+
+#: src/term/cmd.rs:2590
+msgid "bk turns [reset]: each slot's turns on a chip and their ms"
+msgstr ""
+
+#: src/term/cmd.rs:2619
+msgid "bk spi [HALF [READS]] | bk spi use RD WR: the BK4829 bus's half SCK period, 1-5 us in tenths (2.5; 5 is stock's): a test of READS rounds, or the read and write speeds set"
+msgstr ""
+
+#: src/term/cmd.rs:2650
+msgid "bk settle [WAKE [SLEEP]]: ms, 0 to 20 (0 is stock's, no wait); bk settle alone shows them"
+msgstr ""
+
+#: src/term/cmd.rs:2670
+msgid "rx both, rx one, or rx to ask: both band receive selects held on (a bench test)"
+msgstr ""
+
+#: src/term/cmd.rs:2687
+msgid "crash fault or crash hang: the radio restarts (a bench test of SAFE-8.1)"
+msgstr ""
+
+#: src/term/cmd.rs:2715
+msgid "gps, gps query [0|1|2|4|6] (CAS06), gps nmea off|on (CAS03), gps standby N [quiet] (1-65535 s)"
+msgstr ""
+
+#: src/term/cmd.rs:2798
+msgid "bt AT, bt AT+HELP or bt AT+WORD? (queries only); bt stat; bt baud 9600; bt pace 20 50"
+msgstr ""
+
+#: src/term/cmd.rs:2841
+msgid "si BYTES... [reply N], si prop P [V]: hex; the reply starts with the status byte"
+msgstr ""
+
+#: src/term/cmd.rs:3044
+msgid "Commands: type : then one of these, and Enter. A dump is made of the same lines."
+msgstr ""
+
+#: src/term/cmd.rs:3046
+msgid "  set 0 7 1 Dark         a setting, by its number in the radio's menu"
+msgstr ""
+
+#: src/term/cmd.rs:3047
+msgid "  get 0 7 1   get        one setting; every setting not at its default"
+msgstr ""
+
+#: src/term/cmd.rs:3048
+msgid "  choices 0 7 1          what a setting can be, one value a line; changes nothing"
+msgstr ""
+
+#: src/term/cmd.rs:3049
+msgid "  ch 12                  channel 12, as its ch line"
+msgstr ""
+
+#: src/term/cmd.rs:3050
+msgid "  slot, slot A           the slots now; slot A 146.52 nfm high tone 100.0, slot A vfo,"
+msgstr ""
+
+#: src/term/cmd.rs:3051
+msgid "                         slot B active, slot A offset off|-0.6, slot A split 446.0:"
+msgstr ""
+
+#: src/term/cmd.rs:3052
+msgid "                         as the keys would (a channel slot: add vfo)"
+msgstr ""
+
+#: src/term/cmd.rs:3053
+msgid "                         slot A sql 4, slot A step 12.5kHz: its squelch, its VFO's step"
+msgstr ""
+
+#: src/term/cmd.rs:3054
+msgid "  ch 12 power high       one field: name rx offset tx mode bw tone rxtone txtone"
+msgstr ""
+
+#: src/term/cmd.rs:3055
+msgid "                         power zone step squelch busy reverse skip aprs rxonly hidden priority"
+msgstr ""
+
+#: src/term/cmd.rs:3056
+msgid "  ch 12 \"Name\" 146.52 offset=+0.6 tone=100.0 ...   a whole channel"
+msgstr ""
+
+#: src/term/cmd.rs:3057
+msgid "  ch 12 delete           delete channel 12"
+msgstr ""
+
+#: src/term/cmd.rs:3058
+msgid "  zone 2 \"Repeaters\"     a zone (made in order); fields scan shown resume ..."
+msgstr ""
+
+#: src/term/cmd.rs:3059
+msgid "  preset 1 \"2 m\" 144 148 a range preset; fields step mode bw"
+msgstr ""
+
+#: src/term/cmd.rs:3060
+msgid "  home 12   home none    the home channel"
+msgstr ""
+
+#: src/term/cmd.rs:3061
+msgid "  quick 3 \"On my way\"   quick message 3; quick 3 shows it, quick 3 factory resets it"
+msgstr ""
+
+#: src/term/cmd.rs:3062
+msgid "  dump                   everything, as these lines; save it with your terminal's log"
+msgstr ""
+
+#: src/term/cmd.rs:3063
+msgid "  load                   read a dump back: send the file, it ends at the line end"
+msgstr ""
+
+#: src/term/cmd.rs:3064
+msgid "  sat                    the satellites; sat add pastes a TLE or OMM CSV, sat del N"
+msgstr ""
+
+#: src/term/cmd.rs:3065
+msgid "  clear channels N       delete every channel (N: how many there are)"
+msgstr ""
+
+#: src/term/cmd.rs:3066
+msgid "  gps                    the GPS module's last GGA sentence, its age and heights"
+msgstr ""
+
+#: src/term/cmd.rs:3067
+msgid "  xb   xb start  xb stop the crossband repeater: its state; start it as its # does; stop it"
+msgstr ""
+
+#: src/term/cmd.rs:3073
+msgid "Bench builds only (bring-up, tx-bench; hex addresses, registers and values; Esc stops):"
+msgstr ""
+
+#: src/term/cmd.rs:3074
+msgid "  mem 20000000 64        bytes of MCU memory (flash, RAM)"
+msgstr ""
+
+#: src/term/cmd.rs:3075
+msgid "  mem32 40010808 4       32-bit words: use this for peripheral registers"
+msgstr ""
+
+#: src/term/cmd.rs:3076
+msgid "  gpio                   ports A to E: input and output bits, 15 to 0"
+msgstr ""
+
+#: src/term/cmd.rs:3077
+msgid "  bk 0 30   bk 0 dump    a BK4829 register, or all of them (0 VHF, 1 UHF/HF)"
+msgstr ""
+
+#: src/term/cmd.rs:3078
+msgid "  bk 1 47 6142           write one, then read it back (no TX/PA bits, no GPIO)"
+msgstr ""
+
+#: src/term/cmd.rs:3079
+msgid "  si 10 00   si prop 4001 [0003]   an SI4732 command; get or set a property"
+msgstr ""
+
+#: src/term/cmd.rs:3080
+msgid "  bt AT+VERS?            ask the Bluetooth module (AT, AT+HELP, AT+WORD? only)"
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/term/cmd.rs:3080
+msgctxt "rm08"
+msgid "  bt   bt list   bt ver  the Bluetooth module: its state, devices found, version"
+msgstr ""
+
+#: src/term/cmd.rs:3081
+msgid "  bt stat, bt baud N     USART1's byte and error counts; its rate (the MCU's side)"
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/term/cmd.rs:3081
+msgctxt "rm08"
+msgid "  bt search   bt stop   search for devices (30 s); stop searching"
+msgstr ""
+
+#: src/term/cmd.rs:3082
+msgid "  bt pace B G            Bluetooth sends B-byte bursts G ms apart (RAM only)"
+msgstr ""
+
+#. the RM-08's wording (its own key names)
+#: src/term/cmd.rs:3082
+msgctxt "rm08"
+msgid "  bt conn N   bt disc   bt role emitter|receiver   connect, disconnect, role"
+msgstr ""
+
+#: src/term/cmd.rs:3083
+msgid "  rx both   rx one       bench test: VHF and UHF receive selects both on, or one"
+msgstr ""
+
+#: src/term/cmd.rs:3084
+msgid "  crash fault|hang       bench test: the radio restarts and says so (SAFE-8.1)"
+msgstr ""
+
+#: src/term/cmd.rs:3085
+msgid "  bk settle 2 1          bench test: BK4829 wake and sleep waits, ms (0 stock's)"
+msgstr ""
+
+#: src/term/cmd.rs:3086
+msgid "  gps query [0|1|2|4|6]  ask the GPS module (CAS06: 0 firmware, 1 hardware, 6 chip)"
+msgstr ""
+
+#: src/term/cmd.rs:3087
+msgid "  gps nmea off   on      bench test: CAS03, all NMEA off (RAM only); on: Ferrite's set"
+msgstr ""
+
+#: src/term/cmd.rs:3088
+msgid "  gps standby 60         bench test: CAS12, the module asleep 60 s (cable log)"
+msgstr ""
+
+#: src/term/cmd.rs:3089
+msgid "  gps standby 60 quiet   bench test: NMEA off, CAS12; NMEA on after the wake or 63 s"
+msgstr ""
+
+#: src/term/cmd.rs:3090
+msgid "  mic                    bench test: 32 ms of the mic tap (PA0) at 8 kHz, summed up"
+msgstr ""
+
+#: src/term/cmd.rs:3091
+msgid "  txtest 4fsk|sweep|afsk [voice|flat|data] [10-150]   bench test: that signal"
+msgstr ""
+
+#: src/term/cmd.rs:3092
+msgid "                         at that % on the next PTT key-up until release (tx builds)"
+msgstr ""
+
+#: src/term/cmd.rs:3093
+msgid "  txtest afsk-bk [10-150]  the same AFSK flags from the BK4829's tone generator"
+msgstr ""
+
+#: src/term/cmd.rs:3094
+msgid "  txtest fsk 2400 [rc]   PRBS9 NRZ at 300-9600 Bd, +-3 kHz; gmsk 4800: BT 0.5, h 0.5"
+msgstr ""
+
+#: src/term/cmd.rs:3095
+msgid "  txtest g3ruh           9600 Bd packet's scrambled NRZ (txdata.py counts the errors)"
+msgstr ""
+
+#: src/term/cmd.rs:3096
+msgid "  txtest sweep data bypass eq   REG_47 bypass, limiter off; eq flat to 5 kHz, eq8 8 kHz"
+msgstr ""
+
+#: src/term/cmd.rs:3097
+msgid "  txtest suite           every transmit test in one key-up, 60 s (sdrsuite.py)"
+msgstr ""
+
+#: src/term/cmd.rs:3098
+msgid "  bk rxaf 700   bk rxaf off   bench test: REG_2B 10:8 after every FM tune (RX filters)"
+msgstr ""
+
+#: src/term/cmd.rs:3099
+msgid "  bk rxif 5A20  bk rxif off   bench test: REG_43 after every FM tune (RX IF width)"
+msgstr ""
+
+#: src/term/cmd.rs:3100
+msgid "  bk hold 73 4692   bk hold off   bench test: up to 4 registers after every FM tune"
+msgstr ""
+
+#: src/term/cmd.rs:3101
+msgid "  meter on       meter        bench test: RX audio levels 50 Hz-12.5 kHz at 48 kHz"
+msgstr ""
+
+#: src/term/cmd.rs:3102
+msgid "  acars feed [N]         the ACARS list: N sample messages heard now; acars clear; acars"
+msgstr ""
+
+#: src/term/cmd.rs:3107
+msgid "  synthfsk 3000 4 2400 1290 10 40 70 100   bench test while keyed: 4FSK from tone 1's gain"
+msgstr ""
+
+#: src/term/cmd.rs:3108
+msgid "  fsk rx 2400 [nocrc]    bench test: the BK4829's FSK modem on the active slot; fsk, fsk off"
+msgstr ""
+
+#: src/term/cmd.rs:3109
+msgid "  fsk tx 2400 20         20 test frames at the next PTT key-up (Dry TX only; ffsk1800 ...)"
+msgstr ""
+
+#: src/term/cmd.rs:3114
+msgid "  The radio's own logic may rewrite a register you set (a tune, Battery Save)."
+msgstr ""
+
+#: src/term/cmd.rs:3120
+msgid "Bench commands: mem mem32 gpio bk si bt rx mic txtest fsk, gps query|nmea|standby:"
+msgstr ""
+
+#: src/term/cmd.rs:3121
+msgid "  not in this build; a bench build (bring-up, tx-bench) has them."
+msgstr ""
+
+#: src/term/cmd.rs:3130
+msgid "slot A|B|C [vfo] [FREQ] [MODE] [POWER] [tone T] [offset N] [split TX] [sql N] [step S] [active]"
+msgstr ""
+
+#: src/term/cmd.rs:3155
+msgid "offset: off, or MHz with a sign, e.g. -0.6"
+msgstr ""
+
+#: src/term/cmd.rs:3158
+msgid "sql: 0 to 9"
+msgstr ""
+
+#: src/term/cmd.rs:3164
+msgid "step: one of the radio's steps, e.g. 12.5kHz"
+msgstr ""
+
+#: src/term/cmd.rs:3167
+msgid "split: the TX frequency in MHz"
+msgstr ""
+
+#: src/term/line.rs:508
+msgid "Paste satellites: a TLE (name, line 1, line 2) or OMM CSV lines. One with a catalogue number\r\nheld gets the new elements; another is added. It ends at \"end\" or Ctrl-D; Ctrl-C stops.\r\n\r\n"
+msgstr ""
+
+#: src/term/line.rs:510
+msgid "Load: send the dump now. A bad line is skipped and named. It ends at \"end\" or Ctrl-D;\r\nCtrl-C stops. Use XON/XOFF flow control, or a short delay per line.\r\n\r\n"
+msgstr ""
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:21
+msgid "Headsets and speakers: search, connect, volume."
+msgstr ""
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:28
+msgid "The Bluetooth module on or off (also 0 9 2 1)."
+msgstr ""
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:29
+msgid "Search, then Push on a device to connect."
+msgstr ""
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:30
+msgid "Devices connected before: connect or forget."
+msgstr ""
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:31
+msgid "Drop the connected headset or speaker."
+msgstr ""
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:32
+msgid "The headset's level: 1 to 5."
+msgstr ""
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:33
+msgid "The headset mic's level: 1 to 6."
+msgstr ""
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:34
+msgid "One at a time: a phone or PC app, or a headset or speaker."
+msgstr ""
+
+#. RM-08 only
+#: src/ui/rm08/z_bluetooth.rs:35
+msgid "On: a connected headset's PTT button transmits."
+msgstr ""
+

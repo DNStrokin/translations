@@ -9,110 +9,110 @@ msgstr ""
 
 #: src/App.svelte:69
 msgid "Live View"
-msgstr ""
+msgstr "实时画面"
 
 #: src/App.svelte:70
 msgid "Channels & Zones"
-msgstr ""
+msgstr "信道与分区"
 
 #: src/App.svelte:73
 msgid "Radio Settings"
-msgstr ""
+msgstr "电台设置"
 
 #: src/App.svelte:75 src/App.svelte:90 src/lib/pages/Settings.svelte:4
 msgid "Settings"
-msgstr ""
+msgstr "设置"
 
 #: src/App.svelte:76 src/lib/codeplug.svelte.ts:165 src/lib/codeplug.ts:267
 msgid "DTMF memories"
-msgstr ""
+msgstr "DTMF 存储"
 
 #: src/App.svelte:77 src/lib/pages/BootPicture.svelte:3
 msgid "Boot picture"
-msgstr ""
+msgstr "开机图片"
 
 #: src/App.svelte:84 src/lib/components/ReadbackScreen.svelte:18
 #: src/lib/pages/AprsMessages.svelte:3
 msgid "Messages"
-msgstr ""
+msgstr "消息"
 
 #: src/App.svelte:85 src/lib/pages/AprsQuick.svelte:2
 msgid "Quick messages"
-msgstr ""
+msgstr "快捷消息"
 
 #: src/App.svelte:86 src/lib/pages/AprsHeard.svelte:2
 #: src/lib/pages/AprsHeard.svelte:28
 msgid "Heard stations"
-msgstr ""
+msgstr "已收听电台"
 
 #: src/App.svelte:87 src/lib/components/library/NearbyTab.svelte:4
 #: src/lib/pages/AprsHeard.svelte:5
 msgid "Map"
-msgstr ""
+msgstr "地图"
 
 #: src/App.svelte:88 src/lib/lists.svelte.ts:444
 #: src/lib/pages/AprsWaypoints.svelte:2
 msgid "Waypoints"
-msgstr ""
+msgstr "航点"
 
 #: src/App.svelte:89 src/lib/pages/AprsContacts.svelte:3
 #: src/lib/pages/AprsContacts.svelte:67
 msgid "Contacts"
-msgstr ""
+msgstr "联系人"
 
 #: src/App.svelte:96
 msgid "Decoders"
-msgstr ""
+msgstr "解码器"
 
 #: src/App.svelte:98 src/lib/core.ts:833 src/lib/pager.ts:10
 msgid "Pager"
-msgstr ""
+msgstr "寻呼机"
 
 #: src/App.svelte:99 src/lib/pages/PagerNames.svelte:2
 msgid "Pager names"
-msgstr ""
+msgstr "寻呼名称"
 
 #: src/App.svelte:102 src/lib/pages/Satellites.svelte:4
 #: src/lib/pages/Satellites.svelte:166
 msgid "Satellites"
-msgstr ""
+msgstr "卫星"
 
 #: src/App.svelte:106 src/lib/components/LivePanel.svelte:79
 #: src/lib/components/RadioInfo.svelte:2
 msgid "Firmware"
-msgstr ""
+msgstr "固件"
 
 #: src/App.svelte:108 src/lib/rm08steps.ts:10
 #: src/lib/components/Rm08Start.svelte:20
 msgid "Update"
-msgstr ""
+msgstr "更新"
 
 #: src/App.svelte:109 src/lib/rm08steps.ts:8
 #: src/lib/components/InstallWizard.svelte:24
 msgid "Install"
-msgstr ""
+msgstr "安装"
 
 #: src/App.svelte:110 src/lib/components/Rm08BootChoice.svelte:8
 #: src/lib/components/Rm08Start.svelte:21
 msgid "Back to stock"
-msgstr ""
+msgstr "恢复原厂"
 
 #: src/App.svelte:115 src/lib/pages/ActivityLog.svelte:2
 msgid "Event Log"
-msgstr ""
+msgstr "事件日志"
 
 #: src/App.svelte:116 src/lib/pages/Terminal.svelte:2
 msgid "Terminal"
-msgstr ""
+msgstr "终端"
 
 #: src/App.svelte:117 src/lib/pages/Videos.svelte:28
 #: src/lib/pages/Videos.svelte:2
 msgid "Videos"
-msgstr ""
+msgstr "视频教程"
 
 #: src/App.svelte:118
 msgid "About"
-msgstr ""
+msgstr "关于"
 
 #: src/App.svelte:170
 msgid "The core didn't load: {}"
@@ -120,21 +120,21 @@ msgstr ""
 
 #: src/App.svelte:12 src/App.svelte:29
 msgid "Sections"
-msgstr ""
+msgstr "导航菜单"
 
 #: src/App.svelte:17
 msgid "Changes not written to the radio yet"
-msgstr ""
+msgstr "仍有尚未写入电台的修改"
 
 #: src/App.svelte:37 src/lib/components/FinishUpdate.svelte:4
 #: src/lib/components/FinishUpdate.svelte:63
 msgid "Finish the update"
-msgstr ""
+msgstr "完成更新"
 
 #: src/App.svelte:87 src/lib/components/ConnectionBar.svelte:67
 #: src/lib/components/ListPage.svelte:121
 msgid "Dismiss"
-msgstr ""
+msgstr "关闭"
 
 #: src/App.svelte:18
 msgid "{} unwritten"
@@ -142,23 +142,23 @@ msgstr ""
 
 #: src/App.svelte:19 src/lib/pages/LiveView.svelte:79
 msgid "More"
-msgstr ""
+msgstr "更多"
 
 #: src/App.svelte:27 src/lib/components/ConnectModal.svelte:89
 msgid "User guide ↗"
-msgstr ""
+msgstr "用户手册 ↗"
 
 #: src/App.svelte:38
 msgid "The radio's channels and settings are waiting in the old layout. Console moves them to the new one (a backup first)."
-msgstr ""
+msgstr "电台的信道与设置仍处于旧版数据布局，控制台将先备份再迁移到新版布局。"
 
 #: src/App.svelte:41
 msgid "Finish the update…"
-msgstr ""
+msgstr "完成更新…"
 
 #: src/App.svelte:86
 msgid "Show"
-msgstr ""
+msgstr "查看"
 
 #: src/lib/activity.svelte.ts:82
 msgid "Reading the event log"
@@ -198,7 +198,7 @@ msgstr ""
 
 #: src/lib/aprs.svelte.ts:43
 msgid "Before restart"
-msgstr ""
+msgstr "上次重启前"
 
 #: src/lib/aprs.svelte.ts:45
 msgid "{} s ago"
@@ -218,7 +218,7 @@ msgstr ""
 
 #: src/lib/aprs.svelte.ts:54
 msgid "Unknown time"
-msgstr ""
+msgstr "未知时间"
 
 #: src/lib/aprs.svelte.ts:113
 msgid "Reading the heard list and messages"
@@ -231,15 +231,15 @@ msgstr ""
 #: src/lib/aprs.svelte.ts:202 src/lib/aprs.svelte.ts:211
 #: src/lib/aprs.svelte.ts:220
 msgid "Connect to a radio first."
-msgstr ""
+msgstr "请先连接电台。"
 
 #: src/lib/aprs.svelte.ts:205
 msgid "Queued: it goes at the radio's next APRS turn."
-msgstr ""
+msgstr "已加入队列：将在电台下一次 APRS 发射周期发出。"
 
 #: src/lib/aprs.svelte.ts:205
 msgid "Queued: it waits until APRS mode is on (MENU 0 5 3)."
-msgstr ""
+msgstr "已加入队列：开启 APRS 模式（MENU 0 5 3）后将自动发送。"
 
 #: src/lib/aprs.svelte.ts:224
 msgid "This radio's firmware can't delete a message over the link yet (LINK-52): update it."
@@ -268,7 +268,7 @@ msgstr ""
 
 #: src/lib/aprsSettings.svelte.ts:173 src/lib/settings.svelte.ts:254
 msgid "Edits undone: as read"
-msgstr ""
+msgstr "已撤销修改，恢复到读取时的设置"
 
 #: src/lib/aprsSettings.svelte.ts:231
 msgid "Writing APRS settings"
@@ -317,7 +317,7 @@ msgstr ""
 
 #: src/lib/bootflash.ts:119 src/lib/components/UpdateWizard.svelte:86
 msgid "Sent"
-msgstr ""
+msgstr "已发送"
 
 #: src/lib/bootpic.ts:27 src/lib/sstv.ts:215
 msgid "A picture is {} bytes, not {}."
@@ -337,7 +337,7 @@ msgstr ""
 
 #: src/lib/bootpicture.svelte.ts:60
 msgid "Writing the boot picture"
-msgstr ""
+msgstr "正在写入开机图片"
 
 #: src/lib/bootpicture.svelte.ts:60
 msgid "The boot picture didn't write"
@@ -345,11 +345,11 @@ msgstr ""
 
 #: src/lib/bootpicture.svelte.ts:70
 msgid "The picture is on the radio, read back and checked. Set Boot screen (MENU 0 7 3 3) to Picture to show it."
-msgstr ""
+msgstr "图片已写入电台并通过回读校验。请将“开机画面”（MENU 0 7 3 3）设为“自定义图片”即可生效。"
 
 #: src/lib/bootpicture.svelte.ts:76
 msgid "Removing the boot picture"
-msgstr ""
+msgstr "正在移除开机图片"
 
 #: src/lib/bootpicture.svelte.ts:76
 msgid "The boot picture wasn't removed"
@@ -357,7 +357,7 @@ msgstr ""
 
 #: src/lib/bootpicture.svelte.ts:82
 msgid "The boot picture is off the radio."
-msgstr ""
+msgstr "已从电台移除自定义开机图片。"
 
 #: src/lib/bootpicture.svelte.ts:89 src/lib/pages/BootPicture.svelte:14
 msgid "A boot picture needs Ferrite {} or newer."
@@ -365,7 +365,7 @@ msgstr ""
 
 #: src/lib/bootpicture.svelte.ts:90
 msgid "A boot picture is written over the cable only, not Bluetooth: connect the radio by its cable."
-msgstr ""
+msgstr "自定义开机图片仅支持写频线写入，不支持蓝牙：请改用写频线连接电台。"
 
 #: src/lib/chanfind.ts:35
 msgid "Words match the name, a channel number or the start of a frequency. Narrow with mode:nfm, power:low, tone:100"
@@ -377,11 +377,11 @@ msgstr ""
 
 #: src/lib/channels.svelte.ts:275
 msgid "Reading channels"
-msgstr ""
+msgstr "正在读取信道"
 
 #: src/lib/channels.svelte.ts:277
 msgid "Reading zones…"
-msgstr ""
+msgstr "正在读取分区…"
 
 #: src/lib/channels.svelte.ts:284
 msgid "Reading zones: {} of {}"
@@ -389,7 +389,7 @@ msgstr ""
 
 #: src/lib/channels.svelte.ts:287
 msgid "Reading channels…"
-msgstr ""
+msgstr "正在读取信道…"
 
 #: src/lib/channels.svelte.ts:292
 msgid "Reading channels: {} of {}"
@@ -409,7 +409,7 @@ msgstr ""
 
 #: src/lib/channels.svelte.ts:309
 msgid "Reading positions…"
-msgstr ""
+msgstr "正在读取位置坐标…"
 
 #: src/lib/channels.svelte.ts:312
 msgid "Reading positions: {}"
@@ -417,11 +417,11 @@ msgstr ""
 
 #: src/lib/channels.svelte.ts:322
 msgid "Reading range presets…"
-msgstr ""
+msgstr "正在读取频段预设…"
 
 #: src/lib/channels.svelte.ts:333
 msgid "Reading skipped frequencies…"
-msgstr ""
+msgstr "正在读取跳过频率…"
 
 #: src/lib/channels.svelte.ts:675
 msgid "Writing channels"
@@ -453,7 +453,7 @@ msgstr ""
 
 #: src/lib/channels.svelte.ts:872
 msgid "CHIRP export not saved: cancelled"
-msgstr ""
+msgstr "已取消导出 CHIRP 文件"
 
 #: src/lib/channels.svelte.ts:879
 msgid "Exported {} as CHIRP CSV{}: {}"
@@ -469,7 +469,7 @@ msgstr ""
 
 #: src/lib/channels.svelte.ts:892
 msgid "HTCommander export not saved: cancelled"
-msgstr ""
+msgstr "已取消导出 HTCommander 文件"
 
 #: src/lib/channels.svelte.ts:895
 msgid "{} {} in {} {}"
@@ -523,7 +523,7 @@ msgstr ""
 
 #: src/lib/channels.svelte.ts:1290
 msgid "Changes discarded: the table as read"
-msgstr ""
+msgstr "已放弃修改，恢复到读取时的信道表"
 
 #: src/lib/channels.svelte.ts:1309 src/lib/lists.svelte.ts:280
 msgid "Restored from your last visit ({})"
@@ -531,19 +531,19 @@ msgstr ""
 
 #: src/lib/chansort.ts:7
 msgid "Sort by number"
-msgstr ""
+msgstr "按编号排序"
 
 #: src/lib/chansort.ts:8
 msgid "Sort by name"
-msgstr ""
+msgstr "按名称排序"
 
 #: src/lib/chansort.ts:9
 msgid "Sort by zone"
-msgstr ""
+msgstr "按分区排序"
 
 #: src/lib/chansort.ts:10
 msgid "Sort by frequency"
-msgstr ""
+msgstr "按频率排序"
 
 #: src/lib/codeplug.svelte.ts:66 src/lib/install.svelte.ts:896
 #: src/lib/listen.svelte.ts:234
@@ -552,12 +552,12 @@ msgstr ""
 
 #: src/lib/codeplug.svelte.ts:69 src/lib/codeplug.svelte.ts:76
 msgid "Nothing to save yet: read the radio or open a file first."
-msgstr ""
+msgstr "暂无可保存内容：请先从电台读取或打开文件。"
 
 #: src/lib/codeplug.svelte.ts:118 src/lib/codeplug.svelte.ts:321
 #: src/lib/components/RadioInfo.svelte:35
 msgid "Backed up"
-msgstr ""
+msgstr "已备份"
 
 #: src/lib/codeplug.svelte.ts:126
 msgid "Saved the backup of"
@@ -565,7 +565,7 @@ msgstr ""
 
 #: src/lib/codeplug.svelte.ts:161 src/lib/pages/AprsSettings.svelte:4
 msgid "APRS settings"
-msgstr ""
+msgstr "APRS 设置"
 
 #: src/lib/codeplug.svelte.ts:198
 msgid "DTMF memories ({})"
@@ -573,11 +573,11 @@ msgstr ""
 
 #: src/lib/codeplug.svelte.ts:310 src/lib/contacts.svelte.ts:57
 msgid "Reading contacts"
-msgstr ""
+msgstr "正在读取联系人"
 
 #: src/lib/codeplug.svelte.ts:314 src/lib/satellites.svelte.ts:410
 msgid "Reading satellites"
-msgstr ""
+msgstr "正在读取卫星列表"
 
 #: src/lib/codeplug.svelte.ts:326
 msgid "{} Not in it, the radio didn't give: {}."
@@ -629,7 +629,7 @@ msgstr ""
 
 #: src/lib/contacts.svelte.ts:82
 msgid "Writing contacts"
-msgstr ""
+msgstr "正在写入联系人"
 
 #: src/lib/contacts.svelte.ts:87
 msgid "The radio refused it: {}"
@@ -638,15 +638,15 @@ msgstr ""
 #: src/lib/core.ts:819 src/lib/nearby.svelte.ts:311
 #: src/lib/nearby.svelte.ts:326
 msgid "Low"
-msgstr ""
+msgstr "低"
 
 #: src/lib/core.ts:819
 msgid "Mid"
-msgstr ""
+msgstr "中"
 
 #: src/lib/core.ts:819
 msgid "High"
-msgstr ""
+msgstr "高"
 
 #: src/lib/debugdump.ts:18
 msgid "{} bytes"
@@ -690,7 +690,7 @@ msgstr ""
 
 #: src/lib/firmware.svelte.ts:56
 msgid "The radio stays in the bootloader: start again (Resume)."
-msgstr ""
+msgstr "电台仍停留在 Bootloader 模式：请点击“继续/恢复”重试。"
 
 #: src/lib/firmware.svelte.ts:235
 msgid "{} doesn't match its checksum: Console won't use it"
@@ -738,7 +738,7 @@ msgstr ""
 
 #: src/lib/firmware.svelte.ts:407
 msgid "The radio is transmitting: it refused REBOOT (busy). Wait until it stops, then try again."
-msgstr ""
+msgstr "电台正在发射中，拒绝重启（忙碌）。请停止发射后重试。"
 
 #: src/lib/firmware.svelte.ts:413
 msgid "The radio refused REBOOT: {}."
@@ -750,7 +750,7 @@ msgstr ""
 
 #: src/lib/firmware.svelte.ts:438
 msgid "Restarting the radio into its bootloader…"
-msgstr ""
+msgstr "正在重启电台进入 Bootloader…"
 
 #: src/lib/firmware.svelte.ts:482
 msgid "The cable went away (unplugged or disconnected)."
@@ -758,7 +758,7 @@ msgstr ""
 
 #: src/lib/firmware.svelte.ts:497
 msgid "Waiting for the bootloader…"
-msgstr ""
+msgstr "正在等待进入 Bootloader…"
 
 #: src/lib/firmware.svelte.ts:498
 msgid "Waiting for the bootloader… (if nothing comes, turn the radio off and on while Console waits)"
@@ -887,7 +887,7 @@ msgstr ""
 
 #: src/lib/flavours.ts:34
 msgid "Standard"
-msgstr ""
+msgstr "标准版"
 
 #: src/lib/flavours.ts:35
 msgid "Ferrite as it comes"
@@ -899,11 +899,11 @@ msgstr ""
 
 #: src/lib/flavours.ts:42
 msgid "Ferrite XL"
-msgstr ""
+msgstr "Ferrite XL"
 
 #: src/lib/flavours.ts:44
 msgid "Larger 16 px text, for easier reading"
-msgstr ""
+msgstr "更大的 16 px 字体排版，阅读更轻松"
 
 #: src/lib/flavours.ts:45
 msgid "For eyes that find the standard text small. The text is larger (16 px, titles 20 px), so a menu shows seven or eight rows and scrolls with a mark at the right, a setting's help takes four lines and the # help turns pages, and a few short labels are left off where they don't fit. Your channels, settings and keys are the same as standard Ferrite."
@@ -968,12 +968,12 @@ msgstr ""
 #: src/lib/install.svelte.ts:821 src/lib/components/ConnectionBar.svelte:48
 #: src/lib/components/InstallWizard.svelte:24
 msgid "Bridge"
-msgstr ""
+msgstr "桥接"
 
 #: src/lib/install.svelte.ts:821 src/lib/components/ConnectModal.svelte:38
 #: src/lib/transport/webserial.ts:44
 msgid "Cable"
-msgstr ""
+msgstr "写频线"
 
 #: src/lib/install.svelte.ts:827
 msgid "Asking the radio what it runs…"
@@ -1279,7 +1279,7 @@ msgstr ""
 
 #: src/lib/library.svelte.ts:226
 msgid "From this computer's location"
-msgstr ""
+msgstr "取自本机定位"
 
 #: src/lib/link.ts:84
 msgid "The radio's channels and settings are part way through a move: finish the update first (the banner at the top)."
@@ -1339,11 +1339,11 @@ msgstr ""
 
 #: src/lib/listen.svelte.ts:166
 msgid "Listen stopped: the cable went back to 115200 baud"
-msgstr ""
+msgstr "音频监听已停止：写频线已恢复为 115200 波特"
 
 #: src/lib/listen.svelte.ts:169
 msgid "Listen stopped: the radio isn't sending audio"
-msgstr ""
+msgstr "音频监听已停止：电台未发送音频数据"
 
 #: src/lib/listen.svelte.ts:175
 msgid "Listen stopped: {}"
@@ -1351,11 +1351,11 @@ msgstr ""
 
 #: src/lib/listen.svelte.ts:219
 msgid "Stopped at 60 minutes"
-msgstr ""
+msgstr "已达 60 分钟上限，录音自动停止"
 
 #: src/lib/listen.svelte.ts:234
 msgid "Recording not saved: cancelled"
-msgstr ""
+msgstr "已取消保存录音"
 
 #: src/lib/listen.svelte.ts:236
 msgid "Recording not saved: {}"
@@ -1387,7 +1387,7 @@ msgstr ""
 
 #: src/lib/lists.svelte.ts:176
 msgid "Changes discarded: the list as read"
-msgstr ""
+msgstr "已放弃修改，恢复到读取时的列表"
 
 #: src/lib/lists.svelte.ts:197
 msgid "Loaded from {}"
@@ -1404,19 +1404,19 @@ msgstr ""
 
 #: src/lib/lists.svelte.ts:375
 msgid "Marked on the radio"
-msgstr ""
+msgstr "在电台端标记"
 
 #: src/lib/lists.svelte.ts:375
 msgid "From an APRS station"
-msgstr ""
+msgstr "来自 APRS 台站"
 
 #: src/lib/lists.svelte.ts:375
 msgid "From Console"
-msgstr ""
+msgstr "来自控制台"
 
 #: src/lib/lists.svelte.ts:375
 msgid "From a grid square"
-msgstr ""
+msgstr "来自网格坐标"
 
 #: src/lib/lists.svelte.ts:425 src/lib/lists.svelte.ts:431
 #: src/lib/lists.svelte.ts:434
@@ -1534,11 +1534,11 @@ msgstr ""
 #: src/lib/nearby.svelte.ts:166 src/lib/tune.ts:85
 #: src/lib/components/SatMap.svelte:75
 msgid "Near me"
-msgstr ""
+msgstr "我附近"
 
 #: src/lib/nearby.svelte.ts:343 src/lib/sites.svelte.ts:9 src/lib/tune.ts:85
 msgid "Repeaters"
-msgstr ""
+msgstr "业余中继台"
 
 #: src/lib/nearby.svelte.ts:352 src/lib/tune.ts:85
 msgid "Airband"
@@ -1554,15 +1554,15 @@ msgstr ""
 
 #: src/lib/panelradio.ts:9 src/lib/panelradio.ts:22
 msgid "Supply"
-msgstr ""
+msgstr "供电电压"
 
 #: src/lib/panelradio.ts:9 src/lib/panelradio.ts:37 src/lib/panelradio.ts:48
 msgid "Battery"
-msgstr ""
+msgstr "电池"
 
 #: src/lib/panelradio.ts:21
 msgid "OK (above 12.3 V)"
-msgstr ""
+msgstr "正常（高于 12.3 V）"
 
 #: src/lib/panelradio.ts:21
 msgid "{} V{}"
@@ -1570,7 +1570,7 @@ msgstr ""
 
 #: src/lib/parts.ts:35
 msgid "Stamping: the radio restarts with its parts…"
-msgstr ""
+msgstr "正在写入完成标记：电台将重启并加载新分区…"
 
 #: src/lib/parts.ts:64
 msgid "{} read back differently: write the parts again (the firmware works without them meanwhile)."
@@ -1578,7 +1578,7 @@ msgstr ""
 
 #: src/lib/parts.ts:73
 msgid "The radio restarts with its parts; connecting again…"
-msgstr ""
+msgstr "电台正在重启加载资源分区，正在重新连接…"
 
 #: src/lib/parts.ts:85
 msgid "The radio restarted with its data in layout {}: open Finish the update."
@@ -1631,7 +1631,7 @@ msgstr ""
 #: src/lib/printlist.ts:84 src/lib/printlist.ts:99
 #: src/lib/components/library/ZoneTarget.svelte:20
 msgid "No zone"
-msgstr ""
+msgstr "未分组"
 
 #: src/lib/radio.svelte.ts:166
 msgid "Writing to the {} isn't supported yet: Ferrite on it doesn't write the radio's memory. Reading, editing and saving to a file work."
@@ -1639,7 +1639,7 @@ msgstr ""
 
 #: src/lib/radio.svelte.ts:234
 msgid "The radio restarts with its new firmware."
-msgstr ""
+msgstr "电台正在以新固件重启。"
 
 #: src/lib/radio.svelte.ts:306
 msgid "{} Console stopped trying to reconnect after 30 minutes."
@@ -1647,11 +1647,11 @@ msgstr ""
 
 #: src/lib/radio.svelte.ts:388
 msgid "Disconnect first."
-msgstr ""
+msgstr "请先断开当前连接。"
 
 #: src/lib/radio.svelte.ts:419
 msgid "The radio didn't answer after the update."
-msgstr ""
+msgstr "更新后电台未响应。"
 
 #: src/lib/radio.svelte.ts:456
 msgid "{} baud (the radio went back to it)"
@@ -1675,7 +1675,7 @@ msgstr ""
 
 #: src/lib/radio.svelte.ts:555
 msgid "Bluetooth at 9600 (115200 was losing data)"
-msgstr ""
+msgstr "蓝牙已降速至 9600（115200 存在丢包）"
 
 #: src/lib/radio.svelte.ts:721
 msgid "Tune"
@@ -1683,19 +1683,19 @@ msgstr ""
 
 #: src/lib/radio.svelte.ts:732
 msgid "Beacon sent"
-msgstr ""
+msgstr "信标已发送"
 
 #: src/lib/radio.svelte.ts:737
 msgid "Beacon"
-msgstr ""
+msgstr "信标"
 
 #: src/lib/radio.svelte.ts:751 src/lib/pages/ActivityLog.svelte:40
 msgid "Slot"
-msgstr ""
+msgstr "通道"
 
 #: src/lib/radio.svelte.ts:838
 msgid "The radio stopped answering."
-msgstr ""
+msgstr "电台停止响应。"
 
 #: src/lib/radio.svelte.ts:908
 msgid "Key"
@@ -1703,11 +1703,11 @@ msgstr ""
 
 #: src/lib/radio.svelte.ts:932
 msgid "Bluetooth losing data: going to 9600…"
-msgstr ""
+msgstr "蓝牙高速丢包：正在切换回 9600…"
 
 #: src/lib/radio.svelte.ts:939
 msgid "Bluetooth was losing data at 115200: reconnecting at 9600."
-msgstr ""
+msgstr "蓝牙在 115200 下丢包：正在以 9600 重连。"
 
 #: src/lib/radio.svelte.ts:954 src/lib/rm08install.svelte.ts:738
 #: src/lib/rm08install.svelte.ts:764
@@ -2008,7 +2008,7 @@ msgstr ""
 
 #: src/lib/rm08install.svelte.ts:1433
 msgid "Adding SSB…"
-msgstr ""
+msgstr "正在写入 SSB 补丁…"
 
 #: src/lib/rm08install.svelte.ts:1473
 msgid "Erasing the earlier install's data"
@@ -2121,7 +2121,7 @@ msgstr ""
 #: src/lib/rm08steps.ts:8 src/lib/components/RadioGrid.svelte:2
 #: src/lib/components/Rm08Firmware.svelte:65
 msgid "Your radio"
-msgstr ""
+msgstr "当前电台"
 
 #: src/lib/rm08steps.ts:8 src/lib/components/InstallWizard.svelte:24
 msgid "Back up"
@@ -2130,11 +2130,11 @@ msgstr ""
 #: src/lib/rm08steps.ts:8 src/lib/components/InstallWizard.svelte:203
 #: src/lib/components/Rm08Wizard.svelte:198
 msgid "Save the backup"
-msgstr ""
+msgstr "保存备份"
 
 #: src/lib/rm08steps.ts:8 src/lib/rm08steps.ts:9 src/lib/rm08steps.ts:10
 msgid "Done"
-msgstr ""
+msgstr "完成"
 
 #: src/lib/rm08steps.ts:9
 msgid "Backup and stock firmware"
@@ -2150,20 +2150,20 @@ msgstr ""
 
 #: src/lib/rm08steps.ts:14 src/lib/components/Rm08Start.svelte:3
 msgid "Install Ferrite on the RM-08"
-msgstr ""
+msgstr "在 RM-08 上安装 Ferrite"
 
 #: src/lib/rm08steps.ts:15 src/lib/components/Rm08Start.svelte:22
 msgid "Back to stock (RM-08)"
-msgstr ""
+msgstr "恢复原厂固件 (RM-08)"
 
 #: src/lib/rm08steps.ts:16
 msgid "Update Ferrite on the RM-08"
-msgstr ""
+msgstr "更新 RM-08 的 Ferrite 固件"
 
 #: src/lib/rm08touch.ts:18 src/lib/components/ConnectModal.svelte:42
 #: src/lib/components/ConnectionBar.svelte:61
 msgid "Ferrite Touch"
-msgstr ""
+msgstr "Ferrite Touch 面板"
 
 #: src/lib/rm08touch.ts:28
 msgid "Type the panel's address: rm08head.local, or its IP address."
@@ -2295,7 +2295,7 @@ msgstr ""
 
 #: src/lib/satellites.svelte.ts:599
 msgid "Checking the radio's satellites"
-msgstr ""
+msgstr "正在检查电台卫星列表"
 
 #: src/lib/satellites.svelte.ts:611
 msgid "The radio held no satellites: put your {} {} on it (data of {})."
@@ -2303,7 +2303,7 @@ msgstr ""
 
 #: src/lib/satellites.svelte.ts:619
 msgid "Updating the radio's satellites"
-msgstr ""
+msgstr "正在更新电台卫星列表"
 
 #: src/lib/satellites.svelte.ts:626
 msgid "Updated {} of the radio's {} satellites with fresh elements (data of {})."
@@ -2340,7 +2340,7 @@ msgstr ""
 #: src/lib/sessionkind.ts:15 src/lib/components/ConnectModal.svelte:39
 #: src/lib/components/LivePanel.svelte:77
 msgid "Bluetooth"
-msgstr ""
+msgstr "蓝牙"
 
 #: src/lib/sessionkind.ts:16
 msgid "Bluetooth at 115200"
@@ -2352,11 +2352,11 @@ msgstr ""
 
 #: src/lib/settings.svelte.ts:188
 msgid "Reading settings"
-msgstr ""
+msgstr "正在读取电台设置"
 
 #: src/lib/settings.svelte.ts:191
 msgid "The radio has no settings record."
-msgstr ""
+msgstr "电台没有设置记录。"
 
 #: src/lib/settings.svelte.ts:329
 msgid "Writing settings"
@@ -2364,60 +2364,60 @@ msgstr ""
 
 #: src/lib/settingsNotes.ts:12
 msgid "Set on the radio, for safety: the region decides where it may transmit."
-msgstr ""
+msgstr "出于安全考量仅可在电台端修改：区域决定合法发射频段。"
 
 #: src/lib/settingsNotes.ts:13
 msgid "Set on the radio, for safety: it widens where the radio may transmit."
-msgstr ""
+msgstr "出于安全考量仅可在电台端修改：此项会放宽发射频率范围。"
 
 #: src/lib/settingsNotes.ts:14
 msgid "Set on the radio: the PIN never goes over the link."
-msgstr ""
+msgstr "仅可在电台端修改：PIN 码绝不通过数据链路传输。"
 
 #: src/lib/settingsNotes.ts:15
 msgid "Part of the PIN lock: set on the radio, never over the link."
-msgstr ""
+msgstr "属于 PIN 码锁保护项：仅可在电台端修改，不通过链路修改。"
 
 #: src/lib/settingsNotes.ts:16
 msgid "Set on the radio: changing it here would cut this connection."
-msgstr ""
+msgstr "仅可在电台端修改：在此更改会导致当前连接断开。"
 
 #: src/lib/settingsNotes.ts:17
 msgid "Set on the radio: turning KISS on here would cut this connection (the port goes to a TNC program)."
-msgstr ""
+msgstr "仅可在电台端修改：在此开启 KISS 会中断当前连接（端口将移交给 TNC 软件）。"
 
 #: src/lib/settingsNotes.ts:21
 msgid "Bench key-ups with no RF (the power amplifier held at zero), never saved: the PC may turn it on, only the radio turns it off."
-msgstr ""
+msgstr "无射频输出测试发射（功放驱动保持为 0），不持久化保存：可由电脑开启，仅可在电台端关闭。"
 
 #: src/lib/settingsNotes.ts:26
 msgid "Set on the radio only."
-msgstr ""
+msgstr "仅可在电台端设置。"
 
 #: src/lib/settingsNotes.ts:61 src/lib/settingsNotes.ts:72
 msgid "Edit them"
-msgstr ""
+msgstr "前往编辑"
 
 #: src/lib/settingsNotes.ts:64
 msgid "On Radio Settings › DTMF memories: 16 sequences with their names, read and written there."
-msgstr ""
+msgstr "位于“电台设置 › DTMF 存储”：包含 16 组带名称的序列，可在该页读写。"
 
 #: src/lib/settingsNotes.ts:73
 msgid "On Channels & Zones › Range presets: read and written with the channels."
-msgstr ""
+msgstr "位于“信道与分区 › 频段预设”：随信道表一起读写。"
 
 #: src/lib/settingsNotes.ts:75 src/lib/components/PresetsEditor.svelte:3
 #: src/lib/components/PresetsEditor.svelte:6
 msgid "Range presets"
-msgstr ""
+msgstr "频段预设"
 
 #: src/lib/settingsNotes.ts:75
 msgid "This scan's skips, held only while it scans: nothing to set. Each range's own skips stay with its preset."
-msgstr ""
+msgstr "本次扫描的临时跳过列表（仅在扫描期间有效，无需预设）。各频段的固定跳过频率保存在对应频段预设中。"
 
 #: src/lib/settingsNotes.ts:78
 msgid "Off at power-on"
-msgstr ""
+msgstr "开机默认关闭"
 
 #: src/lib/settingsNotes.ts:82
 msgid "Shown on the radio only: {}."
@@ -2494,7 +2494,7 @@ msgstr ""
 #: src/lib/sites.svelte.ts:9 src/lib/components/library/AirportsTab.svelte:24
 #: src/lib/components/library/AirportsTab.svelte:2
 msgid "Airports"
-msgstr ""
+msgstr "机场航空"
 
 #: src/lib/snapshot.ts:70
 msgid "{};width:{}px;height:{}px;overflow:hidden;margin:0"
@@ -2518,15 +2518,15 @@ msgstr ""
 
 #: src/lib/ssb.svelte.ts:57
 msgid "Adding SSB"
-msgstr ""
+msgstr "正在写入 SSB 补丁"
 
 #: src/lib/ssb.svelte.ts:63
 msgid "The radio already has SSB. Nothing was written."
-msgstr ""
+msgstr "电台已具备 SSB 补丁，无需重复写入。"
 
 #: src/lib/ssb.svelte.ts:67
 msgid "SSB added and checked. USB, LSB and CW are in HF mode now."
-msgstr ""
+msgstr "SSB 补丁已写入并通过校验，短波模式现已支持 USB、LSB 和 CW。"
 
 #: src/lib/ssb.svelte.ts:71
 msgid "This radio's Ferrite can't take SSB over the link yet: update it first, then add SSB."
@@ -2594,7 +2594,7 @@ msgstr ""
 
 #: src/lib/terminal.svelte.ts:75
 msgid "Not connected: connect to the radio first."
-msgstr ""
+msgstr "未连接：请先连接电台。"
 
 #: src/lib/updates.svelte.ts:82
 msgid "The update didn't install ({}). Download it instead."
@@ -2662,19 +2662,19 @@ msgstr ""
 
 #: src/lib/components/AirlineTableRow.svelte:2
 msgid "Airline table"
-msgstr ""
+msgstr "航空公司代码表"
 
 #: src/lib/components/AirlineTableRow.svelte:3
 msgid "On the radio:"
-msgstr ""
+msgstr "电台当前："
 
 #: src/lib/components/AirlineTableRow.svelte:4
 msgid "Latest:"
-msgstr ""
+msgstr "最新可用："
 
 #: src/lib/components/AirlineTableRow.svelte:10
 msgid "Update airline table"
-msgstr ""
+msgstr "更新航空公司表"
 
 #: src/lib/components/AirlineTableRow.svelte:17
 msgid "Names the airline on ACARS messages (Tools › ACARS). Every Ferrite update carries the list too. {}"
@@ -2683,7 +2683,7 @@ msgstr ""
 #: src/lib/components/ChannelDetails.svelte:65
 #: src/lib/components/ChannelRow.svelte:89 src/lib/pages/Channels.svelte:306
 msgid "Scan skip"
-msgstr ""
+msgstr "扫描跳过"
 
 #: src/lib/components/ChannelDetails.svelte:65
 msgid "Left out of scans"
@@ -2691,7 +2691,7 @@ msgstr ""
 
 #: src/lib/components/ChannelDetails.svelte:66
 msgid "Priority"
-msgstr ""
+msgstr "优先"
 
 #: src/lib/components/ChannelDetails.svelte:66
 msgid "Checked often while scanning"
@@ -2736,93 +2736,93 @@ msgstr ""
 
 #: src/lib/components/ChannelDetails.svelte:3 src/lib/pages/Channels.svelte:361
 msgid "Close the channel panel"
-msgstr ""
+msgstr "关闭信道详情面板"
 
 #: src/lib/components/ChannelDetails.svelte:4
 msgid "Close (Esc)"
-msgstr ""
+msgstr "关闭 (Esc)"
 
 #: src/lib/components/ChannelDetails.svelte:14
 msgid "Channel number"
-msgstr ""
+msgstr "信道编号"
 
 #: src/lib/components/ChannelDetails.svelte:14
 msgid "Its place on the radio. A used number is taken: the channels from there move one along."
-msgstr ""
+msgstr "信道在电台上的编号位置；若目标编号已被占用，原信道及后续信道会自动顺移一位。"
 
 #: src/lib/components/ChannelDetails.svelte:19
 msgid "Channel name"
-msgstr ""
+msgstr "信道名称"
 
 #: src/lib/components/ChannelDetails.svelte:21
 msgid "Channel RX MHz"
-msgstr ""
+msgstr "接收频率 (MHz)"
 
 #: src/lib/components/ChannelDetails.svelte:26
 msgid "Channel TX MHz"
-msgstr ""
+msgstr "发射频率 (MHz)"
 
 #: src/lib/components/ChannelDetails.svelte:30
 msgid "Channel shift"
-msgstr ""
+msgstr "中继频差"
 
 #: src/lib/components/ChannelDetails.svelte:30
 msgid "Repeater shift: +600k, -5M; sets TX"
-msgstr ""
+msgstr "中继频差：如 +600k、-5M（自动计算发射频率）"
 
 #: src/lib/components/ChannelDetails.svelte:34
 msgid "Channel TX tone"
-msgstr ""
+msgstr "发射亚音"
 
 #: src/lib/components/ChannelDetails.svelte:36
 msgid "Channel RX tone"
-msgstr ""
+msgstr "接收亚音"
 
 #: src/lib/components/ChannelDetails.svelte:42
 msgid "Channel mode"
-msgstr ""
+msgstr "调制模式"
 
 #: src/lib/components/ChannelDetails.svelte:50
 msgid "Channel power"
-msgstr ""
+msgstr "发射功率"
 
 #: src/lib/components/ChannelDetails.svelte:57
 msgid "Channel step"
-msgstr ""
+msgstr "频率步进"
 
 #: src/lib/components/ChannelDetails.svelte:64
 msgid "Channel squelch"
-msgstr ""
+msgstr "静噪等级"
 
 #: src/lib/components/ChannelDetails.svelte:69
 msgid "Channel zone"
-msgstr ""
+msgstr "所属分区"
 
 #: src/lib/components/ChannelDetails.svelte:90
 msgid "Channel position"
-msgstr ""
+msgstr "地理坐标"
 
 #: src/lib/components/ChannelDetails.svelte:92
 #: src/lib/pages/AprsWaypoints.svelte:52
 msgid "lat, lon or grid square"
-msgstr ""
+msgstr "纬度, 经度 或 梅登黑德网格"
 
 #: src/lib/components/ChannelDetails.svelte:95
 #: src/lib/pages/AprsWaypoints.svelte:52
 msgid "Degrees, north and east positive (45.4215, -75.6972), or a grid square (FN25dk)"
-msgstr ""
+msgstr "十进制度（北纬东经为正，如 32.0603, 118.7969），或网格坐标（如 OM92jb）"
 
 #: src/lib/components/ChannelDetails.svelte:100
 msgid "Clear the position"
-msgstr ""
+msgstr "清除坐标"
 
 #: src/lib/components/ChannelDetails.svelte:112
 msgid "Channel end tone"
-msgstr ""
+msgstr "发射尾音"
 
 #: src/lib/components/ChannelDetails.svelte:120
 msgid "Channel tail elimination"
-msgstr ""
+msgstr "消除静噪尾音"
 
 #: src/lib/components/ChannelDetails.svelte:3
 msgid "Channel {}"
@@ -2830,74 +2830,74 @@ msgstr ""
 
 #: src/lib/components/ChannelDetails.svelte:6
 msgid "Number"
-msgstr ""
+msgstr "编号"
 
 #: src/lib/components/ChannelDetails.svelte:19
 #: src/lib/components/ChannelRow.svelte:44
 #: src/lib/components/PresetsEditor.svelte:43
 msgid "Name"
-msgstr ""
+msgstr "名称"
 
 #: src/lib/components/ChannelDetails.svelte:20
 #: src/lib/components/ChannelRow.svelte:50
 #: src/lib/components/PrintDialog.svelte:8
 msgid "RX MHz"
-msgstr ""
+msgstr "接收频率 MHz"
 
 #: src/lib/components/ChannelDetails.svelte:22
 #: src/lib/components/ChannelRow.svelte:51 src/lib/pages/Channels.svelte:305
 msgid "TX MHz"
-msgstr ""
+msgstr "发射频率 MHz"
 
 #: src/lib/components/ChannelDetails.svelte:29
 #: src/lib/components/ChannelRow.svelte:54
 #: src/lib/components/KeyboardHelp.svelte:20
 msgid "Shift"
-msgstr ""
+msgstr "频差"
 
 #: src/lib/components/ChannelDetails.svelte:33
 #: src/lib/components/ChannelRow.svelte:60
 #: src/lib/components/ChannelRow.svelte:61
 msgid "TX tone"
-msgstr ""
+msgstr "发射亚音"
 
 #: src/lib/components/ChannelDetails.svelte:34
 #: src/lib/components/ChannelRow.svelte:62
 #: src/lib/components/ChannelRow.svelte:63
 msgid "RX tone"
-msgstr ""
+msgstr "接收亚音"
 
 #: src/lib/components/ChannelDetails.svelte:40
 #: src/lib/components/PresetsEditor.svelte:66
 msgid "Mode"
-msgstr ""
+msgstr "模式"
 
 #: src/lib/components/ChannelDetails.svelte:45
 #: src/lib/components/ChannelRow.svelte:67
 #: src/lib/components/PrintDialog.svelte:12
 msgid "Power"
-msgstr ""
+msgstr "功率"
 
 #: src/lib/components/ChannelDetails.svelte:57
 #: src/lib/components/PresetsEditor.svelte:63
 #: src/lib/components/PresetsEditor.svelte:59
 msgid "Step"
-msgstr ""
+msgstr "步进"
 
 #: src/lib/components/ChannelDetails.svelte:61
 msgid "Squelch"
-msgstr ""
+msgstr "静噪"
 
 #: src/lib/components/ChannelDetails.svelte:67
 #: src/lib/components/ChannelRow.svelte:77
 #: src/lib/components/WriteDialog.svelte:70
 msgid "Zone"
-msgstr ""
+msgstr "分区"
 
 #: src/lib/components/ChannelDetails.svelte:70
 #: src/lib/components/ChannelRow.svelte:80 src/lib/pages/Satellites.svelte:115
 msgid "none"
-msgstr ""
+msgstr "无"
 
 #: src/lib/components/ChannelDetails.svelte:80
 #: src/lib/components/ChannelRow.svelte:86
@@ -2907,13 +2907,13 @@ msgstr ""
 #: src/lib/components/ChannelDetails.svelte:86
 #: src/lib/pages/ActivityLog.svelte:43 src/lib/pages/AprsWaypoints.svelte:46
 msgid "Position"
-msgstr ""
+msgstr "位置"
 
 #: src/lib/components/ChannelDetails.svelte:100
 #: src/lib/components/library/NearMap.svelte:130
 #: src/lib/pages/Channels.svelte:278
 msgid "Clear"
-msgstr ""
+msgstr "清空"
 
 #: src/lib/components/ChannelDetails.svelte:105
 #: src/lib/pages/AprsWaypoints.svelte:60
@@ -2922,31 +2922,31 @@ msgstr ""
 
 #: src/lib/components/ChannelDetails.svelte:109
 msgid "None: for Nearby and distance on the radio"
-msgstr ""
+msgstr "未设置（用于电台“附近信道”与测距）"
 
 #: src/lib/components/ChannelDetails.svelte:109
 msgid "End tone"
-msgstr ""
+msgstr "发射尾音"
 
 #: src/lib/components/ChannelDetails.svelte:116
 msgid "Tail elimination"
-msgstr ""
+msgstr "消尾音"
 
 #: src/lib/components/ChannelDetails.svelte:125
 msgid "Options"
-msgstr ""
+msgstr "选项"
 
 #: src/lib/components/ChannelDetails.svelte:133
 msgid "Delete channel"
-msgstr ""
+msgstr "删除信道"
 
 #: src/lib/components/ChannelRow.svelte:42
 msgid "All of this channel's fields"
-msgstr ""
+msgstr "查看/编辑此信道的全部字段"
 
 #: src/lib/components/ChannelRow.svelte:98
 msgid "Insert a channel above or below, move to a number… (or right-click the row)"
-msgstr ""
+msgstr "在上下方插入信道、移动到指定编号…（也可右键该行）"
 
 #: src/lib/components/ChannelRow.svelte:102
 msgid "Channel {}: {}"
@@ -2958,23 +2958,23 @@ msgstr ""
 
 #: src/lib/components/CloseGuard.svelte:7
 msgid "Closing now stops it part way, and the radio may not start until it is done again. Keep Console open and the radio on."
-msgstr ""
+msgstr "现在关闭会中途打断操作，电台可能无法正常启动，需要重新完成。请保持控制台打开并保持电台开机。"
 
 #: src/lib/components/CloseGuard.svelte:12
 msgid "Close anyway"
-msgstr ""
+msgstr "仍然关闭"
 
 #: src/lib/components/CloseGuard.svelte:13
 msgid "Keep going"
-msgstr ""
+msgstr "继续"
 
 #: src/lib/components/ConnectModal.svelte:38
 msgid "The programming cable. Everything works over it, firmware updates too."
-msgstr ""
+msgstr "使用写频线连接，支持全部功能与高速固件更新。"
 
 #: src/lib/components/ConnectModal.svelte:39
 msgid "No cable: Live View, channels, settings and APRS."
-msgstr ""
+msgstr "免写频线连接：支持实时画面、信道读写、设置、APRS 及蓝牙 OTA 升级。"
 
 #: src/lib/components/ConnectModal.svelte:42
 msgid "The RM-08's USB-C DATA port: Live View, reading, firmware updates."
@@ -2983,7 +2983,7 @@ msgstr ""
 #: src/lib/components/ConnectModal.svelte:43
 #: src/lib/components/ConnectionBar.svelte:62 src/lib/transport/demo.ts:11
 msgid "Demo radio"
-msgstr ""
+msgstr "演示电台"
 
 #: src/lib/components/ConnectModal.svelte:43
 msgid "A simulated radio (developer builds)."
@@ -2992,80 +2992,80 @@ msgstr ""
 #: src/lib/components/ConnectModal.svelte:9
 #: src/lib/components/ConnectionBar.svelte:50 src/lib/pages/LiveView.svelte:131
 msgid "PIN"
-msgstr ""
+msgstr "PIN 码"
 
 #: src/lib/components/ConnectModal.svelte:5
 msgid "The companion app for Ferrite radios"
-msgstr ""
+msgstr "Ferrite 电台配套控制台"
 
 #: src/lib/components/ConnectModal.svelte:7
 #: src/lib/components/ConnectionBar.svelte:40
 msgid "The radio asks for its PIN"
-msgstr ""
+msgstr "电台需要输入 PIN 码"
 
 #: src/lib/components/ConnectModal.svelte:13
 #: src/lib/components/ConnectionBar.svelte:54
 msgid "Unlock"
-msgstr ""
+msgstr "解锁"
 
 #: src/lib/components/ConnectModal.svelte:15
 #: src/lib/components/ConnectionBar.svelte:55
 #: src/lib/components/ImportDialog.svelte:66
 msgid "Cancel"
-msgstr ""
+msgstr "取消"
 
 #: src/lib/components/ConnectModal.svelte:23
 msgid "Connect your radio"
-msgstr ""
+msgstr "连接你的电台"
 
 #: src/lib/components/ConnectModal.svelte:29
 #: src/lib/components/RadioPick.svelte:16
 msgid "Other radio"
-msgstr ""
+msgstr "切换型号"
 
 #: src/lib/components/ConnectModal.svelte:43
 msgid "An RM-08 on a Ferrite Touch panel, over your network."
-msgstr ""
+msgstr "通过局域网连接挂载在 Ferrite Touch 面板上的 RM-08。"
 
 #: src/lib/components/ConnectModal.svelte:48
 #: src/lib/components/ConnectionBar.svelte:39 src/lib/pages/LiveView.svelte:129
 msgid "Connecting…"
-msgstr ""
+msgstr "正在连接…"
 
 #: src/lib/components/ConnectModal.svelte:53
 msgid "This RM-08 runs its stock firmware."
-msgstr ""
+msgstr "这台 RM-08 当前运行原厂固件。"
 
 #: src/lib/components/ConnectModal.svelte:54
 msgid "Console let it go from the programming mode the connection put it in."
-msgstr ""
+msgstr "控制台已退出连接时进入的编程模式。"
 
 #: src/lib/components/ConnectModal.svelte:57
 msgid "Install backs up the whole radio first, then installs Ferrite. Nothing is written until you start a step."
-msgstr ""
+msgstr "安装流程会先完整备份电台，再安装 Ferrite。在你手动启动步骤前不会写入任何数据。"
 
 #: src/lib/components/ConnectModal.svelte:68
 #: src/lib/components/Rm08Firmware.svelte:115
 msgid "Install Ferrite…"
-msgstr ""
+msgstr "安装 Ferrite…"
 
 #: src/lib/components/ConnectModal.svelte:69
 msgid "Is the radio off? Switch it on and connect again."
-msgstr ""
+msgstr "电台是否已关机？请开机后重新连接。"
 
 #: src/lib/components/ConnectModal.svelte:79
 #: src/lib/components/ConnectModal.svelte:84
 #: src/lib/components/InstallWizard.svelte:80
 msgid "Install Ferrite"
-msgstr ""
+msgstr "安装 Ferrite"
 
 #: src/lib/components/ConnectModal.svelte:80
 msgid "first."
-msgstr ""
+msgstr "请先操作。"
 
 #: src/lib/components/ConnectModal.svelte:92
 msgid "Look around without a radio"
-msgstr ""
+msgstr "暂不连接电台，先浏览界面"
 
 #: src/lib/components/ConnectionBar.svelte:33
 msgid "Console is working on the RM-08 (its install, update or Back to stock): wait until it is done"
@@ -3077,15 +3077,15 @@ msgstr ""
 
 #: src/lib/components/ConnectionBar.svelte:35
 msgid "Light"
-msgstr ""
+msgstr "浅色"
 
 #: src/lib/components/ConnectionBar.svelte:35
 msgid "Dark"
-msgstr ""
+msgstr "深色"
 
 #: src/lib/components/ConnectionBar.svelte:38
 msgid "Radio lost: reconnecting…"
-msgstr ""
+msgstr "电台连接中断：正在重连…"
 
 #: src/lib/components/ConnectionBar.svelte:41
 msgid "Finishing the update on {}"
@@ -3113,27 +3113,27 @@ msgstr ""
 
 #: src/lib/components/ConnectionBar.svelte:51
 msgid "Disconnected"
-msgstr ""
+msgstr "未连接"
 
 #: src/lib/components/ConnectionBar.svelte:56
 msgid "Connect with cable"
-msgstr ""
+msgstr "写频线连接"
 
 #: src/lib/components/ConnectionBar.svelte:56
 msgid "Connect over the programming cable"
-msgstr ""
+msgstr "通过写频线连接电台"
 
 #: src/lib/components/ConnectionBar.svelte:57
 msgid "Connect with Bluetooth"
-msgstr ""
+msgstr "蓝牙连接"
 
 #: src/lib/components/ConnectionBar.svelte:57
 msgid "Connect over the radio's Bluetooth"
-msgstr ""
+msgstr "通过电台蓝牙连接"
 
 #: src/lib/components/ConnectionBar.svelte:59
 msgid "Connect with USB"
-msgstr ""
+msgstr "USB 连接"
 
 #: src/lib/components/ConnectionBar.svelte:59
 msgid "Connect an RM-08 over its USB-C DATA port"
@@ -3149,11 +3149,11 @@ msgstr ""
 
 #: src/lib/components/ConnectionBar.svelte:10
 msgid "Stop reconnecting"
-msgstr ""
+msgstr "停止重连"
 
 #: src/lib/components/ConnectionBar.svelte:24
 msgid "This radio runs a build that isn't an official Ferrite release: bugs seen only on it can't be supported."
-msgstr ""
+msgstr "此电台运行的是非官方编译版本：仅在非官方版本上出现的问题无法获得官方支持。"
 
 #: src/lib/components/ConnectionBar.svelte:29
 msgid "Ferrite {} is out. Update the radio from the Update tab: your channels and settings stay."
@@ -3169,20 +3169,20 @@ msgstr ""
 
 #: src/lib/components/ConnectionBar.svelte:61
 msgid "Theme"
-msgstr ""
+msgstr "主题"
 
 #: src/lib/components/ConnectionBar.svelte:71
 msgid "Update needed"
-msgstr ""
+msgstr "需要更新"
 
 #: src/lib/components/ConnectionBar.svelte:11 src/lib/pages/LiveView.svelte:99
 msgid "Stop"
-msgstr ""
+msgstr "停止"
 
 #: src/lib/components/ConnectionBar.svelte:28
 #: src/lib/components/RadioInfo.svelte:10
 msgid "Unofficial firmware"
-msgstr ""
+msgstr "非官方固件"
 
 #: src/lib/components/ConnectionBar.svelte:31
 msgid "{} available"
@@ -3195,25 +3195,25 @@ msgstr ""
 #: src/lib/components/ConnectionBar.svelte:59
 #: src/lib/components/InstallWizard.svelte:7 src/lib/pages/Restore.svelte:95
 msgid "Disconnect"
-msgstr ""
+msgstr "断开连接"
 
 #: src/lib/components/ConnectionBar.svelte:73
 msgid "Update the radio"
-msgstr ""
+msgstr "更新电台固件"
 
 #: src/lib/components/FinishUpdate.svelte:4
 #: src/lib/components/InstallWizard.svelte:83
 #: src/lib/components/Rm08Wizard.svelte:84
 msgid "Steps"
-msgstr ""
+msgstr "步骤"
 
 #: src/lib/components/FinishUpdate.svelte:55 src/lib/pages/Restore.svelte:36
 msgid "Backup file"
-msgstr ""
+msgstr "备份文件"
 
 #: src/lib/components/FinishUpdate.svelte:68
 msgid "Update finished"
-msgstr ""
+msgstr "更新已完成"
 
 #: src/lib/components/FinishUpdate.svelte:8
 msgid "The radio's data is part way through a move from an earlier try (stopped before its last step), and the radio waits on its \"Finish the update\" page. Console finishes it from the backup made when that try began: this computer's copy, or the backup file."
@@ -3221,15 +3221,15 @@ msgstr ""
 
 #: src/lib/components/FinishUpdate.svelte:31
 msgid "Console backs everything up first, then moves it and restarts the radio. About a minute."
-msgstr ""
+msgstr "控制台会先完整备份，随后迁移数据并重启电台，约需 1 分钟。"
 
 #: src/lib/components/FinishUpdate.svelte:38
 msgid "A zone holds 256 channels now: a longer one is split (\"Repeaters 2\" takes the rest)."
-msgstr ""
+msgstr "每个分区现支持最多 256 个信道，超出部分会自动拆分（例如“中继 2”承接剩余信道）。"
 
 #: src/lib/components/FinishUpdate.svelte:39
 msgid "Keep the cable in. If anything stops it, nothing is lost: Console starts again from its backup."
-msgstr ""
+msgstr "请保持写频线连接。即使中途意外中断也不会丢失数据，控制台会从备份断点继续。"
 
 #: src/lib/components/FinishUpdate.svelte:42
 msgid "Console has this radio's backup from {}: it starts from that."
@@ -3237,49 +3237,49 @@ msgstr ""
 
 #: src/lib/components/FinishUpdate.svelte:50
 msgid "Save the backup to a file too (Console keeps a copy either way)"
-msgstr ""
+msgstr "同时将备份保存到本地文件（控制台自身也会保留一份副本）"
 
 #: src/lib/components/FinishUpdate.svelte:52 src/lib/pages/Firmware.svelte:116
 #: src/lib/pages/Install.svelte:48
 msgid "Advanced"
-msgstr ""
+msgstr "高级"
 
 #: src/lib/components/FinishUpdate.svelte:54
 msgid "On another computer, or after clearing Console's data: start from the backup file saved earlier."
-msgstr ""
+msgstr "若更换电脑或清除了控制台数据，可选择此前保存的备份文件继续。"
 
 #: src/lib/components/FinishUpdate.svelte:55
 msgid "Use a saved backup…"
-msgstr ""
+msgstr "使用已有备份…"
 
 #: src/lib/components/FinishUpdate.svelte:62
 msgid "Not now"
-msgstr ""
+msgstr "暂不"
 
 #: src/lib/components/FinishUpdate.svelte:65
 #: src/lib/components/FinishUpdate.svelte:69
 #: src/lib/components/InstallWizard.svelte:80
 msgid "Close"
-msgstr ""
+msgstr "关闭"
 
 #: src/lib/components/FinishUpdate.svelte:65
 #: src/lib/components/InstallWizard.svelte:176
 #: src/lib/components/InstallWizard.svelte:300
 msgid "Try again"
-msgstr ""
+msgstr "重试"
 
 #: src/lib/components/FlavourGrid.svelte:19 src/lib/pages/Firmware.svelte:22
 #: src/lib/pages/Firmware.svelte:138
 msgid "Flavour"
-msgstr ""
+msgstr "界面风格"
 
 #: src/lib/components/FlavourGrid.svelte:24
 msgid "On your radio"
-msgstr ""
+msgstr "当前电台版本"
 
 #: src/lib/components/FlavourGrid.svelte:26
 msgid "Chosen"
-msgstr ""
+msgstr "已选择"
 
 #: src/lib/components/ImportDialog.svelte:23
 #: src/lib/components/ListPage.svelte:37
@@ -3290,11 +3290,11 @@ msgstr ""
 #: src/lib/components/ImportDialog.svelte:21
 #: src/lib/components/ZonesEditor.svelte:6
 msgid "New zone name"
-msgstr ""
+msgstr "新分区名称"
 
 #: src/lib/components/ImportDialog.svelte:63
 msgid "Split long zones"
-msgstr ""
+msgstr "拆分超长分区"
 
 #: src/lib/components/ImportDialog.svelte:5
 msgid ", {} {} skipped"
@@ -3310,7 +3310,7 @@ msgstr ""
 
 #: src/lib/components/ImportDialog.svelte:19
 msgid "Each region's channels in their order, at free numbers after the table's highest when they fit."
-msgstr ""
+msgstr "各区域信道保持原顺序，优先分配在当前最大编号之后的空闲编号。"
 
 #: src/lib/components/ImportDialog.svelte:27
 msgid "Add {} as {} in {} new zones, '{}' to '{}' (a zone holds {})."
@@ -3334,11 +3334,11 @@ msgstr ""
 
 #: src/lib/components/ImportDialog.svelte:49
 msgid "Replace every channel in the table"
-msgstr ""
+msgstr "替换表中的全部信道"
 
 #: src/lib/components/ImportDialog.svelte:50
 msgid "Each region goes in the zone of its name (a new one when the table has none); numbers follow the regions' slots (30 a region: 1-30, 31-60 …)."
-msgstr ""
+msgstr "每个区域按名称放入对应分区（不存在则新建）；编号按原区域槽位排列（每区 30 个：1-30、31-60…）。"
 
 #: src/lib/components/ImportDialog.svelte:56
 msgid "{} whose Comment names no zone go in the zone CHIRP."
@@ -3354,7 +3354,7 @@ msgstr ""
 
 #: src/lib/components/ImportDialog.svelte:64
 msgid "Only the table changes. Write to the radio shows the diff before anything is sent."
-msgstr ""
+msgstr "仅修改当前表格，点击“写入电台”后会先显示差异对比再发送。"
 
 #: src/lib/components/ImportDialog.svelte:67
 msgid "Import {}"
@@ -3367,42 +3367,42 @@ msgstr ""
 #: src/lib/components/InstallWizard.svelte:27
 #: src/lib/components/Rm08Wizard.svelte:11 src/lib/pages/Restore.svelte:130
 msgid "Progress"
-msgstr ""
+msgstr "进度"
 
 #: src/lib/components/InstallWizard.svelte:45
 msgid "Recovered from the backup"
-msgstr ""
+msgstr "已从备份恢复"
 
 #: src/lib/components/InstallWizard.svelte:179
 #: src/lib/components/Rm08Wizard.svelte:165
 msgid "Backup"
-msgstr ""
+msgstr "备份"
 
 #: src/lib/components/InstallWizard.svelte:210
 msgid "Saved backup"
-msgstr ""
+msgstr "已保存备份"
 
 #: src/lib/components/InstallWizard.svelte:292
 msgid "What to do now"
-msgstr ""
+msgstr "接下来做什么"
 
 #: src/lib/components/InstallWizard.svelte:308
 #: src/lib/components/Rm08Wizard.svelte:220
 msgid "Installed"
-msgstr ""
+msgstr "已安装"
 
 #: src/lib/components/InstallWizard.svelte:6
 msgid "This radio already runs Ferrite: use Update."
-msgstr ""
+msgstr "此电台已运行 Ferrite：请改用“更新”页面。"
 
 #: src/lib/components/InstallWizard.svelte:6
 msgid "Console is connected to it through the top bar."
-msgstr ""
+msgstr "控制台已通过顶部栏连接到电台。"
 
 #: src/lib/components/InstallWizard.svelte:8
 #: src/lib/components/InstallWizard.svelte:123
 msgid "Go to Update"
-msgstr ""
+msgstr "前往更新"
 
 #: src/lib/components/InstallWizard.svelte:13
 msgid "Console is still {} through the top bar{}. Press Disconnect at the top first, then Connect cable here."
@@ -3410,23 +3410,23 @@ msgstr ""
 
 #: src/lib/components/InstallWizard.svelte:32 src/lib/pages/Restore.svelte:136
 msgid "Keep the cable in and the radio on until this says done."
-msgstr ""
+msgstr "请保持写频线连接且电台开机，直至提示完成。"
 
 #: src/lib/components/InstallWizard.svelte:55
 msgid "Save as codeplug…"
-msgstr ""
+msgstr "另存为写频文件…"
 
 #: src/lib/components/InstallWizard.svelte:56
 msgid "Put it back on the radio"
-msgstr ""
+msgstr "写回电台"
 
 #: src/lib/components/InstallWizard.svelte:60
 msgid "Finish the setup on the radio and connect to it (top bar), then put it back."
-msgstr ""
+msgstr "请在电台端完成首次引导设置，然后在顶部栏连接电台再恢复数据。"
 
 #: src/lib/components/InstallWizard.svelte:65
 msgid "Channels opens with the changes to write; the settings and contacts wait on their pages."
-msgstr ""
+msgstr "信道页已载入待写入修改；设置与联系人也在各自页面等待写入。"
 
 #: src/lib/components/InstallWizard.svelte:73
 msgid "{} Ferrite installs as usual."
@@ -3434,32 +3434,32 @@ msgstr ""
 
 #: src/lib/components/InstallWizard.svelte:89
 msgid "Connect the radio"
-msgstr ""
+msgstr "连接电台"
 
 #: src/lib/components/InstallWizard.svelte:91
 msgid "Ferrite runs on the Radtel RT-950 Pro, and radios built on the same hardware."
-msgstr ""
+msgstr "Ferrite 适用于 Radtel RT-950 Pro 及同硬件平台电台。"
 
 #: src/lib/components/InstallWizard.svelte:93
 msgid "Plug in the programming cable and turn the radio on. It can still run its stock firmware: that's what Install is for."
-msgstr ""
+msgstr "插好写频线并打开电台电源。原厂固件状态即可直接通过本页安装 Ferrite。"
 
 #: src/lib/components/InstallWizard.svelte:99
 msgid "Console first backs up the radio's whole flash. Nothing is written until you have saved that file."
-msgstr ""
+msgstr "控制台会先完整备份电台 Flash；在你保存备份文件前绝不写入任何数据。"
 
 #: src/lib/components/InstallWizard.svelte:103
 msgid "Charge the radio to over 50% first."
-msgstr ""
+msgstr "请先确保电台电量高于 50%。"
 
 #: src/lib/components/InstallWizard.svelte:105
 msgid "Console can't read the battery of a radio on its stock firmware, and an install that stops part way can leave it without working firmware."
-msgstr ""
+msgstr "原厂固件下无法读取电量，若刷机中途断电可能导致无法正常开机。"
 
 #: src/lib/components/InstallWizard.svelte:114
 #: src/lib/components/InstallWizard.svelte:160
 msgid "Back up the radio"
-msgstr ""
+msgstr "备份电台"
 
 #: src/lib/components/InstallWizard.svelte:115 src/lib/pages/Restore.svelte:90
 msgid "Connected:"
@@ -3471,69 +3471,69 @@ msgstr ""
 
 #: src/lib/components/InstallWizard.svelte:121
 msgid "Install is for a radio that doesn't run Ferrite. Update keeps your channels and settings."
-msgstr ""
+msgstr "“安装”适用于未装 Ferrite 的电台；已在运行 Ferrite 请用“更新”（可保留信道与设置）。"
 
 #: src/lib/components/InstallWizard.svelte:126
 msgid "Start fresh: erase everything and reinstall…"
-msgstr ""
+msgstr "全新重装：清空数据并重新安装…"
 
 #: src/lib/components/InstallWizard.svelte:127
 msgid "This erases every channel, zone, setting, contact and message on the radio, then installs Ferrite as on a new radio. Its SSB patch stays. Console backs the radio up first, as for any install."
-msgstr ""
+msgstr "此操作会清空电台上的所有信道、分区、设置、联系人与消息，按全新电台重装 Ferrite（保留 SSB 补丁）。操作前仍会先完整备份。"
 
 #: src/lib/components/InstallWizard.svelte:134
 msgid "Save a codeplug first"
-msgstr ""
+msgstr "先保存一份写频文件"
 
 #: src/lib/components/InstallWizard.svelte:136
 msgid "I understand this erases all channels, zones, settings and messages on the radio"
-msgstr ""
+msgstr "我了解此操作会清除电台全部信道、分区、设置和消息"
 
 #: src/lib/components/InstallWizard.svelte:144
 msgid "Erase everything and reinstall"
-msgstr ""
+msgstr "清空全部数据并重装"
 
 #: src/lib/components/InstallWizard.svelte:148
 msgid "Your radio is in update mode."
-msgstr ""
+msgstr "你的电台正处于更新模式。"
 
 #: src/lib/components/InstallWizard.svelte:148
 msgid "If it runs Ferrite, turn it off and on normally and connect again, so Console can keep your channels and settings. If it runs stock or another firmware, go on."
-msgstr ""
+msgstr "如果电台运行的是 Ferrite，请正常重启并重新连接，以保留信道和设置；若运行原厂或其他固件，请继续。"
 
 #: src/lib/components/InstallWizard.svelte:151
 msgid "Connect again"
-msgstr ""
+msgstr "重新连接"
 
 #: src/lib/components/InstallWizard.svelte:153
 msgid "Go on"
-msgstr ""
+msgstr "继续"
 
 #: src/lib/components/InstallWizard.svelte:155
 msgid "Console loads a small read-only reader into the radio, reads all 4 MB of its flash and checks it against the radio's own CRC. About 4 minutes."
-msgstr ""
+msgstr "控制台会加载一个小型只读读取程序，读取全部 4 MB Flash 并与电台计算的 CRC 校验，约需 4 分钟。"
 
 #: src/lib/components/InstallWizard.svelte:164
 msgid "Nothing was written to the radio. Turn it off and on if it doesn't answer, then try again."
-msgstr ""
+msgstr "未向电台写入任何数据。如无响应请重启电台后重试。"
 
 #: src/lib/components/InstallWizard.svelte:180
 #: src/lib/components/Rm08Wizard.svelte:167
 #: src/lib/components/Rm08Wizard.svelte:191
 msgid "Radio ID"
-msgstr ""
+msgstr "电台 ID"
 
 #: src/lib/components/InstallWizard.svelte:181
 msgid "Flash"
-msgstr ""
+msgstr "闪存"
 
 #: src/lib/components/InstallWizard.svelte:181
 msgid "Model marker"
-msgstr ""
+msgstr "机型标识"
 
 #: src/lib/components/InstallWizard.svelte:187
 msgid "Menu icons"
-msgstr ""
+msgstr "原厂菜单图标"
 
 #: src/lib/components/InstallWizard.svelte:188
 msgid "not read by this reader"
@@ -3553,7 +3553,7 @@ msgstr ""
 
 #: src/lib/components/InstallWizard.svelte:193
 msgid "Checked"
-msgstr ""
+msgstr "校验结果"
 
 #: src/lib/components/InstallWizard.svelte:194
 msgid "CRC {} matches the radio's"
@@ -3566,7 +3566,7 @@ msgstr ""
 #: src/lib/components/InstallWizard.svelte:198
 #: src/lib/components/ListPage.svelte:30 src/lib/components/ListPage.svelte:28
 msgid "File"
-msgstr ""
+msgstr "文件"
 
 #: src/lib/components/InstallWizard.svelte:200
 msgid "A stock phone or Bluetooth update is waiting in this radio. Ferrite can't be installed over it. Keep this backup, let stock finish or clear that update, then back up again."
@@ -3575,28 +3575,28 @@ msgstr ""
 #: src/lib/components/InstallWizard.svelte:204
 #: src/lib/components/Rm08Wizard.svelte:198
 msgid "Save this file before anything else."
-msgstr ""
+msgstr "继续前请务必先保存此备份文件。"
 
 #: src/lib/components/InstallWizard.svelte:204
 msgid "Keep it somewhere safe, off this computer too. It's the only way back to a fully working stock radio."
-msgstr ""
+msgstr "请妥善保管（建议异地备份）。它是恢复完整可用原厂固件的唯一凭证。"
 
 #: src/lib/components/InstallWizard.svelte:208
 #: src/lib/components/Rm08Wizard.svelte:202
 msgid "Save the backup…"
-msgstr ""
+msgstr "保存备份…"
 
 #: src/lib/components/InstallWizard.svelte:208
 msgid "Download again"
-msgstr ""
+msgstr "重新下载"
 
 #: src/lib/components/InstallWizard.svelte:209
 msgid "Check the saved file…"
-msgstr ""
+msgstr "校验已保存的文件…"
 
 #: src/lib/components/InstallWizard.svelte:212
 msgid "I have saved it"
-msgstr ""
+msgstr "我已妥善保存"
 
 #: src/lib/components/InstallWizard.svelte:212
 msgid "Check your downloads folder for {}, then confirm."
@@ -3604,7 +3604,7 @@ msgstr ""
 
 #: src/lib/components/InstallWizard.svelte:214
 msgid "Ready to install"
-msgstr ""
+msgstr "准备就绪，可以安装"
 
 #: src/lib/components/InstallWizard.svelte:215
 #: src/lib/components/Rm08Wizard.svelte:207
@@ -3621,19 +3621,19 @@ msgstr ""
 
 #: src/lib/components/InstallWizard.svelte:228
 msgid "Found the SSB patch on the radio. USB, LSB and CW will work."
-msgstr ""
+msgstr "在电台上检测到 SSB 补丁：USB、LSB 与 CW 可正常使用。"
 
 #: src/lib/components/InstallWizard.svelte:231
 msgid "SSB: the radio keeps what it has. To add it, use Firmware › Add SSB after the install."
-msgstr ""
+msgstr "SSB 补丁：电台会保留现有状态；如需添加，安装后请前往“固件 › 添加 SSB 补丁”。"
 
 #: src/lib/components/InstallWizard.svelte:232
 msgid "No SSB patch found on the radio. Ferrite installs without it, so USB, LSB and CW stay hidden. You can add them later in Firmware › Add SSB, with your stock .BTF file."
-msgstr ""
+msgstr "未检测到 SSB 补丁，安装后短波 USB/LSB/CW 暂不可见；之后可用原厂 .BTF 在“固件 › 添加 SSB 补丁”中补装。"
 
 #: src/lib/components/InstallWizard.svelte:240
 msgid "Start fresh: everything on the radio will be erased."
-msgstr ""
+msgstr "全新安装：电台上的全部数据将被清除。"
 
 #: src/lib/components/InstallWizard.svelte:241
 msgid "Every channel, zone, setting, contact and message goes; Ferrite then starts as on a new radio. Its SSB patch stays. The backup you just saved still holds what was there. Erasing takes about half a minute more."
@@ -3641,7 +3641,7 @@ msgstr ""
 
 #: src/lib/components/InstallWizard.svelte:248
 msgid "Old Ferrite data is on this radio's chip and will be erased."
-msgstr ""
+msgstr "检测到芯片残留旧版 Ferrite 数据，将被清除。"
 
 #: src/lib/components/InstallWizard.svelte:249
 msgid "It is from an earlier Ferrite install, and other firmware may have written over it since, so it can't be trusted as it stands: Ferrite starts fresh. The backup you just saved still holds the old data. Erasing takes about half a minute more."
@@ -3657,64 +3657,64 @@ msgstr ""
 
 #: src/lib/components/InstallWizard.svelte:264
 msgid "Erase the old Ferrite data and install"
-msgstr ""
+msgstr "清除旧 Ferrite 数据并安装"
 
 #: src/lib/components/InstallWizard.svelte:270
 msgid "About a minute. Keep the cable in and don't transmit."
-msgstr ""
+msgstr "约需 1 分钟，请保持写频线连接且切勿发射。"
 
 #: src/lib/components/InstallWizard.svelte:272
 msgid "Calibration and the bootloader's update area are never written."
-msgstr ""
+msgstr "绝不写入出厂校准区与 Bootloader 更新区。"
 
 #: src/lib/components/InstallWizard.svelte:273
 msgid "Ferrite then starts, sets up its storage and opens its first-run setup."
-msgstr ""
+msgstr "随后 Ferrite 将启动、初始化存储并进入首次开机引导。"
 
 #: src/lib/components/InstallWizard.svelte:287
 msgid "Connect again…"
-msgstr ""
+msgstr "重新连接…"
 
 #: src/lib/components/InstallWizard.svelte:289
 msgid "The install stopped."
-msgstr ""
+msgstr "安装已中断。"
 
 #: src/lib/components/InstallWizard.svelte:293
 msgid "The radio is most likely waiting in its bootloader (a blank screen). That's safe: calibration and your backup are untouched."
-msgstr ""
+msgstr "电台很可能停留在 Bootloader（黑屏）。不用担心，校准区与你的备份完好无损。"
 
 #: src/lib/components/InstallWizard.svelte:298
 msgid "Keep the cable in and press Try again: Console sends Ferrite again."
-msgstr ""
+msgstr "请保持写频线连接并点击“重试”重新发送固件。"
 
 #: src/lib/components/InstallWizard.svelte:299
 msgid "If the radio doesn't answer, turn it off, hold the two lower side keys and turn it on, then try again."
-msgstr ""
+msgstr "如果电台无响应，请关机，按住下方两个侧键开机进入 Bootloader，然后重试。"
 
 #: src/lib/components/InstallWizard.svelte:300
 msgid "Disconnect and close"
-msgstr ""
+msgstr "断开并关闭"
 
 #: src/lib/components/InstallWizard.svelte:303
 msgid "The cable was let go: connect again, then try again."
-msgstr ""
+msgstr "写频线连接已断开：请重新连接后重试。"
 
 #: src/lib/components/InstallWizard.svelte:311
 msgid "Console is connected to it as usual."
-msgstr ""
+msgstr "控制台已恢复正常连接。"
 
 #: src/lib/components/InstallWizard.svelte:314
 msgid "Finish the first-run setup on the radio."
-msgstr ""
+msgstr "请在电台屏幕上完成首次开机引导设置。"
 
 #: src/lib/components/InstallWizard.svelte:314
 msgid "Keep your backup file safe. It's the way back (Firmware › Back to stock)."
-msgstr ""
+msgstr "请妥善保管备份文件，如需恢复原厂请在“固件 › 恢复原厂”中使用。"
 
 #: src/lib/components/InstallWizard.svelte:314
 #: src/lib/components/Rm08Wizard.svelte:226
 msgid "The user guide covers every screen and key:"
-msgstr ""
+msgstr "完整屏幕与按键说明请查阅用户手册："
 
 #: src/lib/components/InstallWizard.svelte:317
 #: src/lib/components/Rm08Wizard.svelte:226
@@ -3724,7 +3724,7 @@ msgstr ""
 #: src/lib/components/InstallWizard.svelte:320
 #: src/lib/components/Rm08Wizard.svelte:228
 msgid "Open Live View"
-msgstr ""
+msgstr "打开实时画面"
 
 #: src/lib/components/KeptBackup.svelte:2
 msgid "Backup kept in Console until it closes: the radio's {} as read at {}. {}"
@@ -3732,23 +3732,23 @@ msgstr ""
 
 #: src/lib/components/KeptBackup.svelte:5
 msgid "Put the radio back"
-msgstr ""
+msgstr "恢复电台"
 
 #: src/lib/components/KeptBackup.svelte:8
 msgid "Save this backup…"
-msgstr ""
+msgstr "保存此备份…"
 
 #: src/lib/components/KeyboardHelp.svelte:2
 msgid "Keyboard controls"
-msgstr ""
+msgstr "键盘快捷键说明"
 
 #: src/lib/components/KeyboardHelp.svelte:5
 msgid "Digits"
-msgstr ""
+msgstr "数字键"
 
 #: src/lib/components/KeyboardHelp.svelte:6 src/lib/pages/Terminal.svelte:50
 msgid "Enter"
-msgstr ""
+msgstr "回车键 (Enter)"
 
 #: src/lib/components/KeyboardHelp.svelte:7
 msgid "MENU / OK"
@@ -3756,7 +3756,7 @@ msgstr ""
 
 #: src/lib/components/KeyboardHelp.svelte:8
 msgid "Esc"
-msgstr ""
+msgstr "Esc 键"
 
 #: src/lib/components/KeyboardHelp.svelte:9
 msgid "BACK"
@@ -3764,43 +3764,43 @@ msgstr ""
 
 #: src/lib/components/KeyboardHelp.svelte:11
 msgid "Arrows"
-msgstr ""
+msgstr "方向键"
 
 #: src/lib/components/KeyboardHelp.svelte:13
 msgid "* and #"
-msgstr ""
+msgstr "* 与 # 键"
 
 #: src/lib/components/KeyboardHelp.svelte:15
 msgid "SLOT (A·B·C) and V/M"
-msgstr ""
+msgstr "槽位切换 (A·B·C) 与 V/M 模式"
 
 #: src/lib/components/KeyboardHelp.svelte:17
 msgid "SIDE1 (PF1) and SIDE2 (PF2)"
-msgstr ""
+msgstr "侧键 1 (PF1) 与侧键 2 (PF2)"
 
 #: src/lib/components/KeyboardHelp.svelte:18
 msgid "wheel"
-msgstr ""
+msgstr "鼠标滚轮"
 
 #: src/lib/components/KeyboardHelp.svelte:19
 msgid "Channel knob (the wheel over the radio)"
-msgstr ""
+msgstr "信道旋钮（在电台图上滚动滚轮）"
 
 #: src/lib/components/KeyboardHelp.svelte:20
 msgid "+ key"
-msgstr ""
+msgstr "+ 按键"
 
 #: src/lib/components/KeyboardHelp.svelte:21
 msgid "Long press"
-msgstr ""
+msgstr "长按"
 
 #: src/lib/components/KeyboardHelp.svelte:23
 msgid "This list"
-msgstr ""
+msgstr "本快捷键列表"
 
 #: src/lib/components/KeyboardHelp.svelte:25
 msgid "Hold a key (or a drawn key) for 0.75 s for a long press, as on the radio. The keys go to the radio while Live View is up, except while you type in a box or a dialog is open. Remote keys never transmit: there is no PTT here."
-msgstr ""
+msgstr "按住键盘按键（或画面上的虚拟按键）0.75 秒即视为长按，与实机一致。实时画面激活时按键会直接发往电台（在输入框打字或弹出对话框时除外）。远程按键绝不会触发发射，此处不提供 PTT。"
 
 #: src/lib/components/ListDetail.svelte:19
 msgid "Choose one."
@@ -3809,7 +3809,7 @@ msgstr ""
 #: src/lib/components/ListDetail.svelte:9
 #: src/lib/components/PresetsEditor.svelte:5
 msgid "+ Add"
-msgstr ""
+msgstr "+ 添加"
 
 #: src/lib/components/ListPage.svelte:58 src/lib/pages/Channels.svelte:231
 msgid "Read and discard"
@@ -3821,31 +3821,31 @@ msgstr ""
 
 #: src/lib/components/ListPage.svelte:74 src/lib/pages/Channels.svelte:85
 msgid "Undo the last edit (Ctrl+Z, ⌘Z on a Mac)"
-msgstr ""
+msgstr "撤销上一步编辑（Ctrl+Z，Mac 为 ⌘Z）"
 
 #: src/lib/components/ListPage.svelte:7 src/lib/pages/AprsContacts.svelte:4
 #: src/lib/pages/AprsSettings.svelte:5
 msgid "Read from radio"
-msgstr ""
+msgstr "从电台读取"
 
 #: src/lib/components/ListPage.svelte:16 src/lib/pages/AprsContacts.svelte:42
 #: src/lib/pages/BootPicture.svelte:70
 msgid "Write to radio"
-msgstr ""
+msgstr "写入电台"
 
 #: src/lib/components/ListPage.svelte:34 src/lib/pages/AprsSettings.svelte:14
 #: src/lib/pages/Channels.svelte:29
 msgid "Open…"
-msgstr ""
+msgstr "打开…"
 
 #: src/lib/components/ListPage.svelte:35 src/lib/pages/Channels.svelte:29
 msgid "A codeplug (.ferrite) or an older backup (.json); Write then puts it on the radio"
-msgstr ""
+msgstr "打开写频文件 (.ferrite) 或旧版备份 (.json)；随后点击写入即可发送到电台"
 
 #: src/lib/components/ListPage.svelte:37 src/lib/pages/AprsSettings.svelte:19
 #: src/lib/pages/Channels.svelte:34
 msgid "Save as…"
-msgstr ""
+msgstr "另存为…"
 
 #: src/lib/components/ListPage.svelte:38
 msgid "One codeplug (.ferrite): these {} with their unwritten changes, and everything else read or opened"
@@ -3853,7 +3853,7 @@ msgstr ""
 
 #: src/lib/components/ListPage.svelte:44 src/lib/pages/Channels.svelte:69
 msgid "Back up radio…"
-msgstr ""
+msgstr "备份电台…"
 
 #: src/lib/components/ListPage.svelte:45
 msgid "A fresh read of the radio's {} to a .ferrite; the editor is left alone"
@@ -3861,11 +3861,11 @@ msgstr ""
 
 #: src/lib/components/ListPage.svelte:55 src/lib/pages/Channels.svelte:75
 msgid "Back up everything…"
-msgstr ""
+msgstr "完整备份全部数据…"
 
 #: src/lib/components/ListPage.svelte:56 src/lib/pages/Channels.svelte:76
 msgid "A fresh read of everything the radio holds to one .ferrite"
-msgstr ""
+msgstr "重新从电台读取全部数据并保存为一个 .ferrite 写频文件"
 
 #: src/lib/components/ListPage.svelte:56 src/lib/pages/Channels.svelte:76
 msgid ". Last: {}"
@@ -3873,15 +3873,15 @@ msgstr ""
 
 #: src/lib/components/ListPage.svelte:64 src/lib/pages/Channels.svelte:80
 msgid "Discard unwritten changes"
-msgstr ""
+msgstr "放弃未写入的修改"
 
 #: src/lib/components/ListPage.svelte:66
 msgid "Back as they were read"
-msgstr ""
+msgstr "恢复到读取时的原始状态"
 
 #: src/lib/components/ListPage.svelte:77 src/lib/pages/Channels.svelte:85
 msgid "↶ Undo"
-msgstr ""
+msgstr "↶ 撤销"
 
 #: src/lib/components/ListPage.svelte:84 src/lib/pages/Channels.svelte:117
 msgid "Restored {} from your last visit."
@@ -3890,13 +3890,13 @@ msgstr ""
 #: src/lib/components/ListPage.svelte:99
 #: src/lib/components/RestoredEdits.svelte:10 src/lib/pages/Channels.svelte:122
 msgid "Write"
-msgstr ""
+msgstr "写入"
 
 #: src/lib/components/ListPage.svelte:100
 #: src/lib/components/RestoredEdits.svelte:11
 #: src/lib/pages/AprsContacts.svelte:47
 msgid "Discard"
-msgstr ""
+msgstr "放弃更改"
 
 #: src/lib/components/ListPage.svelte:103 src/lib/pages/AprsSettings.svelte:38
 #: src/lib/pages/Channels.svelte:144
@@ -3914,11 +3914,11 @@ msgstr ""
 #: src/lib/components/ListPage.svelte:120 src/lib/pages/AprsContacts.svelte:25
 #: src/lib/pages/Channels.svelte:380
 msgid "Undo"
-msgstr ""
+msgstr "撤销"
 
 #: src/lib/components/ListPage.svelte:125
 msgid "They aren't on the radio yet. Write them first, or save them to a file, to keep them."
-msgstr ""
+msgstr "这些修改尚未写入电台。请先写入电台或保存到本地文件以免丢失。"
 
 #: src/lib/components/ListWriteDialog.svelte:16
 #: src/lib/components/WriteDialog.svelte:35
@@ -3933,7 +3933,7 @@ msgstr ""
 #: src/lib/components/ListWriteDialog.svelte:18
 #: src/lib/components/WriteDialog.svelte:37
 msgid "Deleted"
-msgstr ""
+msgstr "已删除"
 
 #: src/lib/components/ListWriteDialog.svelte:5
 #: src/lib/components/SettingsWriteDialog.svelte:5
@@ -3983,7 +3983,7 @@ msgstr ""
 #: src/lib/components/ListWriteDialog.svelte:62
 #: src/lib/components/SettingsWriteDialog.svelte:87
 msgid "Written, but the read back differs: the editor now shows what the radio holds."
-msgstr ""
+msgstr "已写入，但回读校验不一致：编辑器现已同步为电台当前实际值。"
 
 #: src/lib/components/LivePanel.svelte:42
 #: src/lib/components/LivePanel.svelte:70 src/lib/pages/Pictures.svelte:82
@@ -3993,7 +3993,7 @@ msgstr ""
 #: src/lib/components/LivePanel.svelte:49
 #: src/lib/components/LivePanel.svelte:75 src/lib/pages/LiveView.svelte:77
 msgid "Broadcast"
-msgstr ""
+msgstr "调频广播"
 
 #: src/lib/components/LivePanel.svelte:50
 msgid "Ch {}"
@@ -4019,12 +4019,12 @@ msgstr ""
 
 #: src/lib/components/LivePanel.svelte:84
 msgid "Monitor"
-msgstr ""
+msgstr "监听"
 
 #: src/lib/components/LivePanel.svelte:130
 #: src/lib/components/LivePanel.svelte:139
 msgid "Off"
-msgstr ""
+msgstr "关闭"
 
 #: src/lib/components/LivePanel.svelte:132
 msgid "Cable only"
@@ -4044,72 +4044,72 @@ msgstr ""
 
 #: src/lib/components/LivePanel.svelte:3
 msgid "Live View panel"
-msgstr ""
+msgstr "实时画面状态栏"
 
 #: src/lib/components/LivePanel.svelte:20
 msgid "Down a step or channel (▼)"
-msgstr ""
+msgstr "向下一步进或信道 (▼)"
 
 #: src/lib/components/LivePanel.svelte:20
 msgid "Down"
-msgstr ""
+msgstr "向下"
 
 #: src/lib/components/LivePanel.svelte:22
 msgid "Up a step or channel (▲)"
-msgstr ""
+msgstr "向上一步进或信道 (▲)"
 
 #: src/lib/components/LivePanel.svelte:22
 msgid "Up"
-msgstr ""
+msgstr "向上"
 
 #: src/lib/components/LivePanel.svelte:40
 #: src/lib/components/PrintDialog.svelte:6
 #: src/lib/components/WriteDialog.svelte:70
 msgid "Ch"
-msgstr ""
+msgstr "信道"
 
 #: src/lib/components/LivePanel.svelte:58
 msgid "Send a position beacon now (as the radio's Beacon now)"
-msgstr ""
+msgstr "立即发送一次位置信标（同电台端立即信标）"
 
 #: src/lib/components/LivePanel.svelte:3
 msgid "Slots"
-msgstr ""
+msgstr "通道"
 
 #: src/lib/components/LivePanel.svelte:55
 msgid "As last seen on the home screen."
-msgstr ""
+msgstr "以主界面最后一次读取状态为准。"
 
 #: src/lib/components/LivePanel.svelte:57
 msgid "Heard now"
-msgstr ""
+msgstr "当前收听"
 
 #: src/lib/components/LivePanel.svelte:59
 msgid "Beacon now"
-msgstr ""
+msgstr "立即发送信标"
 
 #: src/lib/components/LivePanel.svelte:70 src/lib/components/RadioInfo.svelte:2
 #: src/lib/pages/LiveView.svelte:76
 msgid "Radio"
-msgstr ""
+msgstr "电台信息"
 
 #: src/lib/components/LivePanel.svelte:76
 msgid "GPS"
-msgstr ""
+msgstr "GPS"
 
 #: src/lib/components/LivePanel.svelte:82
 #: src/lib/components/RadioInfo.svelte:19 src/lib/pages/AprsContacts.svelte:56
 msgid "Callsign"
-msgstr ""
+msgstr "呼号"
 
 #: src/lib/components/LivePanel.svelte:83
 #: src/lib/components/RadioInfo.svelte:41
 msgid "Not connected."
-msgstr ""
+msgstr "未连接。"
 
 #: src/lib/components/LivePanel.svelte:84
 msgid "Listen"
-msgstr ""
+msgstr "监听音频"
 
 #: src/lib/components/MigrateProgress.svelte:8
 #: src/lib/components/ZonesEditor.svelte:34 src/lib/pages/Channels.svelte:194
@@ -4118,7 +4118,7 @@ msgstr ""
 
 #: src/lib/components/MigrateProgress.svelte:20
 msgid "Notes"
-msgstr ""
+msgstr "说明"
 
 #: src/lib/components/MigrateProgress.svelte:23
 msgid "Finish the update error"
@@ -4158,12 +4158,12 @@ msgstr ""
 
 #: src/lib/components/NativePicker.svelte:4
 msgid "Scanning…"
-msgstr ""
+msgstr "正在扫描…"
 
 #: src/lib/components/NativePicker.svelte:16 src/lib/pages/ActivityLog.svelte:3
 #: src/lib/pages/AprsHeard.svelte:3
 msgid "Refresh"
-msgstr ""
+msgstr "刷新"
 
 #: src/lib/components/NotOnThisRadio.svelte:2
 msgid "Not for the {}"
@@ -4172,7 +4172,7 @@ msgstr ""
 #: src/lib/components/PixelScreen.svelte:3
 #: src/lib/components/Rm08Mirror.svelte:3
 msgid "The radio's screen, mirrored pixel for pixel"
-msgstr ""
+msgstr "电台屏幕像素级实时镜像"
 
 #: src/lib/components/PresetsEditor.svelte:33
 msgid "{}–{} MHz"
@@ -4200,52 +4200,52 @@ msgstr ""
 
 #: src/lib/components/PresetsEditor.svelte:5
 msgid "A new range at the end (2 m to start with)"
-msgstr ""
+msgstr "在末尾新建一个频段预设（默认 2 米波段）"
 
 #: src/lib/components/PresetsEditor.svelte:27
 msgid "Back to the range presets"
-msgstr ""
+msgstr "返回频段预设列表"
 
 #: src/lib/components/PresetsEditor.svelte:32
 msgid "Delete this preset (undoable)"
-msgstr ""
+msgstr "删除此预设（可撤销）"
 
 #: src/lib/components/PresetsEditor.svelte:46
 msgid "Preset name"
-msgstr ""
+msgstr "预设名称"
 
 #: src/lib/components/PresetsEditor.svelte:51
 #: src/lib/components/PresetsEditor.svelte:46
 msgid "Start MHz"
-msgstr ""
+msgstr "起始频率 MHz"
 
 #: src/lib/components/PresetsEditor.svelte:59
 #: src/lib/components/PresetsEditor.svelte:53
 msgid "End MHz"
-msgstr ""
+msgstr "结束频率 MHz"
 
 #: src/lib/components/PresetsEditor.svelte:68
 msgid "Global follows MENU 0 1 2"
-msgstr ""
+msgstr "跟随全局即遵循 MENU 0 1 2 设置"
 
 #: src/lib/components/PresetsEditor.svelte:71
 #: src/lib/components/PresetsEditor.svelte:68
 #: src/lib/components/ZonesEditor.svelte:114
 msgid "Resume"
-msgstr ""
+msgstr "扫描恢复"
 
 #: src/lib/components/PresetsEditor.svelte:84
 #: src/lib/components/PresetsEditor.svelte:80
 msgid "Skipped frequencies"
-msgstr ""
+msgstr "已跳过频率"
 
 #: src/lib/components/PresetsEditor.svelte:90
 msgid "Skipped frequencies of this preset"
-msgstr ""
+msgstr "此预设的跳过频率列表"
 
 #: src/lib/components/PresetsEditor.svelte:93
 msgid "Remove from the skip list"
-msgstr ""
+msgstr "从跳过列表移除"
 
 #: src/lib/components/PresetsEditor.svelte:101
 msgid "MHz, e.g. {}"
@@ -4253,15 +4253,15 @@ msgstr ""
 
 #: src/lib/components/PresetsEditor.svelte:102
 msgid "Frequency to skip"
-msgstr ""
+msgstr "要跳过的频率"
 
 #: src/lib/components/PresetsEditor.svelte:17
 msgid "Read the radio to see its range presets, or add one."
-msgstr ""
+msgstr "请先从电台读取频段预设，或手动添加一个。"
 
 #: src/lib/components/PresetsEditor.svelte:17
 msgid "No range presets yet: add one for a band scan of your own."
-msgstr ""
+msgstr "暂无频段预设：添加一个用于自定义扫频。"
 
 #: src/lib/components/PresetsEditor.svelte:22
 msgid "{} deleted, not written yet."
@@ -4269,7 +4269,7 @@ msgstr ""
 
 #: src/lib/components/PresetsEditor.svelte:30
 msgid "← Presets"
-msgstr ""
+msgstr "← 返回预设"
 
 #: src/lib/components/PresetsEditor.svelte:30
 msgid "Range preset {}"
@@ -4279,31 +4279,31 @@ msgstr ""
 #: src/lib/components/ZonesEditor.svelte:93
 #: src/lib/pages/AprsContacts.svelte:72
 msgid "Delete"
-msgstr ""
+msgstr "删除"
 
 #: src/lib/components/PresetsEditor.svelte:79
 msgid "18 to 1300 MHz, on one side of 18 and 64 MHz (the band relay's edges: a scan can't cross them). Global resume follows MENU 0 1 2."
-msgstr ""
+msgstr "范围 18–1300 MHz，且不能跨越 18 MHz 或 64 MHz 硬件继电器切换点。扫描恢复选“跟随全局”即遵循 MENU 0 1 2。"
 
 #: src/lib/components/PresetsEditor.svelte:87
 msgid "This range's scan passes over these. On the radio,"
-msgstr ""
+msgstr "扫描此频段时会自动跳过以下频点。在电台端命中信号时按"
 
 #: src/lib/components/PresetsEditor.svelte:88
 msgid "on a hit adds one for good ("
-msgstr ""
+msgstr "可永久加入跳过列表（"
 
 #: src/lib/components/PresetsEditor.svelte:88
 msgid "skips it for this scan only, MENU 0 1 5)."
-msgstr ""
+msgstr "仅在本次扫描中跳过，见 MENU 0 1 5）。"
 
 #: src/lib/components/PresetsEditor.svelte:96
 msgid "None skipped."
-msgstr ""
+msgstr "暂无跳过频率。"
 
 #: src/lib/components/PresetsEditor.svelte:109
 msgid "Skip it"
-msgstr ""
+msgstr "跳过扫描"
 
 #: src/lib/components/PrintDialog.svelte:20
 msgid "{} channels"
@@ -4312,7 +4312,7 @@ msgstr ""
 #: src/lib/components/PrintDialog.svelte:20 src/lib/pages/Channels.svelte:11
 #: src/lib/pages/Channels.svelte:154
 msgid "Channels"
-msgstr ""
+msgstr "信道"
 
 #: src/lib/components/PrintDialog.svelte:43
 msgid "The print dialog didn't open: {}"
@@ -4320,57 +4320,57 @@ msgstr ""
 
 #: src/lib/components/PrintDialog.svelte:41
 msgid "Zones to print"
-msgstr ""
+msgstr "选择要打印的分区"
 
 #: src/lib/components/PrintDialog.svelte:70
 msgid "Print preview"
-msgstr ""
+msgstr "打印预览"
 
 #: src/lib/components/PrintDialog.svelte:10
 msgid "Tone"
-msgstr ""
+msgstr "亚音"
 
 #: src/lib/components/PrintDialog.svelte:31
 msgid "Print channels"
-msgstr ""
+msgstr "打印信道表"
 
 #: src/lib/components/PrintDialog.svelte:31
 msgid "Title"
-msgstr ""
+msgstr "标题"
 
 #: src/lib/components/PrintDialog.svelte:34
 #: src/lib/components/ZonesEditor.svelte:3
 #: src/lib/components/ZonesEditor.svelte:13
 msgid "Zones"
-msgstr ""
+msgstr "分区"
 
 #: src/lib/components/PrintDialog.svelte:40
 #: src/lib/components/library/AirportsTab.svelte:18
 #: src/lib/components/library/FixedTab.svelte:63
 msgid "All"
-msgstr ""
+msgstr "全部"
 
 #: src/lib/components/PrintDialog.svelte:41
 #: src/lib/components/library/AirportsTab.svelte:20
 #: src/lib/components/library/FixedTab.svelte:65
 msgid "None"
-msgstr ""
+msgstr "无"
 
 #: src/lib/components/PrintDialog.svelte:58
 msgid "Pocket card: smaller, fewer columns"
-msgstr ""
+msgstr "袖珍卡片模式：字号更小、精简列数"
 
 #: src/lib/components/PrintDialog.svelte:65
 msgid "Power column"
-msgstr ""
+msgstr "显示功率列"
 
 #: src/lib/components/PrintDialog.svelte:69 src/lib/pages/Channels.svelte:84
 msgid "Print…"
-msgstr ""
+msgstr "打印…"
 
 #: src/lib/components/PrintDialog.svelte:74
 msgid "Pick a zone to print."
-msgstr ""
+msgstr "请至少选择一个要打印的分区。"
 
 #: src/lib/components/RadioFace.svelte:21 src/lib/components/Rm08Face.svelte:41
 msgid "Star"
@@ -4382,31 +4382,31 @@ msgstr ""
 
 #: src/lib/components/RadioFace.svelte:10
 msgid "Volume (not remote)"
-msgstr ""
+msgstr "音量旋钮（不支持远程调节）"
 
 #: src/lib/components/RadioFace.svelte:13
 msgid "Channel knob: click the left half or the right half, or scroll"
-msgstr ""
+msgstr "信道旋钮：点击左半边或右半边，或滚动鼠标滚轮"
 
 #: src/lib/components/RadioFace.svelte:15
 msgid "Channel knob: click left (−1) or right (+1), or scroll"
-msgstr ""
+msgstr "信道旋钮：点左侧 (−1)、点右侧 (+1) 或滚轮调节"
 
 #: src/lib/components/RadioFace.svelte:21
 msgid "LED"
-msgstr ""
+msgstr "指示灯"
 
 #: src/lib/components/RadioFace.svelte:30
 msgid "PTT A: never from Console"
-msgstr ""
+msgstr "PTT A：控制台绝不触发发射"
 
 #: src/lib/components/RadioFace.svelte:31
 msgid "PTT B: never from Console"
-msgstr ""
+msgstr "PTT B：控制台绝不触发发射"
 
 #: src/lib/components/RadioFace.svelte:45 src/lib/components/Rm08Face.svelte:12
 msgid "The radio's screen is dark. Keys from here wake it and act at once."
-msgstr ""
+msgstr "电台屏幕已息屏，在此点击按键将立即唤醒并生效。"
 
 #: src/lib/components/RadioFace.svelte:30
 msgid "PTT A"
@@ -4414,12 +4414,12 @@ msgstr ""
 
 #: src/lib/components/RadioFace.svelte:32
 msgid "PTT B"
-msgstr ""
+msgstr "副 PTT"
 
 #: src/lib/components/RadioGrid.svelte:21
 #: src/lib/components/RadioPick.svelte:14
 msgid "Coming soon"
-msgstr ""
+msgstr "敬请期待"
 
 #: src/lib/components/RadioInfo.svelte:20
 msgid "{}, {} baud"
@@ -4427,47 +4427,47 @@ msgstr ""
 
 #: src/lib/components/RadioInfo.svelte:8
 msgid "Not an official Ferrite release (SELF-5.1)"
-msgstr ""
+msgstr "非官方 Ferrite 发布版 (SELF-5.1)"
 
 #: src/lib/components/RadioInfo.svelte:15
 msgid "Dry TX on: the PA drive held at 0 (TX-48)"
-msgstr ""
+msgstr "空载测试发射已开启：功放驱动保持为 0 (TX-48)"
 
 #: src/lib/components/RadioInfo.svelte:26
 msgid "Copy"
-msgstr ""
+msgstr "复制"
 
 #: src/lib/components/RadioInfo.svelte:35
 msgid "Back up everything (Channels & Zones › File)"
-msgstr ""
+msgstr "完整备份全部数据（信道与分区 › 文件）"
 
 #: src/lib/components/RadioInfo.svelte:3
 msgid "Build"
-msgstr ""
+msgstr "构建信息"
 
 #: src/lib/components/RadioInfo.svelte:12
 msgid "bench"
-msgstr ""
+msgstr "测试版"
 
 #: src/lib/components/RadioInfo.svelte:18
 msgid "dry TX"
-msgstr ""
+msgstr "空载发射"
 
 #: src/lib/components/RadioInfo.svelte:20
 msgid "Unique ID"
-msgstr ""
+msgstr "设备唯一 ID"
 
 #: src/lib/components/RadioInfo.svelte:30
 msgid "copied"
-msgstr ""
+msgstr "已复制"
 
 #: src/lib/components/RadioInfo.svelte:30
 msgid "not given"
-msgstr ""
+msgstr "未提供"
 
 #: src/lib/components/RadioInfo.svelte:32
 msgid "Holds"
-msgstr ""
+msgstr "当前存储"
 
 #: src/lib/components/RadioInfo.svelte:33
 msgid "{} channels, {} zones, {} presets"
@@ -4475,7 +4475,7 @@ msgstr ""
 
 #: src/lib/components/RadioInfo.svelte:37
 msgid "Link"
-msgstr ""
+msgstr "连接链路"
 
 #: src/lib/components/RadioInfo.svelte:37
 msgid "{} · protocol {}"
@@ -4516,23 +4516,23 @@ msgstr ""
 
 #: src/lib/components/ReadbackScreen.svelte:9
 msgid "The radio's screen, from the UI readback"
-msgstr ""
+msgstr "电台界面回读画面"
 
 #: src/lib/components/ReadbackScreen.svelte:11
 msgid "Dry TX on: the PA held at 0"
-msgstr ""
+msgstr "空载发射已开启：功放保持为 0"
 
 #: src/lib/components/ReadbackScreen.svelte:12
 msgid "Keys locked"
-msgstr ""
+msgstr "键盘已锁定"
 
 #: src/lib/components/ReadbackScreen.svelte:12
 msgid "Scanning"
-msgstr ""
+msgstr "扫描中"
 
 #: src/lib/components/ReadbackScreen.svelte:16
 msgid "Watch"
-msgstr ""
+msgstr "多槽位守候"
 
 #: src/lib/components/ReadbackScreen.svelte:22
 msgid "GPS {}"
@@ -4556,7 +4556,7 @@ msgstr ""
 
 #: src/lib/components/ReadbackScreen.svelte:85
 msgid "no fix"
-msgstr ""
+msgstr "无定位"
 
 #: src/lib/components/ReadbackScreen.svelte:98
 msgid "MHz"
@@ -4572,7 +4572,7 @@ msgstr ""
 
 #: src/lib/components/ReleaseNotes.svelte:2
 msgid "Release notes"
-msgstr ""
+msgstr "版本更新日志"
 
 #: src/lib/components/ReleaseNotes.svelte:10
 msgid "Notes for releases before {} aren't shown here."
@@ -4580,7 +4580,7 @@ msgstr ""
 
 #: src/lib/components/ReleaseNotes.svelte:13
 msgid "Release notes couldn't be loaded. The update works without them."
-msgstr ""
+msgstr "无法加载更新日志，但固件更新不受影响。"
 
 #: src/lib/components/RestoredEdits.svelte:2
 msgid "Restored {} unwritten {} from your last visit."
@@ -4589,17 +4589,17 @@ msgstr ""
 #: src/lib/components/Rm08BootChoice.svelte:2
 #: src/lib/components/Rm08Firmware.svelte:97
 msgid "Radio in its bootloader"
-msgstr ""
+msgstr "电台正处于 Bootloader 模式"
 
 #: src/lib/components/Rm08BootChoice.svelte:5
 #: src/lib/components/Rm08Firmware.svelte:79
 #: src/lib/components/UpdateWizard.svelte:5
 msgid "Update Ferrite"
-msgstr ""
+msgstr "更新 Ferrite 固件"
 
 #: src/lib/components/Rm08BootChoice.svelte:12
 msgid "Not sure"
-msgstr ""
+msgstr "不确定"
 
 #: src/lib/components/Rm08BootChoice.svelte:17
 msgid "Switch the radio off, then on again normally (no keys held), and connect it again. Console then sees whether it runs its stock firmware or Ferrite and offers the right step. A radio that only ever shows a blank screen after a failed update stays in its bootloader: choose Update Ferrite, or Back to stock with your backup."
@@ -4651,11 +4651,11 @@ msgstr ""
 
 #: src/lib/components/Rm08Face.svelte:27
 msgid "The hand mic"
-msgstr ""
+msgstr "手咪"
 
 #: src/lib/components/Rm08Face.svelte:27
 msgid "PTT: never from Console"
-msgstr ""
+msgstr "PTT：控制台绝不触发发射"
 
 #: src/lib/components/Rm08Face.svelte:28
 msgid "PTT"
@@ -4669,24 +4669,24 @@ msgstr ""
 
 #: src/lib/components/Rm08FfwPick.svelte:4
 msgid "Update file (.ffw)"
-msgstr ""
+msgstr "更新文件 (.ffw)"
 
 #: src/lib/components/Rm08FfwPick.svelte:10 src/lib/pages/Firmware.svelte:126
 #: src/lib/pages/Install.svelte:61
 msgid "Allow unsigned files"
-msgstr ""
+msgstr "允许未签名文件（本地自编译版）"
 
 #: src/lib/components/Rm08FfwPick.svelte:3
 msgid "Choose an update file (.ffw)…"
-msgstr ""
+msgstr "选择更新文件 (.ffw)…"
 
 #: src/lib/components/Rm08FfwPick.svelte:11
 msgid "Allow unsigned files (developer)"
-msgstr ""
+msgstr "允许未签名文件（开发者选项）"
 
 #: src/lib/components/Rm08FfwPick.svelte:16
 msgid "Reload all of Ferrite's own data, not only what changed"
-msgstr ""
+msgstr "强制重刷全部内置 SPI 资源（而非仅更新变更扇区）"
 
 #: src/lib/components/Rm08Firmware.svelte:38
 msgid "Ferrite didn't report the supply's volts."
@@ -4704,11 +4704,11 @@ msgstr ""
 #: src/lib/components/Rm08Wizard.svelte:293
 #: src/lib/components/Rm08Wizard.svelte:312
 msgid "The supply gives 13.8 V"
-msgstr ""
+msgstr "电源稳定提供 13.8 V"
 
 #: src/lib/components/Rm08Firmware.svelte:9
 msgid "RM-08 update"
-msgstr ""
+msgstr "RM-08 固件更新"
 
 #: src/lib/components/Rm08Firmware.svelte:28
 msgid "RM-08 update file"
@@ -4716,11 +4716,11 @@ msgstr ""
 
 #: src/lib/components/Rm08Firmware.svelte:34 src/lib/pages/Firmware.svelte:141
 msgid "File refused"
-msgstr ""
+msgstr "文件被拒绝"
 
 #: src/lib/components/Rm08Firmware.svelte:61
 msgid "RM-08 firmware"
-msgstr ""
+msgstr "RM-08 固件"
 
 #: src/lib/components/Rm08Firmware.svelte:79
 msgid "Ferrite update file"
@@ -4745,7 +4745,7 @@ msgstr ""
 
 #: src/lib/components/Rm08Firmware.svelte:26
 msgid "Choose a .binX…"
-msgstr ""
+msgstr "选择 .binX 文件…"
 
 #: src/lib/components/Rm08Firmware.svelte:35
 msgid "Not an RM-08 update."
@@ -4775,7 +4775,7 @@ msgstr ""
 
 #: src/lib/components/Rm08Firmware.svelte:66
 msgid "not connected"
-msgstr ""
+msgstr "未连接"
 
 #: src/lib/components/Rm08Firmware.svelte:70
 msgid "Over"
@@ -4791,7 +4791,7 @@ msgstr ""
 
 #: src/lib/components/Rm08Firmware.svelte:94
 msgid "Advanced: update with a bare .binX"
-msgstr ""
+msgstr "高级：使用裸 .binX 镜像更新"
 
 #: src/lib/components/Rm08Firmware.svelte:103
 msgid "Advanced: send a bare .binX to the bootloader"
@@ -4803,15 +4803,15 @@ msgstr ""
 
 #: src/lib/components/Rm08Mirror.svelte:4 src/lib/pages/LiveView.svelte:133
 msgid "Reading the screen…"
-msgstr ""
+msgstr "正在读取画面…"
 
 #: src/lib/components/Rm08Start.svelte:2
 msgid "RM-08 install"
-msgstr ""
+msgstr "RM-08 安装"
 
 #: src/lib/components/Rm08Start.svelte:22
 msgid "RM-08 back to stock"
-msgstr ""
+msgstr "RM-08 恢复原厂"
 
 #: src/lib/components/Rm08Start.svelte:3
 msgid "Over the RM-08's USB-C DATA port: Console backs up the whole radio first (its SPI flash, and the MCU's flash with stock's menu icons) through a read-only reader image, and nothing is written until you have saved that backup. Then Ferrite's image goes in through Radtel's bootloader, and its SPI parts once it runs."
@@ -4836,7 +4836,7 @@ msgstr ""
 #: src/lib/components/Rm08Touch.svelte:17
 #: src/lib/components/Rm08Touch.svelte:21
 msgid "Panels on your network"
-msgstr ""
+msgstr "局域网内发现的面板"
 
 #: src/lib/components/Rm08Touch.svelte:47
 msgid "K7MQ-29XD"
@@ -4844,7 +4844,7 @@ msgstr ""
 
 #: src/lib/components/Rm08Touch.svelte:5
 msgid "Connect through Ferrite Touch"
-msgstr ""
+msgstr "通过 Ferrite Touch 连接"
 
 #: src/lib/components/Rm08Touch.svelte:6
 msgid "The RM-08 on a Ferrite Touch panel's USB, over your network: Live View, reading, firmware updates."
@@ -4852,7 +4852,7 @@ msgstr ""
 
 #: src/lib/components/Rm08Touch.svelte:12
 msgid "Get the desktop app"
-msgstr ""
+msgstr "下载桌面客户端"
 
 #: src/lib/components/Rm08Touch.svelte:35
 msgid "A browser can't look for panels on your network, so type the panel's address: {}, or the IP address on the panel under Settings, Connect."
@@ -4860,11 +4860,11 @@ msgstr ""
 
 #: src/lib/components/Rm08Touch.svelte:42
 msgid "Panel address"
-msgstr ""
+msgstr "面板地址"
 
 #: src/lib/components/Rm08Touch.svelte:45
 msgid "Access code"
-msgstr ""
+msgstr "访问码"
 
 #: src/lib/components/Rm08Touch.svelte:53
 msgid "On the panel: Settings, Connect. Leave it empty if the panel's code is off. Console keeps both on this computer."
@@ -4929,19 +4929,19 @@ msgstr ""
 
 #: src/lib/components/Rm08Wizard.svelte:282 src/lib/pages/Restore.svelte:107
 msgid "Confirm the radio"
-msgstr ""
+msgstr "确认目标电台"
 
 #: src/lib/components/Rm08Wizard.svelte:289 src/lib/pages/Restore.svelte:117
 msgid "This radio's ID"
-msgstr ""
+msgstr "当前电台 ID"
 
 #: src/lib/components/Rm08Wizard.svelte:297 src/lib/pages/Restore.svelte:160
 msgid "Back on stock"
-msgstr ""
+msgstr "已恢复原厂固件"
 
 #: src/lib/components/Rm08Wizard.svelte:321
 msgid "Updated"
-msgstr ""
+msgstr "更新完成"
 
 #: src/lib/components/Rm08Wizard.svelte:4
 msgid "Your radio:"
@@ -4957,7 +4957,7 @@ msgstr ""
 
 #: src/lib/components/Rm08Wizard.svelte:25
 msgid "Cancel the wait"
-msgstr ""
+msgstr "取消等待"
 
 #: src/lib/components/Rm08Wizard.svelte:29
 msgid "Stops after the range being written; starting again writes the backup from the start."
@@ -4965,7 +4965,7 @@ msgstr ""
 
 #: src/lib/components/Rm08Wizard.svelte:39
 msgid "What Console did"
-msgstr ""
+msgstr "控制台执行记录"
 
 #: src/lib/components/Rm08Wizard.svelte:48
 msgid "Your backup is written back; Radtel's firmware is next."
@@ -4981,23 +4981,23 @@ msgstr ""
 
 #: src/lib/components/Rm08Wizard.svelte:63
 msgid "Start over"
-msgstr ""
+msgstr "重新开始"
 
 #: src/lib/components/Rm08Wizard.svelte:67
 msgid "Back"
-msgstr ""
+msgstr "上一步"
 
 #: src/lib/components/Rm08Wizard.svelte:73
 msgid "Next"
-msgstr ""
+msgstr "下一步"
 
 #: src/lib/components/Rm08Wizard.svelte:88
 msgid "Your turn"
-msgstr ""
+msgstr "请操作电台"
 
 #: src/lib/components/Rm08Wizard.svelte:95
 msgid "Find my radio"
-msgstr ""
+msgstr "查找我的电台"
 
 #: src/lib/components/Rm08Wizard.svelte:98
 msgid "It shows stock's screen: finish"
@@ -5102,7 +5102,7 @@ msgstr ""
 
 #: src/lib/components/Rm08Wizard.svelte:179
 msgid "Back up the whole radio"
-msgstr ""
+msgstr "完整备份电台"
 
 #: src/lib/components/Rm08Wizard.svelte:182
 msgid "The reader goes in through Radtel's bootloader (it has no write code), reads the MCU's flash twice and the whole SPI flash, and checks it against the radio's own CRC. A few minutes."
@@ -5138,7 +5138,7 @@ msgstr ""
 
 #: src/lib/components/Rm08Wizard.svelte:204
 msgid "I have the downloaded file"
-msgstr ""
+msgstr "我已下载该文件"
 
 #: src/lib/components/Rm08Wizard.svelte:205
 msgid "Saved: {}"
@@ -5158,7 +5158,7 @@ msgstr ""
 
 #: src/lib/components/Rm08Wizard.svelte:230
 msgid "Your backup and Radtel's stock firmware"
-msgstr ""
+msgstr "你的备份与原厂固件"
 
 #: src/lib/components/Rm08Wizard.svelte:231
 msgid "Console needs two files. It brings everything else itself."
@@ -5214,7 +5214,7 @@ msgstr ""
 
 #: src/lib/components/Rm08Wizard.svelte:288 src/lib/pages/Restore.svelte:112
 msgid "Type this radio's ID:"
-msgstr ""
+msgstr "请输入当前电台 ID 以确认："
 
 #: src/lib/components/Rm08Wizard.svelte:293
 msgid "The radio is on a 13.8 V supply that won't be switched off until this says done."
@@ -5226,7 +5226,7 @@ msgstr ""
 
 #: src/lib/components/Rm08Wizard.svelte:301
 msgid "The update file"
-msgstr ""
+msgstr "更新文件"
 
 #: src/lib/components/Rm08Wizard.svelte:301
 msgid "Ferrite's update file (.ffw, one for both radios): the RM-08's image through the bootloader, then its SPI parts (texts, logo, fonts, dictionary, airline table). Channels and settings stay as they are."
@@ -5274,7 +5274,7 @@ msgstr ""
 
 #: src/lib/components/SatMap.svelte:3
 msgid "Satellite on the map"
-msgstr ""
+msgstr "卫星实时轨迹地图"
 
 #: src/lib/components/SatMap.svelte:8
 msgid "over {}°, {}° · {} km up · heard within {} km"
@@ -5282,19 +5282,19 @@ msgstr ""
 
 #: src/lib/components/SettingRows.svelte:2
 msgid "Setting groups"
-msgstr ""
+msgstr "设置分组"
 
 #: src/lib/components/SettingRows.svelte:6
 msgid "Changed, not written"
-msgstr ""
+msgstr "已修改，尚未写入"
 
 #: src/lib/components/SettingRows.svelte:32
 msgid "Not the default"
-msgstr ""
+msgstr "非默认值"
 
 #: src/lib/components/SettingsWriteDialog.svelte:12
 msgid "Changed on the radio since the read. The loaded file is written whole: it replaces what it sets differently."
-msgstr ""
+msgstr "读取后电台端有变动。由于载入了文件，本次将整体写入并覆盖不同项。"
 
 #: src/lib/components/SettingsWriteDialog.svelte:12
 msgid "Changed on the radio since the read. The write keeps these and puts only your edits on top{}."
@@ -5302,7 +5302,7 @@ msgstr ""
 
 #: src/lib/components/SettingsWriteDialog.svelte:33
 msgid "kept"
-msgstr ""
+msgstr "保留"
 
 #: src/lib/components/SettingsWriteDialog.svelte:35
 msgid "Left as the radio has {}: {}. These change only on the radio (a radio just installed asks for its region in its first-run Setup); the rest of the file is written."
@@ -5335,7 +5335,7 @@ msgstr ""
 
 #: src/lib/components/SettingsWriteDialog.svelte:75
 msgid "Writing… The radio shows its progress; BACK there cancels."
-msgstr ""
+msgstr "正在写入… 电台屏幕会显示进度，按电台 BACK 键可取消。"
 
 #: src/lib/components/SettingsWriteDialog.svelte:80
 msgid "Not written: {}"
@@ -5343,7 +5343,7 @@ msgstr ""
 
 #: src/lib/components/SettingsWriteDialog.svelte:81
 msgid "The editor keeps your edits; Write again shows what is left."
-msgstr ""
+msgstr "编辑器保留了你的修改；再次写入可查看剩余项。"
 
 #: src/lib/components/SettingsWriteDialog.svelte:82
 msgid "Written: {} {}. Read back: the radio holds these {}."
@@ -5355,19 +5355,19 @@ msgstr ""
 
 #: src/lib/components/SsbCard.svelte:32
 msgid "Stock firmware for SSB"
-msgstr ""
+msgstr "用于提取 SSB 补丁的原厂固件"
 
 #: src/lib/components/SsbCard.svelte:5
 msgid "SSB receive"
-msgstr ""
+msgstr "SSB 接收补丁"
 
 #: src/lib/components/SsbCard.svelte:7
 msgid "This radio has SSB: USB, LSB and CW work in HF mode."
-msgstr ""
+msgstr "本机已包含 SSB 补丁：短波模式下的 USB、LSB 与 CW 均可正常使用。"
 
 #: src/lib/components/SsbCard.svelte:10
 msgid "Update Ferrite first, then you can add SSB here."
-msgstr ""
+msgstr "请先更新 Ferrite 固件，随后即可在此添加 SSB 补丁。"
 
 #: src/lib/components/SsbCard.svelte:11
 msgid "This radio has no SSB yet, so USB, LSB and CW are hidden in HF mode. Add it from {}. Console takes the part it needs from the file, here on this computer."
@@ -5375,7 +5375,7 @@ msgstr ""
 
 #: src/lib/components/SsbCard.svelte:29
 msgid "Add SSB…"
-msgstr ""
+msgstr "添加 SSB 补丁…"
 
 #: src/lib/components/SsbCard.svelte:34
 msgid "Sending… {}%{}"
@@ -5383,7 +5383,7 @@ msgstr ""
 
 #: src/lib/components/StationGraphs.svelte:14
 msgid "Speed"
-msgstr ""
+msgstr "速率"
 
 #: src/lib/components/StationGraphs.svelte:15
 msgid "Altitude"
@@ -5420,23 +5420,23 @@ msgstr ""
 #: src/lib/components/UpdateWizard.svelte:49
 #: src/lib/components/UpdateWizard.svelte:103 src/lib/pages/Firmware.svelte:147
 msgid "Update error"
-msgstr ""
+msgstr "更新出错"
 
 #: src/lib/components/UpdateWizard.svelte:92 src/lib/pages/Firmware.svelte:139
 msgid "SPI parts"
-msgstr ""
+msgstr "SPI 资源分区"
 
 #: src/lib/components/UpdateWizard.svelte:100
 msgid "While you wait: a Ferrite feature"
-msgstr ""
+msgstr "等待期间了解一下 Ferrite 特性"
 
 #: src/lib/components/UpdateWizard.svelte:120
 msgid "Update done"
-msgstr ""
+msgstr "更新完成"
 
 #: src/lib/components/UpdateWizard.svelte:23
 msgid "Your channels and settings stay. Calibration is never touched."
-msgstr ""
+msgstr "你的信道与设置将被保留，绝不会触碰出厂校准数据。"
 
 #: src/lib/components/UpdateWizard.svelte:25
 msgid "About {} s. Keep the cable in and don't transmit."
@@ -5444,23 +5444,23 @@ msgstr ""
 
 #: src/lib/components/UpdateWizard.svelte:27
 msgid "A firmware that stores your data in a new layout gets it moved as part of the update: Console backs it up first."
-msgstr ""
+msgstr "如果新固件使用了新版数据布局，控制台会先自动备份再无损迁移你的数据。"
 
 #: src/lib/components/UpdateWizard.svelte:32
 msgid "If the data moves, save its backup to a file too (Console keeps a copy either way)"
-msgstr ""
+msgstr "数据迁移时额外保存一份备份文件到本地（控制台自身也会保留一份副本）"
 
 #: src/lib/components/UpdateWizard.svelte:40
 msgid "Reload all of Ferrite's own data (text, logo, symbols), not only what changed. Slower; your channels and settings aren't touched."
-msgstr ""
+msgstr "强制重刷全部固件内置资源（文本、Logo、符号与字库），而非仅更新变更扇区。速度较慢，不会影响你的信道和设置。"
 
 #: src/lib/components/UpdateWizard.svelte:47
 msgid "Console won't install this file."
-msgstr ""
+msgstr "控制台无法安装此文件。"
 
 #: src/lib/components/UpdateWizard.svelte:49
 msgid "Getting the release ready…"
-msgstr ""
+msgstr "正在准备发布包…"
 
 #: src/lib/components/UpdateWizard.svelte:67
 msgid "Update at {}% anyway"
@@ -5468,7 +5468,7 @@ msgstr ""
 
 #: src/lib/components/UpdateWizard.svelte:73
 msgid "Check again"
-msgstr ""
+msgstr "重新检查"
 
 #: src/lib/components/UpdateWizard.svelte:93
 msgid "Keep the cable in until this says done."
@@ -5476,31 +5476,31 @@ msgstr ""
 
 #: src/lib/components/UpdateWizard.svelte:101
 msgid "While you wait"
-msgstr ""
+msgstr "等待期间小贴士"
 
 #: src/lib/components/UpdateWizard.svelte:102
 msgid "Hide"
-msgstr ""
+msgstr "隐藏"
 
 #: src/lib/components/UpdateWizard.svelte:106
 msgid "The radio is waiting in its bootloader (a blank screen). It's safe: send the image again."
-msgstr ""
+msgstr "电台正停留在 Bootloader 模式（黑屏），非常安全，直接重新发送镜像即可。"
 
 #: src/lib/components/UpdateWizard.svelte:108
 msgid "The new firmware runs; your data waits safely in the old layout. Finish the update (the banner) tries again."
-msgstr ""
+msgstr "新固件已运行，你的数据安全保存在旧布局中，点击顶部横幅的“完成更新”即可重试迁移。"
 
 #: src/lib/components/UpdateWizard.svelte:110
 msgid "Give up and disconnect"
-msgstr ""
+msgstr "放弃并断开连接"
 
 #: src/lib/components/UpdateWizard.svelte:119
 msgid "Install again"
-msgstr ""
+msgstr "重新安装"
 
 #: src/lib/components/UpdateWizard.svelte:121
 msgid "The radio runs"
-msgstr ""
+msgstr "当前电台运行"
 
 #: src/lib/components/UpdateWizard.svelte:127
 msgid "The file said {}: check the radio's About page (MENU 0 9 8)."
@@ -5508,7 +5508,7 @@ msgstr ""
 
 #: src/lib/components/Wordmark.svelte:7
 msgid "Console"
-msgstr ""
+msgstr "控制台"
 
 #: src/lib/components/WriteDialog.svelte:15
 msgid "{} {} {}{}"
@@ -5528,11 +5528,11 @@ msgstr ""
 
 #: src/lib/components/WriteDialog.svelte:7
 msgid "Write to the radio"
-msgstr ""
+msgstr "写入电台"
 
 #: src/lib/components/WriteDialog.svelte:10
 msgid "Reading the radio for a backup first…"
-msgstr ""
+msgstr "正在先读取电台数据作为备份…"
 
 #: src/lib/components/WriteDialog.svelte:20
 msgid "Writing the table replaces or deletes on the radio: {}."
@@ -5540,35 +5540,35 @@ msgstr ""
 
 #: src/lib/components/WriteDialog.svelte:20
 msgid "Nothing on it would be replaced or deleted."
-msgstr ""
+msgstr "电台上的现有数据不会被覆盖或删除。"
 
 #: src/lib/components/WriteDialog.svelte:25
 msgid "Write anyway"
-msgstr ""
+msgstr "仍然写入"
 
 #: src/lib/components/WriteDialog.svelte:36
 msgid "Changed both here and on the radio:"
-msgstr ""
+msgstr "本机与电台两端均有修改："
 
 #: src/lib/components/WriteDialog.svelte:47
 msgid "Keep the radio's"
-msgstr ""
+msgstr "保留电台端"
 
 #: src/lib/components/WriteDialog.svelte:53
 msgid "Write mine"
-msgstr ""
+msgstr "写入本机修改"
 
 #: src/lib/components/WriteDialog.svelte:56
 msgid "The radio didn't give its home channel: it stays as it is."
-msgstr ""
+msgstr "电台未返回主信道信息：主信道保持不变。"
 
 #: src/lib/components/WriteDialog.svelte:70
 msgid "Nothing to write: the radio already holds the table."
-msgstr ""
+msgstr "无需写入：电台当前内容与表格完全一致。"
 
 #: src/lib/components/WriteDialog.svelte:71
 msgid "Nothing to write: read the radio again to have its channels here."
-msgstr ""
+msgstr "无需写入：请先重新从电台读取信道。"
 
 #: src/lib/components/WriteDialog.svelte:84
 msgid "Moved ({})"
@@ -5580,11 +5580,11 @@ msgstr ""
 
 #: src/lib/components/WriteDialog.svelte:107
 msgid "Home channel"
-msgstr ""
+msgstr "主信道"
 
 #: src/lib/components/WriteDialog.svelte:108
 msgid "Home"
-msgstr ""
+msgstr "主信道"
 
 #: src/lib/components/WriteDialog.svelte:117
 msgid "Writing {} of {}… The radio shows its progress; BACK there cancels."
@@ -5592,7 +5592,7 @@ msgstr ""
 
 #: src/lib/components/WriteDialog.svelte:126
 msgid "The table keeps your edits; the radio's set has been read again, so Write shows what is left."
-msgstr ""
+msgstr "表格已保留你的修改并重新读取了电台数据，再次点击写入将仅发送剩余差异。"
 
 #: src/lib/components/WriteDialog.svelte:128
 msgid "Written: {} {}. Read back: the radio holds the table."
@@ -5600,7 +5600,7 @@ msgstr ""
 
 #: src/lib/components/WriteDialog.svelte:132
 msgid "Written, but the read back differs from the table. The table keeps your edits; Write again shows what didn't reach the radio."
-msgstr ""
+msgstr "已写入，但回读校验发现差异。表格保留了你的编辑，再次点击写入可查看未成功写入的项目。"
 
 #: src/lib/components/ZonesEditor.svelte:101
 msgid "Deleted zone {} \"{}\"{}."
@@ -5629,123 +5629,123 @@ msgstr ""
 
 #: src/lib/components/ZonesEditor.svelte:6
 msgid "Zone name…"
-msgstr ""
+msgstr "输入分区名称…"
 
 #: src/lib/components/ZonesEditor.svelte:56
 msgid "Back to the zones"
-msgstr ""
+msgstr "返回分区列表"
 
 #: src/lib/components/ZonesEditor.svelte:65
 msgid "Move this zone up the list (its channels go with it); or drag it in the list"
-msgstr ""
+msgstr "上移该分区（所含信道一并跟随），也可直接拖动排序"
 
 #: src/lib/components/ZonesEditor.svelte:82
 msgid "Move this zone down the list (its channels go with it); or drag it in the list"
-msgstr ""
+msgstr "下移该分区（所含信道一并跟随），也可直接拖动排序"
 
 #: src/lib/components/ZonesEditor.svelte:85
 msgid "Delete this zone; with channels in it, you choose to keep them (in no zone) or delete them too (undoable)"
-msgstr ""
+msgstr "删除此分区；若内含信道，可选择保留信道（移至未分组）或一并删除（可撤销）"
 
 #: src/lib/components/ZonesEditor.svelte:104
 msgid "Its channels stay, in no zone"
-msgstr ""
+msgstr "保留所含信道（移至未分组）"
 
 #: src/lib/components/ZonesEditor.svelte:113
 msgid "Zone name"
-msgstr ""
+msgstr "分区名称"
 
 #: src/lib/components/ZonesEditor.svelte:117
 msgid "Seconds, or the radio's"
-msgstr ""
+msgstr "秒数，或跟随电台设置"
 
 #: src/lib/components/ZonesEditor.svelte:119
 #: src/lib/components/ZonesEditor.svelte:117
 msgid "Dwell"
-msgstr ""
+msgstr "停留时长"
 
 #: src/lib/components/ZonesEditor.svelte:125
 msgid "Priority channel 1"
-msgstr ""
+msgstr "优先信道 1"
 
 #: src/lib/components/ZonesEditor.svelte:131
 msgid "Priority channel 2"
-msgstr ""
+msgstr "优先信道 2"
 
 #: src/lib/components/ZonesEditor.svelte:133
 msgid "In the scan-all set"
-msgstr ""
+msgstr "加入全分区扫描集合"
 
 #: src/lib/components/ZonesEditor.svelte:138
 #: src/lib/components/ZonesEditor.svelte:139
 msgid "Scan all"
-msgstr ""
+msgstr "参与全分区扫描"
 
 #: src/lib/components/ZonesEditor.svelte:140
 msgid "Shown in ◀▶ on home"
-msgstr ""
+msgstr "允许在主界面按 ◀▶ 切换到此分区"
 
 #: src/lib/components/ZonesEditor.svelte:142
 msgid "Shown"
-msgstr ""
+msgstr "在主界面显示"
 
 #: src/lib/components/ZonesEditor.svelte:142
 msgid "Scanned nearest first"
-msgstr ""
+msgstr "按距离由近及远扫描"
 
 #: src/lib/components/ZonesEditor.svelte:144
 msgid "By distance"
-msgstr ""
+msgstr "按距离排序"
 
 #: src/lib/components/ZonesEditor.svelte:153
 #: src/lib/components/ZonesEditor.svelte:148
 msgid "Channels in this zone"
-msgstr ""
+msgstr "此分区内的信道"
 
 #: src/lib/components/ZonesEditor.svelte:186
 msgid "The radio's home channel (hold 0)"
-msgstr ""
+msgstr "电台主信道（长按 0 键直达）"
 
 #: src/lib/components/ZonesEditor.svelte:191
 msgid "Swap numbers with the channel above"
-msgstr ""
+msgstr "与上方信道互换编号"
 
 #: src/lib/components/ZonesEditor.svelte:195
 msgid "Swap numbers with the channel below"
-msgstr ""
+msgstr "与下方信道互换编号"
 
 #: src/lib/components/ZonesEditor.svelte:199
 msgid "Out of this zone (to no zone)"
-msgstr ""
+msgstr "移出此分区（归入未分组）"
 
 #: src/lib/components/ZonesEditor.svelte:211
 msgid "Every channel shown into this zone (moved from theirs)"
-msgstr ""
+msgstr "将下方显示的全部信道移入此分区"
 
 #: src/lib/components/ZonesEditor.svelte:218
 msgid "Find: name, MHz, number or zone"
-msgstr ""
+msgstr "搜索：名称、频率、编号或分区"
 
 #: src/lib/components/ZonesEditor.svelte:220
 msgid "Find a channel to add"
-msgstr ""
+msgstr "搜索要添加的信道"
 
 #: src/lib/components/ZonesEditor.svelte:223
 #: src/lib/components/ZonesEditor.svelte:207
 msgid "Other channels"
-msgstr ""
+msgstr "其他信道"
 
 #: src/lib/components/ZonesEditor.svelte:10
 msgid "Add"
-msgstr ""
+msgstr "添加"
 
 #: src/lib/components/ZonesEditor.svelte:46
 msgid "No zones yet: name one above to add it."
-msgstr ""
+msgstr "暂无分区：在上方输入名称即可添加。"
 
 #: src/lib/components/ZonesEditor.svelte:56
 msgid "← Zones"
-msgstr ""
+msgstr "← 返回分区"
 
 #: src/lib/components/ZonesEditor.svelte:99
 msgid "Zone {} \"{}\" holds {}. Delete the zone only, or the zone and its channels? Undo puts either back."
@@ -5753,7 +5753,7 @@ msgstr ""
 
 #: src/lib/components/ZonesEditor.svelte:105
 msgid "Delete the zone, keep its channels"
-msgstr ""
+msgstr "仅删除分区，保留信道"
 
 #: src/lib/components/ZonesEditor.svelte:107
 msgid "Delete the zone and its {}"
@@ -5761,23 +5761,23 @@ msgstr ""
 
 #: src/lib/components/ZonesEditor.svelte:121
 msgid "Priority 1"
-msgstr ""
+msgstr "优先信道 1"
 
 #: src/lib/components/ZonesEditor.svelte:126
 msgid "Priority 2"
-msgstr ""
+msgstr "优先信道 2"
 
 #: src/lib/components/ZonesEditor.svelte:149
 msgid "In channel-number order, as on the radio. Drag a channel, or use ▲ ▼, to change the order: the zone's channels share out their numbers again, and no other channel is renumbered."
-msgstr ""
+msgstr "按电台上的信道号顺序排列。拖动信道或点击 ▲ ▼ 可调整顺序：仅在本分区现有编号内重排，不影响其他分区信道编号。"
 
 #: src/lib/components/ZonesEditor.svelte:186
 msgid "home"
-msgstr ""
+msgstr "主信道"
 
 #: src/lib/components/ZonesEditor.svelte:205
 msgid "No channels in this zone yet: add them from the list below."
-msgstr ""
+msgstr "此分区暂无信道：请从下方列表添加。"
 
 #: src/lib/components/ZonesEditor.svelte:208
 msgid "({} of {})"
@@ -5813,7 +5813,7 @@ msgstr ""
 
 #: src/lib/components/library/AddBar.svelte:4
 msgid "Unknown mode as"
-msgstr ""
+msgstr "未知模式默认设为"
 
 #: src/lib/components/library/AddBar.svelte:8
 msgid "NFM"
@@ -5843,7 +5843,7 @@ msgstr ""
 
 #: src/lib/components/library/AirportsTab.svelte:2
 msgid "Loading the airports' index…"
-msgstr ""
+msgstr "正在加载机场索引…"
 
 #: src/lib/components/library/AirportsTab.svelte:6
 #: src/lib/components/library/NearMap.svelte:19
@@ -5856,7 +5856,7 @@ msgstr ""
 
 #: src/lib/components/library/AirportsTab.svelte:10
 msgid "Loading airports near the place…"
-msgstr ""
+msgstr "正在加载附近机场…"
 
 #: src/lib/components/library/AirportsTab.svelte:13
 msgid "{} {} within {} km"
@@ -5876,7 +5876,7 @@ msgstr ""
 
 #: src/lib/components/library/DataCredits.svelte:4
 msgid "Each source's date, updates, offline copies and full credits"
-msgstr ""
+msgstr "查看各数据源日期、更新状态、离线缓存与鸣谢"
 
 #: src/lib/components/library/DataCredits.svelte:5
 msgid "update available"
@@ -5884,7 +5884,7 @@ msgstr ""
 
 #: src/lib/components/library/DataCredits.svelte:6
 msgid "Channel data sources"
-msgstr ""
+msgstr "频率库数据来源"
 
 #: src/lib/components/library/DataCredits.svelte:3
 msgid "Data: {}"
@@ -5896,7 +5896,7 @@ msgstr ""
 
 #: src/lib/components/library/DataFooter.svelte:2
 msgid "Channel data"
-msgstr ""
+msgstr "频率库数据"
 
 #: src/lib/components/library/DataFooter.svelte:21
 msgid "Downloads all of {} once, so it works without a connection"
@@ -5916,7 +5916,7 @@ msgstr ""
 
 #: src/lib/components/library/DataFooter.svelte:17
 msgid "Saved for offline"
-msgstr ""
+msgstr "已离线保存"
 
 #: src/lib/components/library/DataFooter.svelte:21
 msgid "Save {} for offline ({})"
@@ -5924,35 +5924,35 @@ msgstr ""
 
 #: src/lib/components/library/FixedTab.svelte:2
 msgid "Fixed sets for"
-msgstr ""
+msgstr "内置频点集："
 
 #: src/lib/components/library/FixedTab.svelte:25
 msgid "Channel sets"
-msgstr ""
+msgstr "固定频点集"
 
 #: src/lib/components/library/FixedTab.svelte:2
 msgid "Region"
-msgstr ""
+msgstr "地区"
 
 #: src/lib/components/library/FixedTab.svelte:7
 msgid "Couldn't reach data.ferritefw.dev: showing the built-in US and Canada sets."
-msgstr ""
+msgstr "无法连接 data.ferritefw.dev：仅显示内置美加频点集。"
 
 #: src/lib/components/library/FixedTab.svelte:7
 msgid "Offline: the copy kept from the last fetch."
-msgstr ""
+msgstr "离线模式：显示上次获取的本地缓存。"
 
 #: src/lib/components/library/FixedTab.svelte:7
 msgid "With the international sets (marine, aviation emergency, satellites)."
-msgstr ""
+msgstr "包含国际通用频点集（海事、航空应急、业余卫星）。"
 
 #: src/lib/components/library/FixedTab.svelte:21
 msgid "Missing a set? Suggest one"
-msgstr ""
+msgstr "缺少某个频点集？提交建议"
 
 #: src/lib/components/library/FixedTab.svelte:24
 msgid "Loading the sets…"
-msgstr ""
+msgstr "正在加载频点集…"
 
 #: src/lib/components/library/FixedTab.svelte:45
 msgid "From"
@@ -5960,7 +5960,7 @@ msgstr ""
 
 #: src/lib/components/library/FixedTab.svelte:53
 msgid "Suggest a correction"
-msgstr ""
+msgstr "提交纠错"
 
 #: src/lib/components/library/FixedTab.svelte:55
 msgid "{} of {} channels · {}, {} power{}"
@@ -5982,7 +5982,7 @@ msgstr ""
 #: src/lib/components/library/NearMap.svelte:57
 #: src/lib/components/library/SitesTab.svelte:2
 msgid "Business & public"
-msgstr ""
+msgstr "商业与公共台站"
 
 #: src/lib/components/library/LibraryDialog.svelte:51
 msgid "{} {} within {} km."
@@ -6002,7 +6002,7 @@ msgstr ""
 
 #: src/lib/components/library/LibraryDialog.svelte:10
 msgid "Sources"
-msgstr ""
+msgstr "数据来源"
 
 #: src/lib/components/library/LibraryDialog.svelte:17
 msgid "Near me shows"
@@ -6010,16 +6010,16 @@ msgstr ""
 
 #: src/lib/components/library/LibraryDialog.svelte:27
 msgid "Business and public categories"
-msgstr ""
+msgstr "商业与公共台站分类"
 
 #: src/lib/components/library/LibraryDialog.svelte:5
 #: src/lib/pages/LiveView.svelte:40
 msgid "Tune from map"
-msgstr ""
+msgstr "地图选频调谐"
 
 #: src/lib/components/library/LibraryDialog.svelte:7
 msgid "Add channels"
-msgstr ""
+msgstr "添加信道"
 
 #: src/lib/components/library/LibraryDialog.svelte:7
 msgid "{} in the table · room for {} more · {} zones"
@@ -6031,7 +6031,7 @@ msgstr ""
 
 #: src/lib/components/library/LibraryDialog.svelte:46
 msgid "Added channels land in the table as new rows (green). Nothing goes to the radio until Write, which backs up and shows the diff first."
-msgstr ""
+msgstr "添加的信道会以绿色新行加入信道表，点击“写入”前不会发送到电台（写入前会先备份并显示差异）。"
 
 #: src/lib/components/library/NearMap.svelte:184
 msgid "Drag to change the radius"
@@ -6047,11 +6047,11 @@ msgstr ""
 
 #: src/lib/components/library/NearMap.svelte:7
 msgid "Radius in km"
-msgstr ""
+msgstr "搜索半径 (km)"
 
 #: src/lib/components/library/NearMap.svelte:8
 msgid "Search: name, category, airport, callsign or MHz"
-msgstr ""
+msgstr "搜索：名称、分类、机场、呼号或频率"
 
 #: src/lib/components/library/NearMap.svelte:8
 msgid "Search sites near the place"
@@ -6063,7 +6063,7 @@ msgstr ""
 
 #: src/lib/components/library/NearMap.svelte:37
 msgid "Centre the map on my position"
-msgstr ""
+msgstr "将地图居中到我的位置"
 
 #: src/lib/components/library/NearMap.svelte:67
 msgid "Frequencies at {}"
@@ -6081,7 +6081,7 @@ msgstr ""
 #: src/lib/components/library/NearMap.svelte:62
 #: src/lib/components/library/NearMap.svelte:126
 msgid "Picked"
-msgstr ""
+msgstr "已选"
 
 #: src/lib/components/library/NearMap.svelte:135
 msgid "Remove {} {}"
@@ -6094,7 +6094,7 @@ msgstr ""
 #: src/lib/components/library/NearMap.svelte:5
 #: src/lib/components/library/PlacePicker.svelte:19
 msgid "Radius"
-msgstr ""
+msgstr "半径"
 
 #: src/lib/components/library/NearMap.svelte:7
 #: src/lib/components/library/PlacePicker.svelte:21
@@ -6104,11 +6104,11 @@ msgstr ""
 
 #: src/lib/components/library/NearMap.svelte:9
 msgid "Give a place above: type one, take the radio's, or use your location."
-msgstr ""
+msgstr "请在上方指定位置：手动输入、取自电台，或使用本机定位。"
 
 #: src/lib/components/library/NearMap.svelte:9
 msgid "Loading what's near the place…"
-msgstr ""
+msgstr "正在加载附近频点…"
 
 #: src/lib/components/library/NearMap.svelte:9
 msgid "{} {} on the map within {} km{}."
@@ -6142,15 +6142,15 @@ msgstr ""
 
 #: src/lib/components/library/NearMap.svelte:55
 msgid "The place"
-msgstr ""
+msgstr "目标位置"
 
 #: src/lib/components/library/NearMap.svelte:57
 msgid "Airport"
-msgstr ""
+msgstr "机场"
 
 #: src/lib/components/library/NearMap.svelte:57
 msgid "Repeater"
-msgstr ""
+msgstr "中继台"
 
 #: src/lib/components/library/NearMap.svelte:103
 #: src/lib/components/library/NearMap.svelte:117
@@ -6160,7 +6160,7 @@ msgstr ""
 
 #: src/lib/components/library/NearMap.svelte:137
 msgid "Airband (common)"
-msgstr ""
+msgstr "航空常用频点"
 
 #: src/lib/components/library/NearMap.svelte:140
 msgid "NAM"
@@ -6168,7 +6168,7 @@ msgstr ""
 
 #: src/lib/components/library/NearMap.svelte:144
 msgid "Click a marker, then tick its frequencies."
-msgstr ""
+msgstr "点击地图标记，然后勾选需要的频率。"
 
 #: src/lib/components/library/NearbyTab.svelte:47
 msgid "One zone per {}"
@@ -6184,11 +6184,11 @@ msgstr ""
 
 #: src/lib/components/library/NearbyTab.svelte:3
 msgid "View"
-msgstr ""
+msgstr "视图"
 
 #: src/lib/components/library/NearbyTab.svelte:6
 msgid "Licensed sources"
-msgstr ""
+msgstr "持证台站数据源"
 
 #: src/lib/components/library/NearbyTab.svelte:9
 msgid "Show or hide {}'s licensed sites"
@@ -6196,7 +6196,7 @@ msgstr ""
 
 #: src/lib/components/library/NearbyTab.svelte:5
 msgid "List"
-msgstr ""
+msgstr "列表"
 
 #: src/lib/components/library/PlacePicker.svelte:2
 msgid "49.2827, -123.1207 or CN89"
@@ -6204,39 +6204,39 @@ msgstr ""
 
 #: src/lib/components/library/PlacePicker.svelte:3
 msgid "Place: latitude, longitude or grid square"
-msgstr ""
+msgstr "位置：经纬度或网格定位"
 
 #: src/lib/components/library/PlacePicker.svelte:6
 msgid "The radio's GPS fix, else its fixed position (MENU 0 6 9)"
-msgstr ""
+msgstr "使用电台 GPS 定位（若无则使用 MENU 0 6 9 固定坐标）"
 
 #: src/lib/components/library/PlacePicker.svelte:11
 msgid "This computer's location (the browser asks you first)"
-msgstr ""
+msgstr "使用本机地理位置（浏览器会先请求权限）"
 
 #: src/lib/components/library/PlacePicker.svelte:2
 msgid "Near"
-msgstr ""
+msgstr "附近位置"
 
 #: src/lib/components/library/PlacePicker.svelte:17
 msgid "Within"
-msgstr ""
+msgstr "范围内"
 
 #: src/lib/components/library/PlacePicker.svelte:26
 msgid "Not a place: lat, lon or a grid square (CN89, CN89kg)"
-msgstr ""
+msgstr "无效位置：请输入经纬度或网格（如 OM92、OM92jb）"
 
 #: src/lib/components/library/PlacePicker.svelte:26
 msgid "Latitude, longitude or a grid square"
-msgstr ""
+msgstr "经纬度或梅登黑德网格"
 
 #: src/lib/components/library/RepeatersTab.svelte:14
 msgid "Search: callsign or MHz"
-msgstr ""
+msgstr "搜索：呼号或频率 (MHz)"
 
 #: src/lib/components/library/RepeatersTab.svelte:15
 msgid "Filter repeaters"
-msgstr ""
+msgstr "筛选中继台"
 
 #: src/lib/components/library/RepeatersTab.svelte:26
 msgid "Repeaters near the place"
@@ -6252,7 +6252,7 @@ msgstr ""
 
 #: src/lib/components/library/RepeatersTab.svelte:2
 msgid "Loading the repeaters' index…"
-msgstr ""
+msgstr "正在加载中继台索引…"
 
 #: src/lib/components/library/RepeatersTab.svelte:7
 msgid "{}. Places you looked at before, and repeaters saved for offline, still work."
@@ -6260,7 +6260,7 @@ msgstr ""
 
 #: src/lib/components/library/RepeatersTab.svelte:12
 msgid "Loading repeaters near the place…"
-msgstr ""
+msgstr "正在加载附近中继台…"
 
 #: src/lib/components/library/RepeatersTab.svelte:15
 msgid "{} {} within {} km{}"
@@ -6276,11 +6276,11 @@ msgstr ""
 
 #: src/lib/components/library/SitesTab.svelte:13
 msgid "Search: name, category or MHz"
-msgstr ""
+msgstr "搜索：名称、分类或频率 (MHz)"
 
 #: src/lib/components/library/SitesTab.svelte:15
 msgid "Filter licensed sites"
-msgstr ""
+msgstr "筛选持证台站"
 
 #: src/lib/components/library/SitesTab.svelte:26
 msgid "Licensed sites near the place"
@@ -6292,7 +6292,7 @@ msgstr ""
 
 #: src/lib/components/library/SitesTab.svelte:3
 msgid "Loading the licensed sites' index…"
-msgstr ""
+msgstr "正在加载持证台站索引…"
 
 #: src/lib/components/library/SitesTab.svelte:7
 msgid "{}. Places you looked at before, and sources saved for offline, still work."
@@ -6300,7 +6300,7 @@ msgstr ""
 
 #: src/lib/components/library/SitesTab.svelte:11
 msgid "Loading licensed sites near the place…"
-msgstr ""
+msgstr "正在加载附近持证台站…"
 
 #: src/lib/components/library/SitesTab.svelte:16
 msgid "{} near{} · {} picked"
@@ -6308,7 +6308,7 @@ msgstr ""
 
 #: src/lib/components/library/SitesTab.svelte:22
 msgid "All shown"
-msgstr ""
+msgstr "全部显示"
 
 #: src/lib/components/library/SitesTab.svelte:40
 msgid "{} frequencies · {} km"
@@ -6324,7 +6324,7 @@ msgstr ""
 
 #: src/lib/components/library/ZoneTarget.svelte:14
 msgid "Existing zone"
-msgstr ""
+msgstr "已有分区"
 
 #: src/lib/components/library/ZoneTarget.svelte:23
 msgid "A zone holds {} channels (CHAN-35): past that, the rest go on in a new zone named 2, 3 and so on; unticked, they're skipped"
@@ -6332,15 +6332,15 @@ msgstr ""
 
 #: src/lib/components/library/ZoneTarget.svelte:2
 msgid "Into zone"
-msgstr ""
+msgstr "放入分区"
 
 #: src/lib/components/library/ZoneTarget.svelte:4
 msgid "New zone"
-msgstr ""
+msgstr "新建分区"
 
 #: src/lib/components/library/ZoneTarget.svelte:8
 msgid "Existing"
-msgstr ""
+msgstr "已有分区"
 
 #: src/lib/components/library/ZoneTarget.svelte:28
 msgid "Past {}, go on in a new zone"
@@ -6348,7 +6348,7 @@ msgstr ""
 
 #: src/lib/pages/About.svelte:10
 msgid "Asking the radio about itself…"
-msgstr ""
+msgstr "正在向电台查询状态信息…"
 
 #: src/lib/pages/About.svelte:13
 msgid "{} Attach it to your report."
@@ -6364,19 +6364,19 @@ msgstr ""
 
 #: src/lib/pages/About.svelte:3
 msgid "Ferrite Console is the companion app for Ferrite, firmware for the Radtel RT-950 Pro and radios built on the same hardware: the radio's screen and keys on the computer, its channels, zones and settings read and written, APRS messages and stations heard, and firmware installed and updated."
-msgstr ""
+msgstr "Ferrite Console 是 Ferrite 固件（适用于 Radtel RT-950 Pro 及同平台硬件）的配套控制台：支持在电脑上实时同屏与按键操作、读写信道/分区与电台设置、收发 APRS 消息与查看通联台站，以及安装和更新固件。"
 
 #: src/lib/pages/About.svelte:10
 msgid "How to use the radio: the"
-msgstr ""
+msgstr "电台使用指南请查看"
 
 #: src/lib/pages/About.svelte:13
 msgid "user guide"
-msgstr ""
+msgstr "用户手册"
 
 #: src/lib/pages/About.svelte:13
 msgid ". Get the radio:"
-msgstr ""
+msgstr "。获取电台："
 
 #: src/lib/pages/About.svelte:19
 msgid "Radtel RT-950 Pro"
@@ -6384,7 +6384,7 @@ msgstr ""
 
 #: src/lib/pages/About.svelte:24
 msgid "Donations aren't expected: Console and Ferrite stay free either way. Help and questions: the"
-msgstr ""
+msgstr "无需捐赠，Console 与 Ferrite 始终免费开源。获取帮助与交流请前往"
 
 #: src/lib/pages/About.svelte:32
 msgid "Ferrite Discord"
@@ -6392,118 +6392,118 @@ msgstr ""
 
 #: src/lib/pages/About.svelte:35 src/lib/pages/Firmware.svelte:128
 msgid "Version"
-msgstr ""
+msgstr "版本"
 
 #: src/lib/pages/About.svelte:35
 msgid "Protocol"
-msgstr ""
+msgstr "协议"
 
 #: src/lib/pages/About.svelte:35
 msgid "Ferrite link protocol 1 (manual chapter 29), the same code as the radio's (ferrite-core, compiled to WebAssembly)"
-msgstr ""
+msgstr "Ferrite 链路协议 v1（手册第 29 章），与电台固件共用同一套 Rust 核心代码（ferrite-core 编译为 WebAssembly）"
 
 #: src/lib/pages/About.svelte:36
 msgid "Connections"
-msgstr ""
+msgstr "连接方式"
 
 #: src/lib/pages/About.svelte:36
 msgid "The programming cable (Web Serial, 115200 8N1 without compression; 230400 with Live View's High speed) and the radio's Bluetooth (Web Bluetooth, FFE0/FFE1)"
-msgstr ""
+msgstr "写频线（115200 8N1，实时画面高速模式 230400）与电台蓝牙（BLE FFE0/FFE1，支持 115200 加速解锁）"
 
 #: src/lib/pages/About.svelte:40
 msgid "Never"
-msgstr ""
+msgstr "安全底线"
 
 #: src/lib/pages/About.svelte:40
 msgid "Keys the radio itself (APRS messages you send are queued for the radio to send), writes calibration, or touches the Bluetooth module's own settings"
-msgstr ""
+msgstr "绝不直接控制电台发射（发送的 APRS 消息仅入队由电台控制），绝不写入出厂校准区，绝不篡改蓝牙模块配置"
 
 #: src/lib/pages/About.svelte:41
 msgid "Save debug info…"
-msgstr ""
+msgstr "保存调试信息…"
 
 #: src/lib/pages/About.svelte:41
 msgid "For a bug report: what Console runs on, the connection, the radio, and Console's recent log (the link's requests and answers, writes and errors). Save it right after the problem; if Console was closed since, the last session's log is in it too. It holds no PIN; it does name the radio's callsign and ID, and the channels a write's read back found different."
-msgstr ""
+msgstr "用于问题反馈：包含运行环境、连接方式、电台信息以及控制台近期日志（协议请求、响应、写入与错误）。请在问题出现后立即保存（即便重启过，也会包含上一次会话日志）。日志不含 PIN 码，但会包含呼号、电台 ID 及回读不一致的信道。"
 
 #: src/lib/pages/About.svelte:59
 msgid "Third-party licences"
-msgstr ""
+msgstr "第三方开源许可"
 
 #: src/lib/pages/About.svelte:59
 msgid "Console is under the PolyForm Noncommercial licence. It includes the work of others: Rust crates, the Tauri and Leaflet packages, the JetBrains Mono and Barlow fonts, and on Linux the system libraries the AppImage carries. Their licences, in full:"
-msgstr ""
+msgstr "Ferrite Console 采用 PolyForm Noncommercial 1.0.0 非商业许可，并使用了以下开源组件：Rust crates、Tauri、Leaflet、JetBrains Mono 与 Barlow 字体，以及 Linux AppImage 所含系统库。完整许可协议："
 
 #: src/lib/pages/ActivityLog.svelte:4
 msgid "The rows shown, as a CSV file"
-msgstr ""
+msgstr "将当前显示的日志行导出为 CSV 文件"
 
 #: src/lib/pages/ActivityLog.svelte:8 src/lib/pages/ActivityLog.svelte:7
 #: src/lib/pages/ActivityLog.svelte:40
 msgid "Source"
-msgstr ""
+msgstr "来源"
 
 #: src/lib/pages/ActivityLog.svelte:15 src/lib/pages/Pager.svelte:7
 msgid "Find"
-msgstr ""
+msgstr "搜索"
 
 #: src/lib/pages/ActivityLog.svelte:16
 msgid "Find in the log"
-msgstr ""
+msgstr "在日志中搜索"
 
 #: src/lib/pages/ActivityLog.svelte:39
 msgid "Events"
-msgstr ""
+msgstr "事件列表"
 
 #: src/lib/pages/ActivityLog.svelte:52 src/lib/pages/Pager.svelte:69
 msgid "Unread on the radio"
-msgstr ""
+msgstr "电台未读"
 
 #: src/lib/pages/ActivityLog.svelte:63 src/lib/pages/AprsHeard.svelte:40
 #: src/lib/pages/Satellites.svelte:152
 msgid "On the map"
-msgstr ""
+msgstr "在地图上查看"
 
 #: src/lib/pages/ActivityLog.svelte:5 src/lib/pages/Pager.svelte:5
 msgid "Export CSV"
-msgstr ""
+msgstr "导出 CSV"
 
 #: src/lib/pages/ActivityLog.svelte:30 src/lib/pages/Pager.svelte:20
 msgid "Reading…"
-msgstr ""
+msgstr "正在读取…"
 
 #: src/lib/pages/ActivityLog.svelte:33
 msgid "Connect to read the radio's event log."
-msgstr ""
+msgstr "请连接电台以读取事件日志。"
 
 #: src/lib/pages/ActivityLog.svelte:40 src/lib/pages/Pager.svelte:54
 msgid "Time"
-msgstr ""
+msgstr "时间"
 
 #: src/lib/pages/ActivityLog.svelte:40
 msgid "Frequency"
-msgstr ""
+msgstr "频率"
 
 #: src/lib/pages/ActivityLog.svelte:40
 msgid "Name / call"
-msgstr ""
+msgstr "名称 / 呼号"
 
 #: src/lib/pages/ActivityLog.svelte:42 src/lib/pages/AprsQuick.svelte:15
 #: src/lib/pages/Pager.svelte:56
 msgid "Text"
-msgstr ""
+msgstr "文本"
 
 #: src/lib/pages/ActivityLog.svelte:53 src/lib/pages/Pager.svelte:69
 msgid "new"
-msgstr ""
+msgstr "新"
 
 #: src/lib/pages/AprsContacts.svelte:15
 msgid "Find a contact"
-msgstr ""
+msgstr "搜索联系人"
 
 #: src/lib/pages/AprsContacts.svelte:54
 msgid "Callsign-SSID"
-msgstr ""
+msgstr "呼号-SSID"
 
 #: src/lib/pages/AprsContacts.svelte:71
 msgid "Name of {}"
@@ -6511,11 +6511,11 @@ msgstr ""
 
 #: src/lib/pages/AprsContacts.svelte:5
 msgid "Import CSV…"
-msgstr ""
+msgstr "导入 CSV…"
 
 #: src/lib/pages/AprsContacts.svelte:14
 msgid "Save CSV"
-msgstr ""
+msgstr "保存 CSV"
 
 #: src/lib/pages/AprsContacts.svelte:20
 msgid "{} of {} contacts."
@@ -6527,7 +6527,7 @@ msgstr ""
 
 #: src/lib/pages/AprsContacts.svelte:27
 msgid "Connect to see the radio's contacts."
-msgstr ""
+msgstr "请连接电台以查看联系人列表。"
 
 #: src/lib/pages/AprsContacts.svelte:32
 msgid "{} {} from {}, not written yet."
@@ -6535,7 +6535,7 @@ msgstr ""
 
 #: src/lib/pages/AprsContacts.svelte:62
 msgid "Add or rename"
-msgstr ""
+msgstr "添加或重命名"
 
 #: src/lib/pages/AprsContacts.svelte:62
 msgid "{} contacts: delete one first."
@@ -6547,11 +6547,11 @@ msgstr ""
 
 #: src/lib/pages/AprsContacts.svelte:77
 msgid "Compose on the radio lists these first on an empty recipient, then recent conversations, stations heard and the APRS services."
-msgstr ""
+msgstr "在电台撰写消息且未填收件人时，会优先列出这些联系人，其次是最近会话、已收听台站与 APRS 服务。"
 
 #: src/lib/pages/AprsHeard.svelte:5
 msgid "Find a station"
-msgstr ""
+msgstr "搜索台站"
 
 #: src/lib/pages/AprsHeard.svelte:9
 msgid "{} heard{}."
@@ -6563,43 +6563,43 @@ msgstr ""
 
 #: src/lib/pages/AprsHeard.svelte:15
 msgid "The radio has no position: no distances."
-msgstr ""
+msgstr "电台暂无定位信息，无法计算距离。"
 
 #: src/lib/pages/AprsHeard.svelte:21
 msgid "Connect to see the stations the radio heard."
-msgstr ""
+msgstr "请连接电台以查看已收听台站。"
 
 #: src/lib/pages/AprsHeard.svelte:28
 msgid "Station"
-msgstr ""
+msgstr "电台"
 
 #: src/lib/pages/AprsHeard.svelte:28
 msgid "Symbol"
-msgstr ""
+msgstr "图标"
 
 #: src/lib/pages/AprsHeard.svelte:30
 msgid "Last heard"
-msgstr ""
+msgstr "最近收听"
 
 #: src/lib/pages/AprsHeard.svelte:31
 msgid "Distance"
-msgstr ""
+msgstr "距离"
 
 #: src/lib/pages/AprsHeard.svelte:31
 msgid "Times"
-msgstr ""
+msgstr "时间"
 
 #: src/lib/pages/AprsHeard.svelte:32
 msgid "Path"
-msgstr ""
+msgstr "路径"
 
 #: src/lib/pages/AprsHeard.svelte:32
 msgid "Comment"
-msgstr ""
+msgstr "备注"
 
 #: src/lib/pages/AprsHeard.svelte:52
 msgid "Graphs"
-msgstr ""
+msgstr "图表"
 
 #: src/lib/pages/AprsMap.svelte:63 src/lib/pages/AprsWaypoints.svelte:48
 msgid "Waypoint {}"
@@ -6627,15 +6627,15 @@ msgstr ""
 
 #: src/lib/pages/AprsMap.svelte:9
 msgid "The radio's waypoints (APRS › Waypoints), as diamonds"
-msgstr ""
+msgstr "以菱形图标在地图上显示电台航点（APRS › 航点）"
 
 #: src/lib/pages/AprsMap.svelte:11
 msgid "Show waypoints"
-msgstr ""
+msgstr "显示航点"
 
 #: src/lib/pages/AprsMap.svelte:25
 msgid "Map of heard stations"
-msgstr ""
+msgstr "已收听台站地图"
 
 #: src/lib/pages/AprsMap.svelte:5
 msgid "{} of {} heard stations have a position{}."
@@ -6647,7 +6647,7 @@ msgstr ""
 
 #: src/lib/pages/AprsMap.svelte:7
 msgid "Connect to put the stations the radio heard on the map."
-msgstr ""
+msgstr "请连接电台以在地图上展示已收听台站。"
 
 #: src/lib/pages/AprsMap.svelte:12
 msgid "Waypoints ({})"
@@ -6663,39 +6663,39 @@ msgstr ""
 
 #: src/lib/pages/AprsMessages.svelte:15
 msgid "Conversations"
-msgstr ""
+msgstr "会话列表"
 
 #: src/lib/pages/AprsMessages.svelte:51
 msgid "No more tries; it stays, cancelled"
-msgstr ""
+msgstr "停止重试；保留记录并标为已取消"
 
 #: src/lib/pages/AprsMessages.svelte:58
 msgid "Delete message"
-msgstr ""
+msgstr "删除消息"
 
 #: src/lib/pages/AprsMessages.svelte:59
 msgid "Delete this message on the radio"
-msgstr ""
+msgstr "从电台删除此消息"
 
 #: src/lib/pages/AprsMessages.svelte:87
 msgid "Compose"
-msgstr ""
+msgstr "撰写消息"
 
 #: src/lib/pages/AprsMessages.svelte:89
 msgid "To"
-msgstr ""
+msgstr "收件人"
 
 #: src/lib/pages/AprsMessages.svelte:89
 msgid "To (callsign-SSID)"
-msgstr ""
+msgstr "收件人（呼号-SSID）"
 
 #: src/lib/pages/AprsMessages.svelte:94
 msgid "Message"
-msgstr ""
+msgstr "消息内容"
 
 #: src/lib/pages/AprsMessages.svelte:5
 msgid "New message"
-msgstr ""
+msgstr "新建消息"
 
 #: src/lib/pages/AprsMessages.svelte:7
 msgid "{} messages with {} stations{}."
@@ -6703,28 +6703,28 @@ msgstr ""
 
 #: src/lib/pages/AprsMessages.svelte:9
 msgid "Connect to see the radio's messages."
-msgstr ""
+msgstr "请连接电台以查看 APRS 消息。"
 
 #: src/lib/pages/AprsMessages.svelte:53
 msgid "Stop sending"
-msgstr ""
+msgstr "停止发送"
 
 #: src/lib/pages/AprsMessages.svelte:67
 msgid "Delete it on the radio? This can't be undone."
-msgstr ""
+msgstr "确定在电台上删除此消息？删除后无法恢复。"
 
 #: src/lib/pages/AprsMessages.svelte:76
 msgid "Keep"
-msgstr ""
+msgstr "保留"
 
 #: src/lib/pages/AprsMessages.svelte:107 src/lib/pages/LiveView.svelte:102
 #: src/lib/pages/Terminal.svelte:48
 msgid "Send"
-msgstr ""
+msgstr "发送"
 
 #: src/lib/pages/AprsMessages.svelte:109
 msgid "The radio sends it by its own rules (path, power, retries); Dry TX holds the PA if it's on."
-msgstr ""
+msgstr "电台将按自身配置（路径、功率、重试次数）发送；若开启了空载测试发射，功放不会实际输出。"
 
 #: src/lib/pages/AprsQuick.svelte:5
 msgid "Read the radio to see its quick messages, or open a file."
@@ -6732,7 +6732,7 @@ msgstr ""
 
 #: src/lib/pages/AprsQuick.svelte:18
 msgid "Quick message text"
-msgstr ""
+msgstr "快捷消息文本"
 
 #: src/lib/pages/AprsQuick.svelte:21
 msgid "{}/{} characters. Sent as typed in an APRS message: printable characters, none of | ~ {} (APRS keeps them for itself)."
@@ -6740,19 +6740,19 @@ msgstr ""
 
 #: src/lib/pages/AprsQuick.svelte:28
 msgid "Your own text"
-msgstr ""
+msgstr "自定义文本"
 
 #: src/lib/pages/AprsQuick.svelte:34
 msgid "Back to the factory text"
-msgstr ""
+msgstr "恢复默认文本"
 
 #: src/lib/pages/AprsQuick.svelte:36
 msgid "The factory text"
-msgstr ""
+msgstr "默认预设文本"
 
 #: src/lib/pages/AprsQuick.svelte:36
 msgid "Edit it to make it yours; the radio keeps the factory one to go back to."
-msgstr ""
+msgstr "可自由编辑为常用语；电台仍保留出厂默认文本以便随时恢复。"
 
 #: src/lib/pages/AprsQuick.svelte:42
 msgid "Factory: “{}”"
@@ -6760,54 +6760,54 @@ msgstr ""
 
 #: src/lib/pages/AprsQuick.svelte:42
 msgid "On the radio: compose a message, then the quick list (TEXT-7) puts one of these in."
-msgstr ""
+msgstr "在电台端撰写消息时，可通过快捷短语列表（TEXT-7）一键插入这些内容。"
 
 #: src/lib/pages/AprsSettings.svelte:5
 msgid "Read the APRS record from the radio"
-msgstr ""
+msgstr "从电台读取 APRS 设置"
 
 #: src/lib/pages/AprsSettings.svelte:9 src/lib/pages/Pager.svelte:101
 #: src/lib/pages/Settings.svelte:13
 msgid "Back to what was read"
-msgstr ""
+msgstr "恢复到刚从电台读取时的状态"
 
 #: src/lib/pages/AprsSettings.svelte:12 src/lib/pages/Settings.svelte:16
 msgid "A codeplug (.ferrite) or an older backup (.json) into the editors; Write then puts it on the radio"
-msgstr ""
+msgstr "将写频文件 (.ferrite) 或旧版备份 (.json) 载入编辑器；随后点击写入发送到电台"
 
 #: src/lib/pages/AprsSettings.svelte:15
 msgid "Everything open in Console as one codeplug (.ferrite): these settings with their unwritten edits, the channels, Radio Settings and contacts"
-msgstr ""
+msgstr "将控制台当前打开的所有内容保存为一个 .ferrite 文件（含未写入的设置、信道、电台设置与联系人）"
 
 #: src/lib/pages/AprsSettings.svelte:21
 msgid "Read the radio's APRS settings and save them to a .ferrite"
-msgstr ""
+msgstr "读取电台 APRS 设置并保存为 .ferrite 备份"
 
 #: src/lib/pages/AprsSettings.svelte:8 src/lib/pages/Pager.svelte:100
 #: src/lib/pages/Settings.svelte:10
 msgid "Write to radio…"
-msgstr ""
+msgstr "写入电台…"
 
 #: src/lib/pages/AprsSettings.svelte:10 src/lib/pages/Pager.svelte:101
 #: src/lib/pages/Settings.svelte:13
 msgid "Undo edits"
-msgstr ""
+msgstr "撤销修改"
 
 #: src/lib/pages/AprsSettings.svelte:23
 msgid "Back up APRS"
-msgstr ""
+msgstr "备份 APRS 设置"
 
 #: src/lib/pages/AprsSettings.svelte:27 src/lib/pages/Settings.svelte:34
 msgid "Back up everything"
-msgstr ""
+msgstr "完整备份全部数据"
 
 #: src/lib/pages/AprsSettings.svelte:42
 msgid "Read from radio to see its APRS settings, or load a backup."
-msgstr ""
+msgstr "点击“从电台读取”查看 APRS 设置，或加载备份文件。"
 
 #: src/lib/pages/AprsSettings.svelte:48
 msgid "Connect, then read. Backup files work without a radio."
-msgstr ""
+msgstr "请先连接电台再读取；打开本地备份文件无需连接电台。"
 
 #: src/lib/pages/AprsSettings.svelte:68
 msgid "In Radio Settings (the settings record): {}."
@@ -6831,43 +6831,43 @@ msgstr ""
 
 #: src/lib/pages/AprsWaypoints.svelte:3
 msgid "Find a waypoint"
-msgstr ""
+msgstr "搜索航点"
 
 #: src/lib/pages/AprsWaypoints.svelte:5
 msgid "Add the waypoints in a GPX file (from a map app or a GPS)"
-msgstr ""
+msgstr "从 GPX 文件导入航点（支持地图软件或 GPS 导出）"
 
 #: src/lib/pages/AprsWaypoints.svelte:7
 msgid "Save these waypoints as a GPX file, for a map app or a GPS"
-msgstr ""
+msgstr "将航点保存为 GPX 文件供地图软件或 GPS 使用"
 
 #: src/lib/pages/AprsWaypoints.svelte:9
 msgid "GPX file"
-msgstr ""
+msgstr "GPX 文件"
 
 #: src/lib/pages/AprsWaypoints.svelte:32
 msgid "This waypoint on the APRS map"
-msgstr ""
+msgstr "在 APRS 地图上定位此航点"
 
 #: src/lib/pages/AprsWaypoints.svelte:34
 msgid "Delete this waypoint (undoable)"
-msgstr ""
+msgstr "删除此航点（可撤销）"
 
 #: src/lib/pages/AprsWaypoints.svelte:45
 msgid "Waypoint name"
-msgstr ""
+msgstr "航点名称"
 
 #: src/lib/pages/AprsWaypoints.svelte:49
 msgid "Waypoint position"
-msgstr ""
+msgstr "航点坐标"
 
 #: src/lib/pages/AprsWaypoints.svelte:5
 msgid "Import GPX…"
-msgstr ""
+msgstr "导入 GPX…"
 
 #: src/lib/pages/AprsWaypoints.svelte:8
 msgid "Export GPX"
-msgstr ""
+msgstr "导出 GPX"
 
 #: src/lib/pages/AprsWaypoints.svelte:60
 msgid "· {} from the radio"
@@ -6875,11 +6875,11 @@ msgstr ""
 
 #: src/lib/pages/AprsWaypoints.svelte:62
 msgid "Name: 1 to 16 letters, digits and symbols. Position: degrees, north and east positive, or a grid square."
-msgstr ""
+msgstr "名称：1–16 个字符。位置：十进制度经纬度（北纬东经为正）或网格定位。"
 
 #: src/lib/pages/AprsWaypoints.svelte:67
 msgid "On the radio: GPS › Waypoints lists them, newest first, with the distance and bearing to each."
-msgstr ""
+msgstr "在电台端：GPS › 航点按最新优先列出，并显示到各航点的距离与方位角。"
 
 #: src/lib/pages/BootPicture.svelte:49 src/lib/pages/Pictures.svelte:46
 msgid "{} didn't open: pick a PNG or JPEG picture."
@@ -6887,65 +6887,65 @@ msgstr ""
 
 #: src/lib/pages/BootPicture.svelte:104
 msgid "Connect by the cable: a boot picture isn't written over Bluetooth"
-msgstr ""
+msgstr "请改用写频线连接：自定义开机图片不支持通过蓝牙写入"
 
 #: src/lib/pages/BootPicture.svelte:5
 msgid "Read the boot picture on the radio"
-msgstr ""
+msgstr "读取电台当前的开机图片"
 
 #: src/lib/pages/BootPicture.svelte:32 src/lib/pages/BootPicture.svelte:33
 msgid "New picture"
-msgstr ""
+msgstr "新开机图片"
 
 #: src/lib/pages/BootPicture.svelte:36
 msgid "Preview: drag it, or use the arrow keys, to move the crop"
-msgstr ""
+msgstr "预览：拖动画面或使用方向键调整裁剪位置"
 
 #: src/lib/pages/BootPicture.svelte:66
 msgid "Boot picture file"
-msgstr ""
+msgstr "开机图片文件"
 
 #: src/lib/pages/BootPicture.svelte:75 src/lib/pages/BootPicture.svelte:76
 #: src/lib/pages/Satellites.svelte:173
 msgid "On the radio"
-msgstr ""
+msgstr "电台当前图片"
 
 #: src/lib/pages/BootPicture.svelte:79 src/lib/pages/Pictures.svelte:44
 msgid "Picture on the radio"
-msgstr ""
+msgstr "电台上的开机图片"
 
 #: src/lib/pages/BootPicture.svelte:12
 msgid "Connect a radio to write a boot picture to it."
-msgstr ""
+msgstr "请先连接电台以写入自定义开机图片。"
 
 #: src/lib/pages/BootPicture.svelte:24
 msgid "A picture of your own, shown after the Ferrite logo when the radio switches on. It stays through updates; a reset of the radio clears it. Writing goes over the cable only. To show it, set"
-msgstr ""
+msgstr "开机显示 Ferrite Logo 后展示的自定义图片。固件更新时会保留，恢复出厂会清除。仅支持写频线写入。要启用显示，请将"
 
 #: src/lib/pages/BootPicture.svelte:29
 msgid "Boot screen"
-msgstr ""
+msgstr "开机画面"
 
 #: src/lib/pages/BootPicture.svelte:30
 msgid "(MENU 0 7 3 3) to Picture; Picture time below it is how long it stays."
-msgstr ""
+msgstr "（MENU 0 7 3 3）设为“自定义图片”；下方的“开机图片显示时长”用于控制停留时间。"
 
 #: src/lib/pages/BootPicture.svelte:49 src/lib/pages/Pictures.svelte:41
 msgid "not written"
-msgstr ""
+msgstr "未写入"
 
 #: src/lib/pages/BootPicture.svelte:49
 msgid "Zoom"
-msgstr ""
+msgstr "缩放"
 
 #: src/lib/pages/BootPicture.svelte:65 src/lib/pages/Pictures.svelte:60
 msgid "Pick a picture…"
-msgstr ""
+msgstr "选择图片…"
 
 #: src/lib/pages/BootPicture.svelte:90 src/lib/pages/Satellites.svelte:118
 #: src/lib/pages/Satellites.svelte:198
 msgid "Remove"
-msgstr ""
+msgstr "移除"
 
 #: src/lib/pages/Channels.svelte:328
 msgid "Channel {} is now {}{}. After Write, a slot on the radio that was on a moved number tunes what's there now.{}"
@@ -7017,159 +7017,159 @@ msgstr ""
 
 #: src/lib/pages/Channels.svelte:13
 msgid "Read every zone, channel and range preset from the radio"
-msgstr ""
+msgstr "从电台读取所有分区、信道与频段预设"
 
 #: src/lib/pages/Channels.svelte:83
 msgid "A list of the channels by zone, to print and take along"
-msgstr ""
+msgstr "按分区生成可打印随身携带的信道表"
 
 #: src/lib/pages/Channels.svelte:88
 msgid "Show zone"
-msgstr ""
+msgstr "筛选分区"
 
 #: src/lib/pages/Channels.svelte:92
 msgid "Find: name, MHz, number, mode:nfm…"
-msgstr ""
+msgstr "搜索：名称、频率、编号、mode:nfm…"
 
 #: src/lib/pages/Channels.svelte:92
 msgid "Find a channel"
-msgstr ""
+msgstr "搜索信道"
 
 #: src/lib/pages/Channels.svelte:95
 msgid "Sort the list"
-msgstr ""
+msgstr "排序列表"
 
 #: src/lib/pages/Channels.svelte:95
 msgid "The order shown here only: channels keep their numbers, and nothing is written to the radio"
-msgstr ""
+msgstr "仅改变当前显示顺序：信道编号保持不变，不会写入电台"
 
 #: src/lib/pages/Channels.svelte:160
 msgid "MENU 0 1 4: band scans of your own"
-msgstr ""
+msgstr "MENU 0 1 4：自定义频段扫描预设"
 
 #: src/lib/pages/Channels.svelte:170
 msgid "Fixed sets, and licensed sites (Canada, US), airports and repeaters near a place"
-msgstr ""
+msgstr "内置通用频点集，以及附近机场、中继台与持证台站（美加）"
 
 #: src/lib/pages/Channels.svelte:173
 msgid "Number every channel 1, 2, 3… top to bottom, closing the gaps; zones and the home channel follow"
-msgstr ""
+msgstr "按当前顺序从 1, 2, 3… 重新连续编号并消除空号；分区与主信道自动同步更新"
 
 #: src/lib/pages/Channels.svelte:202
 msgid "Selected channels"
-msgstr ""
+msgstr "已选信道"
 
 #: src/lib/pages/Channels.svelte:206
 msgid "Set power"
-msgstr ""
+msgstr "批量设置功率"
 
 #: src/lib/pages/Channels.svelte:213
 msgid "Set zone"
-msgstr ""
+msgstr "批量设置分区"
 
 #: src/lib/pages/Channels.svelte:221
 msgid "Set scan skip"
-msgstr ""
+msgstr "批量设置扫描跳过"
 
 #: src/lib/pages/Channels.svelte:231
 msgid "Set mode"
-msgstr ""
+msgstr "批量设置模式"
 
 #: src/lib/pages/Channels.svelte:252
 msgid "Transmit on the receive frequency: no repeater shift or split"
-msgstr ""
+msgstr "收发同频：清除频差与异频设置"
 
 #: src/lib/pages/Channels.svelte:265
 msgid "Remove the position from the selected channels"
-msgstr ""
+msgstr "清除所选信道的地理坐标"
 
 #: src/lib/pages/Channels.svelte:270
 msgid "Move them together to numbers from one you type (or drag a ticked row)"
-msgstr ""
+msgstr "将所选信道连续移动到指定起始编号（或直接拖动勾选行）"
 
 #: src/lib/pages/Channels.svelte:293
 msgid "Select every channel shown"
-msgstr ""
+msgstr "全选当前显示的信道"
 
 #: src/lib/pages/Channels.svelte:305
 msgid "Repeater shift: TX minus RX"
-msgstr ""
+msgstr "中继频差：发射频率减去接收频率"
 
 #: src/lib/pages/Channels.svelte:306
 msgid "TX tone, RX tone"
-msgstr ""
+msgstr "发射亚音、接收亚音"
 
 #: src/lib/pages/Channels.svelte:34
 msgid "One codeplug (.ferrite): the table with its unwritten changes, and the settings, lists and satellites read or opened"
-msgstr ""
+msgstr "保存为一个写频文件 (.ferrite)：包含当前信道表及未写入修改，以及已读取的设置、列表与卫星数据"
 
 #: src/lib/pages/Channels.svelte:39
 msgid "Import CHIRP / RepeaterBook / HTCommander…"
-msgstr ""
+msgstr "导入 CHIRP / RepeaterBook / HTCommander…"
 
 #: src/lib/pages/Channels.svelte:41
 msgid "A CHIRP CSV file, a stock channel list or HTCommander's regions file (.json): new zone, merge or replace"
-msgstr ""
+msgstr "支持 CHIRP CSV、原厂信道表或 HTCommander 区域文件 (.json)：可新建分区、合并或替换"
 
 #: src/lib/pages/Channels.svelte:55
 msgid "Export CHIRP…"
-msgstr ""
+msgstr "导出 CHIRP CSV…"
 
 #: src/lib/pages/Channels.svelte:57
 msgid "The table as a CHIRP CSV file"
-msgstr ""
+msgstr "将信道表导出为 CHIRP CSV 文件"
 
 #: src/lib/pages/Channels.svelte:60
 msgid "Export HTCommander…"
-msgstr ""
+msgstr "导出 HTCommander…"
 
 #: src/lib/pages/Channels.svelte:60
 msgid "The table as HTCommander's regions file: a region per zone, FM and AM channels"
-msgstr ""
+msgstr "导出为 HTCommander 区域文件（每个分区为一个区域，含 FM/AM 信道）"
 
 #: src/lib/pages/Channels.svelte:70
 msgid "A fresh read of the radio's channels to a .ferrite; the table is left alone"
-msgstr ""
+msgstr "直接从电台新读一份信道备份为 .ferrite，不影响当前编辑表格"
 
 #: src/lib/pages/Channels.svelte:80
 msgid "The table back as it was read"
-msgstr ""
+msgstr "将信道表恢复到刚读取时的状态"
 
 #: src/lib/pages/Channels.svelte:88
 msgid "All zones"
-msgstr ""
+msgstr "全部分区"
 
 #: src/lib/pages/Channels.svelte:102
 msgid "Show empty numbers"
-msgstr ""
+msgstr "显示空信道号"
 
 #: src/lib/pages/Channels.svelte:115
 msgid "Read again"
-msgstr ""
+msgstr "重新读取"
 
 #: src/lib/pages/Channels.svelte:166
 msgid "+ Add channel"
-msgstr ""
+msgstr "+ 添加信道"
 
 #: src/lib/pages/Channels.svelte:171 src/lib/pages/Channels.svelte:199
 msgid "Add from library…"
-msgstr ""
+msgstr "从频率库添加…"
 
 #: src/lib/pages/Channels.svelte:179
 msgid "Renumber…"
-msgstr ""
+msgstr "重新编号…"
 
 #: src/lib/pages/Channels.svelte:188
 msgid "Reading the radio's channels…"
-msgstr ""
+msgstr "正在读取电台信道…"
 
 #: src/lib/pages/Channels.svelte:188
 msgid "No channels in the table yet"
-msgstr ""
+msgstr "信道表暂无数据"
 
 #: src/lib/pages/Channels.svelte:191
 msgid "Read them from the radio, or start from a file or the library."
-msgstr ""
+msgstr "请先从电台读取信道，或打开写频文件 / 从频率库添加。"
 
 #: src/lib/pages/Channels.svelte:191
 msgid "Connect a radio by cable or Bluetooth{} to read its channels. Files and the library work without one."
@@ -7177,11 +7177,11 @@ msgstr ""
 
 #: src/lib/pages/Channels.svelte:199
 msgid "Import a CHIRP file"
-msgstr ""
+msgstr "导入 CHIRP 文件"
 
 #: src/lib/pages/Channels.svelte:200
 msgid "Open a saved file"
-msgstr ""
+msgstr "打开已保存文件"
 
 #: src/lib/pages/Channels.svelte:206
 msgid "{} selected"
@@ -7189,39 +7189,39 @@ msgstr ""
 
 #: src/lib/pages/Channels.svelte:209
 msgid "Power…"
-msgstr ""
+msgstr "功率…"
 
 #: src/lib/pages/Channels.svelte:215
 msgid "Zone…"
-msgstr ""
+msgstr "分区…"
 
 #: src/lib/pages/Channels.svelte:225
 msgid "Skip…"
-msgstr ""
+msgstr "扫描跳过…"
 
 #: src/lib/pages/Channels.svelte:228
 msgid "Skip in scans"
-msgstr ""
+msgstr "扫描时跳过"
 
 #: src/lib/pages/Channels.svelte:231
 msgid "Scan them"
-msgstr ""
+msgstr "参与扫描"
 
 #: src/lib/pages/Channels.svelte:236
 msgid "Mode…"
-msgstr ""
+msgstr "模式…"
 
 #: src/lib/pages/Channels.svelte:256
 msgid "Simplex"
-msgstr ""
+msgstr "直频 (Simplex)"
 
 #: src/lib/pages/Channels.svelte:266
 msgid "Clear position"
-msgstr ""
+msgstr "清除位置坐标"
 
 #: src/lib/pages/Channels.svelte:272
 msgid "Move to…"
-msgstr ""
+msgstr "移动到…"
 
 #: src/lib/pages/Channels.svelte:282
 msgid "Delete {}"
@@ -7229,11 +7229,11 @@ msgstr ""
 
 #: src/lib/pages/Channels.svelte:306
 msgid "Tones TX · RX"
-msgstr ""
+msgstr "发射 · 接收亚音"
 
 #: src/lib/pages/Channels.svelte:307
 msgid "Skip"
-msgstr ""
+msgstr "跳过"
 
 #: src/lib/pages/Channels.svelte:340
 msgid "+ Add at {}"
@@ -7241,11 +7241,11 @@ msgstr ""
 
 #: src/lib/pages/Channels.svelte:358
 msgid "No channel matches."
-msgstr ""
+msgstr "没有匹配的信道。"
 
 #: src/lib/pages/Channels.svelte:391
 msgid "Insert channel above"
-msgstr ""
+msgstr "在上方插入信道"
 
 #: src/lib/pages/Channels.svelte:393
 msgid "A new channel at {}{}"
@@ -7253,27 +7253,27 @@ msgstr ""
 
 #: src/lib/pages/Channels.svelte:401
 msgid "Insert channel below"
-msgstr ""
+msgstr "在下方插入信道"
 
 #: src/lib/pages/Channels.svelte:405
 msgid "A copy at the next free number, in the same zone; or Ctrl+C, Ctrl+V"
-msgstr ""
+msgstr "复制到同分区的下一个空信道号（也可用 Ctrl+C / Ctrl+V）"
 
 #: src/lib/pages/Channels.svelte:410
 msgid "To numbers from one you type; the ones in the way move along"
-msgstr ""
+msgstr "移动到指定起始编号；原有信道自动顺延"
 
 #: src/lib/pages/Channels.svelte:417
 msgid "Undo from the notice, or Ctrl+Z"
-msgstr ""
+msgstr "可通过提示条或 Ctrl+Z 撤销"
 
 #: src/lib/pages/Channels.svelte:438
 msgid "First number"
-msgstr ""
+msgstr "起始编号"
 
 #: src/lib/pages/Channels.svelte:451
 msgid "Move"
-msgstr ""
+msgstr "移动"
 
 #: src/lib/pages/DtmfMemories.svelte:4
 msgid "Read the radio to see its DTMF memories, or open a file."
@@ -7281,47 +7281,47 @@ msgstr ""
 
 #: src/lib/pages/DtmfMemories.svelte:16
 msgid "Clear the symbols and the name (undoable)"
-msgstr ""
+msgstr "清空序列与名称（可撤销）"
 
 #: src/lib/pages/DtmfMemories.svelte:31
 msgid "DTMF symbols"
-msgstr ""
+msgstr "DTMF 拨号序列"
 
 #: src/lib/pages/DtmfMemories.svelte:37
 msgid "e.g. Link on"
-msgstr ""
+msgstr "例如：开启中继"
 
 #: src/lib/pages/DtmfMemories.svelte:39
 msgid "Memory name"
-msgstr ""
+msgstr "存储名称"
 
 #: src/lib/pages/DtmfMemories.svelte:9 src/lib/pages/PagerNames.svelte:11
 msgid "empty"
-msgstr ""
+msgstr "空"
 
 #: src/lib/pages/DtmfMemories.svelte:20
 msgid "Symbols"
-msgstr ""
+msgstr "拨号符号"
 
 #: src/lib/pages/DtmfMemories.svelte:42
 msgid "Symbols: 1 to 16 of 0–9, A–D, * and # (lower case becomes capitals). Name: up to 10 characters. Clearing the symbols clears the name too."
-msgstr ""
+msgstr "符号：1–16 位（0–9、A–D、*、#，小写自动转大写）。名称：最多 10 个字符。清空符号会同时清空名称。"
 
 #: src/lib/pages/DtmfMemories.svelte:44
 msgid "On the radio: the DTMF dialer's memories (Tools › DTMF). Its speed and delays are settings: MENU 0 8 5."
-msgstr ""
+msgstr "对应电台端的 DTMF 拨号存储（工具 › DTMF）；拨号速度与延时见 MENU 0 8 5。"
 
 #: src/lib/pages/Firmware.svelte:118
 msgid "Firmware file"
-msgstr ""
+msgstr "固件文件"
 
 #: src/lib/pages/Firmware.svelte:126
 msgid "File checks"
-msgstr ""
+msgstr "文件校验信息"
 
 #: src/lib/pages/Firmware.svelte:148
 msgid "Recover"
-msgstr ""
+msgstr "应急恢复"
 
 #: src/lib/pages/Firmware.svelte:36
 msgid "· stays {}"
@@ -7333,15 +7333,15 @@ msgstr ""
 
 #: src/lib/pages/Firmware.svelte:52 src/lib/pages/Firmware.svelte:63
 msgid "Change flavour"
-msgstr ""
+msgstr "切换界面风格"
 
 #: src/lib/pages/Firmware.svelte:53
 msgid "The same Ferrite, drawn another way. Your channels and settings stay."
-msgstr ""
+msgstr "同一套 Ferrite 固件，仅切换界面排版风格；信道与设置全部保留。"
 
 #: src/lib/pages/Firmware.svelte:64
 msgid "Also for this radio:"
-msgstr ""
+msgstr "此电台还支持："
 
 #: src/lib/pages/Firmware.svelte:74
 msgid "Ferrite {} is out; it needs a newer Console."
@@ -7349,11 +7349,11 @@ msgstr ""
 
 #: src/lib/pages/Firmware.svelte:76
 msgid "Get it"
-msgstr ""
+msgstr "立即获取"
 
 #: src/lib/pages/Firmware.svelte:77
 msgid "Turn the radio off and on before updating."
-msgstr ""
+msgstr "更新前请先将电台彻底关机再重新开机。"
 
 #: src/lib/pages/Firmware.svelte:78
 msgid "Ferrite {} can leave some radios' memory chip stuck, and only switching the radio off clears it (an update's restart doesn't). Turn the radio off with the knob, wait 10 seconds, turn it on, connect again here, then update. After the update, write your channels again."
@@ -7361,11 +7361,11 @@ msgstr ""
 
 #: src/lib/pages/Firmware.svelte:85
 msgid "I turned the radio off for 10 seconds and back on"
-msgstr ""
+msgstr "我已关机等待 10 秒并重新开机"
 
 #: src/lib/pages/Firmware.svelte:86
 msgid "Update Console first."
-msgstr ""
+msgstr "请先更新控制台。"
 
 #: src/lib/pages/Firmware.svelte:86
 msgid "Console {} is out. Ferrite updates only from the latest Console, so the radio and Console always speak the same version.{}"
@@ -7377,11 +7377,11 @@ msgstr ""
 
 #: src/lib/pages/Firmware.svelte:100
 msgid "Reload"
-msgstr ""
+msgstr "重新加载"
 
 #: src/lib/pages/Firmware.svelte:110
 msgid "Up to date."
-msgstr ""
+msgstr "已是最新版本。"
 
 #: src/lib/pages/Firmware.svelte:112
 msgid "Channels and settings stay. Over the cable only. A radio still on its stock firmware: use the"
@@ -7393,15 +7393,15 @@ msgstr ""
 
 #: src/lib/pages/Firmware.svelte:116
 msgid "Advanced: install an update file (.ffw)"
-msgstr ""
+msgstr "高级：安装本地更新文件 (.ffw)"
 
 #: src/lib/pages/Firmware.svelte:118
 msgid "Choose a file…"
-msgstr ""
+msgstr "选择文件…"
 
 #: src/lib/pages/Firmware.svelte:123
 msgid "Back to the latest release"
-msgstr ""
+msgstr "返回最新官方版本"
 
 #: src/lib/pages/Firmware.svelte:123
 msgid "A Ferrite update file (.ffw: the firmware and its SPI parts, signed inside), such as an earlier release's. Update then installs it. Not a .btf: the stock firmware goes back with"
@@ -7413,11 +7413,11 @@ msgstr ""
 
 #: src/lib/pages/Firmware.svelte:126 src/lib/pages/Install.svelte:61
 msgid "Allow unsigned files (developer: your own builds of Ferrite)"
-msgstr ""
+msgstr "允许未签名文件（开发者选项：用于刷写自编译版 Ferrite）"
 
 #: src/lib/pages/Firmware.svelte:130
 msgid "Size"
-msgstr ""
+msgstr "大小"
 
 #: src/lib/pages/Firmware.svelte:130
 msgid "{} file, {} image"
@@ -7425,59 +7425,59 @@ msgstr ""
 
 #: src/lib/pages/Firmware.svelte:131
 msgid "Blocks"
-msgstr ""
+msgstr "数据块"
 
 #: src/lib/pages/Firmware.svelte:131
 msgid "CRC-32"
-msgstr ""
+msgstr "CRC-32 校验"
 
 #: src/lib/pages/Firmware.svelte:133
 msgid "Signature"
-msgstr ""
+msgstr "数字签名"
 
 #: src/lib/pages/Firmware.svelte:140
 msgid "Image"
-msgstr ""
+msgstr "镜像"
 
 #: src/lib/pages/Firmware.svelte:141
 msgid "Console won't flash this file."
-msgstr ""
+msgstr "控制台拒绝刷入此文件。"
 
 #: src/lib/pages/Firmware.svelte:148
 msgid "After a failed update the radio stays in its bootloader (blank screen). Console can send the image again without connecting first."
-msgstr ""
+msgstr "若更新中途失败，电台会停留在 Bootloader 模式（黑屏）。无需先连接，直接通过写频线即可重新发送固件。"
 
 #: src/lib/pages/Firmware.svelte:153
 msgid "Open the cable and resume"
-msgstr ""
+msgstr "打开写频线并恢复刷机"
 
 #: src/lib/pages/Firmware.svelte:153
 msgid "Resume over the bridge"
-msgstr ""
+msgstr "通过桥接继续"
 
 #: src/lib/pages/Install.svelte:53
 msgid "Ferrite file"
-msgstr ""
+msgstr "Ferrite 固件文件"
 
 #: src/lib/pages/Install.svelte:77
 msgid "Reader file"
-msgstr ""
+msgstr "读取器镜像文件"
 
 #: src/lib/pages/Install.svelte:18
 msgid "For the Radtel RT-950 Pro, and radios built on the same hardware."
-msgstr ""
+msgstr "适用于泉盛/Radtel RT-950 Pro 及同硬件平台电台。"
 
 #: src/lib/pages/Install.svelte:21
 msgid "Takes a radio still on its stock firmware to Ferrite over the programming cable: Console backs up the whole radio first, and nothing is written until you have saved that backup."
-msgstr ""
+msgstr "通过写频线为仍运行原厂固件的电台刷入 Ferrite：控制台会先完整备份整机数据，在你妥善保存备份前绝不写入任何内容。"
 
 #: src/lib/pages/Install.svelte:32
 msgid "Choose a flavour"
-msgstr ""
+msgstr "选择界面风格"
 
 #: src/lib/pages/Install.svelte:33
 msgid "The same Ferrite, drawn another way. You can change it later on the Update tab."
-msgstr ""
+msgstr "同一套 Ferrite 固件，仅界面风格不同，之后可随时在“更新”页切换。"
 
 #: src/lib/pages/Install.svelte:46
 msgid "Already on Ferrite? Use the"
@@ -7489,23 +7489,23 @@ msgstr ""
 
 #: src/lib/pages/Install.svelte:51
 msgid "Ferrite image"
-msgstr ""
+msgstr "Ferrite 固件镜像"
 
 #: src/lib/pages/Install.svelte:53
 msgid "Use a file instead of the release included with Console: a .ffw (the firmware and its SPI parts, signed inside), or a .btf with its .minisig."
-msgstr ""
+msgstr "改用本地文件而非内置发布包：支持 .ffw（含固件与 SPI 分区及内置签名），或 .btf 搭配 .minisig。"
 
 #: src/lib/pages/Install.svelte:53 src/lib/pages/Install.svelte:74
 msgid "Use a file…"
-msgstr ""
+msgstr "选择本地文件…"
 
 #: src/lib/pages/Install.svelte:71
 msgid "Reader image"
-msgstr ""
+msgstr "备份读取器镜像"
 
 #: src/lib/pages/Install.svelte:71
 msgid "The image that reads the flash for the backup. It can't write: it has no write code at all."
-msgstr ""
+msgstr "仅用于读取整机 Flash 备份的只读引导镜像，不包含任何写入代码。"
 
 #: src/lib/pages/LiveView.svelte:71
 msgid "Hearing HF"
@@ -7553,15 +7553,15 @@ msgstr ""
 
 #: src/lib/pages/LiveView.svelte:5
 msgid "Display"
-msgstr ""
+msgstr "显示"
 
 #: src/lib/pages/LiveView.svelte:10
 msgid "Volume"
-msgstr ""
+msgstr "音量"
 
 #: src/lib/pages/LiveView.svelte:11
 msgid "Mute this computer (the radio keeps sending)"
-msgstr ""
+msgstr "静音本机扬声器（电台继续传输音频）"
 
 #: src/lib/pages/LiveView.svelte:14
 msgid "Listen health: {}"
@@ -7569,75 +7569,75 @@ msgstr ""
 
 #: src/lib/pages/LiveView.svelte:19
 msgid "Stop recording and save the WAV"
-msgstr ""
+msgstr "停止录音并保存为 WAV 文件"
 
 #: src/lib/pages/LiveView.svelte:26
 msgid "Record what you hear to a WAV file (12 kHz mono; quiet stretches kept as silence; up to 60 minutes)"
-msgstr ""
+msgstr "将监听到的音频录制为 WAV 文件（12 kHz 单声道，静默段保持静音，最长 60 分钟）"
 
 #: src/lib/pages/LiveView.svelte:43
 msgid "Frequencies tuned from the map lately: tune again, or add as a channel"
-msgstr ""
+msgstr "最近在地图上调谐过的频率：可再次调谐或添加为信道"
 
 #: src/lib/pages/LiveView.svelte:54
 msgid "Slots, stations heard and the radio's state beside the radio"
-msgstr ""
+msgstr "在电台画面旁显示各槽位、收听台站与电台状态"
 
 #: src/lib/pages/LiveView.svelte:61
 msgid "The cable at 230400 baud instead of 115200: faster reads, writes and backups. Off is safer: some cables and computers lose bytes at 230400."
-msgstr ""
+msgstr "写频线提速至 230400 波特（默认 115200），读写与备份更快；部分线材或电脑在 230400 下可能丢包，关闭更稳妥。"
 
 #: src/lib/pages/LiveView.svelte:73
 msgid "More: 2× PNG, copy"
-msgstr ""
+msgstr "更多：2× PNG、复制"
 
 #: src/lib/pages/LiveView.svelte:74
 msgid "More screenshot options"
-msgstr ""
+msgstr "更多截屏选项"
 
 #: src/lib/pages/LiveView.svelte:75
 msgid "The radio's details"
-msgstr ""
+msgstr "电台详细信息"
 
 #: src/lib/pages/LiveView.svelte:77
 msgid "Keyboard: the PC's keys press the radio's (?)"
-msgstr ""
+msgstr "键盘控制：用电脑键盘操作电台按键 (?)"
 
 #: src/lib/pages/LiveView.svelte:79
 msgid "Keyboard shortcuts"
-msgstr ""
+msgstr "键盘快捷键"
 
 #: src/lib/pages/LiveView.svelte:79
 msgid "More Live View options"
-msgstr ""
+msgstr "更多实时画面选项"
 
 #: src/lib/pages/LiveView.svelte:90 src/lib/pages/LiveView.svelte:93
 msgid "Key sequence"
-msgstr ""
+msgstr "按键序列"
 
 #: src/lib/pages/LiveView.svelte:93
 msgid "Keys: MENU 0 7 1 · MENU:long DOWN"
-msgstr ""
+msgstr "按键序列：例如 MENU 0 7 1 · MENU:long DOWN"
 
 #: src/lib/pages/LiveView.svelte:105
 msgid "Close the key sequence"
-msgstr ""
+msgstr "关闭按键序列"
 
 #: src/lib/pages/LiveView.svelte:112
 msgid "The radio"
-msgstr ""
+msgstr "电台面板"
 
 #: src/lib/pages/LiveView.svelte:159
 msgid "Recent tunes"
-msgstr ""
+msgstr "最近调谐"
 
 #: src/lib/pages/LiveView.svelte:181
 msgid "Add to the channel table (green until you Write)"
-msgstr ""
+msgstr "添加到信道表（写入电台前以绿色标出）"
 
 #: src/lib/pages/LiveView.svelte:184
 msgid "Forget this one"
-msgstr ""
+msgstr "移除此记录"
 
 #: src/lib/pages/LiveView.svelte:185
 msgid "Forget {}"
@@ -7645,67 +7645,67 @@ msgstr ""
 
 #: src/lib/pages/LiveView.svelte:211
 msgid "Pause reading the screen (keys still work)"
-msgstr ""
+msgstr "暂停刷新画面（按键控制仍可用）"
 
 #: src/lib/pages/LiveView.svelte:12
 msgid "Mute"
-msgstr ""
+msgstr "静音"
 
 #: src/lib/pages/LiveView.svelte:19
 msgid "■ Stop"
-msgstr ""
+msgstr "■ 停止"
 
 #: src/lib/pages/LiveView.svelte:31
 msgid "Record"
-msgstr ""
+msgstr "录音"
 
 #: src/lib/pages/LiveView.svelte:45
 msgid "Recent"
-msgstr ""
+msgstr "最近"
 
 #: src/lib/pages/LiveView.svelte:53
 msgid "Keypad"
-msgstr ""
+msgstr "实体按键"
 
 #: src/lib/pages/LiveView.svelte:58
 msgid "Panel"
-msgstr ""
+msgstr "信息面板"
 
 #: src/lib/pages/LiveView.svelte:66
 msgid "High speed"
-msgstr ""
+msgstr "高速模式"
 
 #: src/lib/pages/LiveView.svelte:70
 msgid "Save PNG"
-msgstr ""
+msgstr "保存 PNG"
 
 #: src/lib/pages/LiveView.svelte:81
 msgid "Live View is paused over Bluetooth, so the link stays free for what you ask. Keys still work."
-msgstr ""
+msgstr "蓝牙连接下实时画面默认暂停以节省带宽，按键控制仍可正常使用。"
 
 #: src/lib/pages/LiveView.svelte:85
 msgid "Start Live View"
-msgstr ""
+msgstr "开启实时画面"
 
 #: src/lib/pages/LiveView.svelte:127
 msgid "Radio lost"
-msgstr ""
+msgstr "电台连接中断"
 
 #: src/lib/pages/LiveView.svelte:128
 msgid "Reconnecting by itself…"
-msgstr ""
+msgstr "正在自动重连…"
 
 #: src/lib/pages/LiveView.svelte:131
 msgid "Type the radio's PIN above."
-msgstr ""
+msgstr "请在上方输入电台 PIN 码。"
 
 #: src/lib/pages/LiveView.svelte:134
 msgid "Ready to connect"
-msgstr ""
+msgstr "等待连接"
 
 #: src/lib/pages/LiveView.svelte:135
 msgid "Cable or Bluetooth, at the top."
-msgstr ""
+msgstr "请点击顶部栏的写频线或蓝牙连接电台。"
 
 #: src/lib/pages/LiveView.svelte:135
 msgid "{}No radio? Try the demo radio."
@@ -7713,23 +7713,23 @@ msgstr ""
 
 #: src/lib/pages/LiveView.svelte:183
 msgid "Add as channel"
-msgstr ""
+msgstr "添加为信道"
 
 #: src/lib/pages/LiveView.svelte:195
 msgid "Save PNG 2× (480×640)"
-msgstr ""
+msgstr "保存 2 倍高清 PNG (480×640)"
 
 #: src/lib/pages/LiveView.svelte:199
 msgid "Copy to clipboard"
-msgstr ""
+msgstr "复制到剪贴板"
 
 #: src/lib/pages/LiveView.svelte:209
 msgid "Send a key sequence…"
-msgstr ""
+msgstr "发送按键序列…"
 
 #: src/lib/pages/LiveView.svelte:215
 msgid "Update the screen live"
-msgstr ""
+msgstr "实时刷新画面"
 
 #: src/lib/pages/Pager.svelte:56
 msgid "All 16 pager names are taken: clear one on Pager names first."
@@ -7737,48 +7737,48 @@ msgstr ""
 
 #: src/lib/pages/Pager.svelte:3 src/lib/pages/Pager.svelte:53
 msgid "Pages"
-msgstr ""
+msgstr "寻呼消息"
 
 #: src/lib/pages/Pager.svelte:5
 msgid "The pages shown, as a CSV file"
-msgstr ""
+msgstr "将当前显示的寻呼记录导出为 CSV"
 
 #: src/lib/pages/Pager.svelte:7
 msgid "Find a page"
-msgstr ""
+msgstr "搜索寻呼消息"
 
 #: src/lib/pages/Pager.svelte:28
 msgid "Capcodes"
-msgstr ""
+msgstr "寻呼码"
 
 #: src/lib/pages/Pager.svelte:56
 msgid "The page's function bits, 0 to 3 (the text is read by what it holds: DEC-4.1)"
-msgstr ""
+msgstr "寻呼消息的功能位（0–3，决定内容解析方式，DEC-4.1）"
 
 #: src/lib/pages/Pager.svelte:70
 msgid "Only this capcode's pages"
-msgstr ""
+msgstr "仅显示该寻呼码的消息"
 
 #: src/lib/pages/Pager.svelte:85 src/lib/pages/Pager.svelte:88
 #: src/lib/pages/Pager.svelte:90
 msgid "Pager settings"
-msgstr ""
+msgstr "寻呼设置"
 
 #: src/lib/pages/Pager.svelte:94 src/lib/pages/Settings.svelte:5
 msgid "Read the settings record from the radio"
-msgstr ""
+msgstr "从电台读取设置记录"
 
 #: src/lib/pages/Pager.svelte:6
 msgid "Pager settings ↓"
-msgstr ""
+msgstr "寻呼设置 ↓"
 
 #: src/lib/pages/Pager.svelte:20
 msgid "Connect to read the pages the radio has heard."
-msgstr ""
+msgstr "请连接电台以读取已接收的寻呼消息。"
 
 #: src/lib/pages/Pager.svelte:33
 msgid "All capcodes"
-msgstr ""
+msgstr "全部寻呼码"
 
 #: src/lib/pages/Pager.svelte:45
 msgid "Capcode {} is named “{}” on the radio's pages."
@@ -7791,15 +7791,15 @@ msgstr ""
 #: src/lib/pages/Pager.svelte:55 src/lib/pages/PagerNames.svelte:27
 #: src/lib/pages/PagerNames.svelte:19
 msgid "Capcode"
-msgstr ""
+msgstr "寻呼码"
 
 #: src/lib/pages/Pager.svelte:59
 msgid "Function"
-msgstr ""
+msgstr "功能"
 
 #: src/lib/pages/Pager.svelte:61
 msgid "Baud"
-msgstr ""
+msgstr "波特率"
 
 #: src/lib/pages/Pager.svelte:108
 msgid "· not written: {} (here or in Radio Settings)"
@@ -7807,15 +7807,15 @@ msgstr ""
 
 #: src/lib/pages/Pager.svelte:109
 msgid "Read from radio to see the pager's settings."
-msgstr ""
+msgstr "请先从电台读取寻呼设置。"
 
 #: src/lib/pages/Pager.svelte:111
 msgid "Connect to see the pager's settings."
-msgstr ""
+msgstr "请连接电台以查看寻呼设置。"
 
 #: src/lib/pages/Pager.svelte:124
 msgid "Decode on puts slot C in Pager mode, in place of APRS. The same settings are in Radio Settings, MENU 0 4 2."
-msgstr ""
+msgstr "开启寻呼解码后，C 通道将切换为寻呼模式（替代 APRS）。相同设置也位于“电台设置 › MENU 0 4 2”。"
 
 #: src/lib/pages/PagerNames.svelte:5
 msgid "Read the radio to see its pager names, or open a file."
@@ -7823,59 +7823,59 @@ msgstr ""
 
 #: src/lib/pages/PagerNames.svelte:16
 msgid "Clear the capcode and the name (undoable)"
-msgstr ""
+msgstr "清空寻呼码与名称（可撤销）"
 
 #: src/lib/pages/PagerNames.svelte:33
 msgid "e.g. Fire hall 3"
-msgstr ""
+msgstr "例如：消防三中队"
 
 #: src/lib/pages/PagerNames.svelte:38
 msgid "Pager name"
-msgstr ""
+msgstr "寻呼名称"
 
 #: src/lib/pages/PagerNames.svelte:41
 msgid "Capcode: 1 to 2097151, each named once. Name: 1 to 12 characters. The radio shows the name in place of the capcode on its pages."
-msgstr ""
+msgstr "寻呼码：1–2097151（不可重复）。名称：1–12 个字符。电台收到该寻呼码消息时会直接显示此名称。"
 
 #: src/lib/pages/PagerNames.svelte:44
 msgid "On the radio: MENU 0 4 2 6 Named only keeps only these capcodes' pages. The names are set here; the radio has no editor for them yet."
-msgstr ""
+msgstr "在电台端：开启 MENU 0 4 2 6“仅已命名”后仅保留这些寻呼码的消息。名称需在控制台设置，电台端暂不支持编辑。"
 
 #: src/lib/pages/Pictures.svelte:3 src/lib/pages/Satellites.svelte:109
 msgid "SSTV"
-msgstr ""
+msgstr "SSTV"
 
 #: src/lib/pages/Pictures.svelte:4
 msgid "Read the pictures on the radio"
-msgstr ""
+msgstr "读取电台上的 SSTV 图片"
 
 #: src/lib/pages/Pictures.svelte:13
 msgid "Pictures to send"
-msgstr ""
+msgstr "待发送图片"
 
 #: src/lib/pages/Pictures.svelte:38
 msgid "Picked picture"
-msgstr ""
+msgstr "已选图片"
 
 #: src/lib/pages/Pictures.svelte:76
 msgid "Received pictures"
-msgstr ""
+msgstr "已接收图片"
 
 #: src/lib/pages/Pictures.svelte:81
 msgid "Received picture"
-msgstr ""
+msgstr "已接收图片"
 
 #: src/lib/pages/Pictures.svelte:8
 msgid "Connect a radio to see its pictures."
-msgstr ""
+msgstr "请连接电台以查看 SSTV 图片。"
 
 #: src/lib/pages/Pictures.svelte:9
 msgid "Read from radio shows the pictures on it."
-msgstr ""
+msgstr "点击“从电台读取”查看电台保存的图片。"
 
 #: src/lib/pages/Pictures.svelte:14
 msgid "To send"
-msgstr ""
+msgstr "待发送"
 
 #: src/lib/pages/Pictures.svelte:15
 msgid "Two pictures the radio can send (MENU 0 3 7, ◀▶ to the one to send), besides its test card. Pick a picture for either. A picture is cropped to fill 320 x 256."
@@ -7903,47 +7903,47 @@ msgstr ""
 
 #: src/lib/pages/Pictures.svelte:76
 msgid "Received"
-msgstr ""
+msgstr "已接收"
 
 #: src/lib/pages/Pictures.svelte:82
 msgid "The signal was lost before the first line: nothing to show."
-msgstr ""
+msgstr "信号在首行解码前丢失，无可显示图像。"
 
 #: src/lib/pages/Pictures.svelte:84
 msgid "being received"
-msgstr ""
+msgstr "正在接收"
 
 #: src/lib/pages/Pictures.svelte:85
 msgid "incomplete"
-msgstr ""
+msgstr "未接收完整"
 
 #: src/lib/pages/Pictures.svelte:91
 msgid "Save as PNG"
-msgstr ""
+msgstr "保存为 PNG"
 
 #: src/lib/pages/Restore.svelte:44
 msgid "Stock firmware for Back to stock"
-msgstr ""
+msgstr "用于恢复原厂的原厂固件"
 
 #: src/lib/pages/Restore.svelte:64
 msgid "Menu icons file"
-msgstr ""
+msgstr "菜单图标文件"
 
 #: src/lib/pages/Restore.svelte:22
 msgid "For a radio that should go back to its stock firmware. Console writes your backup back (never calibration or the update area), then installs your stock firmware. A radio running Ferrite does it itself; one on stock, nicFW, or a Ferrite that won't start gets a small restorer through the bootloader first (“Start from the bootloader”)."
-msgstr ""
+msgstr "用于将电台恢复回原厂固件：控制台会先写回整机备份（绝不触碰校准与更新区），再刷入原厂固件。运行 Ferrite 的电台可直接执行；若为原厂、nicFW 或无法启动的状态，可点击“从 Bootloader 模式开始”。"
 
 #: src/lib/pages/Restore.svelte:31
 msgid "1. Your files"
-msgstr ""
+msgstr "1. 选择文件"
 
 #: src/lib/pages/Restore.svelte:38
 msgid "Your backup (.fbin, or an older .bin)"
-msgstr ""
+msgstr "你的整机备份文件（.fbin 或旧版 .bin）"
 
 #: src/lib/pages/Restore.svelte:45
 msgid "The stock firmware (.BTF)"
-msgstr ""
+msgstr "原厂固件文件（.BTF）"
 
 #: src/lib/pages/Restore.svelte:52
 msgid "This backup is from a radio on stock"
@@ -7951,19 +7951,19 @@ msgstr ""
 
 #: src/lib/pages/Restore.svelte:57
 msgid "This backup doesn't say which stock version the radio had. Any stock .BTF for the RT-950 Pro works; the newest is a good choice."
-msgstr ""
+msgstr "此备份未记录原厂固件版本号，任意 RT-950 Pro 原厂 .BTF 均可使用（推荐最新版）。"
 
 #: src/lib/pages/Restore.svelte:65
 msgid "Stock's menu icons (optional)"
-msgstr ""
+msgstr "原厂菜单图标（可选）"
 
 #: src/lib/pages/Restore.svelte:66
 msgid "Kept with this backup: they go back too."
-msgstr ""
+msgstr "此备份已包含原厂图标，将一并恢复。"
 
 #: src/lib/pages/Restore.svelte:66
 msgid "From the icons file: they go back too."
-msgstr ""
+msgstr "将从所选图标文件中一并恢复。"
 
 #: src/lib/pages/Restore.svelte:66
 msgid "Not with this backup (an older .bin, or a radio that had Ferrite before it). Stock's main-menu tiles are in the radio's own flash, which every Ferrite install writes over: without an icons file (Install's \"Save them as a file…\", from a radio that never had Ferrite) the tiles stay blank on stock. Drop one here."
@@ -7983,7 +7983,7 @@ msgstr ""
 
 #: src/lib/pages/Restore.svelte:89
 msgid "2. The radio"
-msgstr ""
+msgstr "2. 连接电台"
 
 #: src/lib/pages/Restore.svelte:91
 msgid ". Keep the cable in until this says done."
@@ -7991,19 +7991,19 @@ msgstr ""
 
 #: src/lib/pages/Restore.svelte:95
 msgid "Console is connected through the top bar. Back to stock holds the cable for itself: disconnect first."
-msgstr ""
+msgstr "当前顶部栏已连接电台，恢复原厂需独占写频线，请先点击断开连接。"
 
 #: src/lib/pages/Restore.svelte:99
 msgid "Plug in the cable and turn the radio on."
-msgstr ""
+msgstr "请插好写频线并打开电台电源。"
 
 #: src/lib/pages/Restore.svelte:101
 msgid "Connect cable…"
-msgstr ""
+msgstr "连接写频线…"
 
 #: src/lib/pages/Restore.svelte:103
 msgid "3. Back to stock"
-msgstr ""
+msgstr "3. 恢复原厂"
 
 #: src/lib/pages/Restore.svelte:107
 msgid "A backup from another radio overwrites this radio's settings and channels with that radio's. Go on only if this file is this radio's own backup. This radio's ID is"
@@ -8019,7 +8019,7 @@ msgstr ""
 
 #: src/lib/pages/Restore.svelte:124
 msgid "Charge the radio to over 50% first: below 30% Console won't start."
-msgstr ""
+msgstr "请先确保电量高于 50%（低于 30% 时控制台将拒绝开始）。"
 
 #: src/lib/pages/Restore.svelte:128
 msgid "{} of Ferrite's storage to write back."
@@ -8027,11 +8027,11 @@ msgstr ""
 
 #: src/lib/pages/Restore.svelte:141
 msgid "Start from the bootloader"
-msgstr ""
+msgstr "从 Bootloader 模式开始"
 
 #: src/lib/pages/Restore.svelte:141
 msgid "Not running Ferrite: turn the radio off and on when Console asks."
-msgstr ""
+msgstr "当前未运行 Ferrite：请按控制台提示开关电台电源。"
 
 #: src/lib/pages/Restore.svelte:141
 msgid "(This copy of Console has no restorer image.)"
@@ -8043,7 +8043,7 @@ msgstr ""
 
 #: src/lib/pages/Restore.svelte:150
 msgid "Send the stock firmware only"
-msgstr ""
+msgstr "仅刷回原厂固件"
 
 #: src/lib/pages/Restore.svelte:152
 msgid "Or start Back to stock again: it writes and checks everything again."
@@ -8055,11 +8055,11 @@ msgstr ""
 
 #: src/lib/pages/Restore.svelte:160
 msgid "Done."
-msgstr ""
+msgstr "已完成。"
 
 #: src/lib/pages/Restore.svelte:162
 msgid "The radio restarts on stock firmware with your stock data."
-msgstr ""
+msgstr "电台将以原厂固件和你的原始数据重新启动。"
 
 #: src/lib/pages/Satellites.svelte:55
 msgid "Finding where you are…"
@@ -8099,35 +8099,35 @@ msgstr ""
 
 #: src/lib/pages/Satellites.svelte:5
 msgid "Read the radio's satellites"
-msgstr ""
+msgstr "读取电台当前卫星列表"
 
 #: src/lib/pages/Satellites.svelte:9
 msgid "Write the satellite list to the radio, with its clock and the magnetic declination at its position"
-msgstr ""
+msgstr "将所选卫星星历写入电台，并同步电台时钟与当地磁偏角"
 
 #: src/lib/pages/Satellites.svelte:16
 msgid "Fetch the satellite list again"
-msgstr ""
+msgstr "重新拉取最新卫星星历列表"
 
 #: src/lib/pages/Satellites.svelte:21
 msgid "On each connect, the satellites on the radio get fresh elements when the list is newer (at most once a day); none is added or removed. A radio with no satellites gets the ones picked here"
-msgstr ""
+msgstr "每次连接时，若有更新的星历（每天最多一次），自动刷新电台已有卫星的轨道根数（不增删卫星）；若电台为空，则写入此处勾选的卫星。"
 
 #: src/lib/pages/Satellites.svelte:32
 msgid "On each connect, the radio's clock is set from this computer (a radio loses its clock when switched off), unless it already has GPS time"
-msgstr ""
+msgstr "每次连接时自动用电脑时间校准电台时钟（电台关机后时钟会丢失），若已有 GPS 授时则跳过。"
 
 #: src/lib/pages/Satellites.svelte:57
 msgid "Pick the satellites the radio holds, in place of the picks on this computer"
-msgstr ""
+msgstr "改用当前电台里已保存的卫星勾选列表"
 
 #: src/lib/pages/Satellites.svelte:70
 msgid "Pick the two-way satellites and your own again, following the list as it changes"
-msgstr ""
+msgstr "恢复默认勾选全部双向通信卫星及自定义卫星"
 
 #: src/lib/pages/Satellites.svelte:96
 msgid "Your satellite"
-msgstr ""
+msgstr "自定义卫星"
 
 #: src/lib/pages/Satellites.svelte:100
 msgid "TLE"
@@ -8135,15 +8135,15 @@ msgstr ""
 
 #: src/lib/pages/Satellites.svelte:104
 msgid "Name on the radio"
-msgstr ""
+msgstr "电台显示名称"
 
 #: src/lib/pages/Satellites.svelte:104
 msgid "the TLE's name"
-msgstr ""
+msgstr "默认使用 TLE 名称"
 
 #: src/lib/pages/Satellites.svelte:105
 msgid "Transmitters"
-msgstr ""
+msgstr "转发器列表"
 
 #: src/lib/pages/Satellites.svelte:108
 msgid "Mode {}"
@@ -8159,7 +8159,7 @@ msgstr ""
 
 #: src/lib/pages/Satellites.svelte:113
 msgid "none: receive only"
-msgstr ""
+msgstr "留空表示仅接收"
 
 #: src/lib/pages/Satellites.svelte:115
 msgid "Tone {}"
@@ -8179,15 +8179,15 @@ msgstr ""
 
 #: src/lib/pages/Satellites.svelte:172
 msgid "Whether the radio holds it"
-msgstr ""
+msgstr "电台是否已存储该卫星"
 
 #: src/lib/pages/Satellites.svelte:173
 msgid "How old its orbit data is: passes drift as it ages"
-msgstr ""
+msgstr "星历数据距今天数：越陈旧过境预报误差越大"
 
 #: src/lib/pages/Satellites.svelte:174
 msgid "Show on the map"
-msgstr ""
+msgstr "在地图上显示"
 
 #: src/lib/pages/Satellites.svelte:177
 msgid "Pick {}"
@@ -8199,27 +8199,27 @@ msgstr ""
 
 #: src/lib/pages/Satellites.svelte:17
 msgid "Reload list"
-msgstr ""
+msgstr "刷新列表"
 
 #: src/lib/pages/Satellites.svelte:30
 msgid "Keep satellites up to date"
-msgstr ""
+msgstr "连接时自动更新卫星星历"
 
 #: src/lib/pages/Satellites.svelte:37
 msgid "Set the radio's clock on connect"
-msgstr ""
+msgstr "连接时自动同步电台时钟"
 
 #: src/lib/pages/Satellites.svelte:43
 msgid "Loading the satellite list…"
-msgstr ""
+msgstr "正在加载卫星列表…"
 
 #: src/lib/pages/Satellites.svelte:59
 msgid "Use the radio's instead"
-msgstr ""
+msgstr "改用当前电台已选列表"
 
 #: src/lib/pages/Satellites.svelte:61
 msgid "Picked for the radio:"
-msgstr ""
+msgstr "已为电台勾选："
 
 #: src/lib/pages/Satellites.svelte:64
 msgid "{} of {}"
@@ -8227,11 +8227,11 @@ msgstr ""
 
 #: src/lib/pages/Satellites.svelte:74
 msgid "Back to the default picks"
-msgstr ""
+msgstr "恢复默认勾选"
 
 #: src/lib/pages/Satellites.svelte:78
 msgid "Add your own satellite"
-msgstr ""
+msgstr "添加自定义卫星"
 
 #: src/lib/pages/Satellites.svelte:79
 msgid "{} {} from {}, not used yet. They take the place of your picks here; Write then puts them on the radio."
@@ -8243,35 +8243,35 @@ msgstr ""
 
 #: src/lib/pages/Satellites.svelte:87
 msgid "Use them"
-msgstr ""
+msgstr "采用这些卫星"
 
 #: src/lib/pages/Satellites.svelte:98
 msgid "TLE: the name line, then lines 1 and 2"
-msgstr ""
+msgstr "TLE 两行轨道根数：首行为名称，后接第 1 行和第 2 行"
 
 #: src/lib/pages/Satellites.svelte:102
 msgid "Name on the radio (optional, 16 characters)"
-msgstr ""
+msgstr "电台显示名称（可选，最多 16 字符）"
 
 #: src/lib/pages/Satellites.svelte:107
 msgid "Downlink MHz"
-msgstr ""
+msgstr "下行 MHz"
 
 #: src/lib/pages/Satellites.svelte:107
 msgid "Uplink MHz"
-msgstr ""
+msgstr "上行 MHz"
 
 #: src/lib/pages/Satellites.svelte:107
 msgid "Tone Hz"
-msgstr ""
+msgstr "亚音频率 Hz"
 
 #: src/lib/pages/Satellites.svelte:107
 msgid "Description"
-msgstr ""
+msgstr "描述"
 
 #: src/lib/pages/Satellites.svelte:109
 msgid "APRS"
-msgstr ""
+msgstr "APRS"
 
 #: src/lib/pages/Satellites.svelte:121
 msgid "With an uplink, 2 m and 70 cm only (144-148 and 430-440 MHz). No uplink: receive only, on any frequency the radio receives (64-630 and 756-1300 MHz; outside 2 m and 70 cm it needs Ferrite 0.9.9 on the radio). SSTV: receive only (no uplink); the radio decodes its pictures during the pass (Ferrite 0.9.17 or later). Up to five transmitters. Your satellite's elements aren't updated from the list: paste a fresh TLE when its data age turns amber."
@@ -8279,7 +8279,7 @@ msgstr ""
 
 #: src/lib/pages/Satellites.svelte:138
 msgid "Add a transmitter"
-msgstr ""
+msgstr "添加转发器"
 
 #: src/lib/pages/Satellites.svelte:158
 msgid "Passes over {} ({}, {})."
@@ -8291,43 +8291,43 @@ msgstr ""
 
 #: src/lib/pages/Satellites.svelte:164
 msgid "Finding where you are, for the passes…"
-msgstr ""
+msgstr "正在获取位置以计算过境时间…"
 
 #: src/lib/pages/Satellites.svelte:164
 msgid "No passes: set a place in Channels › Add channels › Near me."
-msgstr ""
+msgstr "无法计算过境：请先在“信道与分区 › 从频率库添加 › 我附近”设置位置。"
 
 #: src/lib/pages/Satellites.svelte:170
 msgid "Pick"
-msgstr ""
+msgstr "选择"
 
 #: src/lib/pages/Satellites.svelte:170
 msgid "Next pass"
-msgstr ""
+msgstr "下次过境"
 
 #: src/lib/pages/Satellites.svelte:173
 msgid "Data age"
-msgstr ""
+msgstr "数据时效"
 
 #: src/lib/pages/Satellites.svelte:173
 msgid "Transponders"
-msgstr ""
+msgstr "转发器"
 
 #: src/lib/pages/Satellites.svelte:173
 msgid "NORAD"
-msgstr ""
+msgstr "NORAD 编号"
 
 #: src/lib/pages/Satellites.svelte:189
 msgid "yours"
-msgstr ""
+msgstr "自定义"
 
 #: src/lib/pages/Satellites.svelte:191
 msgid "receive only"
-msgstr ""
+msgstr "仅接收"
 
 #: src/lib/pages/Satellites.svelte:198
 msgid "Edit"
-msgstr ""
+msgstr "编辑"
 
 #: src/lib/pages/Satellites.svelte:207
 msgid "(+{} the radio can't use)"
@@ -8339,47 +8339,47 @@ msgstr ""
 
 #: src/lib/pages/Satellites.svelte:224 src/lib/pages/Videos.svelte:7
 msgid "Loading…"
-msgstr ""
+msgstr "加载中…"
 
 #: src/lib/pages/Settings.svelte:22
 msgid "Everything open in Console as one codeplug (.ferrite): these settings with their unwritten edits, the channels, APRS settings and contacts"
-msgstr ""
+msgstr "将控制台当前打开的所有内容保存为一个 .ferrite 文件（含未写入的设置、信道、APRS 设置与联系人）"
 
 #: src/lib/pages/Settings.svelte:28
 msgid "Read the radio's settings and save them to a .ferrite"
-msgstr ""
+msgstr "读取电台设置并保存为 .ferrite 备份文件"
 
 #: src/lib/pages/Settings.svelte:39 src/lib/pages/Settings.svelte:40
 msgid "Find a setting"
-msgstr ""
+msgstr "搜索设置项（支持中英文或菜单号）"
 
 #: src/lib/pages/Settings.svelte:28
 msgid "Back up settings"
-msgstr ""
+msgstr "备份电台设置"
 
 #: src/lib/pages/Settings.svelte:56
 msgid "Read from radio to see its settings, or load a backup."
-msgstr ""
+msgstr "点击“从电台读取”查看当前设置，或打开备份文件。"
 
 #: src/lib/pages/Settings.svelte:56
 msgid "Connect (cable, Bluetooth or the demo radio), then read. Backup files work without a radio."
-msgstr ""
+msgstr "请先通过写频线、蓝牙或演示电台连接后再读取；打开本地备份文件无需连接电台。"
 
 #: src/lib/pages/Terminal.svelte:5
 msgid "Shortcuts"
-msgstr ""
+msgstr "快捷命令"
 
 #: src/lib/pages/Terminal.svelte:12
 msgid "Clear the log (Ctrl-L)"
-msgstr ""
+msgstr "清空输出（Ctrl+L）"
 
 #: src/lib/pages/Terminal.svelte:14
 msgid "Terminal output"
-msgstr ""
+msgstr "终端输出"
 
 #: src/lib/pages/Terminal.svelte:40
 msgid "Command"
-msgstr ""
+msgstr "输入命令"
 
 #: src/lib/pages/Terminal.svelte:3
 msgid "The radio's command line over the link, as on its terminal ("
@@ -8391,15 +8391,15 @@ msgstr ""
 
 #: src/lib/pages/Terminal.svelte:29
 msgid "refused"
-msgstr ""
+msgstr "已拒绝"
 
 #: src/lib/pages/Terminal.svelte:50
 msgid "sends ·"
-msgstr ""
+msgstr "发送 ·"
 
 #: src/lib/pages/Terminal.svelte:50
 msgid "history ·"
-msgstr ""
+msgstr "历史记录 ·"
 
 #: src/lib/pages/Terminal.svelte:51
 msgid "Ctrl"
@@ -8407,23 +8407,23 @@ msgstr ""
 
 #: src/lib/pages/Terminal.svelte:52
 msgid "clears"
-msgstr ""
+msgstr "清屏"
 
 #: src/lib/pages/Videos.svelte:19
 msgid "Playing"
-msgstr ""
+msgstr "正在播放"
 
 #: src/lib/pages/Videos.svelte:2
 msgid "Ferrite on the radio, recorded from its own screens. The keys pressed show under the screen, so each one is a short tutorial."
-msgstr ""
+msgstr "直接录制自电台实机屏幕的操作演示，画面下方会同步显示所按按键，每段都是简短教程。"
 
 #: src/lib/pages/Videos.svelte:8
 msgid "The videos come from ferritefw.dev and couldn't be loaded (no internet?)."
-msgstr ""
+msgstr "视频来自 ferritefw.dev，当前无法加载（请检查网络）。"
 
 #: src/lib/pages/Videos.svelte:14
 msgid "Watch them there"
-msgstr ""
+msgstr "前往官网观看"
 
 #: src/lib/pages/Videos.svelte:14
 msgid ", or"
@@ -8431,7 +8431,7 @@ msgstr ""
 
 #: src/lib/pages/Videos.svelte:15
 msgid "try again"
-msgstr ""
+msgstr "重试"
 
 #: src/lib/pages/Videos.svelte:18
 msgid "This computer can't play them here, so each opens on ferritefw.dev in your browser. (On Linux, Console plays videos once GStreamer's video support is installed: gst-plugins-good and an H.264 decoder such as gst-libav.)"

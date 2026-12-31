@@ -4081,18 +4081,20 @@ msgid "split: the TX frequency in MHz"
 msgstr "split: TX frekvenca v MHz"
 
 #: src/term/line.rs:508
+#, fuzzy
 msgid ""
 "Paste satellites: a TLE (name, line 1, line 2) or OMM CSV lines. One with a catalogue number\r\n"
 "held gets the new elements; another is added. It ends at \"end\" or Ctrl-D; Ctrl-C stops.\r\n"
 "\r\n"
-msgstr ""
+msgstr "Prilepite satelite: TLE (ime, vrstica 1, vrstica 2) ali vrstice OMM CSV. Shranjena kataloška\r\nštevilka dobi nove elemente; druga se doda. Konec: \"end\" ali Ctrl-D; Ctrl-C ustavi.\r\n\r\n"
 
 #: src/term/line.rs:510
+#, fuzzy
 msgid ""
 "Load: send the dump now. A bad line is skipped and named. It ends at \"end\" or Ctrl-D;\r\n"
 "Ctrl-C stops. Use XON/XOFF flow control, or a short delay per line.\r\n"
 "\r\n"
-msgstr ""
+msgstr "Load: zdaj pošljite izpis. Napačna vrstica se preskoči in navede. Konec: \"end\" ali Ctrl-D;\r\nCtrl-C ustavi. Uporabite nadzor pretoka XON/XOFF ali kratek premor na vrstico.\r\n\r\n"
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:21

@@ -4081,12 +4081,14 @@ msgid "split: the TX frequency in MHz"
 msgstr "split：TX頻率（MHz）"
 
 #: src/term/line.rs:508
+#, fuzzy
 msgid "Paste satellites: a TLE (name, line 1, line 2) or OMM CSV lines. One with a catalogue number\r\nheld gets the new elements; another is added. It ends at \"end\" or Ctrl-D; Ctrl-C stops.\r\n\r\n"
-msgstr ""
+msgstr "貼上衛星：TLE（名稱、第 1 行、第 2 行）或 OMM CSV 行。已存目錄號\r\n更新為新根數；其他則新增。以 \"end\" 或 Ctrl-D 結束；Ctrl-C 停止。\r\n\r\n"
 
 #: src/term/line.rs:510
+#, fuzzy
 msgid "Load: send the dump now. A bad line is skipped and named. It ends at \"end\" or Ctrl-D;\r\nCtrl-C stops. Use XON/XOFF flow control, or a short delay per line.\r\n\r\n"
-msgstr ""
+msgstr "Load：現在傳送傾印。錯誤行會被略過並指出。以 \"end\" 或 Ctrl-D 結束；\r\nCtrl-C 停止。請用 XON/XOFF 流量控制，或每行稍作延遲。\r\n\r\n"
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:21

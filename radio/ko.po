@@ -4081,18 +4081,20 @@ msgid "split: the TX frequency in MHz"
 msgstr "split: TX 주파수 (MHz)"
 
 #: src/term/line.rs:508
+#, fuzzy
 msgid ""
 "Paste satellites: a TLE (name, line 1, line 2) or OMM CSV lines. One with a catalogue number\r\n"
 "held gets the new elements; another is added. It ends at \"end\" or Ctrl-D; Ctrl-C stops.\r\n"
 "\r\n"
-msgstr ""
+msgstr "위성 붙여넣기: TLE (이름, 1행, 2행) 또는 OMM CSV 줄. 저장된 카탈로그 번호는\r\n새 요소로 갱신, 다른 것은 추가. \"end\" 또는 Ctrl-D로 종료, Ctrl-C로 중단.\r\n\r\n"
 
 #: src/term/line.rs:510
+#, fuzzy
 msgid ""
 "Load: send the dump now. A bad line is skipped and named. It ends at \"end\" or Ctrl-D;\r\n"
 "Ctrl-C stops. Use XON/XOFF flow control, or a short delay per line.\r\n"
 "\r\n"
-msgstr ""
+msgstr "Load: 지금 덤프를 보내세요. 잘못된 줄은 건너뛰고 표시. \"end\" 또는 Ctrl-D로 종료,\r\nCtrl-C로 중단. XON/XOFF 흐름 제어나 줄마다 짧은 지연 사용.\r\n\r\n"
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:21

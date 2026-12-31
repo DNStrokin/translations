@@ -4081,12 +4081,14 @@ msgid "split: the TX frequency in MHz"
 msgstr "split: la freqüència TX en MHz"
 
 #: src/term/line.rs:508
+#, fuzzy
 msgid "Paste satellites: a TLE (name, line 1, line 2) or OMM CSV lines. One with a catalogue number\r\nheld gets the new elements; another is added. It ends at \"end\" or Ctrl-D; Ctrl-C stops.\r\n\r\n"
-msgstr ""
+msgstr "Enganxeu satèl·lits: un TLE (nom, línia 1, línia 2) o línies OMM CSV. Un número de catàleg\r\ndesat rep els nous elements; un altre s'afegeix. Fi: \"end\" o Ctrl-D; Ctrl-C atura.\r\n\r\n"
 
 #: src/term/line.rs:510
+#, fuzzy
 msgid "Load: send the dump now. A bad line is skipped and named. It ends at \"end\" or Ctrl-D;\r\nCtrl-C stops. Use XON/XOFF flow control, or a short delay per line.\r\n\r\n"
-msgstr ""
+msgstr "Load: envieu el bolcat ara. Una línia errònia s'omet i s'indica. Fi: \"end\" o Ctrl-D;\r\nCtrl-C atura. Feu servir control de flux XON/XOFF o una breu pausa per línia.\r\n\r\n"
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:21

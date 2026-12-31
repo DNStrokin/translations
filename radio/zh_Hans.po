@@ -10,835 +10,678 @@ msgstr ""
 "X-Max-Bytes: 255\n"
 
 #: src/aprs.rs:936
-#, fuzzy
 msgid "slot C restored"
 msgstr "槽位C已恢复"
 
 #: src/aprs.rs:1201
-#, fuzzy
 msgid "restored"
 msgstr "已恢复"
 
 #: src/link.rs:1319
-#, fuzzy
 msgid "receive-only build: no transmit"
 msgstr "仅接收版本：不能发射"
 
 #: src/link.rs:1323
-#, fuzzy
 msgid "KISS on: one engine at a time"
-msgstr "KISS已开：一次只能用一个引擎"
+msgstr "KISS已开：一次只能启用一个引擎"
 
 #: src/link.rs:1326
-#, fuzzy
 msgid "Hybrid mode off: subscribe to frames first"
 msgstr "混合模式已关：请先订阅帧"
 
 #: src/link.rs:1331
-#, fuzzy
 msgid "Low Power Mode: nothing is sent"
-msgstr "低功耗模式：不发送任何内容"
+msgstr "低功耗模式：停止发送"
 
 #: src/link.rs:2209
-#, fuzzy
 msgid "name: printable ASCII only"
 msgstr "名称：仅限可打印ASCII"
 
 #: src/link.rs:2212
-#, fuzzy
 msgid "zone: no such zone"
-msgstr "区域：无此区域"
+msgstr "分区：无此分区"
 
 #: src/link.rs:2222
-#, fuzzy
 msgid "mode or step out of range"
 msgstr "模式或步进超出范围"
 
 #: src/link.rs:2245
-#, fuzzy
 msgid "position: latitude -90 to 90, longitude -180 to 180"
 msgstr "位置：纬度-90至90，经度-180至180"
 
 #: src/link.rs:2269
-#, fuzzy
 msgid "name: 1 to 16 printable characters"
 msgstr "名称：1至16个可打印字符"
 
 #: src/link.rs:2271
-#, fuzzy
 msgid "resume out of range"
 msgstr "恢复超出范围"
 
 #: src/link.rs:2275
-#, fuzzy
 msgid "priority channel out of range"
 msgstr "优先信道超出范围"
 
 #: src/link.rs:2297
-#, fuzzy
 msgid "start and end: 18 to 1300 MHz, end above start"
-msgstr "起止：18至1300 MHz，终点高于起点"
+msgstr "起止：18–1300 MHz，终点须高于起点"
 
 #: src/link.rs:2300
-#, fuzzy
 msgid "step or mode out of range"
 msgstr "步进或模式超出范围"
 
 #: src/link.rs:2316
-#, fuzzy
 msgid "callsign: capitals, digits and -, 3 to 9"
-msgstr "呼号：大写字母、数字和-，3至9个"
+msgstr "呼号：3–9位大写字母、数字或-"
 
 #: src/link.rs:2330
-#, fuzzy
 msgid "1016 contacts"
 msgstr "1016个联系人"
 
 #: src/link/lists.rs:201
-#, fuzzy
 msgid "quick message: up to 67 printable characters, no | ~ {"
 msgstr "快捷消息：最多67个可打印字符，不含| ~ {"
 
 #: src/link/lists.rs:222
-#, fuzzy
 msgid "source: 0 marked, 1 APRS, 2 link, 3 grid"
-msgstr "来源：0标记，1 APRS，2链接，3网格"
+msgstr "来源：0标记，1 APRS，2链路，3网格"
 
 #: src/link/lists.rs:225
-#, fuzzy
 msgid "2032 waypoints"
 msgstr "2032个航点"
 
 #: src/link/lists.rs:240
-#, fuzzy
 msgid "symbols: 1 to 16 of 0-9 A-D * #"
-msgstr "符号：1至16个0-9 A-D * #"
+msgstr "符号：1–16位，限0-9 A-D * #"
 
 #: src/link/lists.rs:241
-#, fuzzy
 msgid "name: up to 10 printable characters"
 msgstr "名称：最多10个可打印字符"
 
 #: src/link/lists.rs:267
-#, fuzzy
 msgid "capcode: named already"
 msgstr "寻呼码：已命名"
 
 #: src/link/lists.rs:283
-#, fuzzy
 msgid "48 skipped frequencies at most"
 msgstr "最多跳过48个频率"
 
 #: src/link/lists.rs:287
-#, fuzzy
 msgid "skip: within the range's start and end"
 msgstr "跳过：须在范围起止之内"
 
 #: src/link/lists.rs:290
-#, fuzzy
 msgid "skip: each frequency once"
 msgstr "跳过：每个频率一次"
 
 #: src/link/scope.rs:79
-#, fuzzy
 msgid "the scope is on the other port"
 msgstr "频谱已在另一端口打开"
 
 #: src/link/scope.rs:82
-#, fuzzy
 msgid "transmitting: no scope while keyed"
-msgstr "发射中：不能用频谱"
+msgstr "发射中：不可打开频谱"
 
 #: src/link/scope.rs:85
-#, fuzzy
 msgid "channel-only mode: no scope (PIN-5)"
 msgstr "仅信道模式：无频谱（PIN-5）"
 
 #: src/link/scope.rs:90
-#, fuzzy
 msgid "Low Power Mode: no scope (PWR-24.4)"
 msgstr "低功耗模式：无频谱（PWR-24.4）"
 
 #: src/link/scope.rs:93
-#, fuzzy
 msgid "a scan is running: stop the scan first"
 msgstr "正在扫描：请先停止扫描"
 
 #: src/link/scope.rs:96
-#, fuzzy
 msgid "another mode has the receiver: leave it first"
 msgstr "其他模式占用接收机：请先退出"
 
 #: src/link/scope.rs:100
-#, fuzzy
 msgid "the radio is in a menu: home first"
 msgstr "电台在菜单中：请先回主屏"
 
 #: src/link/scope.rs:103
-#, fuzzy
 msgid "centre: 18-630 or 756-1300 MHz"
-msgstr "中心：18-630或756-1300 MHz"
+msgstr "中心频率：18–630或756–1300 MHz"
 
 #: src/link/scope.rs:108
-#, fuzzy
 msgid "step: a tuning step from 5 kHz"
 msgstr "步进：5 kHz起的调谐步进"
 
 #: src/link/scope.rs:112
-#, fuzzy
 msgid "bars: 30, 60, 120 or 240"
 msgstr "柱数：30、60、120或240"
 
 #: src/link/scope.rs:140
-#, fuzzy
 msgid "opened over the link"
-msgstr "已通过链接打开"
+msgstr "已通过链路打开"
 
 #: src/link/sub.rs:180
-#, fuzzy
 msgid "Hybrid mode is on the other port"
 msgstr "混合模式在另一端口"
 
 #: src/link/sub.rs:724
-#, fuzzy
 msgid "No callsign: MENU 0 8 6 1"
 msgstr "无呼号：MENU 0 8 6 1"
 
 #: src/link/sub.rs:727
-#, fuzzy
 msgid "Callsign over 6: APRS can't carry it"
 msgstr "呼号超过6位：APRS无法承载"
 
 #: src/link/sub.rs:734
-#, fuzzy
 msgid "to: 1-9 capitals, digits and -"
 msgstr "收件人：1-9个大写字母、数字和-"
 
 #: src/link/sub.rs:737
-#, fuzzy
 msgid "message: 1-67 printable characters, no | ~ {"
 msgstr "消息：1-67个可打印字符，不含| ~ {"
 
 #: src/link/sub.rs:854
-#, fuzzy
 msgid "custom path: one or two entries like WIDE2-2"
 msgstr "自定义路径：一或两项，如WIDE2-2"
 
 #: src/link/sub.rs:867
-#, fuzzy
 msgid "message sound or symbol out of range"
 msgstr "消息提示音或符号超出范围"
 
 #: src/link/sub.rs:870
-#, fuzzy
 msgid "TX delay: 10-100 (in 10 ms); Deviation: 0-2"
-msgstr "TX延迟：10-100（单位10 ms）；频偏：0-2"
+msgstr "TX延迟：10–100（步长10 ms）；频偏：0–2"
 
 #: src/link/sub.rs:873
-#, fuzzy
 msgid "comment: up to 40 characters"
 msgstr "注释：最多40个字符"
 
 #: src/link/sub.rs:876
-#, fuzzy
 msgid "ambiguity, Mic-E or telemetry out of range"
 msgstr "模糊度、Mic-E或遥测超出范围"
 
 #: src/link/sub.rs:887
-#, fuzzy
 msgid "smart beaconing: preset 0-3; each value in range, the slow speed under the fast"
-msgstr "智能信标：预设0-3；各值在范围内，慢速低于快速"
+msgstr "智能信标：预设0–3；各项须在范围内且慢速低于快速"
 
 #: src/link/sub.rs:895
-#, fuzzy
 msgid "message retries: 0-4"
 msgstr "消息重试：0-4"
 
 #: src/link/sub.rs:901
-#, fuzzy
 msgid "text rate: 0-3 (all, every 2nd, 4th or 8th)"
-msgstr "文本频率：0-3（全部、每2、4或8次）"
+msgstr "文本频率：0–3（每次、每2/4/8次）"
 
 #: src/link/sub.rs:914
-#, fuzzy
 msgid "auto reply: on/off and a delay of 0-3"
 msgstr "自动回复：开/关及0-3的延迟"
 
 #: src/link/sub.rs:917
-#, fuzzy
 msgid "auto reply to: capitals, digits, - and *, up to 9"
 msgstr "自动回复对象：大写字母、数字、-和*，最多9个"
 
 #: src/link/sub.rs:920
-#, fuzzy
 msgid "auto reply: up to 45 printable characters"
 msgstr "自动回复：最多45个可打印字符"
 
 #: src/link/sub.rs:932
-#, fuzzy
 msgid "frequency: APRS takes 64-300 or 430-440 MHz"
-msgstr "频率：APRS用64-300或430-440 MHz"
+msgstr "频率：APRS支持64–300或430–440 MHz"
 
 #: src/link/sub.rs:939
-#, fuzzy
 msgid "beacon mode out of range"
 msgstr "信标模式超出范围"
 
 #: src/link/sub.rs:942
-#, fuzzy
 msgid "power or beacon after voice out of range"
 msgstr "功率或语音后信标超出范围"
 
 #: src/link/sub.rs:945
-#, fuzzy
 msgid "path: none, WIDE1-1, WIDE1-1,WIDE2-1, APRSAT, ARISS, or custom once set"
-msgstr "路径：none、WIDE1-1、WIDE1-1,WIDE2-1、APRSAT、ARISS，或已设的自定义"
+msgstr "路径：none、WIDE1-1、WIDE1-1,WIDE2-1、APRSAT、ARISS或已设自定义"
 
 #: src/link/sub.rs:948
-#, fuzzy
 msgid "digipeater out of range"
 msgstr "数字中继超出范围"
 
 #: src/link/sub.rs:951
-#, fuzzy
 msgid "SSID: 0-15"
 msgstr "SSID：0-15"
 
 #: src/link/sub.rs:954
-#, fuzzy
 msgid "FX.25: 0 (off), 16, 32 or 64 check bytes"
 msgstr "FX.25：0（关）、16、32或64校验字节"
 
 #: src/local.rs:213
-#, fuzzy
 msgid "no position"
 msgstr "无位置"
 
 #: src/local.rs:215
-#, fuzzy
 msgid "no channels in range"
 msgstr "范围内无信道"
 
 #: src/screens/advanced.rs:46
-#, fuzzy
 msgid "Watch, resume, priority, ranges, skips."
 msgstr "守听、恢复、优先、范围、跳过。"
 
 #: src/screens/advanced.rs:47
-#, fuzzy
 msgid "Browse channels and zones, add a repeater."
-msgstr "浏览信道和区域，添加中继。"
+msgstr "浏览信道与分区，添加中继。"
 
 #: src/screens/advanced.rs:48
-#, fuzzy
 msgid "FM, scope, counter, HF, crossband, tones, ACARS."
 msgstr "FM、频谱、频率计、HF、跨段、亚音、ACARS。"
 
 #: src/screens/advanced.rs:49
-#, fuzzy
 msgid "Event log, pagers, DTMF, weather alerts."
 msgstr "事件日志、寻呼、DTMF、天气警报。"
 
 #: src/screens/advanced.rs:50
-#, fuzzy
 msgid "Heard, messages, beacons, your station."
-msgstr "已收听、消息、信标、本台。"
+msgstr "已收台站、消息、信标、本台。"
 
 #: src/screens/advanced.rs:51
-#, fuzzy
 msgid "GPS, position, units, time zone, clock."
 msgstr "GPS、位置、单位、时区、时钟。"
 
 #: src/screens/advanced.rs:52
-#, fuzzy
 msgid "Theme, layout, backlight, sounds, power."
 msgstr "主题、布局、背光、声音、电源。"
 
 #: src/screens/advanced.rs:53
-#, fuzzy
 msgid "Timeout, VOX, mic gain, DTMF, callsign, ID."
 msgstr "超时、VOX、麦克风增益、DTMF、呼号、ID。"
 
 #: src/screens/advanced.rs:54
-#, fuzzy
 msgid "Keys, links, PIN, region, receiver, reset."
-msgstr "按键、链接、PIN、地区、接收机、重置。"
+msgstr "按键、连接、PIN、地区、接收机、重置。"
 
 #: src/screens/autoreply.rs:108
-#, fuzzy
 msgid "On, but no message yet: nothing is sent."
 msgstr "已开，但尚无消息：不发送。"
 
 #: src/screens/autoreply.rs:110
-#, fuzzy
 msgid "One reply per station, then none for 30 min."
 msgstr "每台回复一次，之后30分钟内不再回复。"
 
 #: src/screens/browse.rs:49
-#, fuzzy
 msgid "Its settings, in place on the active slot"
-msgstr "其设置，就地用于当前槽位"
+msgstr "将设置直接应用于当前槽位"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/browse.rs:49
-#, fuzzy
 msgctxt "rm08"
 msgid "Its settings, on the active slot"
-msgstr "其设置，用于当前槽位"
+msgstr "将设置用于当前槽位"
 
 #: src/screens/browse.rs:50
-#, fuzzy
 msgid "Up to 16 characters"
 msgstr "最多16个字符"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/browse.rs:50
-#, fuzzy
 msgctxt "rm08"
 msgid "Up to 16 letters"
 msgstr "最多16个字母"
 
 #: src/screens/browse.rs:51
-#, fuzzy
 msgid "To another zone, or none"
-msgstr "移到另一区域，或无"
+msgstr "移至其他分区，或无"
 
 #: src/screens/browse.rs:52
-#, fuzzy
 msgid "Changes its place in its zone"
-msgstr "改变其在区域中的位置"
+msgstr "调整其在分区中的位置"
 
 #: src/screens/browse.rs:53
-#, fuzzy
 msgid "The active slot goes to this channel"
 msgstr "当前槽位切到此信道"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/browse.rs:53
-#, fuzzy
 msgctxt "rm08"
 msgid "The active slot goes to it"
-msgstr "当前槽位切到它"
+msgstr "当前槽位切至此信道"
 
 #: src/screens/browse.rs:54
-#, fuzzy
 msgid "Left out of every scan"
 msgstr "不参与任何扫描"
 
 #: src/screens/browse.rs:55
-#, fuzzy
 msgid "Out of the lists; still there by number"
 msgstr "不在列表中；仍可按编号调用"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/browse.rs:55
-#, fuzzy
 msgctxt "rm08"
 msgid "Out of lists; kept by number"
 msgstr "不在列表；按编号保留"
 
 #: src/screens/browse.rs:56
-#, fuzzy
 msgid "Asks first"
 msgstr "先询问"
 
 #: src/screens/browse.rs:332
-#, fuzzy
 msgid "back in scans"
 msgstr "恢复扫描"
 
 #: src/screens/browse.rs:332
-#, fuzzy
 msgid "skipped in scans"
 msgstr "扫描时跳过"
 
 #: src/screens/browse.rs:339
-#, fuzzy
 msgid "hidden in lists"
 msgstr "列表中隐藏"
 
 #: src/screens/browse.rs:339
-#, fuzzy
 msgid "shown in lists"
 msgstr "列表中显示"
 
 #: src/screens/browse.rs:354
-#, fuzzy
 msgid "256 channels at most"
 msgstr "最多256个信道"
 
 #: src/screens/browse.rs:455
-#, fuzzy
 msgid "pick A or B"
 msgstr "选A或B"
 
 #: src/ui/rm08/browse.rs:170
-#, fuzzy
 msgid "A zone's channels, by number"
-msgstr "区域内信道，按编号"
+msgstr "分区内信道，按编号"
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/browse.rs:170
-#, fuzzy
 msgctxt "rm08"
 msgid "A zone's channels in order"
-msgstr "区域内信道，按顺序"
+msgstr "分区内信道，按顺序"
 
 #: src/ui/rm08/browse.rs:172
-#, fuzzy
 msgid "Every channel, zoned or not"
 msgstr "所有信道，含未分区"
 
 #: src/ui/rm08/browse.rs:173
-#, fuzzy
 msgid "Channels heard lately, from the event log"
 msgstr "最近收听的信道，来自事件日志"
 
 #: src/ui/rm08/browse.rs:174
-#, fuzzy
 msgid "Channels with a position, nearest first"
 msgstr "有位置的信道，最近优先"
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/browse.rs:174
-#, fuzzy
 msgctxt "rm08"
 msgid "Channels with a place, nearest first"
 msgstr "有位置的信道，最近优先"
 
 #: src/ui/rm08/browse.rs:175
-#, fuzzy
 msgid "Saved FM stations: the FM screen's OK"
-msgstr "已存FM电台：FM屏幕的OK"
+msgstr "已存FM电台（FM界面按OK保存）"
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/browse.rs:175
-#, fuzzy
 msgctxt "rm08"
 msgid "FM stations saved with Push or MENU on the FM screen"
 msgstr "在FM屏幕用Push或MENU保存的FM电台"
 
 #: src/ui/rm08/browse.rs:176
-#, fuzzy
 msgid "Every channel on this band"
 msgstr "此波段的所有信道"
 
 #: src/ui/rm08/browse.rs:196
-#, fuzzy
 msgid "Knob picks the zone; OK moves it"
-msgstr "旋钮选区域；OK移动"
+msgstr "旋钮选分区；OK移动"
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/browse.rs:196
-#, fuzzy
 msgctxt "rm08"
 msgid "Knob picks the zone; Push or MENU moves it"
-msgstr "旋钮选区域；Push或MENU移动"
+msgstr "旋钮选分区；Push或MENU移动"
 
 #: src/ui/rm08/browse.rs:197
-#, fuzzy
 msgid "Knob steps 1, left and right 10; OK sets it"
 msgstr "旋钮步进1，左右键10；OK设定"
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/browse.rs:197
-#, fuzzy
 msgctxt "rm08"
 msgid "Knob steps 1, BAND 10 up; Push or MENU sets it"
 msgstr "旋钮步进1，BAND加10；Push或MENU设定"
 
 #: src/screens/confirm.rs:83
-#, fuzzy
 msgid "Every setting and the PIN, channels, zones, range presets, the home channel, messages, the event log, waypoints. Setup runs again."
-msgstr "所有设置和PIN、信道、区域、范围预设、主信道、消息、事件日志、航点。将重新运行设置向导。"
+msgstr "所有设置与PIN、信道、分区、范围预设、主信道、消息、事件日志、航点。将重新运行设置向导。"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/confirm.rs:83
-#, fuzzy
 msgctxt "rm08"
 msgid "Settings, PIN, channels, zones, ranges, messages, event log, home channel, waypoints. Setup runs again."
-msgstr "设置、PIN、信道、区域、范围、消息、事件日志、主信道、航点。将重新运行设置向导。"
+msgstr "设置、PIN、信道、分区、范围、消息、事件日志、主信道、航点。将重新运行设置向导。"
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/confirm.rs:83
-#, fuzzy
 msgctxt "xl"
 msgid "Every setting and the PIN, channels, zones, ranges, home channel, messages, event log, waypoints. Setup runs again."
-msgstr "所有设置和PIN、信道、区域、范围、主信道、消息、事件日志、航点。重新运行设置向导。"
+msgstr "所有设置与PIN、信道、分区、范围、主信道、消息、事件日志、航点。重跑设置向导。"
 
 #: src/screens/confirm.rs:84
-#, fuzzy
 msgid "Calibration, the SSB patch, the bootloader."
-msgstr "校准数据、SSB补丁、引导程序。"
+msgstr "校准数据、SSB补丁与引导程序。"
 
 #: src/screens/confirm.rs:87
-#, fuzzy
 msgid "Every other channel, and the zone it was in."
-msgstr "其他所有信道，以及原所在区域。"
+msgstr "其他所有信道及其原所在分区。"
 
 #: src/screens/confirm.rs:88
-#, fuzzy
 msgid "Its channels: they move to no zone and stay in All."
-msgstr "其信道：移出区域，仍在“全部”中。"
+msgstr "其下信道将移出分区，仍保留在“全部”中。"
 
 #: src/screens/confirm.rs:89
-#, fuzzy
 msgid "Its skipped frequencies too."
 msgstr "连同其跳过的频率。"
 
 #: src/screens/confirm.rs:89
-#, fuzzy
 msgid "Every other range preset, and the channels."
 msgstr "其他所有范围预设，以及信道。"
 
 #: src/screens/confirm.rs:90
-#, fuzzy
 msgid "The channels and frequencies themselves, and the range presets."
 msgstr "信道和频率本身，以及范围预设。"
 
 #: src/screens/confirm.rs:91
-#, fuzzy
 msgid "The HF VFOs and your channels."
 msgstr "HF VFO和你的信道。"
 
 #: src/screens/confirm.rs:92
-#, fuzzy
 msgid "The RX tone is already set. BACK leaves TX as it is."
 msgstr "RX亚音已设。BACK保持TX不变。"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/confirm.rs:92
-#, fuzzy
 msgctxt "rm08"
 msgid "The RX tone is already set. EXIT leaves TX as it is."
 msgstr "RX亚音已设。EXIT保持TX不变。"
 
 #: src/screens/confirm.rs:95
-#, fuzzy
 msgid "Ferrite's record of it. It changed since Ferrite first read it: another firmware may have written it."
 msgstr "Ferrite记录的副本。自Ferrite首次读取后已变化：可能被其他固件写过。"
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/confirm.rs:95
-#, fuzzy
 msgctxt "xl"
 msgid "Ferrite's record of it: another firmware may have changed it since."
 msgstr "Ferrite记录的副本：之后可能被其他固件改过。"
 
 #: src/screens/confirm.rs:96
-#, fuzzy
 msgid "The calibration, read only. Each value is checked first: it is used only if all of them pass."
 msgstr "校准数据，只读。每个值先校验：全部通过才使用。"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/confirm.rs:96
-#, fuzzy
 msgctxt "rm08"
 msgid "The calibration, read only, used only if all checks pass."
 msgstr "校准数据，只读，全部校验通过才使用。"
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/confirm.rs:96
-#, fuzzy
 msgctxt "xl"
 msgid "The calibration, read only, used only if every value passes its check."
 msgstr "校准数据，只读，每个值都通过校验才使用。"
 
 #: src/screens/confirm.rs:101
-#, fuzzy
 msgid "The VFO's frequency and settings: the channel's take their place."
-msgstr "VFO的频率和设置：由信道的取代。"
+msgstr "VFO频率与设置将被该信道覆盖。"
 
 #: src/screens/confirm.rs:102
-#, fuzzy
 msgid "The channel, untouched: V/M goes back to it."
-msgstr "信道不变：V/M可返回。"
+msgstr "原信道不变：按V/M可返回。"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/confirm.rs:102
-#, fuzzy
 msgctxt "rm08"
 msgid "The channel; V/M: back to it."
-msgstr "信道；V/M：返回。"
+msgstr "原信道；按V/M返回。"
 
 #: src/screens/confirm.rs:172
-#, fuzzy
 msgid "cleared"
 msgstr "已清除"
 
 #: src/screens/confirm.rs:212
-#, fuzzy
 msgid "in the channel"
 msgstr "在信道中"
 
 #: src/screens/contacts.rs:294
-#, fuzzy
 msgid "none selected"
 msgstr "未选择"
 
 #: src/screens/contacts.rs:305
-#, fuzzy
 msgid "deleted"
 msgstr "已删除"
 
 #: src/screens/contacts.rs:305
-#, fuzzy
 msgid "not deleted"
 msgstr "未删除"
 
 #: src/screens/contacts.rs:307
-#, fuzzy
 msgid "nothing selected"
 msgstr "未选择任何项"
 
 #: src/screens/contacts.rs:331
-#, fuzzy
 msgid "like VE3KPW-9"
 msgstr "如VE3KPW-9"
 
 #: src/screens/contacts.rs:342
-#, fuzzy
 msgid "delete one first"
 msgstr "请先删除一个"
 
 #: src/screens/dtmf.rs:55
-#, fuzzy
 msgid "type digits first"
 msgstr "请先输入数字"
 
 #: src/screens/dtmf.rs:76
-#, fuzzy
 msgid "all 16 are used"
 msgstr "16个已用完"
 
 #: src/screens/dtmf.rs:182
-#, fuzzy
 msgid "OK opens one; # names it; * clears it."
 msgstr "OK打开；#命名；*清除。"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/dtmf.rs:182
-#, fuzzy
 msgctxt "rm08"
 msgid "Push: open, # name, * clear"
 msgstr "Push：打开，#命名，*清除"
 
 #: src/screens/dtmf.rs:218
-#, fuzzy
 msgid "Hold 1-4 for A-D. Hold MENU keeps it as a memory."
-msgstr "长按1-4为A-D。长按MENU存为记忆。"
+msgstr "长按1-4输入A-D；长按MENU存为记忆。"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/dtmf.rs:218
-#, fuzzy
 msgctxt "rm08"
 msgid "Hold 1-4 for A-D. Hold Push or MENU: save it."
-msgstr "长按1-4为A-D。长按Push或MENU：保存。"
+msgstr "长按1-4输入A-D；长按Push或MENU保存。"
 
 #: src/screens/entry.rs:569
-#, fuzzy
 msgid "0.15 to 64 MHz"
 msgstr "0.15至64 MHz"
 
 #: src/screens/entry.rs:590
-#, fuzzy
 msgid "10 kHz to 100 MHz"
 msgstr "10 kHz至100 MHz"
 
 #: src/screens/entry.rs:752
-#, fuzzy
 msgid "The point comes after 3 digits; * types it, * again enters (52*525*)."
-msgstr "3位后自动加小数点；*输入小数点，再按*确认（52*525*）。"
+msgstr "输入3位后自动加小数点；*输小数点，再按*确认（52*525*）。"
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/entry.rs:752
-#, fuzzy
 msgctxt "xl"
 msgid "The point comes by itself; * types it, * again enters."
 msgstr "小数点自动加；*输入，再按*确认。"
 
 #: src/screens/entry.rs:753
-#, fuzzy
 msgid "Type the channel number, then OK."
 msgstr "输入信道号，然后OK。"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/entry.rs:753
-#, fuzzy
 msgctxt "rm08"
 msgid "Type the channel number, then Push or MENU."
 msgstr "输入信道号，然后Push或MENU。"
 
 #: src/screens/entry.rs:754
-#, fuzzy
 msgid "The repeater offset in MHz: 7*6 is 7.6. Up makes it +, Down -; OK keeps it."
 msgstr "中继频差（MHz）：7*6即7.6。上为+，下为-；OK保存。"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/entry.rs:754
-#, fuzzy
 msgctxt "rm08"
 msgid "The repeater offset in MHz: 7*6 is 7.6. Up makes it +, Down -; Push or MENU keeps it."
 msgstr "中继频差（MHz）：7*6即7.6。上为+，下为-；Push或MENU保存。"
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/entry.rs:754
-#, fuzzy
 msgctxt "xl"
 msgid "In MHz: 7*6 is 7.6. Up makes it +, Down -; OK keeps it."
 msgstr "MHz：7*6即7.6。上+，下-；OK保存。"
 
 #: src/screens/entry.rs:755
-#, fuzzy
 msgid "Transmit here whatever RX is on. OK or * keeps it; BACK keeps the old shift."
-msgstr "无论RX在哪，都在此发射。OK或*保存；BACK保留原频差。"
+msgstr "无论RX频率为何，均在此发射。OK或*保存；BACK保留原频差。"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/entry.rs:755
-#, fuzzy
 msgctxt "rm08"
 msgid "Transmit here whatever RX is on. Push, MENU or * keeps it; EXIT keeps the old shift."
-msgstr "无论RX在哪，都在此发射。Push、MENU或*保存；EXIT保留原频差。"
+msgstr "无论RX频率为何，均在此发射。Push、MENU或*保存；EXIT保留原频差。"
 
 #: src/screens/entry.rs:756
-#, fuzzy
 msgid "* is the point, then * or OK keeps it. BACK deletes."
 msgstr "*为小数点，再按*或OK保存。BACK删除。"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/entry.rs:756
-#, fuzzy
 msgctxt "rm08"
 msgid "* is the point, then *, Push or MENU keeps it. EXIT deletes."
 msgstr "*为小数点，再按*、Push或MENU保存。EXIT删除。"
 
 #: src/screens/fm.rs:12
-#, fuzzy
 msgid "Tuning step: 50, 100 or 200 kHz."
 msgstr "调谐步进：50、100或200 kHz。"
 
 #: src/screens/fm.rs:13
-#, fuzzy
 msgid "Automatic gain, or a fixed gain."
 msgstr "自动增益或固定增益。"
 
 #: src/screens/fm.rs:14
-#, fuzzy
 msgid "Slots keep watching; one opening interrupts."
-msgstr "槽位继续守听；任一开启即打断。"
+msgstr "各槽位继续守听；任一静噪打开即打断。"
 
 #: src/screens/fm.rs:15
-#, fuzzy
 msgid "End the broadcast after a time."
 msgstr "定时结束广播。"
 
 #: src/screens/gps.rs:110
-#, fuzzy
 msgid "here"
 msgstr "此处"
 
 #: src/screens/gps.rs:114
-#, fuzzy
 msgid "can't mark here"
 msgstr "此处不能标记"
 

@@ -3,10 +3,10 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Ferrite radio\n"
-"MIME-Version: 1.0\n"
-"Content-Transfer-Encoding: 8bit\n"
 "Language: lv\n"
+"MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
 "X-Max-Bytes: 255\n"
 
 #: src/aprs.rs:936
@@ -4082,13 +4082,25 @@ msgstr "split: TX frekvence MHz"
 
 #: src/term/line.rs:508
 #, fuzzy
-msgid "Paste satellites: a TLE (name, line 1, line 2) or OMM CSV lines. One with a catalogue number\r\nheld gets the new elements; another is added. It ends at \"end\" or Ctrl-D; Ctrl-C stops.\r\n\r\n"
-msgstr "Ielīmējiet pavadoņus: TLE (nosaukums, 1. rinda, 2. rinda) vai OMM CSV rindas. Esošs kataloga\r\nnumurs saņem jaunos elementus; cits tiek pievienots. Beigas: \"end\" vai Ctrl-D; Ctrl-C aptur.\r\n\r\n"
+msgid ""
+"Paste satellites: a TLE (name, line 1, line 2) or OMM CSV lines. One with a catalogue number\r\n"
+"held gets the new elements; another is added. It ends at \"end\" or Ctrl-D; Ctrl-C stops.\r\n"
+"\r\n"
+msgstr ""
+"Ielīmējiet pavadoņus: TLE (nosaukums, 1. rinda, 2. rinda) vai OMM CSV rindas. Esošs kataloga\r\n"
+"numurs saņem jaunos elementus; cits tiek pievienots. Beigas: \"end\" vai Ctrl-D; Ctrl-C aptur.\r\n"
+"\r\n"
 
 #: src/term/line.rs:510
 #, fuzzy
-msgid "Load: send the dump now. A bad line is skipped and named. It ends at \"end\" or Ctrl-D;\r\nCtrl-C stops. Use XON/XOFF flow control, or a short delay per line.\r\n\r\n"
-msgstr "Load: tagad sūtiet izmeti. Kļūdaina rinda tiek izlaista un nosaukta. Beigas: \"end\" vai Ctrl-D;\r\nCtrl-C aptur. Lietojiet plūsmas vadību XON/XOFF vai īsu pauzi katrai rindai.\r\n\r\n"
+msgid ""
+"Load: send the dump now. A bad line is skipped and named. It ends at \"end\" or Ctrl-D;\r\n"
+"Ctrl-C stops. Use XON/XOFF flow control, or a short delay per line.\r\n"
+"\r\n"
+msgstr ""
+"Load: tagad sūtiet izmeti. Kļūdaina rinda tiek izlaista un nosaukta. Beigas: \"end\" vai Ctrl-D;\r\n"
+"Ctrl-C aptur. Lietojiet plūsmas vadību XON/XOFF vai īsu pauzi katrai rindai.\r\n"
+"\r\n"
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:21
@@ -4143,4 +4155,3 @@ msgstr "Pa vienam: tālruņa vai PC lietotne, vai austiņas vai skaļrunis."
 #, fuzzy
 msgid "On: a connected headset's PTT button transmits."
 msgstr "Iesl.: pievienoto austiņu PTT poga raida."
-

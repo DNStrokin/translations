@@ -3,10 +3,10 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Ferrite radio\n"
-"MIME-Version: 1.0\n"
-"Content-Transfer-Encoding: 8bit\n"
 "Language: et\n"
+"MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
 "X-Max-Bytes: 255\n"
 
 #: src/aprs.rs:936
@@ -4082,13 +4082,25 @@ msgstr "split: TX-sagedus MHz"
 
 #: src/term/line.rs:508
 #, fuzzy
-msgid "Paste satellites: a TLE (name, line 1, line 2) or OMM CSV lines. One with a catalogue number\r\nheld gets the new elements; another is added. It ends at \"end\" or Ctrl-D; Ctrl-C stops.\r\n\r\n"
-msgstr "Kleebi satelliidid: TLE (nimi, rida 1, rida 2) või OMM CSV read. Olemasolev katalooginumber\r\nsaab uued elemendid; muu lisatakse. Lõpp: \"end\" või Ctrl-D; Ctrl-C peatab.\r\n\r\n"
+msgid ""
+"Paste satellites: a TLE (name, line 1, line 2) or OMM CSV lines. One with a catalogue number\r\n"
+"held gets the new elements; another is added. It ends at \"end\" or Ctrl-D; Ctrl-C stops.\r\n"
+"\r\n"
+msgstr ""
+"Kleebi satelliidid: TLE (nimi, rida 1, rida 2) või OMM CSV read. Olemasolev katalooginumber\r\n"
+"saab uued elemendid; muu lisatakse. Lõpp: \"end\" või Ctrl-D; Ctrl-C peatab.\r\n"
+"\r\n"
 
 #: src/term/line.rs:510
 #, fuzzy
-msgid "Load: send the dump now. A bad line is skipped and named. It ends at \"end\" or Ctrl-D;\r\nCtrl-C stops. Use XON/XOFF flow control, or a short delay per line.\r\n\r\n"
-msgstr "Load: saada tõmmis kohe. Vigane rida jäetakse vahele ja nimetatakse. Lõpp: \"end\" või Ctrl-D;\r\nCtrl-C peatab. Kasuta XON/XOFF voojuhtimist või lühikest viivitust rea kohta.\r\n\r\n"
+msgid ""
+"Load: send the dump now. A bad line is skipped and named. It ends at \"end\" or Ctrl-D;\r\n"
+"Ctrl-C stops. Use XON/XOFF flow control, or a short delay per line.\r\n"
+"\r\n"
+msgstr ""
+"Load: saada tõmmis kohe. Vigane rida jäetakse vahele ja nimetatakse. Lõpp: \"end\" või Ctrl-D;\r\n"
+"Ctrl-C peatab. Kasuta XON/XOFF voojuhtimist või lühikest viivitust rea kohta.\r\n"
+"\r\n"
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:21
@@ -4143,4 +4155,3 @@ msgstr "Üks korraga: telefoni või arvuti rakendus või peakomplekt või kõlar
 #, fuzzy
 msgid "On: a connected headset's PTT button transmits."
 msgstr "Sees: ühendatud peakomplekti PTT-nupp saadab."
-

@@ -1,23 +1,33 @@
 #!/usr/bin/env python3
-"""Check every radio/*.po against radio/ferrite.pot and write STATUS.md.
+"""Check every .po against its part's .pot and write STATUS.md.
 
-Errors (CI fails): a msgid not in the .pot, placeholders ({}) that don't match the English, more than 255 bytes
-(the text pack's limit), a different number of line breaks. Warnings: a translation over 1.4x the English length
-(it may not fit the 240 px screen). Fuzzy entries (AI drafts not yet reviewed) are counted but never ship.
+Errors (CI fails): a msgid not in the .pot; placeholders ({}) that don't match the English (radio, Console); HTML
+tags, {{ ... }} expressions or key tokens (⟦...⟧) that don't match (website); more than 255 bytes (the radio's text
+pack); a different number of line breaks. Warnings: a translation over 1.4x the English length (it may not fit).
+Fuzzy entries (AI drafts not yet reviewed) are counted but never ship.
 """
-import glob, os, re, sys
+import os, re, sys
+from collections import Counter
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from parts import HERE, PARTS, pot, po, codes
+
 
 def parse(path):
     entries, cur, key = [], {}, None
+
     def flush():
-        if 'msgid' in cur: entries.append(dict(cur))
+        if 'msgid' in cur:
+            entries.append(dict(cur))
         cur.clear()
+
     for line in open(path, encoding='utf-8'):
         line = line.rstrip('\n')
         if not line.strip():
             flush(); key = None; continue
         if line.startswith('#,'):
             cur['fuzzy'] = 'fuzzy' in line
+        elif line.startswith('#~'):
+            key = None
         elif line.startswith('#'):
             continue
         else:
@@ -29,52 +39,83 @@ def parse(path):
     flush()
     return [e for e in entries if e['msgid'] != '' or e.get('msgctxt')]
 
+
 def unq(s):
     s = s[1:-1]
     return re.sub(r'\\(.)', lambda m: {'n': '\n', 't': '\t', 'r': '\r'}.get(m.group(1), m.group(1)), s)
 
-def main():
-    here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-    pot = {(e.get('msgctxt'), e['msgid']) for e in parse(os.path.join(here, 'radio/ferrite.pot'))}
-    langs = {}
-    for line in open(os.path.join(here, 'languages.tsv'), encoding='utf-8').read().splitlines()[1:]:
+
+def tags(s):
+    return Counter(re.findall(r'</?([a-zA-Z][\w-]*)', s))
+
+
+def tokens(s):
+    return Counter(re.findall(r'\{\{.*?\}\}|\{%.*?%\}|⟦[^⟧]*⟧', s))
+
+
+def langs():
+    out = {}
+    for line in open(os.path.join(HERE, 'languages.tsv'), encoding='utf-8').read().splitlines()[1:]:
         c, name, script, fonts, maint = (line.split('\t') + [''] * 5)[:5]
-        langs[c] = (name, fonts, maint)
-    errors, rows = 0, []
-    for path in sorted(glob.glob(os.path.join(here, 'radio/*.po'))):
-        code = os.path.basename(path)[:-3]
-        es = parse(path)
+        out[c] = (name, fonts, maint.strip())
+    return out
+
+
+def check_part(part, errors):
+    folder, _, title, rules = PARTS[part]
+    keys = {(e.get('msgctxt'), e['msgid']) for e in parse(pot(part))}
+    rows, n = [], len(keys)
+    for code in codes(part):
         done = fuzzy = warn = 0
-        for e in es:
+        for e in parse(po(part, code)):
             k, src, tr = (e.get('msgctxt'), e['msgid']), e['msgid'], e.get('msgstr', '')
-            where = f'{code}.po: "{src[:50]}"'
-            if k not in pot:
-                print(f'error: {where}: not in ferrite.pot (run tools/merge.py)'); errors += 1; continue
+            where = f'{folder}/{code}.po: "{src[:50]}"'
+            if k not in keys:
+                print(f'error: {where}: not in the .pot (run tools/merge.py)'); errors.append(1); continue
             if not tr:
                 continue
-            if tr.count('{}') != src.count('{}'):
-                print(f'error: {where}: {src.count("{}")} placeholder(s) {{}} in English, {tr.count("{}")} here'); errors += 1
-            if len(tr.encode()) > 255:
-                print(f'error: {where}: {len(tr.encode())} bytes (255 at most)'); errors += 1
+            if rules.get('placeholders') and tr.count('{}') != src.count('{}'):
+                print(f'error: {where}: {src.count("{}")} placeholder(s) {{}} in English, {tr.count("{}")} here'); errors.append(1)
+            if rules.get('markup'):
+                if tags(tr) != tags(src):
+                    print(f'error: {where}: HTML tags differ from the English'); errors.append(1)
+                if tokens(tr) != tokens(src):
+                    print(f'error: {where}: {{{{ }}}} or ⟦keys⟧ differ from the English'); errors.append(1)
+            if rules.get('bytes') and len(tr.encode()) > rules['bytes']:
+                print(f'error: {where}: {len(tr.encode())} bytes ({rules["bytes"]} at most)'); errors.append(1)
             if tr.count('\n') != src.count('\n'):
-                print(f'error: {where}: line breaks differ from the English'); errors += 1
+                print(f'error: {where}: line breaks differ from the English'); errors.append(1)
             if len(tr) > max(12, 1.4 * len(src)):
                 warn += 1
             if e.get('fuzzy'):
                 fuzzy += 1
             else:
                 done += 1
-        name, fonts, maint = langs.get(code, (code, '', ''))
-        n = len(pot)
-        rows.append(f'| {name} | `{code}` | {done} of {n} ({100 * done // n}%) | {fuzzy} | {warn} | {fonts} | '
-                    f'{"@" + maint if maint else "**wanted**"} |')
-    with open(os.path.join(here, 'STATUS.md'), 'w', encoding='utf-8') as o:
-        o.write('# Status\n\nGenerated by `tools/check.py`. **Reviewed** entries ship; **drafts** (AI, marked fuzzy) '
-                'wait for a native speaker. **Long** entries are over 1.4x the English and may not fit the screen.\n\n')
-        o.write('| Language | Code | Reviewed | Drafts | Long | Fonts | Native reviewer |\n| --- | --- | --- | --- | --- | --- | --- |\n')
-        o.write('\n'.join(rows) + '\n')
-    print(f'{len(rows)} languages, {errors} error(s); STATUS.md written')
+        rows.append((code, done, fuzzy, warn, n))
+    return rows
+
+
+def main():
+    errors, tables = [], {}
+    for part in PARTS:
+        if os.path.exists(pot(part)):
+            tables[part] = check_part(part, errors)
+    L = langs()
+    with open(os.path.join(HERE, 'STATUS.md'), 'w', encoding='utf-8') as o:
+        o.write('# Status\n\nGenerated by `tools/check.py`. **Reviewed** texts ship; **drafts** (AI, marked fuzzy) wait for a '
+                'native speaker. **Long** texts are over 1.4x the English and may not fit. Browse and edit at '
+                'https://ferritefw.github.io/translations/\n')
+        for part, rows in tables.items():
+            o.write(f'\n## {PARTS[part][2]}\n\n| Language | Code | Reviewed | Drafts | Long | Native reviewer |\n'
+                    '| --- | --- | --- | --- | --- | --- |\n')
+            for code, done, fuzzy, warn, n in rows:
+                name, fonts, maint = L.get(code, (code, '', ''))
+                o.write(f'| {name} | `{code}` | {done} of {n} ({100 * done // max(n, 1)}%) | {fuzzy} | {warn} | '
+                        f'{"@" + maint if maint else "**wanted**"} |\n')
+    total = sum(len(r) for r in tables.values())
+    print(f'{total} files in {len(tables)} parts, {len(errors)} error(s); STATUS.md written')
     sys.exit(1 if errors else 0)
+
 
 if __name__ == '__main__':
     main()

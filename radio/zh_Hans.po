@@ -3,10 +3,10 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Ferrite radio\n"
-"MIME-Version: 1.0\n"
-"Content-Transfer-Encoding: 8bit\n"
 "Language: zh_Hans\n"
+"MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
 "X-Max-Bytes: 255\n"
 
 #: src/aprs.rs:936
@@ -4082,13 +4082,25 @@ msgstr "split：TX频率（MHz）"
 
 #: src/term/line.rs:508
 #, fuzzy
-msgid "Paste satellites: a TLE (name, line 1, line 2) or OMM CSV lines. One with a catalogue number\r\nheld gets the new elements; another is added. It ends at \"end\" or Ctrl-D; Ctrl-C stops.\r\n\r\n"
-msgstr "粘贴卫星：TLE（名称、第 1 行、第 2 行）或 OMM CSV 行。已存目录号\r\n更新为新根数；其他则添加。以 \"end\" 或 Ctrl-D 结束；Ctrl-C 停止。\r\n\r\n"
+msgid ""
+"Paste satellites: a TLE (name, line 1, line 2) or OMM CSV lines. One with a catalogue number\r\n"
+"held gets the new elements; another is added. It ends at \"end\" or Ctrl-D; Ctrl-C stops.\r\n"
+"\r\n"
+msgstr ""
+"粘贴卫星：TLE（名称、第 1 行、第 2 行）或 OMM CSV 行。已存目录号\r\n"
+"更新为新根数；其他则添加。以 \"end\" 或 Ctrl-D 结束；Ctrl-C 停止。\r\n"
+"\r\n"
 
 #: src/term/line.rs:510
 #, fuzzy
-msgid "Load: send the dump now. A bad line is skipped and named. It ends at \"end\" or Ctrl-D;\r\nCtrl-C stops. Use XON/XOFF flow control, or a short delay per line.\r\n\r\n"
-msgstr "Load：现在发送转储。错误行会被跳过并指出。以 \"end\" 或 Ctrl-D 结束；\r\nCtrl-C 停止。请用 XON/XOFF 流控，或每行稍作延迟。\r\n\r\n"
+msgid ""
+"Load: send the dump now. A bad line is skipped and named. It ends at \"end\" or Ctrl-D;\r\n"
+"Ctrl-C stops. Use XON/XOFF flow control, or a short delay per line.\r\n"
+"\r\n"
+msgstr ""
+"Load：现在发送转储。错误行会被跳过并指出。以 \"end\" 或 Ctrl-D 结束；\r\n"
+"Ctrl-C 停止。请用 XON/XOFF 流控，或每行稍作延迟。\r\n"
+"\r\n"
 
 #. RM-08 only
 #: src/ui/rm08/z_bluetooth.rs:21
@@ -4143,4 +4155,3 @@ msgstr "一次一个：手机或电脑应用，或耳机或音箱。"
 #, fuzzy
 msgid "On: a connected headset's PTT button transmits."
 msgstr "开：已连接耳机的PTT按钮可发射。"
-

@@ -1,16 +1,18 @@
 #!/usr/bin/env python3
 """Help for AI drafts (never for reviewed text).
 
+  CODE is a language (the radio's texts) or PART/CODE: console/fr, site/fr, guide/fr.
   tools/draft.py dump CODE [FROM TO]   numbered untranslated entries as JSON lines: {"n", "ctx", "en", "note"}
   tools/draft.py fill CODE FILE.json   FILE: {"N": "translation", ...}; writes each as msgstr, marked fuzzy
 
 Entries a person already reviewed (non-empty and not fuzzy) are never overwritten.
 """
 import json, re, sys, os
-here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from parts import po, split
 
 def blocks(code):
-    text = open(os.path.join(here, f'radio/{code}.po'), encoding='utf-8').read()
+    text = open(po(*split(code)), encoding='utf-8').read()
     return text.split('\n\n')
 
 def field(b, name):
@@ -56,7 +58,7 @@ def main():
         lines.insert(k, '#, fuzzy')
         lines.append('msgstr ' + esc(tr[str(n)]))
         bs[i] = '\n'.join(lines); done += 1
-    open(os.path.join(here, f'radio/{code}.po'), 'w', encoding='utf-8').write('\n\n'.join(bs))
+    open(po(*split(code)), 'w', encoding='utf-8').write('\n\n'.join(bs))
     print(f'{code}: {done} drafts written')
 
 if __name__ == '__main__':

@@ -13,7 +13,6 @@ msgid "Live View"
 msgstr "Live-Ansicht"
 
 #: src/App.svelte:70
-#, fuzzy
 msgid "Channels & Zones"
 msgstr "Kanäle & Zonen"
 
@@ -23,7 +22,6 @@ msgid "Radio Settings"
 msgstr "Geräteeinstellungen"
 
 #: src/App.svelte:75 src/App.svelte:90 src/lib/pages/Settings.svelte:4
-#, fuzzy
 msgid "Settings"
 msgstr "Einstellungen"
 
@@ -39,63 +37,52 @@ msgstr "Startbild"
 
 #: src/App.svelte:84 src/lib/components/ReadbackScreen.svelte:18
 #: src/lib/pages/AprsMessages.svelte:3
-#, fuzzy
 msgid "Messages"
 msgstr "Nachrichten"
 
 #: src/App.svelte:85 src/lib/pages/AprsQuick.svelte:2
-#, fuzzy
 msgid "Quick messages"
 msgstr "Schnellnachrichten"
 
 #: src/App.svelte:86 src/lib/pages/AprsHeard.svelte:2
 #: src/lib/pages/AprsHeard.svelte:28
-#, fuzzy
 msgid "Heard stations"
 msgstr "Gehörte Stationen"
 
 #: src/App.svelte:87 src/lib/components/library/NearbyTab.svelte:4
 #: src/lib/pages/AprsHeard.svelte:5
-#, fuzzy
 msgid "Map"
 msgstr "Karte"
 
 #: src/App.svelte:88 src/lib/lists.svelte.ts:444
 #: src/lib/pages/AprsWaypoints.svelte:2
-#, fuzzy
 msgid "Waypoints"
 msgstr "Wegpunkte"
 
 #: src/App.svelte:89 src/lib/pages/AprsContacts.svelte:3
 #: src/lib/pages/AprsContacts.svelte:67
-#, fuzzy
 msgid "Contacts"
 msgstr "Kontakte"
 
 #: src/App.svelte:96
-#, fuzzy
 msgid "Decoders"
 msgstr "Decoder"
 
 #: src/App.svelte:98 src/lib/core.ts:833 src/lib/pager.ts:10
-#, fuzzy
 msgid "Pager"
 msgstr "Pager"
 
 #: src/App.svelte:99 src/lib/pages/PagerNames.svelte:2
-#, fuzzy
 msgid "Pager names"
 msgstr "Pager-Namen"
 
 #: src/App.svelte:102 src/lib/pages/Satellites.svelte:4
 #: src/lib/pages/Satellites.svelte:166
-#, fuzzy
 msgid "Satellites"
 msgstr "Satelliten"
 
 #: src/App.svelte:106 src/lib/components/LivePanel.svelte:79
 #: src/lib/components/RadioInfo.svelte:2
-#, fuzzy
 msgid "Firmware"
 msgstr "Firmware"
 
@@ -107,7 +94,6 @@ msgstr "Update"
 
 #: src/App.svelte:109 src/lib/rm08steps.ts:8
 #: src/lib/components/InstallWizard.svelte:24
-#, fuzzy
 msgid "Install"
 msgstr "Installieren"
 
@@ -134,7 +120,6 @@ msgid "Videos"
 msgstr "Videos"
 
 #: src/App.svelte:118
-#, fuzzy
 msgid "About"
 msgstr "Über"
 
@@ -155,7 +140,6 @@ msgstr "Änderungen noch nicht ins Funkgerät geschrieben"
 
 #: src/App.svelte:37 src/lib/components/FinishUpdate.svelte:4
 #: src/lib/components/FinishUpdate.svelte:63
-#, fuzzy
 msgid "Finish the update"
 msgstr "Update abschließen"
 
@@ -176,7 +160,6 @@ msgid "More"
 msgstr "Mehr"
 
 #: src/App.svelte:27 src/lib/components/ConnectModal.svelte:89
-#, fuzzy
 msgid "User guide ↗"
 msgstr "Benutzerhandbuch ↗"
 
@@ -186,7 +169,6 @@ msgid "The radio's channels and settings are waiting in the old layout. Console 
 msgstr "Die Kanäle und Einstellungen des Funkgeräts warten im alten Layout. Console verschiebt sie ins neue (vorher ein Backup)."
 
 #: src/App.svelte:41
-#, fuzzy
 msgid "Finish the update…"
 msgstr "Update abschließen…"
 
@@ -196,12 +178,10 @@ msgid "Show"
 msgstr "Zeigen"
 
 #: src/lib/activity.svelte.ts:82
-#, fuzzy
 msgid "Reading the event log"
 msgstr "Ereignislog wird gelesen"
 
 #: src/lib/activity.svelte.ts:85
-#, fuzzy
 msgid "Reading the event log: {}"
 msgstr "Ereignislog wird gelesen: {}"
 
@@ -246,22 +226,18 @@ msgid "Before restart"
 msgstr "Vor dem Neustart"
 
 #: src/lib/aprs.svelte.ts:45
-#, fuzzy
 msgid "{} s ago"
 msgstr "vor {} s"
 
 #: src/lib/aprs.svelte.ts:46
-#, fuzzy
 msgid "{} min ago"
 msgstr "vor {} min"
 
 #: src/lib/aprs.svelte.ts:47
-#, fuzzy
 msgid "{} h ago"
 msgstr "vor {} h"
 
 #: src/lib/aprs.svelte.ts:48
-#, fuzzy
 msgid "{} d ago"
 msgstr "vor {} T"
 
@@ -1014,7 +990,6 @@ msgid "The radio isn't connected: its SPI parts weren't written. Connect it and 
 msgstr "Das Funkgerät ist nicht verbunden: seine SPI-Teile wurden nicht geschrieben. Verbinde es und installiere dieselbe Datei erneut."
 
 #: src/lib/firmware.svelte.ts:653
-#, fuzzy
 msgid "The cable went away (unplugged or disconnected) while the SPI parts were written: install the same file again."
 msgstr "Das Kabel war beim Schreiben der SPI-Teile weg (abgesteckt oder getrennt): installiere dieselbe Datei erneut."
 
@@ -1029,58 +1004,47 @@ msgid "Connecting again failed after the SPI parts."
 msgstr "Erneutes Verbinden nach den SPI-Teilen fehlgeschlagen."
 
 #: src/lib/fixedsets.ts:45
-#, fuzzy
 msgid "United States"
 msgstr "USA"
 
 #: src/lib/fixedsets.ts:46 src/lib/sites.svelte.ts:9
 #: src/lib/components/library/NearbyTab.svelte:28
-#, fuzzy
 msgid "Canada"
 msgstr "Kanada"
 
 #: src/lib/fixedsets.ts:47
-#, fuzzy
 msgid "United Kingdom"
 msgstr "Vereinigtes Königreich"
 
 #: src/lib/fixedsets.ts:48
-#, fuzzy
 msgid "Europe"
 msgstr "Europa"
 
 #: src/lib/fixedsets.ts:49
-#, fuzzy
 msgid "Australia"
 msgstr "Australien"
 
 #: src/lib/fixedsets.ts:50
-#, fuzzy
 msgid "New Zealand"
 msgstr "Neuseeland"
 
 #: src/lib/fixedsets.ts:51
-#, fuzzy
 msgid "Japan"
 msgstr "Japan"
 
 #: src/lib/fixedsets.ts:52 src/lib/components/library/SitesTab.svelte:40
-#, fuzzy
 msgid "Other"
 msgstr "Andere"
 
 #: src/lib/fixedsets.ts:53
-#, fuzzy
 msgid "China"
 msgstr "China"
 
 #: src/lib/fixedsets.ts:54
-#, fuzzy
 msgid "Latin America"
 msgstr "Lateinamerika"
 
 #: src/lib/fixedsets.ts:55
-#, fuzzy
 msgid "Philippines"
 msgstr "Philippinen"
 
@@ -1115,12 +1079,10 @@ msgid "Ferrite as it comes, for most owners. Its smaller text fits the most on e
 msgstr "Ferrite, wie es kommt, für die meisten. Der kleinere Text bringt am meisten auf jeden Bildschirm: mehr Zeilen in einem Menü, mehr auf jeder Home-Karte, die Hilfe einer Einstellung in ein bis zwei Zeilen. Deine Kanäle und Einstellungen sind in jeder Variante dieselben."
 
 #: src/lib/flavours.ts:42
-#, fuzzy
 msgid "Ferrite XL"
 msgstr "Ferrite XL"
 
 #: src/lib/flavours.ts:44
-#, fuzzy
 msgid "Larger 16 px text, for easier reading"
 msgstr "Größerer 16-px-Text, leichter zu lesen"
 
@@ -1145,12 +1107,10 @@ msgid "WP {}"
 msgstr "WP {}"
 
 #: src/lib/gpx.ts:41 src/lib/link.ts:51
-#, fuzzy
 msgid "Ferrite Console"
 msgstr "Ferrite Console"
 
 #: src/lib/here.ts:24
-#, fuzzy
 msgid "This computer can't tell its location. Type a place or a grid square."
 msgstr "Dieser Computer kennt seinen Standort nicht. Gib einen Ort oder ein Locator-Feld ein."
 
@@ -1283,7 +1243,6 @@ msgid "The radio says CRC {} over {} KB; the read is {} over {} KB, read twice. 
 msgstr "Das Funkgerät meldet CRC {} über {} KB; gelesen wurde {} über {} KB, zweimal. Starte das Backup neu."
 
 #: src/lib/install.svelte.ts:1161
-#, fuzzy
 msgid "Install backup"
 msgstr "Backup installieren"
 
@@ -1293,7 +1252,6 @@ msgid "The reader didn't start. Turn the radio off and on, then start the backup
 msgstr "Der Leser ist nicht gestartet. Schalte das Funkgerät aus und ein und starte das Backup neu."
 
 #: src/lib/install.svelte.ts:1231
-#, fuzzy
 msgid "Looking for the SSB patch in the stock firmware (about 20 s)…"
 msgstr "Suche den SSB-Patch in der Original-Firmware (etwa 20 s)…"
 
@@ -1313,7 +1271,6 @@ msgid "{} (the radio: {})"
 msgstr "{} (das Funkgerät: {})"
 
 #: src/lib/install.svelte.ts:1444
-#, fuzzy
 msgid "Radio backup"
 msgstr "Funkgerät-Backup"
 
@@ -1353,7 +1310,6 @@ msgid "Tick the box to erase the old Ferrite data first."
 msgstr "Setz das Häkchen, um zuerst die alten Ferrite-Daten zu löschen."
 
 #: src/lib/install.svelte.ts:1516 src/lib/install.svelte.ts:1681
-#, fuzzy
 msgid "Connect the radio."
 msgstr "Verbinde das Funkgerät."
 
@@ -2189,7 +2145,6 @@ msgid "The radio runs Ferrite {}, the update file is {}: the parts would be anot
 msgstr "Das Funkgerät läuft mit Ferrite {}, die Update-Datei ist {}: die Teile wären die eines anderen Builds, die Ferrite nicht liest. Aktualisiere zuerst seine Firmware."
 
 #: src/lib/rm08install.svelte.ts:515 src/lib/rm08install.svelte.ts:524
-#, fuzzy
 msgid "English (built in)"
 msgstr "Englisch (eingebaut)"
 
@@ -2209,7 +2164,6 @@ msgid "Take the whole-chip backup first, or choose one you already have (.fbin).
 msgstr "Erstelle zuerst das Backup des ganzen Chips, oder wähle eins, das du schon hast (.fbin)."
 
 #: src/lib/rm08install.svelte.ts:645
-#, fuzzy
 msgid "Save the backup first."
 msgstr "Speichere zuerst das Backup."
 
@@ -2499,7 +2453,6 @@ msgid "Ferrite stopped answering after its restart: open Finish the update."
 msgstr "Ferrite antwortete nach seinem Neustart nicht mehr: öffne Update abschließen."
 
 #: src/lib/rm08install.svelte.ts:1433
-#, fuzzy
 msgid "Adding SSB…"
 msgstr "SSB wird hinzugefügt…"
 

@@ -14,9 +14,8 @@ msgid "{% if title and page.url != \"/\" %}{{ title }} · Ferrite{% else %}Ferri
 msgstr "{% if title and page.url != \"/\" %}{{ title }} · Ferrite{% else %}Ferrite: firmware para o Radtel RT-950 Pro{% endif %}"
 
 #: src/_includes/layouts/base.njk:88
-#, fuzzy
 msgid "Free radio firmware, with its source public, under the <a href=\"{{ '/licence/' | wwwUrl }}\">{{ site.licence.name }}</a> (<a href=\"{{ site.licence.url }}\">full text</a>). Copyright 2026 {{ site.licence.holder }}."
-msgstr "Firmware de rádio livre, com código-fonte público, sob a <a href=\"{{ '/licence/' | wwwUrl }}\">{{ site.licence.name }}</a> (<a href=\"{{ site.licence.url }}\">texto completo</a>). Copyright 2026 {{ site.licence.holder }}."
+msgstr "Firmware de rádio gratuito, com código-fonte público, sob a <a href=\"{{ '/licence/' | wwwUrl }}\">{{ site.licence.name }}</a> (<a href=\"{{ site.licence.url }}\">texto completo</a>). Copyright 2026 {{ site.licence.holder }}."
 
 #: src/_includes/layouts/base.njk:99
 #, fuzzy
@@ -24,9 +23,8 @@ msgid "<a href=\"{{ site.discord }}\">Discord</a>: help and questions"
 msgstr "<a href=\"{{ site.discord }}\">Discord</a>: ajuda e dúvidas"
 
 #: src/_includes/layouts/base.njk:99
-#, fuzzy
 msgid "<a href=\"{{ site.SOURCE_URL }}\">Source</a>: the code, free and public"
-msgstr "<a href=\"{{ site.SOURCE_URL }}\">Código-fonte</a>: o código, livre e público"
+msgstr "<a href=\"{{ site.SOURCE_URL }}\">Código-fonte</a>: o código, gratuito e público"
 
 #: src/_includes/layouts/base.njk:100
 #, fuzzy
@@ -84,9 +82,8 @@ msgid "Ferrite"
 msgstr "Ferrite"
 
 #: src/index.njk:3
-#, fuzzy
 msgid "Ferrite is new firmware for the Radtel RT-950 Pro, and radios built on the same hardware, written from scratch. Free, with its source public."
-msgstr "Ferrite é um novo firmware para o Radtel RT-950 Pro e rádios com o mesmo hardware, escrito do zero. Livre, com código-fonte público."
+msgstr "Ferrite é um novo firmware para o Radtel RT-950 Pro e rádios com o mesmo hardware, escrito do zero. Gratuito, com código-fonte público."
 
 #: src/index.njk:6
 #, fuzzy
@@ -104,9 +101,8 @@ msgid "The band scope"
 msgstr "O scope de banda"
 
 #: src/index.njk:10
-#, fuzzy
 msgid "Hold 1 to see what's on the air around you. The knob moves the marker, and the strongest signal is named below."
-msgstr "Segure 1 para ver o que está no ar ao seu redor. O dial move o marcador, e o sinal mais forte aparece nomeado abaixo."
+msgstr "Segure 1 para ver o que está no ar ao seu redor. O dial move o marcador, e o sinal mais forte aparece identificado abaixo."
 
 #: src/index.njk:12
 #, fuzzy
@@ -141,7 +137,7 @@ msgstr "O receptor de radiodifusão também sintoniza ondas curtas e as bandas d
 #: src/index.njk:21
 #, fuzzy
 msgid "Low Power Mode"
-msgstr "Modo econômico"
+msgstr "Modo de baixo consumo"
 
 #: src/index.njk:22
 #, fuzzy
@@ -149,9 +145,8 @@ msgid "One switch keeps only what you need to talk on one frequency. Hold SIDE1 
 msgstr "Um só botão mantém apenas o necessário para falar numa frequência. Segure SIDE1 e SIDE2 para ter tudo de volta."
 
 #: src/index.njk:37
-#, fuzzy
 msgid "Free firmware for the <a href=\"{{ site.radio }}\" rel=\"sponsored\">Radtel RT-950 Pro</a>, and radios built on the same hardware. Written from scratch, with its source public."
-msgstr "Firmware livre para o <a href=\"{{ site.radio }}\" rel=\"sponsored\">Radtel RT-950 Pro</a> e rádios com o mesmo hardware. Escrito do zero, com código-fonte público."
+msgstr "Firmware gratuito para o <a href=\"{{ site.radio }}\" rel=\"sponsored\">Radtel RT-950 Pro</a> e rádios com o mesmo hardware. Escrito do zero, com código-fonte público."
 
 #: src/index.njk:52
 #, fuzzy
@@ -186,7 +181,7 @@ msgstr "Dia a dia"
 #: src/features/index.njk:19
 #, fuzzy
 msgid "Three slots, and watch"
-msgstr "Três slots e vigilância"
+msgstr "Três slots e Watch"
 
 #: src/features/index.njk:20
 #, fuzzy
@@ -196,7 +191,7 @@ msgstr "O rádio tem três slots, A, B e C. Cada um está num VFO ou num canal. 
 #: src/features/index.njk:23
 #, fuzzy
 msgid "<b>Watch</b> listens to two or three slots. The active slot is heard first; the radio never changes it by itself."
-msgstr "<b>Vigilância</b> ouve dois ou três slots. O slot ativo é ouvido primeiro; o rádio nunca o troca sozinho."
+msgstr "<b>Watch</b> ouve dois ou três slots. O slot ativo é ouvido primeiro; o rádio nunca o troca sozinho."
 
 #: src/features/index.njk:25
 #, fuzzy
@@ -236,7 +231,7 @@ msgstr "As teclas fazem a mesma coisa em todas as telas e em todos os modos. A b
 #: src/features/index.njk:42
 #, fuzzy
 msgid "<b>Quick settings:</b> <kbd>MENU</kbd>, then a digit: squelch, power, mode, tones, offset, step, watch, save, Battery Save."
-msgstr "<b>Ajustes rápidos:</b> <kbd>MENU</kbd> e um dígito: squelch, potência, modo, tons, offset, passo, vigilância, salvar, Economia de bateria."
+msgstr "<b>Ajustes rápidos:</b> <kbd>MENU</kbd> e um dígito: squelch, potência, modo, tons, offset, passo, Watch, salvar, Economia de bateria."
 
 #: src/features/index.njk:44
 #, fuzzy
@@ -244,9 +239,8 @@ msgid "<b>Hold a digit</b> for a shortcut: the band scope, power, the tone picke
 msgstr "<b>Segure um dígito</b> para um atalho: o scope de banda, a potência, o seletor de tom, o offset."
 
 #: src/features/index.njk:45
-#, fuzzy
 msgid "<b>Edit a slot in place:</b> hold <kbd>SLOT</kbd>, and every setting is on one screen."
-msgstr "<b>Edite um slot no lugar:</b> segure <kbd>SLOT</kbd>, e todos os ajustes ficam numa tela só."
+msgstr "<b>Edite um slot sem sair da tela:</b> segure <kbd>SLOT</kbd>, e todos os ajustes ficam numa tela só."
 
 #: src/features/index.njk:46
 #, fuzzy
@@ -259,9 +253,8 @@ msgid "Transmit"
 msgstr "Transmissão"
 
 #: src/features/index.njk:56
-#, fuzzy
 msgid "Talk, and repeaters"
-msgstr "Fale, e repetidoras"
+msgstr "Conversa e repetidoras"
 
 #: src/features/index.njk:57
 #, fuzzy
@@ -311,7 +304,7 @@ msgstr "<b>Mensagens</b> com texto preditivo e respostas rápidas, reenviadas at
 #: src/features/index.njk:78
 #, fuzzy
 msgid "<b>Stations heard</b>, with distance, direction and route. Save one as a waypoint."
-msgstr "<b>Estações ouvidas</b>, com distância, direção e rota. Salve uma como ponto."
+msgstr "<b>Estações ouvidas</b>, com distância, direção e rota. Salve uma como waypoint."
 
 #: src/features/index.njk:79
 #, fuzzy
@@ -346,7 +339,7 @@ msgstr "Um terceiro chip receptor cuida sozinho de FM comercial, AM e ondas curt
 #: src/features/index.njk:94
 #, fuzzy
 msgid "<b>FM broadcast on any slot</b>, with stereo and station text (RDS). Your other slots keep watching; the music goes quiet when one of them receives."
-msgstr "<b>FM comercial em qualquer slot</b>, com estéreo e texto da estação (RDS). Seus outros slots continuam vigiando; a música silencia quando um deles recebe."
+msgstr "<b>FM comercial em qualquer slot</b>, com estéreo e texto da estação (RDS). Seus outros slots continuam na escuta; a música silencia quando um deles recebe."
 
 #: src/features/index.njk:96
 #, fuzzy
@@ -386,7 +379,7 @@ msgstr "<b>GPS</b>: posição, grid locator, altitude, velocidade e mapa do céu
 #: src/features/index.njk:112
 #, fuzzy
 msgid "<b>Waypoints</b> with a dial that turns as you move, and an arrival alarm."
-msgstr "<b>Pontos</b> com um mostrador que gira conforme você se move, e alarme de chegada."
+msgstr "<b>Waypoints</b> com um mostrador que gira conforme você se move, e alarme de chegada."
 
 #: src/features/index.njk:113
 #, fuzzy
@@ -426,7 +419,7 @@ msgstr "<b>Economia de bateria</b> deixa os receptores dormirem entre verificaç
 #: src/features/index.njk:130
 #, fuzzy
 msgid "<b>Low Power Mode</b> keeps only what you need to talk on one frequency. On Auto, it comes on by itself below 20 %. Tuning, the menus and editing still work."
-msgstr "<b>Modo econômico</b> mantém apenas o necessário para falar numa frequência. No Auto, liga sozinho abaixo de 20 %. Sintonia, menus e edição continuam funcionando."
+msgstr "<b>Modo de baixo consumo</b> mantém apenas o necessário para falar numa frequência. No Auto, liga sozinho abaixo de 20 %. Sintonia, menus e edição continuam funcionando."
 
 #: src/features/index.njk:132
 #, fuzzy
@@ -459,9 +452,8 @@ msgid "<b>The radio's own bootloader</b> installs every image and is never chang
 msgstr "<b>O bootloader do próprio rádio</b> instala cada imagem e nunca é alterado, então uma atualização sempre pode ser tentada de novo."
 
 #: src/features/index.njk:149
-#, fuzzy
 msgid "<b>Going back</b> is built into Ferrite Console: it writes your old channels and settings back, then the original firmware."
-msgstr "<b>Voltar atrás</b> está embutido no Ferrite Console: ele regrava seus canais e ajustes antigos, depois o firmware original."
+msgstr "<b>A volta ao original</b> já vem no Ferrite Console: ele regrava seus canais e ajustes antigos, depois o firmware original."
 
 #: src/features/index.njk:152
 #, fuzzy
@@ -624,9 +616,8 @@ msgid "The gear Ferrite is developed and tested with, what it has cost, and how 
 msgstr "O equipamento com que o Ferrite é desenvolvido e testado, quanto custou e como ajudar."
 
 #: src/bench/index.njk:9
-#, fuzzy
 msgid "Ferrite is built by a small group: developers, testers running it on their own radios, and, we hope, more contributors to come. This is the gear it is developed and tested with, what that has cost so far, and what would help next. It is here so you can see what goes into the work."
-msgstr "O Ferrite é feito por um grupo pequeno: desenvolvedores, testadores que o usam nos próprios rádios e, esperamos, mais colaboradores no futuro. Este é o equipamento com que ele é desenvolvido e testado, quanto isso custou até agora e o que ajudaria em seguida. Está aqui para você ver o que vai no trabalho."
+msgstr "O Ferrite é feito por um grupo pequeno: desenvolvedores, testadores que o usam nos próprios rádios e, esperamos, mais colaboradores no futuro. Este é o equipamento com que ele é desenvolvido e testado, quanto isso custou até agora e o que ajudaria em seguida. Está aqui para você ver o que esse trabalho exige."
 
 #: src/bench/index.njk:15
 #, fuzzy
@@ -689,14 +680,12 @@ msgid "<span>03</span>Support the project"
 msgstr "<span>03</span>Apoie o projeto"
 
 #: src/bench/index.njk:53
-#, fuzzy
 msgid "Buying a Radtel RT-950 Pro? Get it through our <a href=\"{{ site.radio }}\" rel=\"sponsored\">affiliate link</a>. It supports Ferrite, and the code <strong>{{ site.radioCoupon.code }}</strong> takes {{ site.radioCoupon.off }} off (or <a href=\"{{ site.radioCoupon.url }}\" rel=\"sponsored\">this link</a> applies it for you)."
-msgstr "Vai comprar um Radtel RT-950 Pro? Compre pelo nosso <a href=\"{{ site.radio }}\" rel=\"sponsored\">link de afiliado</a>. Isso apoia o Ferrite, e o código <strong>{{ site.radioCoupon.code }}</strong> dá {{ site.radioCoupon.off }} de desconto (ou <a href=\"{{ site.radioCoupon.url }}\" rel=\"sponsored\">este link</a> aplica para você)."
+msgstr "Vai comprar um Radtel RT-950 Pro? Compre pelo nosso <a href=\"{{ site.radio }}\" rel=\"sponsored\">link de afiliado</a>. Isso apoia o Ferrite, e o código <strong>{{ site.radioCoupon.code }}</strong> dá {{ site.radioCoupon.off }} de desconto (ou <a href=\"{{ site.radioCoupon.url }}\" rel=\"sponsored\">este link</a> aplica o desconto para você)."
 
 #: src/bench/index.njk:58
-#, fuzzy
 msgid "We don't expect donations, and you don't need one to use anything: Ferrite stays free, and nothing is held back for supporters. If you want to buy a coffee anyway, thank you. It goes towards test radios and bench gear."
-msgstr "Não esperamos doações, e você não precisa de uma para usar nada: o Ferrite continua livre, e nada fica reservado para apoiadores. Se mesmo assim quiser pagar um café, obrigado. Ele vai para rádios de teste e equipamento de bancada."
+msgstr "Não esperamos doações, e você não precisa de uma para usar nada: o Ferrite continua gratuito, e nada fica reservado para apoiadores. Se mesmo assim quiser pagar um café, obrigado. Ele vai para rádios de teste e equipamento de bancada."
 
 #: src/bench/index.njk:64
 #, fuzzy
@@ -709,14 +698,12 @@ msgid "<span>04</span>Radio manufacturers"
 msgstr "<span>04</span>Fabricantes de rádio"
 
 #: src/bench/index.njk:70
-#, fuzzy
 msgid "We would be glad to work with radio manufacturers. Hardware documentation, schematics or sample units would let Ferrite support more radios and do it properly, and a manufacturer who wants Ferrite on its radios can <a href=\"/licence/\">license it from us</a>. Either way, Ferrite stays free for the people who own the radios."
-msgstr "Gostaríamos de trabalhar com fabricantes de rádio. Documentação de hardware, esquemas ou unidades de amostra permitiriam ao Ferrite suportar mais rádios e fazê-lo direito, e um fabricante que queira o Ferrite nos seus rádios pode <a href=\"/licence/\">licenciá-lo conosco</a>. De qualquer forma, o Ferrite continua livre para quem é dono dos rádios."
+msgstr "Gostaríamos de trabalhar com fabricantes de rádio. Documentação de hardware, esquemas ou unidades de amostra permitiriam ao Ferrite suportar mais rádios e fazê-lo direito, e um fabricante que queira o Ferrite nos seus rádios pode <a href=\"/licence/\">licenciá-lo conosco</a>. De qualquer forma, o Ferrite continua gratuito para quem é dono dos rádios."
 
 #: src/bench/index.njk:73
-#, fuzzy
 msgid "And we would love to help spec the next generation of hacker-friendly, open radios: the parts, the pins and the documentation that make a radio easy to build on, from what we've learned on this one."
-msgstr "E adoraríamos ajudar a especificar a próxima geração de rádios abertos e amigáveis para hackers: as peças, os pinos e a documentação que tornam um rádio fácil de desenvolver, a partir do que aprendemos com este."
+msgstr "E adoraríamos ajudar a especificar a próxima geração de rádios abertos e amigáveis para hackers: as peças, os pinos e a documentação que facilitam criar para um rádio, a partir do que aprendemos com este."
 
 #: src/bench/index.njk:75
 #, fuzzy
@@ -786,7 +773,7 @@ msgstr "O que há num código"
 #: src/s/index.njk:56
 #, fuzzy
 msgid "Only the channels: names, frequencies, mode, tones, shift and power, any site positions, and the zone's name. No callsign and nothing else from a radio. The code is the part of the link after the <code>#</code>, which a browser never sends to a website: this page reads and makes codes in your browser, and nothing is stored."
-msgstr "Só os canais: nomes, frequências, modo, tons, offset e potência, eventuais posições de sites e o nome da zona. Nenhum indicativo e nada mais de um rádio. O código é a parte do link depois do <code>#</code>, que um navegador nunca envia a um site: esta página lê e cria códigos no seu navegador, e nada é armazenado."
+msgstr "Só os canais: nomes, frequências, modo, tons, offset e potência, eventuais posições das estações e o nome da zona. Nenhum indicativo e nada mais de um rádio. O código é a parte do link depois do <code>#</code>, que um navegador nunca envia a um site: esta página lê e cria códigos no seu navegador, e nada é armazenado."
 
 #: src/s/index.njk:59
 #, fuzzy
@@ -816,7 +803,7 @@ msgstr "Seu rádio"
 #: src/pocket/privacy/index.njk:15
 #, fuzzy
 msgid "Pocket talks to your own radio over Bluetooth. What it reads from the radio (channels, stations heard, messages, waypoints) stays on your phone."
-msgstr "O Pocket fala com o seu próprio rádio por Bluetooth. O que ele lê do rádio (canais, estações ouvidas, mensagens, pontos) fica no seu celular."
+msgstr "O Pocket fala com o seu próprio rádio por Bluetooth. O que ele lê do rádio (canais, estações ouvidas, mensagens, waypoints) fica no seu celular."
 
 #: src/pocket/privacy/index.njk:18
 #, fuzzy

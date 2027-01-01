@@ -848,7 +848,7 @@ msgstr "Log brut sur le câble à l'allumage."
 
 #: src/screens/groups.rs:153
 msgid "Which slots are heard besides the active one."
-msgstr "emplacements écoutés en plus de celui actif."
+msgstr "Slots écoutés en plus de celui actif."
 
 #: src/screens/groups.rs:154
 msgid "When a stopped scan moves on."
@@ -912,7 +912,7 @@ msgstr "Sous 64 MHz. Tout le reste se met en pause."
 
 #: src/screens/groups.rs:173
 msgid "Repeat one slot's band on another's."
-msgstr "Répéter la bande d'un emplacement sur un autre."
+msgstr "Répéter la bande d'un slot sur un autre."
 
 #: src/screens/groups.rs:174
 msgid "Find the CTCSS or DCS in use."
@@ -940,7 +940,7 @@ msgstr "Fréquence pager et filtre capcode."
 
 #: src/screens/groups.rs:183
 msgid "DTMF digits heard, on the slot's card."
-msgstr "Codes DTMF entendus, sur l'emplacement."
+msgstr "Codes DTMF entendus, sur le slot."
 
 #: src/screens/groups.rs:184
 msgid "A 3 s toast for each decode."
@@ -1182,7 +1182,7 @@ msgstr "Auto, ou gain fixe : 1 le plus, 10 le moins."
 
 #: src/screens/groups.rs:261
 msgid "A slot opening interrupts the broadcast."
-msgstr "Une réception sur un emplacement interrompt la diffusion."
+msgstr "Une réception sur un slot interrompt la diffusion."
 
 #: src/screens/groups.rs:265
 msgid "Bars across; span is bars x step."
@@ -1206,7 +1206,7 @@ msgstr "Historique sous le scope."
 
 #: src/screens/groups.rs:270
 msgid "Sweep around the active slot. Home: hold 1."
-msgstr "Balayer autour de l'emplacement actif. Accueil : maintenir 1."
+msgstr "Balayer autour du slot actif. Accueil : maintenir 1."
 
 #: src/screens/groups.rs:273
 msgid "Pages heard, newest first."
@@ -1214,7 +1214,7 @@ msgstr "Pagers reçus, récents d'abord."
 
 #: src/screens/groups.rs:274
 msgid "Pager mode: takes slot C from APRS."
-msgstr "Mode pager : prend l'emplacement C à l'APRS."
+msgstr "Mode pager : prend le slot C à l'APRS."
 
 #: src/screens/groups.rs:275
 msgid "The pager channel, any baud; OK types it."
@@ -1564,7 +1564,7 @@ msgstr "Appui long des chiffres à l'accueil."
 
 #: src/screens/groups.rs:390
 msgid "Slot B transmits on slot B; Off does nothing."
-msgstr "Emplacement B émet sur emplacement B ; Off : rien."
+msgstr "Slot B émet sur le slot B ; Off : rien."
 
 #: src/screens/groups.rs:393
 msgid "The Bluetooth link to Ferrite Console."
@@ -1694,7 +1694,7 @@ msgstr "pas pendant l'émission"
 
 #: src/screens/map.rs:412
 msgid "Slot A or B?"
-msgstr "Emplacement A ou B ?"
+msgstr "Slot A ou B ?"
 
 #: src/screens/msgs.rs:174
 #, fuzzy
@@ -2609,7 +2609,7 @@ msgstr "L'audio s'ouvre au-dessus. Accueil : P1 + molette."
 
 #: src/slot.rs:502
 msgid "Transmit power on this slot. Home: hold 2."
-msgstr "Puissance TX de cet emplacement. Accueil : maintenir 2."
+msgstr "Puissance TX de ce slot. Accueil : maintenir 2."
 
 #: src/slot.rs:503
 msgid "The tone that opens squelch. Off: any carrier."
@@ -2635,7 +2635,7 @@ msgstr "Pas d'accord du VFO. Accueil : maintenir 6."
 
 #: src/slot.rs:507
 msgid "Listen on two or three slots. Home: hold 4."
-msgstr "Écouter deux ou trois emplacements. Accueil : maintenir 4."
+msgstr "Écouter deux ou trois slots. Accueil : maintenir 4."
 
 #: src/slot.rs:508
 msgid "Save this VFO as a channel. Home: hold 9."
@@ -3201,7 +3201,7 @@ msgstr "  ch 12                  canal 12, en ligne ch"
 
 #: src/term/cmd.rs:3050
 msgid "  slot, slot A           the slots now; slot A 146.52 nfm high tone 100.0, slot A vfo,"
-msgstr "  slot, slot A           les emplacements ; slot A 146.52 nfm high tone 100.0, slot A vfo,"
+msgstr "  slot, slot A           les slots ; slot A 146.52 nfm high tone 100.0, slot A vfo,"
 
 #: src/term/cmd.rs:3051
 msgid "                         slot B active, slot A offset off|-0.6, slot A split 446.0:"

@@ -90,7 +90,6 @@ msgid "callsign: capitals, digits and -, 3 to 9"
 msgstr "Rufzeichen: Großbuchst., Ziffern, -, 3 bis 9"
 
 #: src/link.rs:2330
-#, fuzzy
 msgid "1016 contacts"
 msgstr "1016 Kontakte"
 
@@ -105,7 +104,6 @@ msgid "source: 0 marked, 1 APRS, 2 link, 3 grid"
 msgstr "Quelle: 0 markiert, 1 APRS, 2 Link, 3 Locator"
 
 #: src/link/lists.rs:225
-#, fuzzy
 msgid "2032 waypoints"
 msgstr "2032 Wegpunkte"
 
@@ -185,7 +183,6 @@ msgid "step: a tuning step from 5 kHz"
 msgstr "Raster: ein Abstimmraster ab 5 kHz"
 
 #: src/link/scope.rs:112
-#, fuzzy
 msgid "bars: 30, 60, 120 or 240"
 msgstr "Balken: 30, 60, 120 oder 240"
 
@@ -200,7 +197,6 @@ msgid "Hybrid mode is on the other port"
 msgstr "Hybridmodus ist am anderen Port"
 
 #: src/link/sub.rs:724
-#, fuzzy
 msgid "No callsign: MENU 0 8 6 1"
 msgstr "Kein Rufzeichen: MENU 0 8 6 1"
 
@@ -210,7 +206,6 @@ msgid "Callsign over 6: APRS can't carry it"
 msgstr "Rufzeichen über 6: geht nicht mit APRS"
 
 #: src/link/sub.rs:734
-#, fuzzy
 msgid "to: 1-9 capitals, digits and -"
 msgstr "an: 1-9 Großbuchst., Ziffern und -"
 
@@ -225,7 +220,6 @@ msgid "custom path: one or two entries like WIDE2-2"
 msgstr "eigener Pfad: ein oder zwei Einträge wie WIDE2-2"
 
 #: src/link/sub.rs:867
-#, fuzzy
 msgid "message sound or symbol out of range"
 msgstr "Nachrichtenton oder Symbol außer Bereich"
 
@@ -235,9 +229,8 @@ msgid "TX delay: 10-100 (in 10 ms); Deviation: 0-2"
 msgstr "TX-Verzög.: 10-100 (x10 ms); Hub: 0-2"
 
 #: src/link/sub.rs:873
-#, fuzzy
 msgid "comment: up to 40 characters"
-msgstr "Kommentar: bis 40 Zeichen"
+msgstr "Kommentar: bis zu 40 Zeichen"
 
 #: src/link/sub.rs:876
 #, fuzzy
@@ -280,9 +273,8 @@ msgid "frequency: APRS takes 64-300 or 430-440 MHz"
 msgstr "Frequenz: APRS nimmt 64-300 oder 430-440 MHz"
 
 #: src/link/sub.rs:939
-#, fuzzy
 msgid "beacon mode out of range"
-msgstr "Bakenmodus außer Bereich"
+msgstr "Beacon Mode außer Reichweite"
 
 #: src/link/sub.rs:942
 #, fuzzy
@@ -295,12 +287,10 @@ msgid "path: none, WIDE1-1, WIDE1-1,WIDE2-1, APRSAT, ARISS, or custom once set"
 msgstr "Pfad: keiner, WIDE1-1, WIDE1-1,WIDE2-1, APRSAT, ARISS oder eigener, wenn gesetzt"
 
 #: src/link/sub.rs:948
-#, fuzzy
 msgid "digipeater out of range"
-msgstr "Digipeater außer Bereich"
+msgstr "Digipeater außer Reichweite"
 
 #: src/link/sub.rs:951
-#, fuzzy
 msgid "SSID: 0-15"
 msgstr "SSID: 0-15"
 
@@ -310,7 +300,6 @@ msgid "FX.25: 0 (off), 16, 32 or 64 check bytes"
 msgstr "FX.25: 0 (aus), 16, 32 oder 64 Prüfbytes"
 
 #: src/local.rs:213
-#, fuzzy
 msgid "no position"
 msgstr "keine Position"
 
@@ -330,29 +319,24 @@ msgid "Browse channels and zones, add a repeater."
 msgstr "Kanäle und Zonen, Relais hinzufügen."
 
 #: src/screens/advanced.rs:48
-#, fuzzy
 msgid "FM, scope, counter, HF, crossband, tones, ACARS."
-msgstr "FM, Scope, Zähler, KW, Crossband, Töne, ACARS."
+msgstr "FM, Scope, Zähler, HF, Crossband, Töne, ACARS."
 
 #: src/screens/advanced.rs:49
-#, fuzzy
 msgid "Event log, pagers, DTMF, weather alerts."
-msgstr "Ereignisse, Pager, DTMF, Wetterwarnungen."
+msgstr "Ereignisse, Pagers, DTMF, Wetterwarnungen."
 
 #: src/screens/advanced.rs:50
-#, fuzzy
 msgid "Heard, messages, beacons, your station."
-msgstr "Gehört, Nachrichten, Baken, deine Station."
+msgstr "Gehört, Nachrichten, Beacons, deine Station."
 
 #: src/screens/advanced.rs:51
-#, fuzzy
 msgid "GPS, position, units, time zone, clock."
 msgstr "GPS, Position, Einheiten, Zeitzone, Uhr."
 
 #: src/screens/advanced.rs:52
-#, fuzzy
 msgid "Theme, layout, backlight, sounds, power."
-msgstr "Theme, Layout, Licht, Töne, Strom."
+msgstr "Theme, Layout, Hintergrundbeleuchtung, Töne, Strom."
 
 #: src/screens/advanced.rs:53
 #, fuzzy
@@ -360,17 +344,14 @@ msgid "Timeout, VOX, mic gain, DTMF, callsign, ID."
 msgstr "Timeout, VOX, Mic-Pegel, DTMF, Rufz., ID."
 
 #: src/screens/advanced.rs:54
-#, fuzzy
 msgid "Keys, links, PIN, region, receiver, reset."
 msgstr "Tasten, Links, PIN, Region, Empfänger, Reset."
 
 #: src/screens/autoreply.rs:108
-#, fuzzy
 msgid "On, but no message yet: nothing is sent."
 msgstr "An, aber noch keine Nachricht: nichts gesendet."
 
 #: src/screens/autoreply.rs:110
-#, fuzzy
 msgid "One reply per station, then none for 30 min."
 msgstr "Eine Antwort je Station, dann 30 Min. keine."
 
@@ -387,19 +368,16 @@ msgid "Its settings, on the active slot"
 msgstr "Seine Einstellungen, im aktiven Slot"
 
 #: src/screens/browse.rs:50
-#, fuzzy
 msgid "Up to 16 characters"
-msgstr "Bis 16 Zeichen"
+msgstr "Bis zu 16 Zeichen"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/browse.rs:50
-#, fuzzy
 msgctxt "rm08"
 msgid "Up to 16 letters"
-msgstr "Bis 16 Zeichen"
+msgstr "Bis zu 16 Zeichen"
 
 #: src/screens/browse.rs:51
-#, fuzzy
 msgid "To another zone, or none"
 msgstr "In eine andere Zone oder keine"
 
@@ -438,7 +416,6 @@ msgid "Out of lists; kept by number"
 msgstr "Nicht in Listen; per Nr. da"
 
 #: src/screens/browse.rs:56
-#, fuzzy
 msgid "Asks first"
 msgstr "Fragt vorher"
 
@@ -453,22 +430,18 @@ msgid "skipped in scans"
 msgstr "Suchlauf: übersprungen"
 
 #: src/screens/browse.rs:339
-#, fuzzy
 msgid "hidden in lists"
 msgstr "in Listen versteckt"
 
 #: src/screens/browse.rs:339
-#, fuzzy
 msgid "shown in lists"
 msgstr "in Listen gezeigt"
 
 #: src/screens/browse.rs:354
-#, fuzzy
 msgid "256 channels at most"
 msgstr "höchstens 256 Kanäle"
 
 #: src/screens/browse.rs:455
-#, fuzzy
 msgid "pick A or B"
 msgstr "A oder B wählen"
 
@@ -554,20 +527,17 @@ msgstr "Alle Einstellungen und die PIN, Kanäle, Zonen, Bereichs-Presets, Home-K
 
 #. the RM-08's wording (its own key names)
 #: src/screens/confirm.rs:83
-#, fuzzy
 msgctxt "rm08"
 msgid "Settings, PIN, channels, zones, ranges, messages, event log, home channel, waypoints. Setup runs again."
 msgstr "Einstellungen, PIN, Kanäle, Zonen, Bereiche, Nachrichten, Log, Home-Kanal, Wegpunkte. Setup startet neu."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/confirm.rs:83
-#, fuzzy
 msgctxt "xl"
 msgid "Every setting and the PIN, channels, zones, ranges, home channel, messages, event log, waypoints. Setup runs again."
-msgstr "Einstellungen, PIN, Kanäle, Zonen, Bereiche, Home-Kanal, Nachr., Log, Wegpunkte. Setup neu."
+msgstr "Einstellungen, PIN, Kanäle, Zonen, Bereiche, Home-Kanal, Nachr., Log, Wegpunkte. Setup startet neu."
 
 #: src/screens/confirm.rs:84
-#, fuzzy
 msgid "Calibration, the SSB patch, the bootloader."
 msgstr "Kalibrierung, SSB-Patch, Bootloader."
 
@@ -582,12 +552,10 @@ msgid "Its channels: they move to no zone and stay in All."
 msgstr "Ihre Kanäle: sie kommen in keine Zone und bleiben in Alle."
 
 #: src/screens/confirm.rs:89
-#, fuzzy
 msgid "Its skipped frequencies too."
 msgstr "Auch die übersprungenen Frequenzen."
 
 #: src/screens/confirm.rs:89
-#, fuzzy
 msgid "Every other range preset, and the channels."
 msgstr "Alle anderen Bereichs-Presets und die Kanäle."
 
@@ -597,18 +565,15 @@ msgid "The channels and frequencies themselves, and the range presets."
 msgstr "Die Kanäle und Frequenzen selbst und die Bereichs-Presets."
 
 #: src/screens/confirm.rs:91
-#, fuzzy
 msgid "The HF VFOs and your channels."
-msgstr "Die KW-VFOs und deine Kanäle."
+msgstr "Die HF VFOs und deine Kanäle."
 
 #: src/screens/confirm.rs:92
-#, fuzzy
 msgid "The RX tone is already set. BACK leaves TX as it is."
 msgstr "Der RX-Ton ist schon gesetzt. BACK lässt TX, wie er ist."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/confirm.rs:92
-#, fuzzy
 msgctxt "rm08"
 msgid "The RX tone is already set. EXIT leaves TX as it is."
 msgstr "Der RX-Ton ist schon gesetzt. EXIT lässt TX, wie er ist."
@@ -626,20 +591,17 @@ msgid "Ferrite's record of it: another firmware may have changed it since."
 msgstr "Ferrites Kopie: evtl. seitdem von anderer Firmware geändert."
 
 #: src/screens/confirm.rs:96
-#, fuzzy
 msgid "The calibration, read only. Each value is checked first: it is used only if all of them pass."
 msgstr "Die Kalibrierung, nur gelesen. Jeder Wert wird geprüft: genutzt nur, wenn alle passen."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/confirm.rs:96
-#, fuzzy
 msgctxt "rm08"
 msgid "The calibration, read only, used only if all checks pass."
 msgstr "Kalibrierung, nur gelesen, genutzt nur, wenn alle Prüfungen passen."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/confirm.rs:96
-#, fuzzy
 msgctxt "xl"
 msgid "The calibration, read only, used only if every value passes its check."
 msgstr "Kalibrierung, nur gelesen, genutzt nur, wenn jeder Wert passt."
@@ -724,24 +686,20 @@ msgid "Push: open, # name, * clear"
 msgstr "Push: öffnen, # Name, * löschen"
 
 #: src/screens/dtmf.rs:218
-#, fuzzy
 msgid "Hold 1-4 for A-D. Hold MENU keeps it as a memory."
 msgstr "1-4 halten für A-D. MENU halten speichert."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/dtmf.rs:218
-#, fuzzy
 msgctxt "rm08"
 msgid "Hold 1-4 for A-D. Hold Push or MENU: save it."
 msgstr "1-4 halten für A-D. Push oder MENU halten: speichern."
 
 #: src/screens/entry.rs:569
-#, fuzzy
 msgid "0.15 to 64 MHz"
 msgstr "0,15 bis 64 MHz"
 
 #: src/screens/entry.rs:590
-#, fuzzy
 msgid "10 kHz to 100 MHz"
 msgstr "10 kHz bis 100 MHz"
 
@@ -752,34 +710,29 @@ msgstr "Der Punkt kommt nach 3 Ziffern; * tippt ihn, * erneut übernimmt (52*525
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/entry.rs:752
-#, fuzzy
 msgctxt "xl"
 msgid "The point comes by itself; * types it, * again enters."
 msgstr "Der Punkt kommt von selbst; * tippt ihn, * erneut übernimmt."
 
 #: src/screens/entry.rs:753
-#, fuzzy
 msgid "Type the channel number, then OK."
 msgstr "Kanalnummer eingeben, dann OK."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/entry.rs:753
-#, fuzzy
 msgctxt "rm08"
 msgid "Type the channel number, then Push or MENU."
 msgstr "Kanalnummer eingeben, dann Push oder MENU."
 
 #: src/screens/entry.rs:754
-#, fuzzy
 msgid "The repeater offset in MHz: 7*6 is 7.6. Up makes it +, Down -; OK keeps it."
-msgstr "Relaisablage in MHz: 7*6 ist 7,6. Hoch macht +, Runter -; OK übernimmt."
+msgstr "Repeater Offset in MHz: 7*6 ist 7,6. Hoch +, Runter -; OK übernimmt."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/entry.rs:754
-#, fuzzy
 msgctxt "rm08"
 msgid "The repeater offset in MHz: 7*6 is 7.6. Up makes it +, Down -; Push or MENU keeps it."
-msgstr "Relaisablage in MHz: 7*6 ist 7,6. Hoch macht +, Runter -; Push oder MENU übernimmt."
+msgstr "Repeater Offset in MHz: 7*6 ist 7,6. Hoch +, Runter -; Push oder MENU übernimmt."
 
 #. Ferrite XL's shorter wording (16 px text)
 #: src/screens/entry.rs:754
@@ -1552,7 +1505,6 @@ msgid "With Dim on: how long dimmed before the screen goes dark."
 msgstr "Mit Dimmen an: wie lange gedimmt, bevor er dunkel wird."
 
 #: src/screens/groups.rs:339
-#, fuzzy
 msgid "Beep on key presses."
 msgstr "Piep bei Tastendruck."
 
@@ -1562,22 +1514,18 @@ msgid "Low, mid, high or max."
 msgstr "Leise, mittel, laut oder max."
 
 #: src/screens/groups.rs:341
-#, fuzzy
 msgid "Tones for alerts."
 msgstr "Töne für Warnungen."
 
 #: src/screens/groups.rs:342
-#, fuzzy
 msgid "A tone on reaching a waypoint."
 msgstr "Ton beim Erreichen eines Wegpunkts."
 
 #: src/screens/groups.rs:343
-#, fuzzy
 msgid "Sound for a message to you."
 msgstr "Ton für eine Nachricht an dich."
 
 #: src/screens/groups.rs:344
-#, fuzzy
 msgid "How loud the message sound is."
 msgstr "Wie laut der Nachrichtenton ist."
 
@@ -1644,7 +1592,6 @@ msgid "A speaker mic's own gain: 1-12, higher is louder."
 msgstr "Eigener Pegel des Handmikros: 1-12, höher ist lauter."
 
 #: src/screens/groups.rs:365
-#, fuzzy
 msgid "Type and send DTMF."
 msgstr "DTMF eingeben und senden."
 
@@ -1674,7 +1621,6 @@ msgid "For APRS, CW ID, power-on message."
 msgstr "Für APRS, CW-ID, Startmeldung."
 
 #: src/screens/groups.rs:373
-#, fuzzy
 msgid "Send your callsign in CW."
 msgstr "Dein Rufzeichen in CW senden."
 
@@ -1684,7 +1630,6 @@ msgid "CTCSS/DCS strength: raise for a deaf repeater."
 msgstr "CTCSS/DCS-Pegel: erhöhen bei taubem Relais."
 
 #: src/screens/groups.rs:377
-#, fuzzy
 msgid "Receive, transmit or both."
 msgstr "Empfang, Senden oder beides."
 
@@ -1786,7 +1731,6 @@ msgid "The first-boot questions."
 msgstr "Die Fragen beim ersten Start."
 
 #: src/screens/groups.rs:404
-#, fuzzy
 msgid "Everything but calibration."
 msgstr "Alles außer Kalibrierung."
 
@@ -1806,7 +1750,6 @@ msgid "Fast only while needed, or always."
 msgstr "Schnell nur bei Bedarf, oder immer."
 
 #: src/screens/groups.rs:515
-#, fuzzy
 msgid "KISS waits. Bluetooth is off: 0 9 2 1."
 msgstr "KISS wartet. Bluetooth ist aus: 0 9 2 1."
 
@@ -1841,12 +1784,10 @@ msgid "APRS, watch on"
 msgstr "APRS, Watch an"
 
 #: src/screens/home/mod.rs:439
-#, fuzzy
 msgid "# pauses it"
 msgstr "# pausiert"
 
 #: src/screens/home/mod.rs:760
-#, fuzzy
 msgid "V/M: channel"
 msgstr "V/M: Kanal"
 
@@ -1901,12 +1842,10 @@ msgid "not while transmitting"
 msgstr "nicht beim Senden"
 
 #: src/screens/map.rs:412
-#, fuzzy
 msgid "Slot A or B?"
 msgstr "Slot A oder B?"
 
 #: src/screens/msgs.rs:174
-#, fuzzy
 msgid "MENU 0 8 6 1"
 msgstr "MENU 0 8 6 1"
 
@@ -1916,7 +1855,6 @@ msgid "4 messages sending"
 msgstr "4 Nachrichten im Versand"
 
 #: src/screens/msgs.rs:183
-#, fuzzy
 msgid "try again"
 msgstr "nochmal"
 
@@ -1933,12 +1871,10 @@ msgid "comment limit"
 msgstr "Kommentarlimit"
 
 #: src/screens/msgs.rs:984
-#, fuzzy
 msgid "the reply limit"
 msgstr "das Antwortlimit"
 
 #: src/screens/msgs.rs:986
-#, fuzzy
 msgid "the APRS limit"
 msgstr "das APRS-Limit"
 
@@ -1948,18 +1884,15 @@ msgid "# to spell it"
 msgstr "# buchstabiert"
 
 #: src/screens/msgs.rs:1175
-#, fuzzy
 msgid "no APRS"
 msgstr "kein APRS"
 
 #: src/screens/msgs.rs:1179
-#, fuzzy
 msgid "add a recipient"
 msgstr "Empfänger hinzufügen"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/msgs.rs:1179
-#, fuzzy
 msgctxt "rm08"
 msgid "add a callsign"
 msgstr "Rufz. hinzufügen"
@@ -1997,12 +1930,10 @@ msgid "All events, unread ones too"
 msgstr "Alle Ereignisse, auch ungelesene"
 
 #: src/screens/opts.rs:114
-#, fuzzy
 msgid "Pagers, DTMF, popups, weather"
 msgstr "Pager, DTMF, Popups, Wetter"
 
 #: src/screens/opts.rs:117
-#, fuzzy
 msgid "Recipient, then the text"
 msgstr "Empfänger, dann der Text"
 
@@ -2082,7 +2013,6 @@ msgid "Inbox, sent and compose"
 msgstr "Eingang, Gesendet und Verfassen"
 
 #: src/screens/opts.rs:165
-#, fuzzy
 msgid "Stations heard, newest first"
 msgstr "Gehörte Stationen, neueste zuerst"
 
@@ -2204,7 +2134,6 @@ msgid "Its page, when it is in the heard list"
 msgstr "Ihre Seite, wenn in der Gehört-Liste"
 
 #: src/screens/opts.rs:468
-#, fuzzy
 msgid "waiting for GPS fix"
 msgstr "warte auf GPS-Fix"
 
@@ -2240,7 +2169,6 @@ msgstr "OK übernimmt den GPS-Fix als feste Position."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/posentry.rs:318
-#, fuzzy
 msgctxt "rm08"
 msgid "Push keeps the GPS fix."
 msgstr "Push übernimmt den GPS-Fix."
@@ -2395,7 +2323,6 @@ msgid "Push or MENU saves it."
 msgstr "Push oder MENU speichert."
 
 #: src/screens/scan.rs:260
-#, fuzzy
 msgid "48 per preset"
 msgstr "48 je Preset"
 
@@ -2424,7 +2351,6 @@ msgid "Push: VFO; hold 9 saves it."
 msgstr "Push: VFO; 9 halten speichert."
 
 #: src/screens/scan.rs:562
-#, fuzzy
 msgid "* skips it once"
 msgstr "* überspringt einmal"
 
@@ -2522,7 +2448,6 @@ msgid "Optional: the boot screen can show it (MENU 0 7 3 3); edit in Ferrite Con
 msgstr "Optional: Bootbild zeigt es (MENU 0 7 3 3); in Ferrite Console ändern."
 
 #: src/screens/setup.rs:59
-#, fuzzy
 msgid "Time zone, clock and units. The GPS sets the time once it has a fix."
 msgstr "Zeitzone, Uhr und Einheiten. GPS stellt die Zeit, sobald es einen Fix hat."
 
@@ -2617,18 +2542,15 @@ msgid "Used when the beacon mode is Smart."
 msgstr "Genutzt, wenn der Bakenmodus Smart ist."
 
 #: src/screens/text.rs:402
-#, fuzzy
 msgid "up to 2097151"
 msgstr "bis 2097151"
 
 #: src/screens/text.rs:409
-#, fuzzy
 msgid "like 202610081430"
 msgstr "z. B. 202610081430"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/text.rs:409
-#, fuzzy
 msgctxt "rm08"
 msgid "as 202610081430"
 msgstr "z. B. 202610081430"
@@ -2639,18 +2561,15 @@ msgid "set"
 msgstr "gesetzt"
 
 #: src/screens/text.rs:423
-#, fuzzy
 msgid "like WIDE1-1,WIDE2-1"
 msgstr "z. B. WIDE1-1,WIDE2-1"
 
 #: src/screens/text.rs:430
-#, fuzzy
 msgid "like FN31 or FN31PR"
 msgstr "z. B. FN31 oder FN31PR"
 
 #. the RM-08's wording (its own key names)
 #: src/screens/text.rs:430
-#, fuzzy
 msgctxt "rm08"
 msgid "like FN31PR"
 msgstr "z. B. FN31PR"
@@ -2661,13 +2580,11 @@ msgid "no room"
 msgstr "kein Platz"
 
 #: src/ui/rm08/text.rs:53
-#, fuzzy
 msgid "Year, month, day, hour, minute: 202610081430. Local time."
 msgstr "Jahr, Monat, Tag, Stunde, Minute: 202610081430. Ortszeit."
 
 #. the RM-08's wording (its own key names)
 #: src/ui/rm08/text.rs:53
-#, fuzzy
 msgctxt "rm08"
 msgid "Local year, month, day, hour, minute: 202610081430."
 msgstr "Ortszeit Jahr, Monat, Tag, Std., Min.: 202610081430."
@@ -2690,7 +2607,6 @@ msgid "* is everyone; VE7* every VE7 call; or one callsign-SSID."
 msgstr "* sind alle; VE7* alle VE7-Rufe; oder ein Rufzeichen-SSID."
 
 #: src/ui/rm08/text.rs:59
-#, fuzzy
 msgid "Like WIDE1-1,WIDE2-1: up to 2 entries, * between."
 msgstr "Wie WIDE1-1,WIDE2-1: bis 2 Einträge, * dazwischen."
 
@@ -2766,14 +2682,12 @@ msgid "{} MHz is outside the {} band in {} ({}-{})."
 msgstr "{} MHz liegt außerhalb des {}-Bands in {} ({}-{})."
 
 #: src/screens/transmit.rs:636
-#, fuzzy
 msgid "{} MHz is outside every band the radio is calibrated for."
 msgstr "{} MHz liegt außerhalb aller kalibrierten Bänder."
 
 #: src/screens/transmit.rs:636
-#, fuzzy
 msgid "The calibration, read only:"
-msgstr "Die Kalibrierung, nur gelesen:"
+msgstr "Die Kalibrierung, nur lesen:"
 
 #: src/screens/transmit.rs:637
 #, fuzzy
@@ -2890,7 +2804,6 @@ msgid "This build of Ferrite has no transmit code."
 msgstr "Diese Ferrite-Version hat keinen Sendecode."
 
 #: src/screens/transmit.rs:670
-#, fuzzy
 msgid "Flash a transmit build. The version:"
 msgstr "Eine TX-Version flashen. Die Version:"
 
@@ -2915,7 +2828,6 @@ msgid "Keep RX and TX on the same side of 64 MHz."
 msgstr "RX und TX auf derselben Seite von 64 MHz halten."
 
 #: src/screens/transmit.rs:676
-#, fuzzy
 msgid "AM is receive only: the radio has no AM modulator."
 msgstr "AM ist nur RX: das Gerät hat keinen AM-Modulator."
 
@@ -2940,9 +2852,8 @@ msgid "The broadcast receiver was still playing at key-up. Release PTT, then pre
 msgstr "Der Rundfunkempfänger spielte beim Tasten noch. PTT loslassen, dann erneut drücken. (TX-24)"
 
 #: src/screens/transmit.rs:681
-#, fuzzy
 msgid "Console is connected over the cable: PTT is off until it disconnects. (TX-52)"
-msgstr "Console ist per Kabel verbunden: PTT ist aus, bis sie trennt. (TX-52)"
+msgstr "Console ist per Kabel verbunden: PTT ist aus, bis es getrennt ist. (TX-52)"
 
 #: src/screens/transmit.rs:682
 #, fuzzy
@@ -3105,12 +3016,10 @@ msgid "Listen on the repeater's input. Hold *, then PTT."
 msgstr "Auf der Relaiseingabe hören. * halten, dann PTT."
 
 #: src/term/cmd.rs:374
-#, fuzzy
 msgid "{}: on or off"
 msgstr "{}: an oder aus"
 
 #: src/term/cmd.rs:390
-#, fuzzy
 msgid "{}: letters, digits and punctuation only"
 msgstr "{}: nur Buchstaben, Ziffern, Satzzeichen"
 
@@ -3120,12 +3029,10 @@ msgid "{}: {} characters at most"
 msgstr "{}: höchstens {} Zeichen"
 
 #: src/term/cmd.rs:425
-#, fuzzy
 msgid "{}: a number from 1 to {}"
 msgstr "{}: eine Zahl von 1 bis {}"
 
 #: src/term/cmd.rs:433
-#, fuzzy
 msgid "{}: MHz from 0.15 to 1300, e.g. 146.52"
 msgstr "{}: MHz von 0,15 bis 1300, z. B. 146,52"
 

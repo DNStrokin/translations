@@ -64,7 +64,7 @@ msgstr "Mapa"
 #: src/lib/pages/AprsWaypoints.svelte:2
 #, fuzzy
 msgid "Waypoints"
-msgstr "Pontos"
+msgstr "Waypoints"
 
 #: src/App.svelte:89 src/lib/pages/AprsContacts.svelte:3
 #: src/lib/pages/AprsContacts.svelte:67
@@ -271,7 +271,6 @@ msgid "Unknown time"
 msgstr "Hora desconhecida"
 
 #: src/lib/aprs.svelte.ts:113
-#, fuzzy
 msgid "Reading the heard list and messages"
 msgstr "Lendo a lista de ouvidas e as mensagens"
 
@@ -328,9 +327,8 @@ msgid "Read from {} at {}"
 msgstr "Lido de {} às {}"
 
 #: src/lib/aprsSettings.svelte.ts:173 src/lib/settings.svelte.ts:254
-#, fuzzy
 msgid "Edits undone: as read"
-msgstr "Edições desfeitas: como lido"
+msgstr "Edições desfeitas: de volta ao que foi lido"
 
 #: src/lib/aprsSettings.svelte.ts:231
 #, fuzzy
@@ -374,7 +372,6 @@ msgid "Check the radio's supply gives 13.8 V (at least {} V) before {}: Console 
 msgstr "Confira se a fonte do rádio fornece 13,8 V (pelo menos {} V) antes de {}: o Console não consegue lê-la."
 
 #: src/lib/batteryGuard.ts:53
-#, fuzzy
 msgid "The supply is at {} V: {} needs at least {} V. A supply that sags part way can leave the radio without working firmware; check the supply and its leads."
 msgstr "A fonte está em {} V: {} precisa de pelo menos {} V. Uma fonte que cai no meio pode deixar o rádio sem firmware funcionando; confira a fonte e os cabos."
 
@@ -394,9 +391,8 @@ msgid "Sent"
 msgstr "Enviado"
 
 #: src/lib/bootpic.ts:27 src/lib/sstv.ts:215
-#, fuzzy
 msgid "A picture is {} bytes, not {}."
-msgstr "Uma imagem tem {} bytes, não {}."
+msgstr "A imagem precisa ter {} bytes, não {}."
 
 #: src/lib/bootpic.ts:69
 #, fuzzy
@@ -646,9 +642,8 @@ msgid "Zone {}"
 msgstr "Zona {}"
 
 #: src/lib/channels.svelte.ts:1290
-#, fuzzy
 msgid "Changes discarded: the table as read"
-msgstr "Alterações descartadas: a tabela como lida"
+msgstr "Alterações descartadas: a tabela voltou ao que foi lido"
 
 #: src/lib/channels.svelte.ts:1309 src/lib/lists.svelte.ts:280
 #, fuzzy
@@ -718,9 +713,8 @@ msgid "Reading satellites"
 msgstr "Lendo satélites"
 
 #: src/lib/codeplug.svelte.ts:326
-#, fuzzy
 msgid "{} Not in it, the radio didn't give: {}."
-msgstr "{} Não incluído, o rádio não forneceu: {}."
+msgstr "{} Ficou de fora, porque o rádio não informou: {}."
 
 #: src/lib/codeplug.svelte.ts:353
 #, fuzzy
@@ -750,7 +744,7 @@ msgstr "{} mensagens rápidas: o rádio tem 9"
 #: src/lib/codeplug.ts:206 src/lib/lists.svelte.ts:437
 #, fuzzy
 msgid "{} waypoints: the radio keeps {}"
-msgstr "{} pontos: o rádio guarda {}"
+msgstr "{} waypoints: o rádio guarda {}"
 
 #: src/lib/comingsoon.ts:9
 #, fuzzy
@@ -964,9 +958,8 @@ msgid "No radio is waiting in the bootloader. Connect it as usual, or use tools/
 msgstr "Nenhum rádio está esperando no bootloader. Conecte-o como de costume, ou use tools/flash.py."
 
 #: src/lib/firmware.svelte.ts:513
-#, fuzzy
 msgid "The radio was just turned on, not waiting after a failed update, so Console can't tell it runs Ferrite. Turn it off and on, connect as usual, or use tools/flash.py."
-msgstr "O rádio acabou de ser ligado, não está esperando após uma atualização falha, então o Console não sabe se ele roda o Ferrite. Desligue e ligue, conecte como de costume, ou use tools/flash.py."
+msgstr "O rádio acabou de ser ligado; não está parado por causa de uma atualização que falhou, então o Console não sabe se ele roda o Ferrite. Desligue e ligue, conecte como de costume, ou use tools/flash.py."
 
 #: src/lib/firmware.svelte.ts:535
 #, fuzzy
@@ -1112,7 +1105,7 @@ msgstr "O Ferrite como vem"
 #: src/lib/flavours.ts:36
 #, fuzzy
 msgid "Ferrite as it comes, for most owners. Its smaller text fits the most on each screen: more rows in a menu, more on each home card, a setting's help in a line or two. Your channels and settings are the same in every flavour."
-msgstr "O Ferrite como vem, para a maioria. O texto menor cabe mais em cada tela: mais linhas num menu, mais em cada cartão da tela inicial, a ajuda de um ajuste em uma ou duas linhas. Seus canais e ajustes são os mesmos em todas as versões."
+msgstr "O Ferrite como vem, para a maioria. Com o texto menor, cabe mais em cada tela: mais linhas num menu, mais em cada cartão da tela inicial, a ajuda de um ajuste em uma ou duas linhas. Seus canais e ajustes são os mesmos em todas as variantes."
 
 #: src/lib/flavours.ts:42
 #, fuzzy
@@ -1429,9 +1422,8 @@ msgid "Erasing Ferrite's old data"
 msgstr "Apagando os dados antigos do Ferrite"
 
 #: src/lib/install.svelte.ts:1756
-#, fuzzy
 msgid "A range read back differently after erasing. Start Install again."
-msgstr "Um trecho foi relido diferente após apagar. Comece Instalar de novo."
+msgstr "Um trecho não conferiu na releitura depois de apagado. Comece Instalar de novo."
 
 #: src/lib/install.svelte.ts:1758
 #, fuzzy
@@ -1499,9 +1491,8 @@ msgid "Writing your stock data back"
 msgstr "Regravando seus dados originais"
 
 #: src/lib/install.svelte.ts:1876
-#, fuzzy
 msgid "A range read back differently from the backup. Start Back to stock again."
-msgstr "Um trecho foi relido diferente do backup. Comece Voltar ao original de novo."
+msgstr "Um trecho não conferiu com o backup na releitura. Comece Voltar ao original de novo."
 
 #: src/lib/install.svelte.ts:1881
 #, fuzzy
@@ -1724,9 +1715,8 @@ msgid "Reading {}"
 msgstr "Lendo {}"
 
 #: src/lib/lists.svelte.ts:176
-#, fuzzy
 msgid "Changes discarded: the list as read"
-msgstr "Alterações descartadas: a lista como lida"
+msgstr "Alterações descartadas: a lista voltou ao que foi lido"
 
 #: src/lib/lists.svelte.ts:197
 #, fuzzy
@@ -1740,9 +1730,8 @@ msgid "Writing {}"
 msgstr "Gravando {}"
 
 #: src/lib/lists.svelte.ts:340
-#, fuzzy
 msgid "Quick {}"
-msgstr "{} rápido"
+msgstr "Mensagem rápida {}"
 
 #: src/lib/lists.svelte.ts:375
 #, fuzzy
@@ -1768,7 +1757,7 @@ msgstr "De um grid locator"
 #: src/lib/lists.svelte.ts:434
 #, fuzzy
 msgid "Waypoint"
-msgstr "Ponto"
+msgstr "Waypoint"
 
 #: src/lib/lists.svelte.ts:491
 #, fuzzy
@@ -1831,9 +1820,8 @@ msgid "Stamping the new layout: the radio restarts…"
 msgstr "Marcando o novo layout: o rádio reinicia…"
 
 #: src/lib/migrate.svelte.ts:300
-#, fuzzy
 msgid "{} read back differently. Nothing is lost (Console has the backup): try again."
-msgstr "{} foi relido diferente. Nada se perdeu (o Console tem o backup): tente de novo."
+msgstr "{} não conferiu na releitura. Nada se perdeu (o Console tem o backup): tente de novo."
 
 #: src/lib/migrate.svelte.ts:308
 #, fuzzy
@@ -1886,9 +1874,8 @@ msgid "This radio runs Ferrite {}, too old for this Console. Update the radio to
 msgstr "Este rádio roda o Ferrite {}, antigo demais para este Console. Atualize o rádio para usá-lo aqui: até lá o Console só pode atualizá-lo."
 
 #: src/lib/nearby.svelte.ts:39
-#, fuzzy
 msgid "A mobile's frequency: often a repeater's input, or the centre of a mobile area"
-msgstr "Frequência de móvel: muitas vezes a entrada de uma repetidora, ou o centro de uma área móvel"
+msgstr "Frequência de estação móvel: muitas vezes a entrada de uma repetidora, ou o centro da área de uma estação móvel"
 
 #: src/lib/nearby.svelte.ts:46
 #, fuzzy
@@ -1957,9 +1944,8 @@ msgid "Stamping: the radio restarts with its parts…"
 msgstr "Marcando: o rádio reinicia com as partes…"
 
 #: src/lib/parts.ts:64
-#, fuzzy
 msgid "{} read back differently: write the parts again (the firmware works without them meanwhile)."
-msgstr "{} foi relido diferente: grave as partes de novo (o firmware funciona sem elas enquanto isso)."
+msgstr "{} não conferiu na releitura: grave as partes de novo (o firmware funciona sem elas enquanto isso)."
 
 #: src/lib/parts.ts:73
 #, fuzzy
@@ -2319,14 +2305,12 @@ msgid "Waiting for {}…"
 msgstr "Esperando {}…"
 
 #: src/lib/rm08install.svelte.ts:899
-#, fuzzy
 msgid "The radio restarts; if it switched off, press and hold its power key until the boot screen shows."
-msgstr "O rádio reinicia; se desligou, segure a tecla de liga até aparecer a tela de inicialização."
+msgstr "O rádio reinicia; se desligou, segure a tecla de ligar até aparecer a tela de inicialização."
 
 #: src/lib/rm08install.svelte.ts:900
-#, fuzzy
 msgid "The radio switched itself off (its restart drops the power). Press and hold its power key until the boot screen shows: it starts {}."
-msgstr "O rádio se desligou sozinho (o reinício corta a energia). Segure a tecla de liga até aparecer a tela de inicialização: ele inicia {}."
+msgstr "O rádio se desligou sozinho (o reinício corta a energia). Segure a tecla de ligar até aparecer a tela de inicialização: ele inicia {}."
 
 #: src/lib/rm08install.svelte.ts:909
 #, fuzzy
@@ -2334,9 +2318,8 @@ msgid "The radio started its stock firmware, not {}."
 msgstr "O rádio iniciou o firmware original, não {}."
 
 #: src/lib/rm08install.svelte.ts:938
-#, fuzzy
 msgid "The radio should be waiting in its bootloader by now. If its screen is dark or it doesn't change, press and hold its power key until the boot screen shows: the restorer starts again and Console hands it over again."
-msgstr "O rádio já deveria estar esperando no bootloader. Se a tela está apagada ou não muda, segure a tecla de liga até aparecer a tela de inicialização: o restaurador inicia de novo e o Console o passa adiante de novo."
+msgstr "O rádio já deveria estar esperando no bootloader. Se a tela está apagada ou não muda, segure a tecla de ligar até aparecer a tela de inicialização: o restaurador inicia de novo e o Console o leva outra vez ao bootloader."
 
 #: src/lib/rm08install.svelte.ts:976
 #, fuzzy
@@ -2509,9 +2492,8 @@ msgid "Erasing the earlier install's data"
 msgstr "Apagando os dados da instalação anterior"
 
 #: src/lib/rm08install.svelte.ts:1473
-#, fuzzy
 msgid "A range didn't read back erased. Start Install again."
-msgstr "Um trecho não foi relido como apagado. Comece Instalar de novo."
+msgstr "Um trecho não ficou apagado na releitura. Comece Instalar de novo."
 
 #: src/lib/rm08install.svelte.ts:1474
 #, fuzzy
@@ -2574,9 +2556,8 @@ msgid "Writing the backup back"
 msgstr "Regravando o backup"
 
 #: src/lib/rm08install.svelte.ts:1589
-#, fuzzy
 msgid "A range read back differently: start Back to stock again."
-msgstr "Um trecho foi relido diferente: comece Voltar ao original de novo."
+msgstr "Um trecho não conferiu na releitura: comece Voltar ao original de novo."
 
 #: src/lib/rm08install.svelte.ts:1593
 #, fuzzy
@@ -2589,9 +2570,8 @@ msgid "Radtel's firmware with stock's menu icons"
 msgstr "Firmware da Radtel com os ícones de menu do original"
 
 #: src/lib/rm08install.svelte.ts:1647
-#, fuzzy
 msgid "The radio switched itself off. Press and hold its power key until the boot screen shows: it starts its stock firmware."
-msgstr "O rádio se desligou sozinho. Segure a tecla de liga até aparecer a tela de inicialização: ele inicia o firmware original."
+msgstr "O rádio se desligou sozinho. Segure a tecla de ligar até aparecer a tela de inicialização: ele inicia o firmware original."
 
 #: src/lib/rm08install.svelte.ts:1661
 #, fuzzy
@@ -2832,9 +2812,8 @@ msgid "Not picked: {}"
 msgstr "Não escolhido: {}"
 
 #: src/lib/satellites.svelte.ts:356
-#, fuzzy
 msgid "Not picked: the radio keeps {} satellites and the picks are full."
-msgstr "Não escolhido: o rádio guarda {} satélites e as escolhas estão cheias."
+msgstr "Não escolhido: o rádio guarda {} satélites e a sua lista já está cheia."
 
 #: src/lib/satellites.svelte.ts:407 src/lib/pages/Satellites.svelte:102
 #, fuzzy
@@ -2862,9 +2841,8 @@ msgid "Checking the radio's satellites"
 msgstr "Verificando os satélites do rádio"
 
 #: src/lib/satellites.svelte.ts:611
-#, fuzzy
 msgid "The radio held no satellites: put your {} {} on it (data of {})."
-msgstr "O rádio não tinha satélites: coloque nele seus {} {} (dados de {})."
+msgstr "O rádio não tinha satélites: seus {} {} foram gravados nele (dados de {})."
 
 #: src/lib/satellites.svelte.ts:619
 #, fuzzy
@@ -2902,9 +2880,8 @@ msgid "Not connected"
 msgstr "Não conectado"
 
 #: src/lib/sequence.svelte.ts:73
-#, fuzzy
 msgid "Unknown key{}: {}"
-msgstr "Chave{} desconhecida: {}"
+msgstr "Tecla{} desconhecida(s): {}"
 
 #: src/lib/sequence.svelte.ts:88
 #, fuzzy
@@ -3004,14 +2981,12 @@ msgid "Range presets"
 msgstr "Predefinições de faixa"
 
 #: src/lib/settingsNotes.ts:75
-#, fuzzy
 msgid "This scan's skips, held only while it scans: nothing to set. Each range's own skips stay with its preset."
-msgstr "Os pulos desta varredura, mantidos só enquanto ela varre: nada a definir. Os pulos de cada faixa ficam com a predefinição dela."
+msgstr "As frequências puladas nesta varredura, guardadas só enquanto ela roda: nada a definir. As de cada faixa ficam com a predefinição dela."
 
 #: src/lib/settingsNotes.ts:78
-#, fuzzy
 msgid "Off at power-on"
-msgstr "Desligado ao ligar"
+msgstr "Sempre começa desligado"
 
 #: src/lib/settingsNotes.ts:82
 #, fuzzy
@@ -3024,9 +2999,8 @@ msgid "The release isn't signed by Ferrite: Console won't use it."
 msgstr "A versão não é assinada pelo Ferrite: o Console não vai usá-la."
 
 #: src/lib/signature.ts:22
-#, fuzzy
 msgid "unsigned: only a release signed with Ferrite's key installs; your own build needs Allow unsigned files (Advanced)."
-msgstr "não assinado: só instala uma versão assinada com a chave do Ferrite; sua própria compilação requer Permitir arquivos não assinados (Avançado)."
+msgstr "não assinado: só uma versão assinada com a chave do Ferrite é instalada; a sua própria compilação precisa de Permitir arquivos não assinados (Avançado)."
 
 #: src/lib/signature.ts:28
 #, fuzzy
@@ -3054,14 +3028,12 @@ msgid "Public safety"
 msgstr "Segurança pública"
 
 #: src/lib/sitedata.ts:94
-#, fuzzy
 msgid "Transit"
-msgstr "Transporte"
+msgstr "Transporte público"
 
 #: src/lib/sitedata.ts:94
-#, fuzzy
 msgid "Utilities"
-msgstr "Serviços públicos"
+msgstr "Luz, água e gás"
 
 #: src/lib/sitedata.ts:94
 #, fuzzy
@@ -3235,9 +3207,8 @@ msgid "Not connected: connect to the radio first."
 msgstr "Não conectado: conecte-se ao rádio primeiro."
 
 #: src/lib/updates.svelte.ts:82
-#, fuzzy
 msgid "The update didn't install ({}). Download it instead."
-msgstr "A atualização não instalou ({}). Baixe-a em vez disso."
+msgstr "A atualização não foi instalada ({}). Baixe-a manualmente."
 
 #: src/lib/videos.svelte.ts:54
 #, fuzzy
@@ -3387,14 +3358,12 @@ msgid "Not shown on the radio"
 msgstr "Não mostrado no rádio"
 
 #: src/lib/components/ChannelDetails.svelte:70
-#, fuzzy
 msgid "Busy lockout"
-msgstr "Bloqueio de ocupado"
+msgstr "Bloqueio de canal ocupado"
 
 #: src/lib/components/ChannelDetails.svelte:70
-#, fuzzy
 msgid "No transmit while the channel is busy"
-msgstr "Sem transmissão com o canal ocupado"
+msgstr "Não transmite com o canal ocupado"
 
 #: src/lib/components/ChannelDetails.svelte:71
 #, fuzzy
@@ -3422,9 +3391,8 @@ msgid "Channel number"
 msgstr "Número do canal"
 
 #: src/lib/components/ChannelDetails.svelte:14
-#, fuzzy
 msgid "Its place on the radio. A used number is taken: the channels from there move one along."
-msgstr "A posição no rádio. Um número em uso é tomado: os canais a partir dali avançam um."
+msgstr "A posição dele no rádio. Se o número já estiver em uso, os canais dali em diante avançam um."
 
 #: src/lib/components/ChannelDetails.svelte:19
 #, fuzzy
@@ -3633,9 +3601,8 @@ msgid "📍 Grid square {}"
 msgstr "📍 Grid locator {}"
 
 #: src/lib/components/ChannelDetails.svelte:109
-#, fuzzy
 msgid "None: for Nearby and distance on the radio"
-msgstr "Nenhuma: para Próximos e distância no rádio"
+msgstr "Nenhuma: serve para Próximos e distância no rádio"
 
 #: src/lib/components/ChannelDetails.svelte:109
 #, fuzzy
@@ -3725,9 +3692,8 @@ msgid "PIN"
 msgstr "PIN"
 
 #: src/lib/components/ConnectModal.svelte:5
-#, fuzzy
 msgid "The companion app for Ferrite radios"
-msgstr "O app companheiro dos rádios com Ferrite"
+msgstr "O aplicativo dos rádios com Ferrite"
 
 #: src/lib/components/ConnectModal.svelte:7
 #: src/lib/components/ConnectionBar.svelte:40
@@ -3776,9 +3742,8 @@ msgid "This RM-08 runs its stock firmware."
 msgstr "Este RM-08 roda o firmware original."
 
 #: src/lib/components/ConnectModal.svelte:54
-#, fuzzy
 msgid "Console let it go from the programming mode the connection put it in."
-msgstr "O Console o liberou do modo de programação em que a conexão o colocou."
+msgstr "O Console já o tirou do modo de programação em que a conexão o tinha posto."
 
 #: src/lib/components/ConnectModal.svelte:57
 #, fuzzy
@@ -4066,7 +4031,7 @@ msgstr "Tentar de novo"
 #: src/lib/pages/Firmware.svelte:138
 #, fuzzy
 msgid "Flavour"
-msgstr "Versão"
+msgstr "Variante"
 
 #: src/lib/components/FlavourGrid.svelte:24
 #, fuzzy
@@ -4132,9 +4097,8 @@ msgid "The file's order is kept, at free numbers (after the table's highest when
 msgstr "A ordem do arquivo é mantida, em números livres (após o maior da tabela quando couberem). Um Comment com nome de zona é ignorado: todo canal vai para a nova zona"
 
 #: src/lib/components/ImportDialog.svelte:36
-#, fuzzy
 msgid "({} named one)"
-msgstr "({} com nome)"
+msgstr "({} indicavam zona)"
 
 #: src/lib/components/ImportDialog.svelte:48
 #, fuzzy
@@ -4236,9 +4200,8 @@ msgid "Console is still {} through the top bar{}. Press Disconnect at the top fi
 msgstr "O Console ainda está {} pela barra superior{}. Clique em Desconectar no topo primeiro, depois em Conectar por cabo aqui."
 
 #: src/lib/components/InstallWizard.svelte:32 src/lib/pages/Restore.svelte:136
-#, fuzzy
 msgid "Keep the cable in and the radio on until this says done."
-msgstr "Mantenha o cabo conectado e o rádio ligado até aparecer pronto."
+msgstr "Mantenha o cabo conectado e o rádio ligado até aparecer “Pronto” aqui."
 
 #: src/lib/components/InstallWizard.svelte:55
 #, fuzzy
@@ -4573,9 +4536,8 @@ msgid "The install stopped."
 msgstr "A instalação parou."
 
 #: src/lib/components/InstallWizard.svelte:293
-#, fuzzy
 msgid "The radio is most likely waiting in its bootloader (a blank screen). That's safe: calibration and your backup are untouched."
-msgstr "O rádio provavelmente está esperando no bootloader (tela em branco). Isso é seguro: a calibração e seu backup estão intactos."
+msgstr "O rádio provavelmente está esperando no bootloader (tela apagada). Isso é seguro: a calibração e seu backup estão intactos."
 
 #: src/lib/components/InstallWizard.svelte:298
 #, fuzzy
@@ -4636,9 +4598,8 @@ msgid "Backup kept in Console until it closes: the radio's {} as read at {}. {}"
 msgstr "Backup guardado no Console até ele fechar: {} do rádio como lidos às {}. {}"
 
 #: src/lib/components/KeptBackup.svelte:5
-#, fuzzy
 msgid "Put the radio back"
-msgstr "Colocar de volta no rádio"
+msgstr "Deixar o rádio como estava"
 
 #: src/lib/components/KeptBackup.svelte:8
 #, fuzzy
@@ -4816,9 +4777,8 @@ msgid "Discard unwritten changes"
 msgstr "Descartar alterações não gravadas"
 
 #: src/lib/components/ListPage.svelte:66
-#, fuzzy
 msgid "Back as they were read"
-msgstr "De volta como foram lidos"
+msgstr "Tudo volta ao que foi lido"
 
 #: src/lib/components/ListPage.svelte:77 src/lib/pages/Channels.svelte:85
 #, fuzzy
@@ -4896,9 +4856,8 @@ msgstr "Gravar {} no rádio"
 
 #: src/lib/components/ListWriteDialog.svelte:8
 #: src/lib/components/SettingsWriteDialog.svelte:6
-#, fuzzy
 msgid "Reading the radio's {} for a backup first…"
-msgstr "Lendo antes {} do rádio para um backup…"
+msgstr "Primeiro, lendo {} do rádio para o backup…"
 
 #: src/lib/components/ListWriteDialog.svelte:11
 #, fuzzy
@@ -4957,14 +4916,12 @@ msgstr "{} MHz"
 
 #: src/lib/components/LivePanel.svelte:49
 #: src/lib/components/LivePanel.svelte:75 src/lib/pages/LiveView.svelte:77
-#, fuzzy
 msgid "Broadcast"
-msgstr "Radiodifusão"
+msgstr "Rádio FM"
 
 #: src/lib/components/LivePanel.svelte:50
-#, fuzzy
 msgid "Ch {}"
-msgstr "Can {}"
+msgstr "CH {}"
 
 #: src/lib/components/LivePanel.svelte:56
 #, fuzzy
@@ -5047,9 +5004,8 @@ msgstr "Subir"
 #: src/lib/components/LivePanel.svelte:40
 #: src/lib/components/PrintDialog.svelte:6
 #: src/lib/components/WriteDialog.svelte:70
-#, fuzzy
 msgid "Ch"
-msgstr "Can"
+msgstr "CH"
 
 #: src/lib/components/LivePanel.svelte:58
 #, fuzzy
@@ -5268,9 +5224,8 @@ msgid "Skipped frequencies of this preset"
 msgstr "Frequências puladas desta predefinição"
 
 #: src/lib/components/PresetsEditor.svelte:93
-#, fuzzy
 msgid "Remove from the skip list"
-msgstr "Remover da lista de pulos"
+msgstr "Remover das frequências puladas"
 
 #: src/lib/components/PresetsEditor.svelte:101
 #, fuzzy
@@ -5288,9 +5243,8 @@ msgid "Read the radio to see its range presets, or add one."
 msgstr "Leia o rádio para ver as predefinições de faixa, ou adicione uma."
 
 #: src/lib/components/PresetsEditor.svelte:17
-#, fuzzy
 msgid "No range presets yet: add one for a band scan of your own."
-msgstr "Ainda sem predefinições de faixa: adicione uma para uma varredura de banda sua."
+msgstr "Ainda sem predefinições de faixa: adicione uma para ter a sua própria varredura de banda."
 
 #: src/lib/components/PresetsEditor.svelte:22
 #, fuzzy
@@ -5395,16 +5349,14 @@ msgstr "Zonas"
 #: src/lib/components/PrintDialog.svelte:40
 #: src/lib/components/library/AirportsTab.svelte:18
 #: src/lib/components/library/FixedTab.svelte:63
-#, fuzzy
 msgid "All"
-msgstr "Todas"
+msgstr "Tudo"
 
 #: src/lib/components/PrintDialog.svelte:41
 #: src/lib/components/library/AirportsTab.svelte:20
 #: src/lib/components/library/FixedTab.svelte:65
-#, fuzzy
 msgid "None"
-msgstr "Nenhuma"
+msgstr "Nada"
 
 #: src/lib/components/PrintDialog.svelte:58
 #, fuzzy
@@ -5626,7 +5578,7 @@ msgstr "Varrendo"
 #: src/lib/components/ReadbackScreen.svelte:16
 #, fuzzy
 msgid "Watch"
-msgstr "Vigilância"
+msgstr "Watch"
 
 #: src/lib/components/ReadbackScreen.svelte:22
 #, fuzzy
@@ -5712,9 +5664,8 @@ msgid "Not sure"
 msgstr "Não sei"
 
 #: src/lib/components/Rm08BootChoice.svelte:17
-#, fuzzy
 msgid "Switch the radio off, then on again normally (no keys held), and connect it again. Console then sees whether it runs its stock firmware or Ferrite and offers the right step. A radio that only ever shows a blank screen after a failed update stays in its bootloader: choose Update Ferrite, or Back to stock with your backup."
-msgstr "Desligue o rádio e ligue de novo normalmente (sem segurar teclas), e conecte de novo. O Console então vê se ele roda o firmware original ou o Ferrite e oferece o passo certo. Um rádio que só mostra tela em branco após uma atualização falha fica no bootloader: escolha Atualizar o Ferrite, ou Voltar ao original com seu backup."
+msgstr "Desligue o rádio e ligue de novo normalmente (sem segurar teclas), e conecte de novo. O Console então vê se ele roda o firmware original ou o Ferrite e oferece o passo certo. Um rádio que fica sempre com a tela apagada depois de uma atualização que falhou está parado no bootloader: escolha Atualizar o Ferrite, ou Voltar ao original com seu backup."
 
 #: src/lib/components/Rm08Face.svelte:14
 #, fuzzy
@@ -5935,9 +5886,8 @@ msgid "Over"
 msgstr "Por"
 
 #: src/lib/components/Rm08Firmware.svelte:72
-#, fuzzy
 msgid "The RM-08 updates through Radtel's bootloader on its USB-C DATA port. The bootloader itself is never changed, so a radio left in it by a failed update can always be updated again from here."
-msgstr "O RM-08 é atualizado pelo bootloader da Radtel na porta USB-C DATA. O bootloader em si nunca é alterado, então um rádio deixado nele por uma atualização falha sempre pode ser atualizado de novo daqui."
+msgstr "O RM-08 é atualizado pelo bootloader da Radtel na porta USB-C DATA. O bootloader em si nunca é alterado, então um rádio deixado nele por uma atualização que falhou sempre pode ser atualizado de novo daqui."
 
 #: src/lib/components/Rm08Firmware.svelte:81
 #, fuzzy
@@ -5980,9 +5930,8 @@ msgid "Over the RM-08's USB-C DATA port: Console backs up the whole radio first 
 msgstr "Pela porta USB-C DATA do RM-08: o Console faz antes o backup do rádio inteiro (a flash SPI, e a flash da MCU com os ícones de menu do original) por uma imagem de leitor somente leitura, e nada é gravado até você salvar esse backup. Depois a imagem do Ferrite entra pelo bootloader da Radtel, e as partes SPI quando ele rodar."
 
 #: src/lib/components/Rm08Start.svelte:10
-#, fuzzy
 msgid "Each time the bootloader finishes, the radio switches itself off: Console beeps and says when to press and hold its power key (until the boot screen shows)."
-msgstr "Cada vez que o bootloader termina, o rádio se desliga sozinho: o Console apita e diz quando segurar a tecla de liga (até aparecer a tela de inicialização)."
+msgstr "Cada vez que o bootloader termina, o rádio se desliga sozinho: o Console apita e diz quando segurar a tecla de ligar (até aparecer a tela de inicialização)."
 
 #: src/lib/components/Rm08Start.svelte:20
 #, fuzzy
@@ -6142,9 +6091,8 @@ msgid "Your radio:"
 msgstr "Seu rádio:"
 
 #: src/lib/components/Rm08Wizard.svelte:17
-#, fuzzy
 msgid "Keep the USB cable in and the 13.8 V supply on until this says done."
-msgstr "Mantenha o cabo USB conectado e a fonte de 13,8 V ligada até aparecer pronto."
+msgstr "Mantenha o cabo USB conectado e a fonte de 13,8 V ligada até aparecer “Pronto” aqui."
 
 #: src/lib/components/Rm08Wizard.svelte:19
 #, fuzzy
@@ -6172,9 +6120,8 @@ msgid "Your backup is written back; Radtel's firmware is next."
 msgstr "Seu backup foi regravado; agora o firmware da Radtel."
 
 #: src/lib/components/Rm08Wizard.svelte:57
-#, fuzzy
 msgid "Radtel's firmware is in; only the power key is left."
-msgstr "O firmware da Radtel está instalado; só falta a tecla de liga."
+msgstr "O firmware da Radtel está instalado; só falta a tecla de ligar."
 
 #: src/lib/components/Rm08Wizard.svelte:58
 #, fuzzy
@@ -6207,9 +6154,8 @@ msgid "Find my radio"
 msgstr "Encontrar meu rádio"
 
 #: src/lib/components/Rm08Wizard.svelte:98
-#, fuzzy
 msgid "It shows stock's screen: finish"
-msgstr "Mostra a tela do original: concluir"
+msgstr "Apareceu a tela do original: concluir"
 
 #: src/lib/components/Rm08Wizard.svelte:102
 #, fuzzy
@@ -6267,9 +6213,8 @@ msgid "Don't rely on it"
 msgstr "Não conte com ele"
 
 #: src/lib/components/Rm08Wizard.svelte:124
-#, fuzzy
 msgid "for emergencies, or anything else that matters."
-msgstr "para emergências, nem nada que importe."
+msgstr "para emergências, nem para nada importante."
 
 #: src/lib/components/Rm08Wizard.svelte:128
 #, fuzzy
@@ -6287,9 +6232,8 @@ msgid "Console first backs up the whole radio (its SPI flash, and the MCU's flas
 msgstr "O Console faz antes o backup do rádio inteiro (a flash SPI, e a flash da MCU com os ícones de menu do original) com um leitor somente leitura. Nada é gravado até você salvar esse backup."
 
 #: src/lib/components/Rm08Wizard.svelte:133
-#, fuzzy
 msgid "Each time the bootloader finishes, the radio switches itself off: Console beeps and says when to press and hold its power key (until the boot screen shows). On stock, it asks you to hold EXIT and BAND while you switch the radio on."
-msgstr "Cada vez que o bootloader termina, o rádio se desliga sozinho: o Console apita e diz quando segurar a tecla de liga (até aparecer a tela de inicialização). No original, ele pede para você segurar EXIT e BAND enquanto liga o rádio."
+msgstr "Cada vez que o bootloader termina, o rádio se desliga sozinho: o Console apita e diz quando segurar a tecla de ligar (até aparecer a tela de inicialização). No original, ele pede para você segurar EXIT e BAND enquanto liga o rádio."
 
 #: src/lib/components/Rm08Wizard.svelte:141
 #, fuzzy
@@ -6478,9 +6422,8 @@ msgid "Type this radio's ID:"
 msgstr "Digite o ID deste rádio:"
 
 #: src/lib/components/Rm08Wizard.svelte:293
-#, fuzzy
 msgid "The radio is on a 13.8 V supply that won't be switched off until this says done."
-msgstr "O rádio está numa fonte de 13,8 V que não será desligada até aparecer pronto."
+msgstr "O rádio está numa fonte de 13,8 V que não será desligada até aparecer “Pronto” aqui."
 
 #: src/lib/components/Rm08Wizard.svelte:299
 #, fuzzy
@@ -6503,9 +6446,8 @@ msgid "Update to Ferrite {}"
 msgstr "Atualizar para o Ferrite {}"
 
 #: src/lib/components/Rm08Wizard.svelte:305
-#, fuzzy
 msgid "The radio switches itself off after the image: Console beeps and says when to press and hold the power key (until the boot screen shows). After the parts it restarts; press the power key only if it switched off."
-msgstr "O rádio se desliga sozinho após a imagem: o Console apita e diz quando segurar a tecla de liga (até aparecer a tela de inicialização). Após as partes ele reinicia; aperte a tecla de liga só se ele desligar."
+msgstr "O rádio se desliga sozinho após a imagem: o Console apita e diz quando segurar a tecla de ligar (até aparecer a tela de inicialização). Após as partes ele reinicia; aperte a tecla de ligar só se ele desligar."
 
 #: src/lib/components/Rm08Wizard.svelte:312
 #, fuzzy
@@ -6573,9 +6515,8 @@ msgid "Not the default"
 msgstr "Não é o padrão"
 
 #: src/lib/components/SettingsWriteDialog.svelte:12
-#, fuzzy
 msgid "Changed on the radio since the read. The loaded file is written whole: it replaces what it sets differently."
-msgstr "Alterado no rádio desde a leitura. O arquivo carregado é gravado inteiro: substitui o que ele define diferente."
+msgstr "Alterado no rádio desde a leitura. O arquivo carregado é gravado inteiro e substitui o que estiver diferente."
 
 #: src/lib/components/SettingsWriteDialog.svelte:12
 #, fuzzy
@@ -6795,9 +6736,8 @@ msgid "Check again"
 msgstr "Verificar de novo"
 
 #: src/lib/components/UpdateWizard.svelte:93
-#, fuzzy
 msgid "Keep the cable in until this says done."
-msgstr "Mantenha o cabo conectado até aparecer pronto."
+msgstr "Mantenha o cabo conectado até aparecer “Pronto” aqui."
 
 #: src/lib/components/UpdateWizard.svelte:101
 #, fuzzy
@@ -6810,9 +6750,8 @@ msgid "Hide"
 msgstr "Ocultar"
 
 #: src/lib/components/UpdateWizard.svelte:106
-#, fuzzy
 msgid "The radio is waiting in its bootloader (a blank screen). It's safe: send the image again."
-msgstr "O rádio está esperando no bootloader (tela em branco). É seguro: envie a imagem de novo."
+msgstr "O rádio está esperando no bootloader (tela apagada). É seguro: envie a imagem de novo."
 
 #: src/lib/components/UpdateWizard.svelte:108
 #, fuzzy
@@ -6870,9 +6809,8 @@ msgid "Write to the radio"
 msgstr "Gravar no rádio"
 
 #: src/lib/components/WriteDialog.svelte:10
-#, fuzzy
 msgid "Reading the radio for a backup first…"
-msgstr "Lendo antes o rádio para um backup…"
+msgstr "Primeiro, lendo o rádio para o backup…"
 
 #: src/lib/components/WriteDialog.svelte:20
 #, fuzzy
@@ -6925,9 +6863,8 @@ msgid "Moved ({})"
 msgstr "Movidos ({})"
 
 #: src/lib/components/WriteDialog.svelte:87
-#, fuzzy
 msgid "Ch {} → {}"
-msgstr "Can {} → {}"
+msgstr "CH {} → {}"
 
 #: src/lib/components/WriteDialog.svelte:107
 #, fuzzy
@@ -7047,9 +6984,8 @@ msgid "Priority channel 2"
 msgstr "Canal prioritário 2"
 
 #: src/lib/components/ZonesEditor.svelte:133
-#, fuzzy
 msgid "In the scan-all set"
-msgstr "No conjunto de varrer tudo"
+msgstr "Entra na varredura de todas as zonas"
 
 #: src/lib/components/ZonesEditor.svelte:138
 #: src/lib/components/ZonesEditor.svelte:139
@@ -7104,9 +7040,8 @@ msgid "Out of this zone (to no zone)"
 msgstr "Fora desta zona (sem zona)"
 
 #: src/lib/components/ZonesEditor.svelte:211
-#, fuzzy
 msgid "Every channel shown into this zone (moved from theirs)"
-msgstr "Todos os canais mostrados para esta zona (movidos das deles)"
+msgstr "Passar para esta zona todos os canais mostrados (eles saem das zonas em que estão)"
 
 #: src/lib/components/ZonesEditor.svelte:218
 #, fuzzy
@@ -7207,12 +7142,12 @@ msgstr "{} repetidora (offset e tons)"
 #: src/lib/components/library/AddBar.svelte:2
 #, fuzzy
 msgid "Licensed sites are other licensees' channels: listen only"
-msgstr "Sites licenciados são canais de outros licenciados: só escuta"
+msgstr "Estações licenciadas são canais de outros licenciados: só escuta"
 
 #: src/lib/components/library/AddBar.svelte:5
 #, fuzzy
 msgid "For sites whose mode the licence doesn't say; the others take theirs (NFM or FM)"
-msgstr "Para sites cujo modo a licença não informa; os outros usam o seu (NFM ou FM)"
+msgstr "Para estações cujo modo a licença não informa; as outras usam o seu (NFM ou FM)"
 
 #: src/lib/components/library/AddBar.svelte:13
 #, fuzzy
@@ -7268,9 +7203,8 @@ msgid "Airports aren't available right now."
 msgstr "Aeroportos não disponíveis agora."
 
 #: src/lib/components/library/AirportsTab.svelte:7
-#, fuzzy
 msgid "{}. Places you looked at before, and airports saved for offline, still work."
-msgstr "{}. Lugares que você já viu, e aeroportos salvos para offline, ainda funcionam."
+msgstr "{}. Lugares que você já viu, e aeroportos salvos para uso offline, ainda funcionam."
 
 #: src/lib/components/library/AirportsTab.svelte:10
 #, fuzzy
@@ -7348,14 +7282,12 @@ msgid "Saving {}… {}% of {}"
 msgstr "Salvando {}… {}% de {}"
 
 #: src/lib/components/library/DataFooter.svelte:17
-#, fuzzy
 msgid "Saved for offline"
-msgstr "Salvo para offline"
+msgstr "Salvo para uso offline"
 
 #: src/lib/components/library/DataFooter.svelte:21
-#, fuzzy
 msgid "Save {} for offline ({})"
-msgstr "Salvar {} para offline ({})"
+msgstr "Salvar {} para uso offline ({})"
 
 #: src/lib/components/library/FixedTab.svelte:2
 #, fuzzy
@@ -7503,12 +7435,12 @@ msgstr "Arraste para mudar o raio"
 #: src/lib/components/library/NearMap.svelte:261
 #, fuzzy
 msgid "{} sites"
-msgstr "{} sites"
+msgstr "{} locais"
 
 #: src/lib/components/library/NearMap.svelte:270
 #, fuzzy
 msgid "{} sites: {}"
-msgstr "{} sites: {}"
+msgstr "{} locais: {}"
 
 #: src/lib/components/library/NearMap.svelte:7
 #, fuzzy
@@ -7523,12 +7455,12 @@ msgstr "Buscar: nome, categoria, aeroporto, indicativo ou MHz"
 #: src/lib/components/library/NearMap.svelte:8
 #, fuzzy
 msgid "Search sites near the place"
-msgstr "Buscar sites perto do lugar"
+msgstr "Buscar locais perto do lugar"
 
 #: src/lib/components/library/NearMap.svelte:31
 #, fuzzy
 msgid "Map of sites near the place"
-msgstr "Mapa de sites perto do lugar"
+msgstr "Mapa dos locais perto do lugar"
 
 #: src/lib/components/library/NearMap.svelte:37
 #, fuzzy
@@ -7598,13 +7530,13 @@ msgstr "{} {} no mapa num raio de {} km{}."
 #: src/lib/components/library/NearMap.svelte:9
 #, fuzzy
 msgid "Only the nearest licensed sites show: make the circle smaller to see them all."
-msgstr "Só os sites licenciados mais próximos aparecem: diminua o círculo para ver todos."
+msgstr "Só as estações licenciadas mais próximas aparecem: diminua o círculo para ver todas."
 
 #: src/lib/components/library/NearMap.svelte:16
 #: src/lib/components/library/SitesTab.svelte:7
 #, fuzzy
 msgid "Business and public sites aren't available right now."
-msgstr "Sites de empresas e serviços públicos não disponíveis agora."
+msgstr "Estações de empresas e serviços públicos não disponíveis agora."
 
 #: src/lib/components/library/NearMap.svelte:23
 #: src/lib/components/library/RepeatersTab.svelte:6
@@ -7680,19 +7612,17 @@ msgid "One zone: \"Repeaters\""
 msgstr "Uma zona: \"Repetidoras\""
 
 #: src/lib/components/library/NearbyTab.svelte:3
-#, fuzzy
 msgid "View"
-msgstr "Ver"
+msgstr "Modo de exibição"
 
 #: src/lib/components/library/NearbyTab.svelte:6
-#, fuzzy
 msgid "Licensed sources"
-msgstr "Fontes licenciadas"
+msgstr "Fontes das licenças"
 
 #: src/lib/components/library/NearbyTab.svelte:9
 #, fuzzy
 msgid "Show or hide {}'s licensed sites"
-msgstr "Mostrar ou ocultar os sites licenciados de {}"
+msgstr "Mostrar ou ocultar as estações licenciadas de {}"
 
 #: src/lib/components/library/NearbyTab.svelte:5
 #, fuzzy
@@ -7770,9 +7700,8 @@ msgid "Loading the repeaters' index…"
 msgstr "Carregando o índice de repetidoras…"
 
 #: src/lib/components/library/RepeatersTab.svelte:7
-#, fuzzy
 msgid "{}. Places you looked at before, and repeaters saved for offline, still work."
-msgstr "{}. Lugares que você já viu, e repetidoras salvas para offline, ainda funcionam."
+msgstr "{}. Lugares que você já viu, e repetidoras salvas para uso offline, ainda funcionam."
 
 #: src/lib/components/library/RepeatersTab.svelte:12
 #, fuzzy
@@ -7792,7 +7721,7 @@ msgstr "Nenhuma repetidora num raio de {} km{}."
 #: src/lib/components/library/SitesTab.svelte:53
 #, fuzzy
 msgid "{} sites ·"
-msgstr "{} sites ·"
+msgstr "{} estações ·"
 
 #: src/lib/components/library/SitesTab.svelte:13
 #, fuzzy
@@ -7802,42 +7731,40 @@ msgstr "Buscar: nome, categoria ou MHz"
 #: src/lib/components/library/SitesTab.svelte:15
 #, fuzzy
 msgid "Filter licensed sites"
-msgstr "Filtrar sites licenciados"
+msgstr "Filtrar estações licenciadas"
 
 #: src/lib/components/library/SitesTab.svelte:26
 #, fuzzy
 msgid "Licensed sites near the place"
-msgstr "Sites licenciados perto do lugar"
+msgstr "Estações licenciadas perto do lugar"
 
 #: src/lib/components/library/SitesTab.svelte:3
 #, fuzzy
 msgid "Licensed VHF and UHF sites in Canada and the US. Give a place to list the ones near it. (The data isn't reachable right now: {}.)"
-msgstr "Sites licenciados de VHF e UHF no Canadá e nos EUA. Informe um lugar para listar os próximos. (Os dados não estão acessíveis agora: {}.)"
+msgstr "Estações licenciadas de VHF e UHF no Canadá e nos EUA. Informe um lugar para listar as próximas. (Os dados não estão acessíveis agora: {}.)"
 
 #: src/lib/components/library/SitesTab.svelte:3
 #, fuzzy
 msgid "Loading the licensed sites' index…"
-msgstr "Carregando o índice de sites licenciados…"
+msgstr "Carregando o índice de estações licenciadas…"
 
 #: src/lib/components/library/SitesTab.svelte:7
-#, fuzzy
 msgid "{}. Places you looked at before, and sources saved for offline, still work."
-msgstr "{}. Lugares que você já viu, e fontes salvas para offline, ainda funcionam."
+msgstr "{}. Lugares que você já viu, e fontes salvas para uso offline, ainda funcionam."
 
 #: src/lib/components/library/SitesTab.svelte:11
 #, fuzzy
 msgid "Loading licensed sites near the place…"
-msgstr "Carregando sites licenciados perto do lugar…"
+msgstr "Carregando estações licenciadas perto do lugar…"
 
 #: src/lib/components/library/SitesTab.svelte:16
 #, fuzzy
 msgid "{} near{} · {} picked"
-msgstr "{} perto{} · {} escolhidos"
+msgstr "{} perto{} · {} escolhidas"
 
 #: src/lib/components/library/SitesTab.svelte:22
-#, fuzzy
 msgid "All shown"
-msgstr "Todos mostrados"
+msgstr "Marcar todas"
 
 #: src/lib/components/library/SitesTab.svelte:40
 #, fuzzy
@@ -7860,9 +7787,8 @@ msgid "Existing zone"
 msgstr "Zona existente"
 
 #: src/lib/components/library/ZoneTarget.svelte:23
-#, fuzzy
 msgid "A zone holds {} channels (CHAN-35): past that, the rest go on in a new zone named 2, 3 and so on; unticked, they're skipped"
-msgstr "Uma zona tem {} canais (CHAN-35): além disso, o resto continua numa nova zona chamada 2, 3 e assim por diante; desmarcado, eles são pulados"
+msgstr "Uma zona tem {} canais (CHAN-35): o que passar disso continua numa zona nova, com 2, 3 e assim por diante no nome; se desmarcado, o excedente é pulado"
 
 #: src/lib/components/library/ZoneTarget.svelte:2
 #, fuzzy
@@ -7880,9 +7806,8 @@ msgid "Existing"
 msgstr "Existente"
 
 #: src/lib/components/library/ZoneTarget.svelte:28
-#, fuzzy
 msgid "Past {}, go on in a new zone"
-msgstr "Além de {}, continuar numa nova zona"
+msgstr "Passando de {}, continuar numa nova zona"
 
 #: src/lib/pages/About.svelte:10
 #, fuzzy
@@ -7905,9 +7830,8 @@ msgid "Buy me a coffee"
 msgstr "Me pague um café"
 
 #: src/lib/pages/About.svelte:3
-#, fuzzy
 msgid "Ferrite Console is the companion app for Ferrite, firmware for the Radtel RT-950 Pro and radios built on the same hardware: the radio's screen and keys on the computer, its channels, zones and settings read and written, APRS messages and stations heard, and firmware installed and updated."
-msgstr "O Ferrite Console é o app companheiro do Ferrite, firmware para o Radtel RT-950 Pro e rádios com o mesmo hardware: a tela e as teclas do rádio no computador, canais, zonas e ajustes lidos e gravados, mensagens APRS e estações ouvidas, e firmware instalado e atualizado."
+msgstr "O Ferrite Console é o aplicativo do Ferrite, firmware para o Radtel RT-950 Pro e rádios com o mesmo hardware: a tela e as teclas do rádio no computador, canais, zonas e ajustes lidos e gravados, mensagens APRS e estações ouvidas, e firmware instalado e atualizado."
 
 #: src/lib/pages/About.svelte:10
 #, fuzzy
@@ -7930,9 +7854,8 @@ msgid "Radtel RT-950 Pro"
 msgstr "Radtel RT-950 Pro"
 
 #: src/lib/pages/About.svelte:24
-#, fuzzy
 msgid "Donations aren't expected: Console and Ferrite stay free either way. Help and questions: the"
-msgstr "Doações não são esperadas: o Console e o Ferrite continuam livres de qualquer forma. Ajuda e dúvidas: o"
+msgstr "Doações não são esperadas: o Console e o Ferrite continuam gratuitos de qualquer forma. Ajuda e dúvidas: o"
 
 #: src/lib/pages/About.svelte:32
 #, fuzzy
@@ -7970,9 +7893,8 @@ msgid "Never"
 msgstr "Nunca"
 
 #: src/lib/pages/About.svelte:40
-#, fuzzy
 msgid "Keys the radio itself (APRS messages you send are queued for the radio to send), writes calibration, or touches the Bluetooth module's own settings"
-msgstr "Transmite pelo próprio rádio (as mensagens APRS que você envia ficam na fila para o rádio enviar), grava a calibração ou mexe nos ajustes do próprio módulo Bluetooth"
+msgstr "Coloca o rádio em transmissão por conta própria (as mensagens APRS que você envia ficam na fila para o rádio enviar), grava a calibração ou mexe nos ajustes do módulo Bluetooth"
 
 #: src/lib/pages/About.svelte:41
 #, fuzzy
@@ -8133,9 +8055,8 @@ msgid "No contacts{}."
 msgstr "Sem contatos{}."
 
 #: src/lib/pages/AprsContacts.svelte:77
-#, fuzzy
 msgid "Compose on the radio lists these first on an empty recipient, then recent conversations, stations heard and the APRS services."
-msgstr "Escrever no rádio lista estes primeiro com o destinatário vazio, depois as conversas recentes, as estações ouvidas e os serviços APRS."
+msgstr "No rádio, Escrever lista estes primeiro quando o destinatário está vazio, depois as conversas recentes, as estações ouvidas e os serviços APRS."
 
 #: src/lib/pages/AprsHeard.svelte:5
 #, fuzzy
@@ -8190,7 +8111,7 @@ msgstr "Vezes"
 #: src/lib/pages/AprsHeard.svelte:32
 #, fuzzy
 msgid "Path"
-msgstr "Rota"
+msgstr "Path"
 
 #: src/lib/pages/AprsHeard.svelte:32
 #, fuzzy
@@ -8205,12 +8126,12 @@ msgstr "Gráficos"
 #: src/lib/pages/AprsMap.svelte:63 src/lib/pages/AprsWaypoints.svelte:48
 #, fuzzy
 msgid "Waypoint {}"
-msgstr "Ponto {}"
+msgstr "Waypoint {}"
 
 #: src/lib/pages/AprsMap.svelte:66
 #, fuzzy
 msgid "Added {}: rename it in Waypoints, then Write."
-msgstr "{} adicionado: renomeie em Pontos, depois Gravar."
+msgstr "{} adicionado: renomeie em Waypoints, depois Gravar."
 
 #: src/lib/pages/AprsMap.svelte:149
 #, fuzzy
@@ -8230,17 +8151,17 @@ msgstr "Do Registro de eventos"
 #: src/lib/pages/AprsMap.svelte:194
 #, fuzzy
 msgid "Moved {}: Write in Waypoints to put it on the radio."
-msgstr "{} movido: Gravar em Pontos para colocá-lo no rádio."
+msgstr "{} movido: Gravar em Waypoints para colocá-lo no rádio."
 
 #: src/lib/pages/AprsMap.svelte:9
 #, fuzzy
 msgid "The radio's waypoints (APRS › Waypoints), as diamonds"
-msgstr "Os pontos do rádio (APRS › Pontos), como losangos"
+msgstr "Os waypoints do rádio (APRS › Waypoints), como losangos"
 
 #: src/lib/pages/AprsMap.svelte:11
 #, fuzzy
 msgid "Show waypoints"
-msgstr "Mostrar pontos"
+msgstr "Mostrar waypoints"
 
 #: src/lib/pages/AprsMap.svelte:25
 #, fuzzy
@@ -8265,17 +8186,15 @@ msgstr "Conecte-se para pôr no mapa as estações que o rádio ouviu."
 #: src/lib/pages/AprsMap.svelte:12
 #, fuzzy
 msgid "Waypoints ({})"
-msgstr "Pontos ({})"
+msgstr "Waypoints ({})"
 
 #: src/lib/pages/AprsMessages.svelte:87
-#, fuzzy
 msgid "Stopped: it stays, cancelled."
-msgstr "Parado: fica, cancelado."
+msgstr "Cancelada: a mensagem continua na lista."
 
 #: src/lib/pages/AprsMessages.svelte:99
-#, fuzzy
 msgid "Deleted from the radio."
-msgstr "Apagado do rádio."
+msgstr "Apagada do rádio."
 
 #: src/lib/pages/AprsMessages.svelte:15
 #, fuzzy
@@ -8283,9 +8202,8 @@ msgid "Conversations"
 msgstr "Conversas"
 
 #: src/lib/pages/AprsMessages.svelte:51
-#, fuzzy
 msgid "No more tries; it stays, cancelled"
-msgstr "Sem mais tentativas; fica, cancelado"
+msgstr "Sem mais tentativas: a mensagem continua na lista, como cancelada"
 
 #: src/lib/pages/AprsMessages.svelte:58
 #, fuzzy
@@ -8356,7 +8274,7 @@ msgstr "Enviar"
 #: src/lib/pages/AprsMessages.svelte:109
 #, fuzzy
 msgid "The radio sends it by its own rules (path, power, retries); Dry TX holds the PA if it's on."
-msgstr "O rádio a envia com suas próprias regras (rota, potência, tentativas); o Dry TX segura o PA se estiver ligado."
+msgstr "O rádio a envia com suas próprias regras (path, potência, tentativas); o Dry TX segura o PA se estiver ligado."
 
 #: src/lib/pages/AprsQuick.svelte:5
 #, fuzzy
@@ -8369,9 +8287,8 @@ msgid "Quick message text"
 msgstr "Texto da mensagem rápida"
 
 #: src/lib/pages/AprsQuick.svelte:21
-#, fuzzy
 msgid "{}/{} characters. Sent as typed in an APRS message: printable characters, none of | ~ {} (APRS keeps them for itself)."
-msgstr "{}/{} caracteres. Enviado como digitado numa mensagem APRS: caracteres imprimíveis, nenhum de | ~ {} (o APRS os reserva)."
+msgstr "{}/{} caracteres. Enviado como digitado numa mensagem APRS: caracteres imprimíveis, exceto | ~ {} (reservados pelo APRS)."
 
 #: src/lib/pages/AprsQuick.svelte:28
 #, fuzzy
@@ -8469,37 +8386,37 @@ msgstr "Em Ajustes do rádio (o registro de ajustes): {}."
 #: src/lib/pages/AprsWaypoints.svelte:66
 #, fuzzy
 msgid "No waypoints in {}."
-msgstr "Sem pontos em {}."
+msgstr "Sem waypoints em {}."
 
 #: src/lib/pages/AprsWaypoints.svelte:73
 #, fuzzy
 msgid "{} waypoints"
-msgstr "{} pontos"
+msgstr "{} waypoints"
 
 #: src/lib/pages/AprsWaypoints.svelte:78
 #, fuzzy
 msgid "Deleted waypoint \"{}\"."
-msgstr "Ponto \"{}\" apagado."
+msgstr "Waypoint \"{}\" apagado."
 
 #: src/lib/pages/AprsWaypoints.svelte:85
 #, fuzzy
 msgid "A waypoint needs a position: degrees (45.4215, -75.6972) or a grid square (FN25dk)."
-msgstr "Um ponto precisa de posição: graus (45.4215, -75.6972) ou um grid locator (FN25dk)."
+msgstr "Um waypoint precisa de posição: graus (45.4215, -75.6972) ou um grid locator (FN25dk)."
 
 #: src/lib/pages/AprsWaypoints.svelte:3
 #, fuzzy
 msgid "Find a waypoint"
-msgstr "Buscar um ponto"
+msgstr "Buscar um waypoint"
 
 #: src/lib/pages/AprsWaypoints.svelte:5
 #, fuzzy
 msgid "Add the waypoints in a GPX file (from a map app or a GPS)"
-msgstr "Adicionar os pontos de um arquivo GPX (de um app de mapas ou um GPS)"
+msgstr "Adicionar os waypoints de um arquivo GPX (de um app de mapas ou um GPS)"
 
 #: src/lib/pages/AprsWaypoints.svelte:7
 #, fuzzy
 msgid "Save these waypoints as a GPX file, for a map app or a GPS"
-msgstr "Salvar estes pontos como arquivo GPX, para um app de mapas ou um GPS"
+msgstr "Salvar estes waypoints como arquivo GPX, para um app de mapas ou um GPS"
 
 #: src/lib/pages/AprsWaypoints.svelte:9
 #, fuzzy
@@ -8509,22 +8426,22 @@ msgstr "Arquivo GPX"
 #: src/lib/pages/AprsWaypoints.svelte:32
 #, fuzzy
 msgid "This waypoint on the APRS map"
-msgstr "Este ponto no mapa APRS"
+msgstr "Este waypoint no mapa APRS"
 
 #: src/lib/pages/AprsWaypoints.svelte:34
 #, fuzzy
 msgid "Delete this waypoint (undoable)"
-msgstr "Apagar este ponto (dá para desfazer)"
+msgstr "Apagar este waypoint (dá para desfazer)"
 
 #: src/lib/pages/AprsWaypoints.svelte:45
 #, fuzzy
 msgid "Waypoint name"
-msgstr "Nome do ponto"
+msgstr "Nome do waypoint"
 
 #: src/lib/pages/AprsWaypoints.svelte:49
 #, fuzzy
 msgid "Waypoint position"
-msgstr "Posição do ponto"
+msgstr "Posição do waypoint"
 
 #: src/lib/pages/AprsWaypoints.svelte:5
 #, fuzzy
@@ -8549,7 +8466,7 @@ msgstr "Nome: 1 a 16 letras, dígitos e símbolos. Posição: graus, norte e les
 #: src/lib/pages/AprsWaypoints.svelte:67
 #, fuzzy
 msgid "On the radio: GPS › Waypoints lists them, newest first, with the distance and bearing to each."
-msgstr "No rádio: GPS › Pontos os lista, do mais novo ao mais antigo, com a distância e o rumo de cada um."
+msgstr "No rádio: GPS › Waypoints lista todos, do mais novo ao mais antigo, com a distância e o rumo de cada um."
 
 #: src/lib/pages/BootPicture.svelte:49 src/lib/pages/Pictures.svelte:46
 #, fuzzy
@@ -8613,9 +8530,8 @@ msgid "(MENU 0 7 3 3) to Picture; Picture time below it is how long it stays."
 msgstr "(MENU 0 7 3 3) em Imagem; Tempo da imagem, logo abaixo, é quanto tempo ela fica."
 
 #: src/lib/pages/BootPicture.svelte:49 src/lib/pages/Pictures.svelte:41
-#, fuzzy
 msgid "not written"
-msgstr "não gravado"
+msgstr "não gravada"
 
 #: src/lib/pages/BootPicture.svelte:49
 #, fuzzy
@@ -8761,7 +8677,7 @@ msgstr "MENU 0 1 4: suas próprias varreduras de banda"
 #: src/lib/pages/Channels.svelte:170
 #, fuzzy
 msgid "Fixed sets, and licensed sites (Canada, US), airports and repeaters near a place"
-msgstr "Conjuntos fixos, e sites licenciados (Canadá, EUA), aeroportos e repetidoras perto de um lugar"
+msgstr "Conjuntos fixos, e estações licenciadas (Canadá, EUA), aeroportos e repetidoras perto de um lugar"
 
 #: src/lib/pages/Channels.svelte:173
 #, fuzzy
@@ -8784,9 +8700,8 @@ msgid "Set zone"
 msgstr "Definir zona"
 
 #: src/lib/pages/Channels.svelte:221
-#, fuzzy
 msgid "Set scan skip"
-msgstr "Definir pular na varredura"
+msgstr "Pular ou não na varredura"
 
 #: src/lib/pages/Channels.svelte:231
 #, fuzzy
@@ -8864,9 +8779,8 @@ msgid "A fresh read of the radio's channels to a .ferrite; the table is left alo
 msgstr "Uma leitura nova dos canais do rádio para um .ferrite; a tabela fica como está"
 
 #: src/lib/pages/Channels.svelte:80
-#, fuzzy
 msgid "The table back as it was read"
-msgstr "A tabela de volta como foi lida"
+msgstr "A tabela volta ao que foi lido"
 
 #: src/lib/pages/Channels.svelte:88
 #, fuzzy
@@ -9111,12 +9025,12 @@ msgstr "· continua {}"
 #: src/lib/pages/Firmware.svelte:50
 #, fuzzy
 msgid "This copy of Console has no {} release, so there is nothing to update it with. To put another flavour on the radio, use Change flavour; or choose a file under Advanced."
-msgstr "Esta cópia do Console não tem versão {}, então não há com o que atualizar. Para pôr outra versão no rádio, use Mudar versão; ou escolha um arquivo em Avançado."
+msgstr "Esta cópia do Console não tem versão {}, então não há com o que atualizar. Para pôr outra variante no rádio, use Mudar variante; ou escolha um arquivo em Avançado."
 
 #: src/lib/pages/Firmware.svelte:52 src/lib/pages/Firmware.svelte:63
 #, fuzzy
 msgid "Change flavour"
-msgstr "Mudar versão"
+msgstr "Mudar variante"
 
 #: src/lib/pages/Firmware.svelte:53
 #, fuzzy
@@ -9174,9 +9088,8 @@ msgid "Reload"
 msgstr "Recarregar"
 
 #: src/lib/pages/Firmware.svelte:110
-#, fuzzy
 msgid "Up to date."
-msgstr "Atualizado."
+msgstr "Já está na versão mais recente."
 
 #: src/lib/pages/Firmware.svelte:112
 #, fuzzy
@@ -9254,9 +9167,8 @@ msgid "Console won't flash this file."
 msgstr "O Console não vai gravar este arquivo."
 
 #: src/lib/pages/Firmware.svelte:148
-#, fuzzy
 msgid "After a failed update the radio stays in its bootloader (blank screen). Console can send the image again without connecting first."
-msgstr "Após uma atualização falha o rádio fica no bootloader (tela em branco). O Console pode enviar a imagem de novo sem conectar antes."
+msgstr "Depois de uma atualização que falhou, o rádio fica no bootloader (tela apagada). O Console pode enviar a imagem de novo sem conectar antes."
 
 #: src/lib/pages/Firmware.svelte:153
 #, fuzzy
@@ -9291,7 +9203,7 @@ msgstr "Leva um rádio ainda no firmware original para o Ferrite pelo cabo de pr
 #: src/lib/pages/Install.svelte:32
 #, fuzzy
 msgid "Choose a flavour"
-msgstr "Escolha uma versão"
+msgstr "Escolha uma variante"
 
 #: src/lib/pages/Install.svelte:33
 #, fuzzy
@@ -9384,9 +9296,8 @@ msgid "Stop listening"
 msgstr "Parar de ouvir"
 
 #: src/lib/pages/LiveView.svelte:227
-#, fuzzy
 msgid "Hear what the radio receives, on this computer (12 kHz: a slot while its squelch is open, else the broadcast or HF)"
-msgstr "Ouça o que o rádio recebe, neste computador (12 kHz: um slot enquanto o squelch está aberto, senão a radiodifusão ou HF)"
+msgstr "Ouça o que o rádio recebe, neste computador (12 kHz: um slot enquanto o squelch está aberto, senão a rádio FM ou HF)"
 
 #: src/lib/pages/LiveView.svelte:5
 #, fuzzy
@@ -9404,9 +9315,8 @@ msgid "Mute this computer (the radio keeps sending)"
 msgstr "Silenciar este computador (o rádio continua enviando)"
 
 #: src/lib/pages/LiveView.svelte:14
-#, fuzzy
 msgid "Listen health: {}"
-msgstr "Saúde da escuta: {}"
+msgstr "Qualidade da escuta: {}"
 
 #: src/lib/pages/LiveView.svelte:19
 #, fuzzy
@@ -9519,9 +9429,8 @@ msgid "■ Stop"
 msgstr "■ Parar"
 
 #: src/lib/pages/LiveView.svelte:31
-#, fuzzy
 msgid "Record"
-msgstr "Gravar"
+msgstr "Gravar áudio"
 
 #: src/lib/pages/LiveView.svelte:45
 #, fuzzy
@@ -9619,19 +9528,16 @@ msgid "All 16 pager names are taken: clear one on Pager names first."
 msgstr "Os 16 nomes de pager estão ocupados: limpe um em Nomes de pager primeiro."
 
 #: src/lib/pages/Pager.svelte:3 src/lib/pages/Pager.svelte:53
-#, fuzzy
 msgid "Pages"
-msgstr "Páginas"
+msgstr "Mensagens"
 
 #: src/lib/pages/Pager.svelte:5
-#, fuzzy
 msgid "The pages shown, as a CSV file"
-msgstr "As páginas mostradas, como arquivo CSV"
+msgstr "As mensagens mostradas, como arquivo CSV"
 
 #: src/lib/pages/Pager.svelte:7
-#, fuzzy
 msgid "Find a page"
-msgstr "Buscar uma página"
+msgstr "Buscar uma mensagem"
 
 #: src/lib/pages/Pager.svelte:28
 #, fuzzy
@@ -9639,14 +9545,12 @@ msgid "Capcodes"
 msgstr "Capcodes"
 
 #: src/lib/pages/Pager.svelte:56
-#, fuzzy
 msgid "The page's function bits, 0 to 3 (the text is read by what it holds: DEC-4.1)"
-msgstr "Os bits de função da página, 0 a 3 (o texto é lido pelo que contém: DEC-4.1)"
+msgstr "Os bits de função da mensagem, 0 a 3 (o texto é lido pelo que contém: DEC-4.1)"
 
 #: src/lib/pages/Pager.svelte:70
-#, fuzzy
 msgid "Only this capcode's pages"
-msgstr "Só as páginas deste capcode"
+msgstr "Só as mensagens deste capcode"
 
 #: src/lib/pages/Pager.svelte:85 src/lib/pages/Pager.svelte:88
 #: src/lib/pages/Pager.svelte:90
@@ -9665,9 +9569,8 @@ msgid "Pager settings ↓"
 msgstr "Ajustes do pager ↓"
 
 #: src/lib/pages/Pager.svelte:20
-#, fuzzy
 msgid "Connect to read the pages the radio has heard."
-msgstr "Conecte-se para ler as páginas que o rádio ouviu."
+msgstr "Conecte-se para ler as mensagens que o rádio ouviu."
 
 #: src/lib/pages/Pager.svelte:33
 #, fuzzy
@@ -9675,9 +9578,8 @@ msgid "All capcodes"
 msgstr "Todos os capcodes"
 
 #: src/lib/pages/Pager.svelte:45
-#, fuzzy
 msgid "Capcode {} is named “{}” on the radio's pages."
-msgstr "O capcode {} se chama “{}” nas páginas do rádio."
+msgstr "O capcode {} aparece como “{}” nas mensagens do rádio."
 
 #: src/lib/pages/Pager.svelte:45
 #, fuzzy
@@ -9741,14 +9643,12 @@ msgid "Pager name"
 msgstr "Nome de pager"
 
 #: src/lib/pages/PagerNames.svelte:41
-#, fuzzy
 msgid "Capcode: 1 to 2097151, each named once. Name: 1 to 12 characters. The radio shows the name in place of the capcode on its pages."
-msgstr "Capcode: 1 a 2097151, cada um nomeado uma vez. Nome: 1 a 12 caracteres. O rádio mostra o nome no lugar do capcode nas páginas."
+msgstr "Capcode: 1 a 2097151, cada um nomeado uma vez. Nome: 1 a 12 caracteres. O rádio mostra o nome no lugar do capcode nas mensagens."
 
 #: src/lib/pages/PagerNames.svelte:44
-#, fuzzy
 msgid "On the radio: MENU 0 4 2 6 Named only keeps only these capcodes' pages. The names are set here; the radio has no editor for them yet."
-msgstr "No rádio: MENU 0 4 2 6 Só nomeados mantém só as páginas destes capcodes. Os nomes são definidos aqui; o rádio ainda não tem editor para eles."
+msgstr "No rádio: MENU 0 4 2 6, Só nomeados, guarda só as mensagens destes capcodes. Os nomes são definidos aqui; o rádio ainda não tem editor para eles."
 
 #: src/lib/pages/Pictures.svelte:3 src/lib/pages/Satellites.svelte:109
 #, fuzzy
@@ -9786,9 +9686,8 @@ msgid "Connect a radio to see its pictures."
 msgstr "Conecte um rádio para ver as imagens."
 
 #: src/lib/pages/Pictures.svelte:9
-#, fuzzy
 msgid "Read from radio shows the pictures on it."
-msgstr "Ler do rádio mostra as imagens nele."
+msgstr "Clique em Ler do rádio para ver as imagens que estão nele."
 
 #: src/lib/pages/Pictures.svelte:14
 #, fuzzy
@@ -9796,9 +9695,8 @@ msgid "To send"
 msgstr "Para enviar"
 
 #: src/lib/pages/Pictures.svelte:15
-#, fuzzy
 msgid "Two pictures the radio can send (MENU 0 3 7, ◀▶ to the one to send), besides its test card. Pick a picture for either. A picture is cropped to fill 320 x 256."
-msgstr "Duas imagens que o rádio pode enviar (MENU 0 3 7, ◀▶ até a que vai enviar), além do cartão de teste. Escolha uma imagem para qualquer uma. A imagem é recortada para preencher 320 x 256."
+msgstr "Duas imagens que o rádio pode enviar (MENU 0 3 7, ◀▶ até a que vai enviar), além da imagem de teste. Escolha uma imagem para uma delas ou para as duas. A imagem é recortada para preencher 320 x 256."
 
 #: src/lib/pages/Pictures.svelte:18
 #, fuzzy
@@ -9931,9 +9829,8 @@ msgid "2. The radio"
 msgstr "2. O rádio"
 
 #: src/lib/pages/Restore.svelte:91
-#, fuzzy
 msgid ". Keep the cable in until this says done."
-msgstr ". Mantenha o cabo conectado até aparecer pronto."
+msgstr ". Mantenha o cabo conectado até aparecer “Pronto” aqui."
 
 #: src/lib/pages/Restore.svelte:95
 #, fuzzy
@@ -10166,9 +10063,8 @@ msgid "Remove transmitter {}"
 msgstr "Remover transmissor {}"
 
 #: src/lib/pages/Satellites.svelte:170
-#, fuzzy
 msgid "Picked for the radio ({} places)"
-msgstr "Escolhidos para o rádio ({} lugares)"
+msgstr "Escolhidos para o rádio ({} vagas)"
 
 #: src/lib/pages/Satellites.svelte:172
 #, fuzzy

@@ -758,920 +758,740 @@ msgid "Repeat one slot's band on another's."
 msgstr "Repete a banda de um slot na de outro."
 
 #: src/screens/groups.rs:174
-#, fuzzy
 msgid "Find the CTCSS or DCS in use."
 msgstr "Ache o CTCSS ou DCS em uso."
 
 #: src/screens/groups.rs:175
-#, fuzzy
 msgid "Passes, pointing and Doppler for FM satellites."
 msgstr "Passagens, apontamento e Doppler para satélites FM."
 
 #: src/screens/groups.rs:176
-#, fuzzy
 msgid "Receive and send pictures."
 msgstr "Receba e envie imagens."
 
 #: src/screens/groups.rs:177
-#, fuzzy
 msgid "Aircraft data messages (on trial)."
 msgstr "Mensagens de dados de aeronaves (em teste)."
 
 #: src/screens/groups.rs:181
-#, fuzzy
 msgid "Every decode and alert."
 msgstr "Cada decodificação e alerta."
 
 #: src/screens/groups.rs:182
-#, fuzzy
 msgid "Pager frequency and capcode filter."
 msgstr "Frequência de pager e filtro de capcode."
 
 #: src/screens/groups.rs:183
-#, fuzzy
 msgid "DTMF digits heard, on the slot's card."
 msgstr "Dígitos DTMF ouvidos, no cartão do slot."
 
 #: src/screens/groups.rs:184
-#, fuzzy
 msgid "A 3 s toast for each decode."
 msgstr "Um aviso de 3 s por decodificação."
 
 #: src/screens/groups.rs:185
-#, fuzzy
 msgid "SAME and your location codes."
 msgstr "SAME e seus códigos de local."
 
 #: src/screens/groups.rs:186
-#, fuzzy
 msgid "A repeater's Morse ID on the card. Uses more battery."
 msgstr "ID Morse da repetidora no cartão. Gasta mais bateria."
 
 #: src/screens/groups.rs:187
-#, fuzzy
 msgid "The signal level, big, with its peak and history."
 msgstr "O nível do sinal, grande, com pico e histórico."
 
 #: src/screens/groups.rs:188
-#, fuzzy
 msgid "APRS messages to you: a card over home, or a 3 s toast."
-msgstr "Mensagens APRS para você: cartão no início ou aviso de 3 s."
+msgstr "Mensagens APRS a você: cartão na tela ou aviso de 3 s."
 
 #: src/screens/groups.rs:191
-#, fuzzy
 msgid "Stations heard, newest first."
-msgstr "Estações ouvidas, recentes antes."
+msgstr "Estações ouvidas, recentes primeiro."
 
 #: src/screens/groups.rs:192
-#, fuzzy
 msgid "Messages sent to you and by you."
 msgstr "Mensagens enviadas para você e por você."
 
 #: src/screens/groups.rs:193
-#, fuzzy
 msgid "Off, Tracker (beacons only), On, KISS or Pager."
 msgstr "Off, Tracker (só beacons), On, KISS ou Pager."
 
 #: src/screens/groups.rs:194
-#, fuzzy
 msgid "OK types it; # the region's."
-msgstr "OK digita; # o da região."
+msgstr "OK digita; # usa a da região."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:194
-#, fuzzy
 msgctxt "rm08"
 msgid "Push or MENU types it; # the region's."
-msgstr "Push ou MENU digita; # o da região."
+msgstr "Push ou MENU digita; # usa a da região."
 
 #: src/screens/groups.rs:195
-#, fuzzy
 msgid "SSID, symbol, comment, position."
 msgstr "SSID, símbolo, comentário, posição."
 
 #: src/screens/groups.rs:196
-#, fuzzy
 msgid "When to beacon: manual, timed, smart."
 msgstr "Quando enviar beacon: manual, periódico, smart."
 
 #: src/screens/groups.rs:197
-#, fuzzy
 msgid "Relay others' packets."
 msgstr "Retransmite pacotes de outros."
 
 #: src/screens/groups.rs:199
-#, fuzzy
 msgid "Where 0 5 3's KISS goes: cable or Bluetooth."
 msgstr "Para onde vai o KISS do 0 5 3: cabo ou Bluetooth."
 
 #: src/screens/groups.rs:200
-#, fuzzy
 msgid "Path, TX delay and level, FX.25."
-msgstr "Rota, atraso e nível TX, FX.25."
+msgstr "Path, atraso e nível TX, FX.25."
 
 #: src/screens/groups.rs:203
-#, fuzzy
 msgid "Off, Auto (when needed) or On."
 msgstr "Off, Auto (se preciso) ou On."
 
 #: src/screens/groups.rs:204
-#, fuzzy
 msgid "Fix, satellites, position, grid."
 msgstr "Fix, satélites, posição, grid."
 
 #: src/screens/groups.rs:205
-#, fuzzy
 msgid "Decimal, DDM, DMS or grid square."
 msgstr "Decimal, DDM, DMS ou grid locator."
 
 #: src/screens/groups.rs:206
-#, fuzzy
 msgid "Distance, altitude and speed units."
 msgstr "Unidades de distância, altitude e velocidade."
 
 #: src/screens/groups.rs:207
-#, fuzzy
 msgid "The clock's offset from UTC."
 msgstr "Diferença do relógio para o UTC."
 
 #: src/screens/groups.rs:208
-#, fuzzy
 msgid "12 or 24 h, from GPS; OK sets it by hand."
 msgstr "12 ou 24 h, pelo GPS; OK ajusta à mão."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:208
-#, fuzzy
 msgctxt "rm08"
 msgid "12 or 24 h, from GPS; Push or MENU sets it by hand."
 msgstr "12 ou 24 h, pelo GPS; Push ou MENU ajusta à mão."
 
 #: src/screens/groups.rs:209
-#, fuzzy
 msgid "Marked places; go to one."
 msgstr "Locais marcados; ir a um."
 
 #: src/screens/groups.rs:210
-#, fuzzy
 msgid "GPS off while receiving, transmitting or both."
-msgstr "GPS off ao receber, transmitir ou ambos."
+msgstr "Desliga o GPS ao receber, transmitir ou ambos."
 
 #: src/screens/groups.rs:211
-#, fuzzy
 msgid "Used when there is no fix."
 msgstr "Usada quando não há fix."
 
 #: src/screens/groups.rs:214
-#, fuzzy
 msgid "Dark, daylight, night red, cyberpunk or colour."
 msgstr "Escuro, dia, vermelho noturno, cyberpunk ou cor."
 
 #: src/screens/groups.rs:215
-#, fuzzy
 msgid "What home shows."
-msgstr "O que o início mostra."
+msgstr "O que a tela inicial mostra."
 
 #: src/screens/groups.rs:216
-#, fuzzy
 msgid "S-meter, power-on message, boot screen, airband 8.33 kHz names."
-msgstr "S-meter, mensagem inicial, tela de boot, nomes 8,33 kHz aéreos."
+msgstr "S-meter, texto e tela ao ligar, banda aérea 8,33 kHz."
 
 #: src/screens/groups.rs:217
-#, fuzzy
 msgid "Timeout, brightness, wake, dim."
 msgstr "Tempo, brilho, despertar, escurecer."
 
 #: src/screens/groups.rs:218
-#, fuzzy
 msgid "Key beep, volume, alert tones."
 msgstr "Bipe das teclas, volume, tons de alerta."
 
 #: src/screens/groups.rs:219
-#, fuzzy
 msgid "And a flash while the screen is dark."
 msgstr "E um flash com a tela apagada."
 
 #: src/screens/groups.rs:220
-#, fuzzy
 msgid "Battery Save, Low Power Mode."
-msgstr "Economia de bateria, Modo econômico."
+msgstr "Economia de bateria e modo de baixo consumo."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:220
-#, fuzzy
 msgctxt "rm08"
 msgid "None here: it runs on its supply."
 msgstr "Nada aqui: usa a própria fonte."
 
 #: src/screens/groups.rs:221
-#, fuzzy
 msgid "Off after a time without key or signal."
 msgstr "Desliga após um tempo sem tecla nem sinal."
 
 #: src/screens/groups.rs:222
-#, fuzzy
 msgid "An idle menu returns home."
-msgstr "Um menu parado volta ao início."
+msgstr "Menu parado volta à tela inicial."
 
 #: src/screens/groups.rs:225
-#, fuzzy
 msgid "Transmit stops after this; a beep says so."
-msgstr "A TX para após isto; um bipe avisa."
+msgstr "A TX é cortada após este tempo; um bipe avisa."
 
 #: src/screens/groups.rs:226
-#, fuzzy
 msgid "Voice-operated transmit."
 msgstr "Transmissão acionada por voz."
 
 #: src/screens/groups.rs:227
-#, fuzzy
 msgid "The radio's mic and a speaker mic, each its own."
-msgstr "O mic do rádio e um mic externo, cada um com o seu."
+msgstr "Mic do rádio e mic externo, cada um com seu ganho."
 
 #: src/screens/groups.rs:228
-#, fuzzy
 msgid "A short tone as you let go of PTT."
 msgstr "Um tom curto ao soltar o PTT."
 
 #: src/screens/groups.rs:229
-#, fuzzy
 msgid "Dialer, memories, timing."
 msgstr "Discador, memórias, tempos."
 
 #: src/screens/groups.rs:230
-#, fuzzy
 msgid "Your callsign, and CW ID."
 msgstr "Seu indicativo e o ID em CW."
 
 #: src/screens/groups.rs:231
-#, fuzzy
 msgid "For new channels and the VFO."
 msgstr "Para canais novos e o VFO."
 
 #: src/screens/groups.rs:232
-#, fuzzy
 msgid "Subtone level, tail, Extend TX, Dry TX, audio filters."
-msgstr "Nível de subtom, cauda, Extend TX, Dry TX, filtros de áudio."
+msgstr "Nível de subtom, cauda, Extend TX, Dry TX, filtros."
 
 #: src/screens/groups.rs:235
-#, fuzzy
 msgid "Auto lock, key test, shortcuts, PTT B."
 msgstr "Trava auto, teste de teclas, atalhos, PTT B."
 
 #: src/screens/groups.rs:236
-#, fuzzy
 msgid "Bluetooth, link status, cable port."
 msgstr "Bluetooth, status do link, porta do cabo."
 
 #: src/screens/groups.rs:237
-#, fuzzy
 msgid "PIN lock, channel-only mode, PIN."
 msgstr "Trava por PIN, modo só canais, PIN."
 
 #: src/screens/groups.rs:238
-#, fuzzy
 msgid "Your amateur bands and defaults."
 msgstr "Suas bandas de radioamador e padrões."
 
 #: src/screens/groups.rs:239
-#, fuzzy
 msgid "Decided by the chip as stock, or in software."
 msgstr "Decidido pelo chip como no original, ou por software."
 
 #: src/screens/groups.rs:240
-#, fuzzy
 msgid "USB, LSB and CW in HF mode."
 msgstr "USB, LSB e CW no modo HF."
 
 #: src/screens/groups.rs:241
-#, fuzzy
 msgid "Run setup again, reset settings."
 msgstr "Refazer configuração, resetar ajustes."
 
 #: src/screens/groups.rs:242
-#, fuzzy
 msgid "Version, identity, checks, battery."
 msgstr "Versão, identidade, testes, bateria."
 
 #: src/screens/groups.rs:243
-#, fuzzy
 msgid "Squelch, calibration, terminal colour, MCU clock."
 msgstr "Squelch, calibração, cor do terminal, clock da MCU."
 
 #: src/screens/groups.rs:253
-#, fuzzy
 msgid "# on home pauses watch this long."
-msgstr "# no início pausa a vigilância por este tempo."
+msgstr "# na tela inicial pausa o Watch por este tempo."
 
 #: src/screens/groups.rs:254
-#, fuzzy
 msgid "Scan up or down."
-msgstr "Varrer acima/abaixo."
+msgstr "Varre para cima ou para baixo."
 
 #: src/screens/groups.rs:255
-#, fuzzy
 msgid "Also a channel's TX frequency."
 msgstr "Também a frequência TX de um canal."
 
 #: src/screens/groups.rs:256
-#, fuzzy
 msgid "Where a stopped scan returns."
 msgstr "Para onde volta uma varredura parada."
 
 #: src/screens/groups.rs:259
-#, fuzzy
 msgid "Tuning step."
-msgstr "Passo sintonia."
+msgstr "Passo de sintonia."
 
 #: src/screens/groups.rs:260
-#, fuzzy
 msgid "Auto, or a fixed gain: 1 the most, 10 the least."
 msgstr "Auto, ou ganho fixo: 1 o maior, 10 o menor."
 
 #: src/screens/groups.rs:261
-#, fuzzy
 msgid "A slot opening interrupts the broadcast."
-msgstr "Uma abertura de slot interrompe a transmissão."
+msgstr "Um sinal num slot interrompe a rádio FM."
 
 #: src/screens/groups.rs:265
-#, fuzzy
 msgid "Bars across; span is bars x step."
 msgstr "Barras na largura; o span é barras x passo."
 
 #: src/screens/groups.rs:266
-#, fuzzy
 msgid "Distance between bars."
 msgstr "Distância entre barras."
 
 #: src/screens/groups.rs:267
-#, fuzzy
 msgid "Time on each point."
 msgstr "Tempo em cada ponto."
 
 #: src/screens/groups.rs:268
-#, fuzzy
 msgid "Over the line: monitor or log."
 msgstr "Acima da linha: monitorar ou registrar."
 
 #: src/screens/groups.rs:269
-#, fuzzy
 msgid "History under the scope."
 msgstr "Histórico sob o scope."
 
 #: src/screens/groups.rs:270
-#, fuzzy
 msgid "Sweep around the active slot. Home: hold 1."
 msgstr "Varre em torno do slot ativo. Início: segure 1."
 
 #: src/screens/groups.rs:273
-#, fuzzy
 msgid "Pages heard, newest first."
-msgstr "Pagers ouvidos, recentes antes."
+msgstr "Mensagens de pager, recentes primeiro."
 
 #: src/screens/groups.rs:274
-#, fuzzy
 msgid "Pager mode: takes slot C from APRS."
-msgstr "Modo pager: pega o slot C do APRS."
+msgstr "Modo pager: usa o slot C no lugar do APRS."
 
 #: src/screens/groups.rs:275
-#, fuzzy
 msgid "The pager channel, any baud; OK types it."
 msgstr "O canal de pager, qualquer baud; OK digita."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:275
-#, fuzzy
 msgctxt "rm08"
 msgid "The pager channel, any baud; Push or MENU types it."
 msgstr "O canal de pager, qualquer baud; Push ou MENU digita."
 
 #: src/screens/groups.rs:276
-#, fuzzy
 msgid "Only this capcode: OK types it, # clears it."
 msgstr "Só este capcode: OK digita, # apaga."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:276
-#, fuzzy
 msgctxt "rm08"
 msgid "Only this capcode: Push or MENU types it, # clears it."
 msgstr "Só este capcode: Push ou MENU digita, # apaga."
 
 #: src/screens/groups.rs:277
-#, fuzzy
 msgid "The channel's baud: ham paging is 1200."
 msgstr "O baud do canal: pager de radioamador é 1200."
 
 #: src/screens/groups.rs:278
-#, fuzzy
 msgid "Only pages from capcodes with a name."
 msgstr "Só mensagens de capcodes com nome."
 
 #: src/screens/groups.rs:281
-#, fuzzy
 msgid "Decode weather alerts."
-msgstr "Decodifica alertas de tempo."
+msgstr "Decodifica alertas do tempo."
 
 #: src/screens/groups.rs:282
-#, fuzzy
 msgid "Up to 8 FIPS or CLC codes."
 msgstr "Até 8 códigos FIPS ou CLC."
 
 #: src/screens/groups.rs:285
-#, fuzzy
 msgid "0-15 after your callsign."
 msgstr "0-15 após seu indicativo."
 
 #: src/screens/groups.rs:286
-#, fuzzy
 msgid "Your map symbol."
 msgstr "Seu símbolo no mapa."
 
 #: src/screens/groups.rs:287
-#, fuzzy
 msgid "Up to 40 characters."
 msgstr "Até 40 caracteres."
 
 #: src/screens/groups.rs:288
-#, fuzzy
 msgid "GPS, or always the fixed position."
 msgstr "GPS, ou sempre a posição fixa."
 
 #: src/screens/groups.rs:289
-#, fuzzy
 msgid "Used without GPS."
 msgstr "Usada sem GPS."
 
 #: src/screens/groups.rs:290
-#, fuzzy
 msgid "Digits dropped from your position."
-msgstr "Dígitos tirados da sua posição."
+msgstr "Dígitos omitidos da sua posição."
 
 #: src/screens/groups.rs:291
-#, fuzzy
 msgid "Short beacons with a status."
 msgstr "Beacons curtos com um status."
 
 #: src/screens/groups.rs:294
-#, fuzzy
 msgid "Manual, timed or smart."
 msgstr "Manual, periódico ou smart."
 
 #: src/screens/groups.rs:295
-#, fuzzy
 msgid "Beacon after you talk."
 msgstr "Beacon depois de falar."
 
 #: src/screens/groups.rs:296
-#, fuzzy
 msgid "Beacon and message power."
 msgstr "Potência de beacons e mensagens."
 
 #: src/screens/groups.rs:297
-#, fuzzy
 msgid "Battery, temperature, power in the comment."
 msgstr "Bateria, temperatura, potência no comentário."
 
 #: src/screens/groups.rs:298
-#, fuzzy
 msgid "How often timed beacons carry your beacon text."
-msgstr "Frequência com que beacons periódicos levam seu texto."
+msgstr "A cada quantos beacons periódicos vai o seu texto."
 
 #: src/screens/groups.rs:299
-#, fuzzy
 msgid "Walking, cycling, driving or your own speeds. OK opens it."
 msgstr "A pé, bike, carro ou suas velocidades. OK abre."
 
 #: src/screens/groups.rs:303
-#, fuzzy
 msgid "WIDE1-1, and your call if chosen."
 msgstr "WIDE1-1, e seu indicativo se escolhido."
 
 #: src/screens/groups.rs:304
-#, fuzzy
 msgid "Delay before relaying, 0-5 s."
 msgstr "Atraso antes de retransmitir, 0-5 s."
 
 #: src/screens/groups.rs:307
-#, fuzzy
 msgid "The digipeater path; most use WIDE1-1,WIDE2-1."
-msgstr "A rota digipeater; a maioria usa WIDE1-1,WIDE2-1."
+msgstr "O path dos digipeaters; a maioria usa WIDE1-1,WIDE2-1."
 
 #: src/screens/groups.rs:308
-#, fuzzy
 msgid "Your own path, like WIDE2-2: OK types it."
-msgstr "Sua rota própria, como WIDE2-2: OK digita."
+msgstr "Seu próprio path, como WIDE2-2: OK digita."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:308
-#, fuzzy
 msgctxt "rm08"
 msgid "Your own path, like WIDE2-2: Push or MENU types it."
-msgstr "Sua rota própria, como WIDE2-2: Push ou MENU digita."
+msgstr "Seu próprio path, como WIDE2-2: Push ou MENU digita."
 
 #: src/screens/groups.rs:309
-#, fuzzy
 msgid "Carrier before data."
 msgstr "Portadora antes dos dados."
 
 #: src/screens/groups.rs:310
-#, fuzzy
 msgid "How wide your packets swing; power is 0 5 6 3."
-msgstr "Desvio dos seus pacotes; a potência é 0 5 6 3."
+msgstr "Desvio dos seus pacotes; a potência fica em 0 5 6 3."
 
 #: src/screens/groups.rs:311
-#, fuzzy
 msgid "Error correction on what you send."
 msgstr "Correção de erros no que você envia."
 
 #: src/screens/groups.rs:312
-#, fuzzy
 msgid "Mute packets and pages on the speaker."
-msgstr "Silencia pacotes e pagers no alto-falante."
+msgstr "Silencia pacotes e mensagens de pager no alto-falante."
 
 #: src/screens/groups.rs:313
-#, fuzzy
 msgid "Who gets more time when A or B shares C's VHF chip."
 msgstr "Quem tem mais tempo quando A ou B divide o chip VHF de C."
 
 #: src/screens/groups.rs:314
-#, fuzzy
 msgid "Logs packets that failed to decode, with a likely sender."
-msgstr "Registra pacotes não decodificados, com provável remetente."
+msgstr "Registra pacotes com erro e o provável remetente."
 
 #: src/screens/groups.rs:315
-#, fuzzy
 msgid "Replies while you're away. OK opens it: who, when and what."
 msgstr "Responde na sua ausência. OK abre: quem, quando e o quê."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:315
-#, fuzzy
 msgctxt "rm08"
 msgid "Replies while you're away. Push opens it: who, when and what."
 msgstr "Responde na sua ausência. Push abre: quem, quando e o quê."
 
 #: src/screens/groups.rs:320
-#, fuzzy
 msgid "The Colour theme's colour: Phosphor green, Amber, Ice, Neon and six more."
-msgstr "A cor do tema Cor: verde fósforo, âmbar, gelo, neon e mais seis."
+msgstr "Cor do tema Cor: verde, âmbar, gelo, neon e mais 6."
 
 #: src/screens/groups.rs:323
-#, fuzzy
 msgid "Bars or dBm."
 msgstr "Barras ou dBm."
 
 #: src/screens/groups.rs:324
-#, fuzzy
 msgid "Off, callsign or text."
 msgstr "Off, indicativo ou texto."
 
 #: src/screens/groups.rs:325
-#, fuzzy
 msgid "Logo, the owner card, or your picture after the logo."
 msgstr "Logo, o cartão do dono, ou sua imagem após o logo."
 
 #: src/screens/groups.rs:326
-#, fuzzy
 msgid "How long your picture shows; any key skips it."
 msgstr "Quanto tempo sua imagem aparece; qualquer tecla pula."
 
 #: src/screens/groups.rs:327
-#, fuzzy
 msgid "8.33 kHz airband as ICAO name 118.010 or frequency 118.008."
-msgstr "Banda aérea 8,33 kHz como nome ICAO 118.010 ou frequência 118.008."
+msgstr "Banda aérea 8,33: nome ICAO 118.010 ou freq. 118.008."
 
 #: src/screens/groups.rs:330
-#, fuzzy
 msgid "Backlight off after this."
-msgstr "Luz apaga após isto."
+msgstr "A luz apaga após este tempo."
 
 #: src/screens/groups.rs:331
-#, fuzzy
 msgid "1-10; night red keeps its own."
 msgstr "1-10; o vermelho noturno tem o seu."
 
 #: src/screens/groups.rs:332
-#, fuzzy
 msgid "Light up while transmitting."
 msgstr "Acende ao transmitir."
 
 #: src/screens/groups.rs:333
-#, fuzzy
 msgid "What wakes the screen."
 msgstr "O que acorda a tela."
 
 #: src/screens/groups.rs:334
-#, fuzzy
 msgid "Off, with the screen, on key press, always."
-msgstr "Off, com a tela, ao apertar, sempre."
+msgstr "Off, com a tela, ao apertar tecla, sempre."
 
 #: src/screens/groups.rs:335
-#, fuzzy
 msgid "At the timeout the screen dims instead of going dark."
-msgstr "No timeout a tela escurece em vez de apagar."
+msgstr "No fim do tempo, a tela escurece em vez de apagar."
 
 #: src/screens/groups.rs:336
-#, fuzzy
 msgid "With Dim on: how long dimmed before the screen goes dark."
-msgstr "Com Escurecer: quanto tempo escura antes de apagar."
+msgstr "Com Escurecer ligado: tempo escurecida até apagar."
 
 #: src/screens/groups.rs:339
-#, fuzzy
 msgid "Beep on key presses."
 msgstr "Bipe ao apertar teclas."
 
 #: src/screens/groups.rs:340
-#, fuzzy
 msgid "Low, mid, high or max."
 msgstr "Baixo, médio, alto ou máx."
 
 #: src/screens/groups.rs:341
-#, fuzzy
 msgid "Tones for alerts."
 msgstr "Tons para alertas."
 
 #: src/screens/groups.rs:342
-#, fuzzy
 msgid "A tone on reaching a waypoint."
-msgstr "Um tom ao chegar num ponto."
+msgstr "Um tom ao chegar num waypoint."
 
 #: src/screens/groups.rs:343
-#, fuzzy
 msgid "Sound for a message to you."
 msgstr "Som para uma mensagem para você."
 
 #: src/screens/groups.rs:344
-#, fuzzy
 msgid "How loud the message sound is."
 msgstr "Volume do som de mensagem."
 
 #: src/screens/groups.rs:345
-#, fuzzy
 msgid "Tones on your speaker as you key up; never sent."
 msgstr "Tons no seu alto-falante ao transmitir; nunca enviados."
 
 #: src/screens/groups.rs:346
-#, fuzzy
 msgid "Talk permit, relative to Beep volume, about 6 dB a step."
-msgstr "Permissão para falar, relativo ao volume do bipe, uns 6 dB por passo."
+msgstr "Volume do tom, em relação ao do bipe: uns 6 dB por passo."
 
 #: src/screens/groups.rs:347
-#, fuzzy
 msgid "Off: received FM isn't gated: less pumping, some more hiss."
-msgstr "Off: o FM recebido não é cortado: menos bombeamento, um pouco mais de chiado."
+msgstr "Off: FM sem noise gate: menos bombeamento, mais chiado."
 
 #: src/screens/groups.rs:350
-#, fuzzy
 msgid "Receiver sleep: longer life, slower."
-msgstr "Sono do receptor: mais autonomia, mais lento."
+msgstr "Repouso do receptor: bateria dura mais, reage mais tarde."
 
 #: src/screens/groups.rs:351
-#, fuzzy
 msgid "One VFO, everything else off. SIDE1+SIDE2 hold: leave."
-msgstr "Um VFO, todo o resto off. Segure SIDE1+SIDE2: sair."
+msgstr "Um VFO, o resto desligado. Segure SIDE1+SIDE2 para sair."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:351
-#, fuzzy
 msgctxt "rm08"
 msgid "One VFO, everything else off. P1+P2 hold: leave."
-msgstr "Um VFO, todo o resto off. Segure P1+P2: sair."
+msgstr "Um VFO, o resto desligado. Segure P1+P2 para sair."
 
 #: src/screens/groups.rs:352
-#, fuzzy
 msgid "Auto turns it on below this battery."
-msgstr "Auto liga abaixo desta bateria."
+msgstr "Auto liga abaixo deste nível de bateria."
 
 #: src/screens/groups.rs:355
-#, fuzzy
 msgid "Transmit when you talk."
 msgstr "Transmite quando você fala."
 
 #: src/screens/groups.rs:356
-#, fuzzy
 msgid "Higher needs a louder voice: 1 keys easiest."
-msgstr "Mais alto pede voz mais forte: 1 aciona mais fácil."
+msgstr "Valor maior pede voz mais forte; 1 aciona mais fácil."
 
 #: src/screens/groups.rs:357
-#, fuzzy
 msgid "Hang time after speech."
 msgstr "Tempo de espera após a fala."
 
 #: src/screens/groups.rs:361
-#, fuzzy
 msgid "1-12, higher is louder on air (10-12 for quiet mics)."
 msgstr "1-12, maior é mais alto no ar (10-12 para mics fracos)."
 
 #: src/screens/groups.rs:362
-#, fuzzy
 msgid "A speaker mic's own gain: 1-12, higher is louder."
 msgstr "Ganho próprio do mic externo: 1-12, maior é mais alto."
 
 #: src/screens/groups.rs:365
-#, fuzzy
 msgid "Type and send DTMF."
 msgstr "Digite e envie DTMF."
 
 #: src/screens/groups.rs:366
-#, fuzzy
 msgid "16 stored sequences."
 msgstr "16 sequências salvas."
 
 #: src/screens/groups.rs:367
-#, fuzzy
 msgid "Each tone and each gap."
 msgstr "Cada tom e cada pausa."
 
 #: src/screens/groups.rs:368
-#, fuzzy
 msgid "Hear the digits you send."
 msgstr "Ouça os dígitos que envia."
 
 #: src/screens/groups.rs:369
-#, fuzzy
 msgid "Wait after key-up so a repeater opens."
 msgstr "Espera após o PTT para a repetidora abrir."
 
 #: src/screens/groups.rs:372
-#, fuzzy
 msgid "For APRS, CW ID, power-on message."
 msgstr "Para APRS, ID CW, mensagem inicial."
 
 #: src/screens/groups.rs:373
-#, fuzzy
 msgid "Send your callsign in CW."
 msgstr "Envia seu indicativo em CW."
 
 #: src/screens/groups.rs:376
-#, fuzzy
 msgid "CTCSS/DCS strength: raise for a deaf repeater."
 msgstr "Nível CTCSS/DCS: aumente se a repetidora não abre."
 
 #: src/screens/groups.rs:377
-#, fuzzy
 msgid "Receive, transmit or both."
 msgstr "Recepção, transmissão ou ambos."
 
 #: src/screens/groups.rs:378
-#, fuzzy
 msgid "55 Hz or a phase shift."
-msgstr "55 Hz ou uma inversão de fase."
+msgstr "55 Hz ou uma mudança de fase."
 
 #: src/screens/groups.rs:379
-#, fuzzy
 msgid "Transmit beyond the amateur bands."
 msgstr "Transmite fora das bandas de radioamador."
 
 #: src/screens/groups.rs:380
-#, fuzzy
 msgid "Key with no RF out: bench tests."
 msgstr "Transmite sem RF: testes de bancada."
 
 #: src/screens/groups.rs:381
-#, fuzzy
 msgid "300 Hz cut on transmit. Off: more bass (not with a tone)."
 msgstr "Corte de 300 Hz na TX. Off: mais graves (não com tom)."
 
 #: src/screens/groups.rs:382
-#, fuzzy
 msgid "Treble lift on transmit, as FM expects. Off: flatter."
 msgstr "Reforço de agudos na TX, como o FM espera. Off: mais plano."
 
 #: src/screens/groups.rs:383
-#, fuzzy
 msgid "300 Hz cut on receive. Off: more bass (not with a tone)."
 msgstr "Corte de 300 Hz na RX. Off: mais graves (não com tom)."
 
 #: src/screens/groups.rs:384
-#, fuzzy
 msgid "Treble cut on receive, as FM expects. Off: brighter."
-msgstr "Corte de agudos na RX, como o FM espera. Off: mais brilhante."
+msgstr "Corte de agudos na RX, como o FM espera. Off: mais agudo."
 
 #: src/screens/groups.rs:387
-#, fuzzy
 msgid "Lock the keys after a time."
 msgstr "Trava as teclas após um tempo."
 
 #: src/screens/groups.rs:388
-#, fuzzy
 msgid "Each key's code, name and press."
 msgstr "Código, nome e toque de cada tecla."
 
 #: src/screens/groups.rs:389
-#, fuzzy
 msgid "What holding each digit on home does."
-msgstr "O que segurar cada dígito no início faz."
+msgstr "O que faz cada dígito segurado na tela inicial."
 
 #: src/screens/groups.rs:390
-#, fuzzy
 msgid "Slot B transmits on slot B; Off does nothing."
-msgstr "O slot B transmite no slot B; Off não faz nada."
+msgstr "Slot B: transmite no slot B. Off: não faz nada."
 
 #: src/screens/groups.rs:393
-#, fuzzy
 msgid "The Bluetooth link to Ferrite Console."
 msgstr "O link Bluetooth com o Ferrite Console."
 
 #. the RM-08's wording (its own key names)
 #: src/screens/groups.rs:393
-#, fuzzy
 msgctxt "rm08"
 msgid "The Bluetooth module on or off (also 0 3 9 1)."
 msgstr "O módulo Bluetooth on ou off (também 0 3 9 1)."
 
 #: src/screens/groups.rs:394
-#, fuzzy
 msgid "Cable and Bluetooth now."
 msgstr "Cabo e Bluetooth agora."
 
 #: src/screens/groups.rs:395
-#, fuzzy
 msgid "Auto, link or terminal; KISS is 0 5 8."
-msgstr "Auto, link ou terminal; KISS é 0 5 8."
+msgstr "Auto, link ou terminal; KISS fica em 0 5 8."
 
 #: src/screens/groups.rs:398
-#, fuzzy
 msgid "Ask for the PIN at power on, or unlock too."
 msgstr "Pede o PIN ao ligar, ou também ao destravar."
 
 #: src/screens/groups.rs:399
-#, fuzzy
 msgid "Hide VFO and editing."
 msgstr "Oculta VFO e edição."
 
 #: src/screens/groups.rs:400
-#, fuzzy
 msgid "Type a new PIN; the old one first."
 msgstr "Digite um PIN novo; primeiro o antigo."
 
 #: src/screens/groups.rs:403
-#, fuzzy
 msgid "The first-boot questions."
 msgstr "As perguntas do primeiro boot."
 
 #: src/screens/groups.rs:404
-#, fuzzy
 msgid "Everything but calibration."
 msgstr "Tudo menos a calibração."
 
 #: src/screens/groups.rs:407
-#, fuzzy
 msgid "Thresholds per band."
 msgstr "Limiares por banda."
 
 #: src/screens/groups.rs:408
-#, fuzzy
 msgid "The factory calibration, read only."
 msgstr "A calibração de fábrica, só leitura."
 
 #: src/screens/groups.rs:409
-#, fuzzy
 msgid "Fast only while needed, or always."
 msgstr "Rápido só quando preciso, ou sempre."
 
 #: src/screens/groups.rs:515
-#, fuzzy
 msgid "KISS waits. Bluetooth is off: 0 9 2 1."
-msgstr "KISS espera. Bluetooth está off: 0 9 2 1."
+msgstr "KISS em espera. Bluetooth desligado: 0 9 2 1."
 
 #: src/screens/groups.rs:1787
-#, fuzzy
 msgid "with that number"
 msgstr "com esse número"
 
 #: src/screens/hf.rs:620
-#, fuzzy
 msgid "AM below 18 MHz only"
 msgstr "AM só abaixo de 18 MHz"
 
 #: src/screens/hf.rs:714
-#, fuzzy
 msgid "Knob step: AM 1-10 kHz."
 msgstr "Passo do dial: AM 1-10 kHz."
 
 #: src/screens/hf.rs:715
-#, fuzzy
 msgid "The receiver's filter."
 msgstr "O filtro do receptor."
 
 #: src/screens/hf.rs:717
-#, fuzzy
 msgid "The last 10 frequencies. # clears."
 msgstr "As últimas 10 frequências. # apaga."
 
 #: src/screens/home/mod.rs:437
-#, fuzzy
 msgid "APRS, watch on"
-msgstr "APRS, vigilância on"
+msgstr "APRS, Watch ligado"
 
 #: src/screens/home/mod.rs:439
-#, fuzzy
 msgid "# pauses it"
 msgstr "# pausa"
 
 #: src/screens/home/mod.rs:760
-#, fuzzy
 msgid "V/M: channel"
 msgstr "V/M: canal"
 

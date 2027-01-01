@@ -2,7 +2,7 @@ code	language	script	fonts	maintainer
 fr	French	Latin	Latin-1 + œ	infamy
 es	Spanish	Latin	Latin-1	soyjulius
 de	German	Latin	Latin-1	
-it	Italian	Latin	Latin-1	
+it	Italian	Latin	Latin-1	steserioli
 pt_BR	Portuguese (Brazil)	Latin	Latin-1	mlapidusas
 pt_PT	Portuguese (Portugal)	Latin	Latin-1	
 nl	Dutch	Latin	Latin-1	fgel
@@ -19,11 +19,11 @@ nb	Norwegian Bokmål	Latin	Latin-1
 fi	Finnish	Latin	Latin-1	
 tr	Turkish	Latin	Latin Extended-A	
 el	Greek	Greek	waits for fonts	
-ru	Russian	Cyrillic	waits for fonts	
+ru	Russian	Cyrillic	waits for fonts	DNStrokin
 uk	Ukrainian	Cyrillic	waits for fonts	
 ja	Japanese	Kana and kanji	waits for fonts	
 ko	Korean	Hangul	waits for fonts	
-zh_Hans	Chinese (Simplified)	Han	waits for fonts	
+zh_Hans	Chinese (Simplified)	Han	waits for fonts	hicaoc
 zh_Hant	Chinese (Traditional)	Han	waits for fonts	
 id	Indonesian	Latin	ASCII	
 ca	Catalan	Latin	Latin-1	

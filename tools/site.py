@@ -139,7 +139,8 @@ def lang_page(part, code, name, script, maint, stats, parts, HELP, TITLE, fname)
                     f'<div class="tr{" missing" if not tr else ""}" title="Click to edit">{html.escape(tr) if tr else "(English shows)"}</div>'
                     f'<div class="info">{"".join(info)}</div></div>')
     pr, pd = 100 * rev / max(total, 1), 100 * dr / max(total, 1)
-    who = f'Reviewer: <a href="https://github.com/{maint}">@{maint}</a>' if maint else '<span class="want">Native speaker wanted</span>'
+    names = [m.strip() for m in maint.split(',') if m.strip()]
+    who = ('Reviewer' + ('s' if len(names) > 1 else '') + ': ' + ', '.join(f'<a href="https://github.com/{m}">@{m}</a>' for m in names)) if names else '<span class="want">Native speaker wanted</span>'
     later = ' · ships once its fonts are in' if part == 'radio' and script != 'Latin' else ''
     tabs = ''.join(f'<a href="{fname(p, code)}"{" class=on" if p == part else ""}>{TITLE[p]}'
                    f'<small>{100 * (stats[p][0] + stats[p][1]) // max(stats[p][2], 1)}%</small></a>' for p in parts)
@@ -190,7 +191,7 @@ def build():
                      f'<div class="bar"><i class="r" style="width:{pr:.1f}%"></i><i class="d" style="width:{pd:.1f}%"></i></div>'
                      f'<div class="meta"><a href="{code}.html">Radio</a>: {rev} reviewed · {dr} drafts · {total} texts</div>'
                      f'<div class="parts">{other}<br>drafted, reviewed or both</div>'
-                     f'<div class="meta">{"@" + html.escape(maint) if maint else "<span class=want>Native speaker wanted</span>"}</div></div>')
+                     f'<div class="meta">{", ".join("@" + html.escape(m.strip()) for m in maint.split(",")) if maint else "<span class=want>Native speaker wanted</span>"}</div></div>')
     body = (f'<header><h1>Ferrite translations</h1><p>Ferrite, the free firmware for the Radtel RT-950 Pro and RM-08, in your language: the radio\'s texts, Ferrite Console, the website and the user guide.</p>'
             f'<p>Every language starts as an AI draft. A native speaker checks it, and only checked texts ship. '
             f'<span style="color:var(--ok)">■</span> reviewed <span style="color:var(--draft)">■</span> AI draft</p></header>'

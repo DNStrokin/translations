@@ -111,7 +111,7 @@ def main():
             for code, done, fuzzy, warn, n in rows:
                 name, fonts, maint = L.get(code, (code, '', ''))
                 o.write(f'| {name} | `{code}` | {done} of {n} ({100 * done // max(n, 1)}%) | {fuzzy} | {warn} | '
-                        f'{"@" + maint if maint else "**wanted**"} |\n')
+                        f'{", ".join("@" + m.strip() for m in maint.split(",")) if maint else "**wanted**"} |\n')
     total = sum(len(r) for r in tables.values())
     print(f'{total} files in {len(tables)} parts, {len(errors)} error(s); STATUS.md written')
     sys.exit(1 if errors else 0)

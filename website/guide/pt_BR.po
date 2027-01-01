@@ -31,7 +31,7 @@ msgstr "<a href=\"#03-transmitting\"><span class=\"n\">3</span><span>Transmissã
 #: src/manual/index.html:7
 #, fuzzy
 msgid "<a href=\"#04-scanning-watch\"><span class=\"n\">4</span><span>Scanning and watch</span></a>"
-msgstr "<a href=\"#04-scanning-watch\"><span class=\"n\">4</span><span>Varredura e vigilância</span></a>"
+msgstr "<a href=\"#04-scanning-watch\"><span class=\"n\">4</span><span>Varredura e Watch</span></a>"
 
 #: src/manual/index.html:9
 #, fuzzy
@@ -272,7 +272,7 @@ msgstr "<strong>Hora.</strong> Fuso horário, formato do relógio e unidades. O 
 #: src/manual/index.html:104
 #, fuzzy
 msgid "<strong>Look.</strong> The home layout and the colour theme."
-msgstr "<strong>Visual.</strong> O layout do início e o tema de cores."
+msgstr "<strong>Visual.</strong> O layout da tela inicial e o tema de cores."
 
 #: src/manual/index.html:105
 #, fuzzy
@@ -297,7 +297,7 @@ msgstr "Para refazer a configuração: ⟦MENU 0 9 7 1⟧."
 #: src/manual/index.html:110
 #, fuzzy
 msgid "<strong>Each time you turn it on:</strong> the radio comes back as you left it. If a tool was open when you turned it off (the band scope, the frequency counter, HF mode, tone search, satellites, SSTV, ACARS or the crossband repeater), it opens again after the boot screen and the PIN. A tool you closed first, or a menu left open, brings you home."
-msgstr "<strong>Cada vez que você liga:</strong> o rádio volta como você o deixou. Se uma ferramenta estava aberta quando você o desligou (o band scope, o contador de frequência, o modo HF, a busca de tom, satélites, SSTV, ACARS ou a repetidora de banda cruzada), ela abre de novo após a tela de boot e o PIN. Uma ferramenta que você fechou antes, ou um menu deixado aberto, leva você ao início."
+msgstr "<strong>Cada vez que você liga:</strong> o rádio volta como você o deixou. Se uma ferramenta estava aberta quando você o desligou (o band scope, o contador de frequência, o modo HF, a busca de tom, satélites, SSTV, ACARS ou a repetidora crossband), ela abre de novo após a tela de boot e o PIN. Uma ferramenta que você fechou antes, ou um menu deixado aberto, leva você à tela inicial."
 
 #: src/manual/index.html:118
 #, fuzzy
@@ -307,7 +307,7 @@ msgstr "<a class=\"self\" href=\"#the-home-screen-and-the-three-slots\">A tela i
 #: src/manual/index.html:121
 #, fuzzy
 msgid "<strong>Why</strong> everything starts from home. Knowing the slots makes the rest easy."
-msgstr "<strong>Por quê</strong> tudo começa no início. Conhecer os slots facilita o resto."
+msgstr "<strong>Por quê</strong> tudo começa na tela inicial. Conhecer os slots facilita o resto."
 
 #: src/manual/index.html:122
 #, fuzzy
@@ -322,7 +322,7 @@ msgstr "O slot <strong>ativo</strong> é o grande. Suas teclas e o dial atuam ne
 #: src/manual/index.html:127
 #, fuzzy
 msgid "The other two are shown as cards. The radio keeps listening to them too. This is called <strong>watch</strong>."
-msgstr "Os outros dois aparecem como cartões. O rádio continua ouvindo-os também. Isso se chama <strong>vigilância</strong>."
+msgstr "Os outros dois aparecem como cartões. O rádio continua ouvindo-os também. Isso se chama <strong>Watch</strong>."
 
 #: src/manual/index.html:130
 #, fuzzy
@@ -337,7 +337,7 @@ msgstr "<strong>PTT A</strong> (o PTT grande) transmite no slot ativo. <strong>P
 #: src/manual/index.html:143
 #, fuzzy
 msgid "The bar at the top shows the clock, the screen's name, and marks for the key lock, scan (<strong>SCN</strong>), watch (<strong>DW</strong> for two slots, <strong>TW</strong> for three), <strong>VOX</strong> (amber, while VOX is on), <strong>SPK</strong> (a speaker mic is plugged in), unread messages, GPS, Bluetooth, Low Power Mode (<strong>LOW</strong>) and the battery, with its charge as a number."
-msgstr "A barra no topo mostra o relógio, o nome da tela e marcas para a trava de teclas, a varredura (<strong>SCN</strong>), a vigilância (<strong>DW</strong> para dois slots, <strong>TW</strong> para três), <strong>VOX</strong> (âmbar, enquanto o VOX está ligado), <strong>SPK</strong> (um microfone com alto-falante está conectado), mensagens não lidas, GPS, Bluetooth, Modo econômico (<strong>LOW</strong>) e a bateria, com a carga em número."
+msgstr "A barra no topo mostra o relógio, o nome da tela e marcas para a trava de teclas, a varredura (<strong>SCN</strong>), o Watch (<strong>DW</strong> para dois slots, <strong>TW</strong> para três), <strong>VOX</strong> (âmbar, enquanto o VOX está ligado), <strong>SPK</strong> (um microfone com alto-falante está conectado), mensagens não lidas, GPS, Bluetooth, Modo de baixo consumo (<strong>LOW</strong>) e a bateria, com a carga em número."
 
 #: src/manual/index.html:153
 #, fuzzy
@@ -347,12 +347,12 @@ msgstr "A barra de baixo mostra o que as teclas principais fazem nesta tela."
 #: src/manual/index.html:154
 #, fuzzy
 msgid "On a channel with a position, home also shows how far away it is and which way (\"SE 3.1km\"), once the radio knows where you are (chapter 8)."
-msgstr "Num canal com posição, o início também mostra a que distância ele está e em que direção (\"SE 3.1km\"), assim que o rádio sabe onde você está (capítulo 8)."
+msgstr "Num canal com posição, a tela inicial também mostra a que distância ele está e em que direção (\"SE 3.1km\"), assim que o rádio sabe onde você está (capítulo 8)."
 
 #: src/manual/index.html:156
 #, fuzzy
 msgid "To go home from anywhere: ⟦hold BACK⟧."
-msgstr "Para voltar ao início de qualquer lugar: ⟦hold BACK⟧."
+msgstr "Para voltar à tela inicial de qualquer lugar: ⟦hold BACK⟧."
 
 #: src/manual/index.html:225 src/manual/index.html:159
 #, fuzzy
@@ -377,7 +377,7 @@ msgstr "Abra ⟦MENU 0 0⟧ (segure ⟦MENU⟧, depois ⟦0⟧)."
 #: src/manual/index.html:228
 #, fuzzy
 msgid "Read transmit state, region, inbox, scan, watch, beacon, Battery Save, GPS, Bluetooth, battery and the key lock. ⟦OK⟧ on a row opens its setting."
-msgstr "Veja o estado de transmissão, região, caixa de entrada, varredura, vigilância, beacon, Economia de bateria, GPS, Bluetooth, bateria e a trava de teclas. ⟦OK⟧ numa linha abre seu ajuste."
+msgstr "Veja o estado de transmissão, região, caixa de entrada, varredura, Watch, beacon, Economia de bateria, GPS, Bluetooth, bateria e a trava de teclas. ⟦OK⟧ numa linha abre seu ajuste."
 
 #: src/manual/index.html:228
 #, fuzzy
@@ -387,7 +387,7 @@ msgstr "Aperte ⟦BACK⟧ para voltar."
 #: src/manual/index.html:228
 #, fuzzy
 msgid "If a watched slot is receiving, ⟦#⟧ pauses watch instead. The bottom bar says \"# Pause\" when that is what it will do."
-msgstr "Se um slot vigiado está recebendo, ⟦#⟧ pausa a vigilância. A barra de baixo diz \"# Pause\" quando é isso que vai acontecer."
+msgstr "Se um slot na escuta está recebendo, ⟦#⟧ pausa o Watch. A barra de baixo diz \"# Pause\" quando é isso que vai acontecer."
 
 #: src/manual/index.html:228
 #, fuzzy
@@ -407,12 +407,12 @@ msgstr "<strong>Por quê</strong> o Ferrite tem um layout de teclas fixo. Aprend
 #: src/manual/index.html:231
 #, fuzzy
 msgid "<strong>MENU/OK:</strong> on home, opens quick settings. Held, opens the full menu."
-msgstr "<strong>MENU/OK:</strong> no início, abre os ajustes rápidos. Segurado, abre o menu completo."
+msgstr "<strong>MENU/OK:</strong> na tela inicial, abre os ajustes rápidos. Segurado, abre o menu completo."
 
 #: src/manual/index.html:231
 #, fuzzy
 msgid "<strong>BACK:</strong> back one step. Held, goes home from anywhere."
-msgstr "<strong>BACK:</strong> volta um passo. Segurado, vai ao início de qualquer lugar."
+msgstr "<strong>BACK:</strong> volta um passo. Segurado, vai à tela inicial de qualquer lugar."
 
 #: src/manual/index.html:231
 #, fuzzy
@@ -472,12 +472,12 @@ msgstr "<strong>Por quê</strong> as nove coisas que você mais muda, para o slo
 #: src/manual/index.html:236
 #, fuzzy
 msgid "On home, press ⟦MENU⟧."
-msgstr "No início, aperte ⟦MENU⟧."
+msgstr "Na tela inicial, aperte ⟦MENU⟧."
 
 #: src/manual/index.html:236
 #, fuzzy
 msgid "Press a digit to jump to that item: ⟦1⟧ squelch, ⟦2⟧ TX power, ⟦3⟧ mode, ⟦4⟧ tones, ⟦5⟧ offset, ⟦6⟧ step, ⟦7⟧ watch, ⟦8⟧ save or edit the channel, ⟦9⟧ Battery Save."
-msgstr "Aperte um dígito para ir a esse item: ⟦1⟧ squelch, ⟦2⟧ potência TX, ⟦3⟧ modo, ⟦4⟧ tons, ⟦5⟧ offset, ⟦6⟧ passo, ⟦7⟧ vigilância, ⟦8⟧ salvar ou editar o canal, ⟦9⟧ Economia de bateria."
+msgstr "Aperte um dígito para ir a esse item: ⟦1⟧ squelch, ⟦2⟧ potência TX, ⟦3⟧ modo, ⟦4⟧ tons, ⟦5⟧ offset, ⟦6⟧ passo, ⟦7⟧ Watch, ⟦8⟧ salvar ou editar o canal, ⟦9⟧ Economia de bateria."
 
 #: src/manual/index.html:236
 #, fuzzy
@@ -513,7 +513,7 @@ msgstr "<strong>Por quê</strong> todos os outros ajustes ficam aqui, em nove gr
 #: src/manual/index.html:260
 #, fuzzy
 msgid "On home, ⟦hold MENU⟧. (Or press ⟦MENU⟧, then ⟦0⟧.)"
-msgstr "No início, ⟦hold MENU⟧. (Ou aperte ⟦MENU⟧, depois ⟦0⟧.)"
+msgstr "Na tela inicial, ⟦hold MENU⟧. (Ou aperte ⟦MENU⟧, depois ⟦0⟧.)"
 
 #: src/manual/index.html:260
 #, fuzzy
@@ -523,7 +523,7 @@ msgstr "Aperte o dígito do grupo, depois o dígito do item."
 #: src/manual/index.html:260
 #, fuzzy
 msgid "This guide writes menu paths from home in full: ⟦MENU 0 5 2⟧ is APRS messages. On home, ⟦hold MENU 5 2⟧ is the same thing with one press less."
-msgstr "Este guia escreve os caminhos de menu a partir do início por completo: ⟦MENU 0 5 2⟧ são as mensagens APRS. No início, ⟦hold MENU 5 2⟧ é a mesma coisa com um toque a menos."
+msgstr "Este guia escreve os caminhos de menu a partir da tela inicial por completo: ⟦MENU 0 5 2⟧ são as mensagens APRS. Na tela inicial, ⟦hold MENU 5 2⟧ é a mesma coisa com um toque a menos."
 
 #: src/manual/index.html:260
 #, fuzzy
@@ -569,7 +569,7 @@ msgstr "<strong>Por quê</strong> ver e mudar todos os ajustes de um slot numa s
 #: src/manual/index.html:274
 #, fuzzy
 msgid "On home, ⟦hold ABC⟧."
-msgstr "No início, ⟦hold ABC⟧."
+msgstr "Na tela inicial, ⟦hold ABC⟧."
 
 #: src/manual/index.html:274
 #, fuzzy
@@ -599,7 +599,7 @@ msgstr "<strong>Por quê</strong> cinco opções que você pode querer no escuro
 #: src/manual/index.html:279
 #, fuzzy
 msgid "On home, ⟦hold *⟧. A small box opens."
-msgstr "No início, ⟦hold *⟧. Abre uma pequena caixa."
+msgstr "Na tela inicial, ⟦hold *⟧. Abre uma pequena caixa."
 
 #: src/manual/index.html:279
 #, fuzzy
@@ -825,7 +825,7 @@ msgstr "O chip do rádio decide quando o squelch abre, com uma pequena retençã
 #: src/manual/index.html:308
 #, fuzzy
 msgid "Home's S-meter stays empty while the squelch is closed. To see the level and the noise below the squelch, press ⟦SIDE1⟧ (monitor) or open ⟦MENU 1⟧. While a signal is in, an amber mark above the active slot's bars holds its peak for two seconds."
-msgstr "O S-meter do início fica vazio enquanto o squelch está fechado. Para ver o nível e o ruído abaixo do squelch, aperte ⟦SIDE1⟧ (monitor) ou abra ⟦MENU 1⟧. Enquanto há sinal, uma marca âmbar acima das barras do slot ativo segura o pico por dois segundos."
+msgstr "O S-meter da tela inicial fica vazio enquanto o squelch está fechado. Para ver o nível e o ruído abaixo do squelch, aperte ⟦SIDE1⟧ (monitor) ou abra ⟦MENU 1⟧. Enquanto há sinal, uma marca âmbar acima das barras do slot ativo segura o pico por dois segundos."
 
 #: src/manual/index.html:308
 #, fuzzy
@@ -1003,14 +1003,12 @@ msgid "⟦MENU 3⟧, then turn the knob. Each mode shows its width:"
 msgstr "⟦MENU 3⟧, depois gire o dial. Cada modo mostra sua largura:"
 
 #: src/manual/index.html:342
-#, fuzzy
 msgid "<strong>FM</strong> (25 kHz) and <strong>NFM</strong> (12.5 kHz): voice. Your region picks which one new frequencies start on."
-msgstr "<strong>FM</strong> (25 kHz) e <strong>NFM</strong> (12,5 kHz): voz. Sua região escolhe em qual delas começam as frequências novas."
+msgstr "<strong>FM</strong> (25 kHz) e <strong>NFM</strong> (12,5 kHz): voz. Sua região escolhe em qual deles começam as frequências novas."
 
 #: src/manual/index.html:343
-#, fuzzy
 msgid "<strong>AM</strong> and <strong>NAM</strong> (narrow AM, for 8.33 kHz airband channels): receive only. A VFO on the airband starts in NAM, which keeps an 8.33 kHz neighbour out. Choosing the 8.33 kHz step on an AM slot turns NAM on too."
-msgstr "<strong>AM</strong> e <strong>NAM</strong> (AM estreita, para canais aéreos de 8,33 kHz): só recepção. Um VFO na banda aérea começa em NAM, que mantém fora um vizinho a 8,33 kHz. Escolher o passo de 8,33 kHz num slot AM também liga o NAM."
+msgstr "<strong>AM</strong> e <strong>NAM</strong> (AM estreito, para canais aéreos de 8,33 kHz): só recepção. Um VFO na banda aérea começa em NAM, que mantém fora um vizinho a 8,33 kHz. Escolher o passo de 8,33 kHz num slot AM também liga o NAM."
 
 #: src/manual/index.html:346
 #, fuzzy
@@ -1088,19 +1086,18 @@ msgid "<a class=\"self\" href=\"#zones\">Zones</a>"
 msgstr "<a class=\"self\" href=\"#zones\">Zonas</a>"
 
 #: src/manual/index.html:382
-#, fuzzy
 msgid "<strong>Why</strong> zones are folders of channels, such as \"Repeaters\" or \"Air\". Each channel is in one zone."
-msgstr "<strong>Por quê</strong> zonas são pastas de canais, como \"Repetidoras\" ou \"Aéreo\". Cada canal fica em uma zona."
+msgstr "<strong>Por quê</strong> zonas são pastas de canais, como \"Repetidoras\" ou \"Aviação\". Cada canal fica em uma zona."
 
 #: src/manual/index.html:383
 #, fuzzy
 msgid "On a channel, ⟦◀▶⟧ move to the next or previous zone, passing over zones not marked to show on home. A zone comes back on the channel you last used in it, not its first. The radio remembers the last 8 zones you used until you turn it off. Local isn't remembered (its order follows where you are), and a zone whose channel was moved or deleted comes back on its first channel."
-msgstr "Num canal, ⟦◀▶⟧ vão à zona seguinte ou anterior, pulando as zonas não marcadas para aparecer no início. Uma zona volta no último canal usado nela, não no primeiro. O rádio lembra as últimas 8 zonas usadas até você desligá-lo. Local não é lembrada (sua ordem segue onde você está), e uma zona cujo canal foi movido ou excluído volta no primeiro canal."
+msgstr "Num canal, ⟦◀▶⟧ vão à zona seguinte ou anterior, pulando as zonas não marcadas para aparecer na tela inicial. Uma zona volta no último canal usado nela, não no primeiro. O rádio lembra as últimas 8 zonas usadas até você desligá-lo. Local não é lembrada (sua ordem segue onde você está), e uma zona cujo canal foi movido ou excluído volta no primeiro canal."
 
 #: src/manual/index.html:386
 #, fuzzy
 msgid "⟦hold V/M⟧ opens the zone list. Move to a zone and press ⟦OK⟧. The slot goes to that zone, on the channel you last used there, and you're back home."
-msgstr "⟦hold V/M⟧ abre a lista de zonas. Vá até uma zona e aperte ⟦OK⟧. O slot vai para essa zona, no último canal usado ali, e você volta ao início."
+msgstr "⟦hold V/M⟧ abre a lista de zonas. Vá até uma zona e aperte ⟦OK⟧. O slot vai para essa zona, no último canal usado ali, e você volta à tela inicial."
 
 #: src/manual/index.html:386
 #, fuzzy
@@ -1191,7 +1188,7 @@ msgstr "Para escolhê-lo: ⟦hold ABC⟧ no canal e ajuste <strong>Início</stro
 #: src/manual/index.html:395
 #, fuzzy
 msgid "To jump there from anywhere on home: ⟦hold 0⟧."
-msgstr "Para ir até ele de qualquer ponto do início: ⟦hold 0⟧."
+msgstr "Para ir até ele na tela inicial: ⟦hold 0⟧."
 
 #: src/manual/index.html:395
 #, fuzzy
@@ -1226,7 +1223,7 @@ msgstr "<strong>Por quê</strong> calar um slot movimentado sem perdê-lo, ou pa
 #: src/manual/index.html:396
 #, fuzzy
 msgid "On home, ⟦*⟧ works on the active slot:"
-msgstr "No início, ⟦*⟧ atua no slot ativo:"
+msgstr "Na tela inicial, ⟦*⟧ atua no slot ativo:"
 
 #: src/manual/index.html:398 src/manual/index.html:1179
 #: src/manual/index.html:1778
@@ -1277,7 +1274,7 @@ msgstr "⟦* *⟧ (duas vezes em um segundo)"
 #: src/manual/index.html:402
 #, fuzzy
 msgid "<strong>Off:</strong> not received or watched at all"
-msgstr "<strong>Desligado:</strong> não é recebido nem vigiado"
+msgstr "<strong>Desligado:</strong> não recebe nem fica na escuta"
 
 #: src/manual/index.html:402
 #, fuzzy
@@ -1302,7 +1299,7 @@ msgstr "Um slot silenciado ainda mostra atividade: seu S-meter, a marca RX e o L
 #: src/manual/index.html:402
 #, fuzzy
 msgid "An off slot's watch turns go to the other slots, so they hear better. It can't transmit, scan or monitor: PTT says \"Slot A is off\" until you turn it back on."
-msgstr "Os turnos de vigilância de um slot desligado vão para os outros slots, que ouvem melhor. Ele não pode transmitir, varrer nem monitorar: o PTT diz \"Slot A is off\" até você religá-lo."
+msgstr "O tempo de escuta de um slot desligado vai para os outros, que ouvem melhor. Ele não pode transmitir, varrer nem monitorar: o PTT diz \"Slot A is off\" até você religá-lo."
 
 #: src/manual/index.html:402
 #, fuzzy
@@ -1397,7 +1394,7 @@ msgstr "<strong>off</strong> (cinza)"
 #: src/manual/index.html:449
 #, fuzzy
 msgid "Not watched: watch is off, or set for fewer slots."
-msgstr "Não vigiado: a vigilância está desligada ou ajustada para menos slots."
+msgstr "Fora da escuta: o Watch está desligado ou ajustado para menos slots."
 
 #: src/manual/index.html:450
 #, fuzzy
@@ -1417,7 +1414,7 @@ msgstr "<strong>paused</strong>"
 #: src/manual/index.html:456
 #, fuzzy
 msgid "Watch is paused, after you transmit or with ⟦#⟧."
-msgstr "A vigilância está pausada, depois que você transmite ou com ⟦#⟧."
+msgstr "O Watch está pausado, depois que você transmite ou com ⟦#⟧."
 
 #: src/manual/index.html:457
 #, fuzzy
@@ -1477,7 +1474,7 @@ msgstr "<strong>Watch off: relay</strong> (âmbar)"
 #: src/manual/index.html:461
 #, fuzzy
 msgid "The radio can't watch this slot while broadcast FM plays."
-msgstr "O rádio não pode vigiar este slot enquanto a radiodifusão FM toca."
+msgstr "O rádio não consegue escutar este slot enquanto a radiodifusão FM toca."
 
 #: src/manual/index.html:461
 #, fuzzy
@@ -1615,9 +1612,8 @@ msgid "<strong>Why</strong> read pages from an amateur paging network (DAPNET an
 msgstr "<strong>Por quê</strong> ler no rádio mensagens de uma rede de pager de radioamador (DAPNET e similares)."
 
 #: src/manual/index.html:535
-#, fuzzy
 msgid "Pager mode gives slot C to the pager, as APRS mode does to APRS (chapter 5). APRS stops while it listens."
-msgstr "O modo pager dá o slot C ao pager, como o modo APRS faz com o APRS (capítulo 5). O APRS para enquanto ele escuta."
+msgstr "O modo pager dá o slot C ao pager, como o modo APRS faz com o APRS (capítulo 5). O APRS fica parado enquanto ele escuta."
 
 #: src/manual/index.html:536
 #, fuzzy
@@ -1652,7 +1648,7 @@ msgstr "Mensagens de até 240 caracteres ficam inteiras. Uma mais longa guarda o
 #: src/manual/index.html:552
 #, fuzzy
 msgid "<strong>Capcode names:</strong> give up to 16 capcodes a name of up to 12 characters, such as \"Fire hall 3\", in Ferrite Console (<strong>Decoders › Pager names</strong>, chapter 10). The name shows instead of the number on the pages, the messages, C's card and the event log, pages heard before included. A tone-only page to a named capcode is shown. To see only the named ones, turn on <strong>Named only</strong> (⟦MENU 0 4 2 6⟧); the capcode filter, when set, still comes first."
-msgstr "<strong>Nomes de capcode:</strong> dê a até 16 capcodes um nome de até 12 caracteres, como \"Bombeiros 3\", no Ferrite Console (<strong>Decoders › Pager names</strong>, capítulo 10). O nome aparece no lugar do número nas mensagens de pager, nas mensagens, no cartão de C e no registro de eventos, incluindo mensagens recebidas antes. Uma mensagem só de tom para um capcode com nome é mostrada. Para ver só os com nome, ligue <strong>Só com nome</strong> (⟦MENU 0 4 2 6⟧); o filtro de capcode, quando definido, ainda vem antes."
+msgstr "<strong>Nomes de capcode:</strong> dê a até 16 capcodes um nome de até 12 caracteres, como \"Bombeiros 3\", no Ferrite Console (<strong>Decodificadores › Nomes de pager</strong>, capítulo 10). O nome aparece no lugar do número nas mensagens de pager, nas mensagens, no cartão de C e no registro de eventos, incluindo mensagens recebidas antes. Uma mensagem só de tom para um capcode com nome é mostrada. Para ver só os com nome, ligue <strong>Só com nome</strong> (⟦MENU 0 4 2 6⟧); o filtro de capcode, quando definido, ainda vem antes."
 
 #: src/manual/index.html:552
 #, fuzzy
@@ -1662,7 +1658,7 @@ msgstr "Com o slot C ativo, ⟦OK⟧ abre a lista do pager: 1 Mensagens, 2 Regis
 #: src/manual/index.html:552
 #, fuzzy
 msgid "While pager mode listens, home's scope strip (the Single + scope layout) doesn't sweep slot C's receiver."
-msgstr "Enquanto o modo pager escuta, a faixa de scope do início (o layout Single + scope) não varre o receptor do slot C."
+msgstr "Enquanto o modo pager escuta, a faixa de scope da tela inicial (o layout Single + scope) não varre o receptor do slot C."
 
 #: src/manual/index.html:577 src/manual/index.html:552
 #, fuzzy
@@ -1692,17 +1688,15 @@ msgstr "⟦MENU 0 3 8⟧. O rádio escuta em 131.550 MHz em AM e decodifica as r
 #: src/manual/index.html:577
 #, fuzzy
 msgid "⟦◀▶⟧ pick another ACARS frequency: 131.725, 130.025, 129.125, 130.450, 131.450, 136.900, 131.825 or 131.525, then your own (up to eight, set in Ferrite Console under Radio Settings › ACARS frequencies), or your active slot's frequency (⟦◀⟧ once). For a frequency on neither list, tune the slot to it on the home screen first; the header then names the slot, \"Slot A 131.125\". If the slot is outside the airband (118 to 137 MHz), the radio still listens there and the header says \"not airband\"."
-msgstr "⟦◀▶⟧ escolhem outra frequência ACARS: 131.725, 130.025, 129.125, 130.450, 131.450, 136.900, 131.825 ou 131.525, depois as suas (até oito, definidas no Ferrite Console em Radio Settings › ACARS frequencies), ou a frequência do seu slot ativo (⟦◀⟧ uma vez). Para uma frequência fora das duas listas, sintonize antes o slot nela na tela inicial; o cabeçalho então nomeia o slot, \"Slot A 131.125\". Se o slot estiver fora da banda aérea (118 a 137 MHz), o rádio ainda escuta ali e o cabeçalho diz \"not airband\"."
+msgstr "⟦◀▶⟧ escolhem outra frequência ACARS: 131.725, 130.025, 129.125, 130.450, 131.450, 136.900, 131.825 ou 131.525, depois as suas (até oito, definidas no Ferrite Console em Ajustes do rádio › ACARS frequencies), ou a frequência do seu slot ativo (⟦◀⟧ uma vez). Para uma frequência fora das duas listas, sintonize antes o slot nela na tela inicial; o cabeçalho então nomeia o slot, \"Slot A 131.125\". Se o slot estiver fora da banda aérea (118 a 137 MHz), o rádio ainda escuta ali e o cabeçalho diz \"not airband\"."
 
 #: src/manual/index.html:577
-#, fuzzy
 msgid "⟦SIDE2⟧ scans your own ACARS frequencies (or the list above when you have fewer than two): about 2.5 s on each, longer while a message comes in. ⟦SIDE2⟧ again stops."
-msgstr "⟦SIDE2⟧ varre suas próprias frequências ACARS (ou a lista acima quando você tem menos de duas): cerca de 2,5 s em cada, mais enquanto chega uma mensagem. ⟦SIDE2⟧ de novo para."
+msgstr "⟦SIDE2⟧ varre suas próprias frequências ACARS (ou a lista acima quando você tem menos de duas): cerca de 2,5 s em cada, mais enquanto chega uma mensagem. ⟦SIDE2⟧ de novo interrompe."
 
 #: src/manual/index.html:577
-#, fuzzy
 msgid "The messages are listed newest first, ten to a page, two lines each. Repeats of the same short message count up on one row. Messages with text are marked ⟦*⟧. A message sent in several blocks, such as a NOTAM or weather package, is joined whole, up to eight blocks."
-msgstr "As mensagens são listadas da mais recente, dez por página, duas linhas cada. Repetições da mesma mensagem curta são contadas numa só linha. Mensagens com texto são marcadas com ⟦*⟧. Uma mensagem enviada em vários blocos, como um NOTAM ou um pacote meteorológico, é juntada inteira, até oito blocos."
+msgstr "As mensagens aparecem a partir da mais recente, dez por página, duas linhas cada. Repetições da mesma mensagem curta são contadas numa só linha. Mensagens com texto são marcadas com ⟦*⟧. Uma mensagem enviada em vários blocos, como um NOTAM ou um pacote meteorológico, é juntada inteira, até oito blocos."
 
 #: src/manual/index.html:577
 #, fuzzy
@@ -1722,7 +1716,7 @@ msgstr "⟦#⟧ mostra o slot B numa faixa acima da lista."
 #: src/manual/index.html:577
 #, fuzzy
 msgid "While ACARS is open, the slots aren't received, and watch, scans and the other decoders wait. They come back when you leave. Messages are kept until you turn the radio off. A flight's airline shows by name, from a table of airlines that comes with each update; Ferrite Console can bring it up to date (chapter 10, Radio settings)."
-msgstr "Enquanto o ACARS está aberto, os slots não são recebidos, e a vigilância, as varreduras e os outros decodificadores esperam. Eles voltam quando você sai. As mensagens ficam guardadas até você desligar o rádio. A companhia de um voo aparece pelo nome, a partir de uma tabela de companhias que vem com cada atualização; o Ferrite Console pode atualizá-la (capítulo 10, Ajustes do rádio)."
+msgstr "Enquanto o ACARS está aberto, os slots não são recebidos, e o Watch, as varreduras e os outros decodificadores esperam. Eles voltam quando você sai. As mensagens ficam guardadas até você desligar o rádio. A companhia de um voo aparece pelo nome, a partir de uma tabela de companhias que vem com cada atualização; o Ferrite Console pode atualizá-la (capítulo 10, Ajustes do rádio)."
 
 #: src/manual/index.html:577 src/manual/index.html:607
 #, fuzzy
@@ -1757,7 +1751,7 @@ msgstr "<a href=\"#save-the-vfo-as-a-channel\">Salvar o VFO como canal</a>"
 #: src/manual/index.html:577
 #, fuzzy
 msgid "<a href=\"#crossband-repeater\">Crossband repeater</a>"
-msgstr "<a href=\"#crossband-repeater\">Repetidora de banda cruzada</a>"
+msgstr "<a href=\"#crossband-repeater\">Repetidora crossband</a>"
 
 #: src/manual/index.html:577
 #, fuzzy
@@ -1830,9 +1824,8 @@ msgid "<strong>Which mic:</strong> the PTT you press picks it. The radio's own P
 msgstr "<strong>Qual microfone:</strong> o PTT que você aperta escolhe. As teclas PTT do próprio rádio falam pelo microfone embutido, mesmo com um microfone com alto-falante conectado. O PTT do microfone com alto-falante fala por ele. O VOX, uma transmissão pelo Ferrite Console e dados (APRS, SSTV) usam o microfone com alto-falante quando há um conectado. A tela de transmissão indica o microfone em uso (\"Spk mic\" ou \"Radio mic\") ao lado do medidor, e <strong>SPK</strong> aparece na barra de status enquanto um microfone com alto-falante está conectado."
 
 #: src/manual/index.html:577
-#, fuzzy
 msgid "<strong>Long transmissions:</strong> the radio keeps track of how long it has been transmitting, to protect itself from heat. The limit follows the power: from cold, about 4 minutes of continuous transmit on High, 8 on Mid and 16 on Low. It cools down while you listen. Separately, each transmission stops at the timeout (⟦MENU 0 8 1⟧, 2 minutes to start). 30 s before it, a short beep on your own speaker warns you; the other side hears a moment of quiet carrier while it plays."
-msgstr "<strong>Transmissões longas:</strong> o rádio acompanha há quanto tempo está transmitindo, para se proteger do calor. O limite segue a potência: a frio, cerca de 4 minutos de transmissão contínua em High, 8 em Mid e 16 em Low. Ele esfria enquanto você escuta. À parte, cada transmissão para no timeout (⟦MENU 0 8 1⟧, 2 minutos de início). 30 s antes, um bipe curto no seu próprio alto-falante avisa; o outro lado ouve um instante de portadora em silêncio enquanto ele toca."
+msgstr "<strong>Transmissões longas:</strong> o rádio acompanha há quanto tempo está transmitindo, para se proteger do calor. O limite segue a potência: a frio, cerca de 4 minutos de transmissão contínua em High, 8 em Mid e 16 em Low. Ele esfria enquanto você escuta. Além disso, cada transmissão é cortada no timeout (⟦MENU 0 8 1⟧, 2 minutos de início). 30 s antes, um bipe curto no seu próprio alto-falante avisa; o outro lado ouve um instante de portadora em silêncio enquanto ele toca."
 
 #: src/manual/index.html:577
 #, fuzzy
@@ -1941,9 +1934,8 @@ msgid "<a class=\"self\" href=\"#set-up-a-repeater\">Set up a repeater</a>"
 msgstr "<a class=\"self\" href=\"#set-up-a-repeater\">Configurar uma repetidora</a>"
 
 #: src/manual/index.html:697
-#, fuzzy
 msgid "<strong>Why</strong> a repeater relays your signal over a wide area. You need three things from the repeater's listing: its output frequency, its shift (+ or −) and its tone."
-msgstr "<strong>Por quê</strong> uma repetidora retransmite seu sinal numa área ampla. Você precisa de três coisas da lista da repetidora: a frequência de saída, o offset (+ ou −) e o tom."
+msgstr "<strong>Por quê</strong> uma repetidora retransmite seu sinal numa área ampla. Você precisa de três dados, que vêm na lista de repetidoras: a frequência de saída, o offset (+ ou −) e o tom."
 
 #: src/manual/index.html:699
 #, fuzzy
@@ -1983,7 +1975,7 @@ msgstr "Aperte ⟦OK⟧ para salvar. A tela de edição do canal abre para você
 #: src/manual/index.html:699
 #, fuzzy
 msgid "⟦hold BACK⟧ to go home. The active slot is on the new channel."
-msgstr "⟦hold BACK⟧ para voltar ao início. O slot ativo está no novo canal."
+msgstr "⟦hold BACK⟧ para voltar à tela inicial. O slot ativo está no novo canal."
 
 #: src/manual/index.html:699
 #, fuzzy
@@ -2021,9 +2013,8 @@ msgid "To keep it: ⟦hold 9⟧, then ⟦OK⟧. It is saved as the next free cha
 msgstr "Para guardá-la: ⟦hold 9⟧, depois ⟦OK⟧. Ela é salva como o próximo canal livre."
 
 #: src/manual/index.html:707
-#, fuzzy
 msgid "The shift amount is 600 kHz on 2 m and 5 MHz on 70 cm (7.6 MHz in Europe). To change it: ⟦hold 8⟧, then type the amount in MHz (⟦7 * 6⟧ is 7.6). ⟦▲⟧ makes the shift +, ⟦▼⟧ makes it −, and the TX frequency follows as you type. ⟦OK⟧ keeps it."
-msgstr "O valor do offset é 600 kHz em 2 m e 5 MHz em 70 cm (7,6 MHz na Europa). Para mudá-lo: ⟦hold 8⟧, depois digite o valor em MHz (⟦7 * 6⟧ é 7,6). ⟦▲⟧ deixa o offset +, ⟦▼⟧ deixa −, e a frequência TX acompanha enquanto você digita. ⟦OK⟧ salva."
+msgstr "O valor do offset é 600 kHz em 2 m e 5 MHz em 70 cm (7,6 MHz na Europa). Para mudá-lo: ⟦hold 8⟧, depois digite o valor em MHz (⟦7 * 6⟧ é 7.6). ⟦▲⟧ deixa o offset +, ⟦▼⟧ deixa −, e a frequência TX acompanha enquanto você digita. ⟦OK⟧ salva."
 
 #: src/manual/index.html:711
 #, fuzzy
@@ -2193,7 +2184,7 @@ msgstr "Salvar como canal"
 #: src/manual/index.html:748
 #, fuzzy
 msgid "<a class=\"self\" href=\"#crossband-repeater\">Crossband repeater</a>"
-msgstr "<a class=\"self\" href=\"#crossband-repeater\">Repetidora de banda cruzada</a>"
+msgstr "<a class=\"self\" href=\"#crossband-repeater\">Repetidora crossband</a>"
 
 #: src/manual/index.html:748
 #, fuzzy
@@ -2216,14 +2207,13 @@ msgid "Press ⟦#⟧ to start."
 msgstr "Aperte ⟦#⟧ para iniciar."
 
 #: src/manual/index.html:748
-#, fuzzy
 msgid "Any key stops it. Hold ⟦SIDE1⟧ to listen in."
-msgstr "Qualquer tecla a para. Segure ⟦SIDE1⟧ para escutar."
+msgstr "Qualquer tecla a desliga. Segure ⟦SIDE1⟧ para escutar."
 
 #: src/manual/index.html:748
 #, fuzzy
 msgid "While it runs, watch, scan, APRS and Battery Save pause."
-msgstr "Enquanto ela roda, a vigilância, a varredura, o APRS e a Economia de bateria pausam."
+msgstr "Enquanto ela roda, o Watch, a varredura, o APRS e a Economia de bateria pausam."
 
 #: src/manual/index.html:748
 #, fuzzy
@@ -2234,7 +2224,7 @@ msgstr "<strong>Mão única, para uma repetidora:</strong> a linha <strong>Dire�
 #: src/manual/quick-reference.html:94
 #, fuzzy
 msgid "Crossband repeater"
-msgstr "Repetidora de banda cruzada"
+msgstr "Repetidora crossband"
 
 #: src/manual/index.html:768
 #, fuzzy
@@ -2284,9 +2274,8 @@ msgid "Callsign and CW ID"
 msgstr "Indicativo e ID CW"
 
 #: src/manual/index.html:768
-#, fuzzy
 msgid "Busy lockout (no transmit on a busy channel)"
-msgstr "Bloqueio por ocupado (sem transmissão num canal ocupado)"
+msgstr "Bloqueio de canal ocupado (sem transmissão num canal ocupado)"
 
 #: src/manual/index.html:768
 #, fuzzy
@@ -2386,7 +2375,7 @@ msgstr "Segure ⟦PTT⟧ para falar. O rádio transmite no uplink corrigido, com
 #: src/manual/index.html:768
 #, fuzzy
 msgid "⟦BACK⟧ from the pass list goes home, as it was."
-msgstr "⟦BACK⟧ na lista de passagens volta ao início, como estava."
+msgstr "⟦BACK⟧ na lista de passagens volta à tela inicial, como estava."
 
 #: src/manual/index.html:768
 #, fuzzy
@@ -2431,7 +2420,7 @@ msgstr "Num transponder SSTV ou APRS, o downlink também é decodificado: as ima
 #: src/manual/index.html:768
 #, fuzzy
 msgid "While the satellite screen is open, watch, scans, APRS and the decoders pause, and nothing transmits by itself. From 5 minutes before a pass to 5 minutes after, the screen stays lit and auto power off waits."
-msgstr "Enquanto a tela de satélites está aberta, a vigilância, as varreduras, o APRS e os decodificadores pausam, e nada transmite sozinho. De 5 minutos antes a 5 minutos depois de uma passagem, a tela fica acesa e o desligamento automático espera."
+msgstr "Enquanto a tela de satélites está aberta, o Watch, as varreduras, o APRS e os decodificadores pausam, e nada transmite sozinho. De 5 minutos antes a 5 minutos depois de uma passagem, a tela fica acesa e o desligamento automático espera."
 
 #: src/manual/index.html:768
 #, fuzzy
@@ -2459,9 +2448,8 @@ msgid "If a picture started before you opened the screen, ⟦#⟧ picks the mode
 msgstr "Se uma imagem começou antes de você abrir a tela, ⟦#⟧ escolhe o modo à mão: Robot 36, Martin M1, Scottie S1, PD90, PD120, depois Auto. A imagem começa na próxima linha desse modo."
 
 #: src/manual/index.html:768
-#, fuzzy
 msgid "⟦◀▶⟧ step through the pictures: the one received, the two to send from Ferrite Console (\"To send 1\", \"To send 2\"), and the built-in test card with your callsign."
-msgstr "⟦◀▶⟧ passam pelas imagens: a recebida, as duas para enviar vindas do Ferrite Console (\"To send 1\", \"To send 2\") e o cartão de teste embutido com seu indicativo."
+msgstr "⟦◀▶⟧ passam pelas imagens: a recebida, as duas para enviar vindas do Ferrite Console (\"To send 1\", \"To send 2\") e a imagem de teste embutida com seu indicativo."
 
 #: src/manual/index.html:768
 #, fuzzy
@@ -2476,7 +2464,7 @@ msgstr "Uma imagem é uma transmissão como outra qualquer: valem a potência do
 #: src/manual/index.html:768
 #, fuzzy
 msgid "Scanning and watch"
-msgstr "Varredura e vigilância"
+msgstr "Varredura e Watch"
 
 #: src/manual/index.html:768
 #, fuzzy
@@ -2486,7 +2474,7 @@ msgstr "<a href=\"#scan\">Varredura</a>"
 #: src/manual/index.html:768
 #, fuzzy
 msgid "<a href=\"#watch-listen-to-two-or-three-slots\">Watch: listen to two or three slots</a>"
-msgstr "<a href=\"#watch-listen-to-two-or-three-slots\">Vigilância: ouvir dois ou três slots</a>"
+msgstr "<a href=\"#watch-listen-to-two-or-three-slots\">Watch: ouvir dois ou três slots</a>"
 
 #: src/manual/index.html:769
 #, fuzzy

@@ -5220,7 +5220,7 @@ msgstr "<strong>Pronto:</strong> o rádio reinicia na nova versão."
 #: src/manual/index.html:1588
 #, fuzzy
 msgid "<strong>A file of your own:</strong> under <strong>Advanced: install an update file (.ffw)</strong>, press <strong>Choose a file…</strong> and pick a Ferrite update file (<code>.ffw</code>), such as an earlier release's. Console checks the file, then <strong>Update</strong> installs it. A bare <code>.btf</code> isn't taken here: the stock firmware goes back with <strong>Back to stock</strong>, and SSB comes from <strong>Add SSB</strong>. Only signed files install unless you tick <strong>Allow unsigned files</strong> (for your own builds). Console won't install a file with a bad signature. A radio on an unofficial build shows \"Unofficial firmware\" in Console and \"Unofficial build\" on About."
-msgstr "<strong>Um arquivo seu:</strong> em <strong>Avançado: instalar um arquivo de atualização (.ffw)</strong>, aperte <strong>Escolher um arquivo…</strong> e escolha um arquivo de atualização do Ferrite (<code>.ffw</code>), como o de uma versão anterior. O Console confere o arquivo, e então <strong>Atualizar</strong> o instala. Um <code>.btf</code> puro não é aceito aqui: o firmware original volta com <strong>Voltar ao original</strong>, e o SSB vem de <strong>Adicionar SSB</strong>. Só arquivos assinados são instalados, a menos que você marque <strong>Permitir arquivos não assinados</strong> (para suas próprias compilações). O Console não instala um arquivo com assinatura inválida. Um rádio com uma versão não oficial mostra \"Unofficial firmware\" no Console e \"Unofficial build\" em Sobre."
+msgstr "<strong>Um arquivo seu:</strong> em <strong>Avançado: instalar um arquivo de atualização (.ffw)</strong>, aperte <strong>Escolher um arquivo…</strong> e escolha um arquivo de atualização do Ferrite (<code>.ffw</code>), como o de uma versão anterior. O Console confere o arquivo, e então <strong>Atualizar</strong> o instala. Um <code>.btf</code> puro não é aceito aqui: o firmware original volta com <strong>Voltar ao original</strong>, e o SSB vem de <strong>Adicionar SSB</strong>. Só arquivos assinados são instalados, a menos que você marque <strong>Permitir arquivos não assinados</strong> (para suas próprias compilações). O Console não instala um arquivo com assinatura inválida. Um rádio com uma versão não oficial mostra \"Firmware não oficial\" no Console e \"Unofficial build\" em Sobre."
 
 #: src/manual/index.html:1588
 #, fuzzy
@@ -5250,7 +5250,7 @@ msgstr "O Console faz backup dos dados antigos antes: guarda uma cópia e també
 #: src/manual/index.html:1588
 #, fuzzy
 msgid "It moves everything (channels, zones, settings, contacts, waypoints, stations heard, messages, the event log) and restarts the radio. About a minute; the bar shows the seconds left."
-msgstr "Ele move tudo (canais, zonas, ajustes, contatos, pontos, estações ouvidas, mensagens, o registro de eventos) e reinicia o rádio. Cerca de um minuto; a barra mostra os segundos restantes."
+msgstr "Ele move tudo (canais, zonas, ajustes, contatos, waypoints, estações ouvidas, mensagens, o registro de eventos) e reinicia o rádio. Cerca de um minuto; a barra mostra os segundos restantes."
 
 #: src/manual/index.html:1588
 #, fuzzy
@@ -5300,12 +5300,11 @@ msgstr "Abra <strong>Canais e zonas</strong>. O Console lê os canais, zonas e p
 #: src/manual/index.html:1684
 #, fuzzy
 msgid "Edit in the table: name, RX and TX frequencies, tones, power, zone, skip. <strong>Shift</strong> shows the repeater shift when TX is within 10 MHz of RX (\"−600 kHz\", \"+5 MHz\"); type a shift there instead (<code>+600k</code>, <code>-0.6</code>, <code>+5M</code>) and TX follows. A TX further away (crossband, satellites) just shows no shift."
-msgstr "Edite na tabela: nome, frequências RX e TX, tons, potência, zona, pular. <strong>Offset</strong> mostra o offset da repetidora quando o TX está a até 10 MHz do RX (\"−600 kHz\", \"+5 MHz\"); ou digite ali um offset (<code>+600k</code>, <code>-0.6</code>, <code>+5M</code>) e o TX acompanha. Um TX mais distante (banda cruzada, satélites) simplesmente não mostra offset."
+msgstr "Edite na tabela: nome, frequências RX e TX, tons, potência, zona, pular. <strong>Offset</strong> mostra o offset da repetidora quando o TX está a até 10 MHz do RX (\"−600 kHz\", \"+5 MHz\"); ou digite ali um offset (<code>+600k</code>, <code>-0.6</code>, <code>+5M</code>) e o TX acompanha. Um TX mais distante (crossband, satélites) simplesmente não mostra offset."
 
 #: src/manual/index.html:1684
-#, fuzzy
 msgid "Click a channel's number for the side panel: every field, the options (scan skip, priority, APRS, RX only, hidden, busy lockout, reverse) and <strong>Delete channel</strong>. On a wide window it sits beside the table; <code>Esc</code> closes it."
-msgstr "Clique no número de um canal para o painel lateral: todos os campos, as opções (pular na varredura, prioridade, APRS, só RX, oculto, bloqueio por ocupado, reverse) e <strong>Apagar canal</strong>. Numa janela larga ele fica ao lado da tabela; <code>Esc</code> o fecha."
+msgstr "Clique no número de um canal para o painel lateral: todos os campos, as opções (pular na varredura, prioridade, APRS, só RX, oculto, bloqueio de canal ocupado, reverse) e <strong>Apagar canal</strong>. Numa janela larga ele fica ao lado da tabela; <code>Esc</code> o fecha."
 
 #: src/manual/index.html:1684
 #, fuzzy
@@ -5320,7 +5319,7 @@ msgstr "<strong>Copiar canais:</strong> <strong>Duplicar</strong> no menu de uma
 #: src/manual/index.html:1684
 #, fuzzy
 msgid "The radio holds 4,000 channels and 512 zones. A zone holds 256 channels at most: a full zone shows <strong>(full)</strong> in the zone lists, and Console won't put a 257th in it (\"Zone 3 Repeaters is full (256 channels at most)\"). Moving many at once moves as many as fit and says how many."
-msgstr "O rádio guarda 4.000 canais e 512 zonas. Uma zona guarda no máximo 256 canais: uma zona cheia mostra <strong>(cheia)</strong> nas listas de zonas, e o Console não coloca um 257º nela (\"Zone 3 Repeaters is full (256 channels at most)\"). Mover muitos de uma vez move quantos couberem e diz quantos."
+msgstr "O rádio guarda 4.000 canais e 512 zonas. Uma zona guarda no máximo 256 canais: uma zona cheia mostra <strong>(cheia)</strong> nas listas de zonas, e o Console não coloca um 257º nela (\"Zona 3 Repetidoras está cheia (256 canais no máximo)\"). Mover muitos de uma vez move quantos couberem e diz quantos."
 
 #: src/manual/index.html:1684
 #, fuzzy
@@ -5338,14 +5337,12 @@ msgid "<strong>Undo:</strong> <strong>↶ Undo</strong>, or <code>Ctrl+Z</code> 
 msgstr "<strong>Desfazer:</strong> <strong>↶ Desfazer</strong>, ou <code>Ctrl+Z</code> (<code>⌘Z</code> num Mac). Uma exclusão também pode ser desfeita pelo aviso."
 
 #: src/manual/index.html:1684
-#, fuzzy
 msgid "<strong>Arrange the channels:</strong> a channel's number is its place on the radio, so each of these renumbers. Zones keep their channels, and the priority channels and the home channel follow theirs. Each is one undo."
-msgstr "<strong>Organizar os canais:</strong> o número de um canal é seu lugar no rádio, então cada uma destas ações renumera. As zonas mantêm seus canais, e os canais prioritários e o canal inicial seguem os seus. Cada uma é um só desfazer."
+msgstr "<strong>Organizar os canais:</strong> o número de um canal é seu lugar no rádio, então cada uma destas ações renumera. As zonas mantêm seus canais, e os canais prioritários e o canal inicial seguem os seus. Cada uma se desfaz de uma vez só."
 
 #: src/manual/index.html:1684
-#, fuzzy
 msgid "<strong>Drag</strong> a channel by its <code>⠿</code> handle onto another row: it takes that number, and the ones it passes move one along. A gap in the numbers stops the shift: nothing past it changes."
-msgstr "<strong>Arraste</strong> um canal pela alça <code>⠿</code> até outra linha: ele toma aquele número, e os que ele passa andam uma posição. Uma lacuna na numeração para o deslocamento: nada depois dela muda."
+msgstr "<strong>Arraste</strong> um canal pela alça <code>⠿</code> até outra linha: ele toma aquele número, e os que ele passa andam uma posição. Uma lacuna na numeração interrompe o deslocamento: nada depois dela muda."
 
 #: src/manual/index.html:1684
 #, fuzzy
@@ -5375,7 +5372,7 @@ msgstr "Gravar lista os canais que mudam de número. Cada um é gravado no seu n
 #: src/manual/index.html:1684
 #, fuzzy
 msgid "Changed rows are tinted and new ones are green. The sidebar shows \"N unwritten\" until you write."
-msgstr "Linhas alteradas ficam coloridas e as novas ficam verdes. A barra lateral mostra \"N unwritten\" até você gravar."
+msgstr "Linhas alteradas ficam coloridas e as novas ficam verdes. A barra lateral mostra \"N não gravadas\" até você gravar."
 
 #: src/manual/index.html:1684
 #, fuzzy
@@ -5390,7 +5387,7 @@ msgstr "As mudanças, antes de gravar"
 #: src/manual/index.html:1709
 #, fuzzy
 msgid "Press <strong>Write to radio (N changes)</strong>."
-msgstr "Aperte <strong>Gravar no rádio (N mudanças)</strong>."
+msgstr "Aperte <strong>Gravar no rádio (N alterações)</strong>."
 
 #: src/manual/index.html:1709
 #, fuzzy
@@ -5405,7 +5402,7 @@ msgstr "Ele lista cada mudança: canais adicionados, alterados e excluídos, cam
 #: src/manual/index.html:1709
 #, fuzzy
 msgid "Press <strong>Write N changes</strong>. The radio shows the progress; ⟦BACK⟧ on the radio cancels."
-msgstr "Aperte <strong>Gravar N mudanças</strong>. O rádio mostra o progresso; ⟦BACK⟧ no rádio cancela."
+msgstr "Aperte <strong>Gravar N alterações</strong>. O rádio mostra o progresso; ⟦BACK⟧ no rádio cancela."
 
 #: src/manual/index.html:1709
 #, fuzzy
@@ -5415,7 +5412,7 @@ msgstr "O Console lê os canais de volta e diz se o rádio guarda a tabela."
 #: src/manual/index.html:1709
 #, fuzzy
 msgid "Unwritten changes survive closing the page: next time, Console offers <strong>Write</strong> or <strong>Discard</strong>. <strong>File › Discard unwritten changes</strong> puts the table back as it was read."
-msgstr "Mudanças não gravadas sobrevivem ao fechar a página: na próxima vez, o Console oferece <strong>Gravar</strong> ou <strong>Descartar</strong>. <strong>Arquivo › Descartar mudanças não gravadas</strong> volta a tabela ao que foi lido."
+msgstr "Mudanças não gravadas sobrevivem ao fechar a página: na próxima vez, o Console oferece <strong>Gravar</strong> ou <strong>Descartar</strong>. <strong>Arquivo › Descartar alterações não gravadas</strong> volta a tabela ao que foi lido."
 
 #: src/manual/index.html:1709
 #, fuzzy
@@ -5450,7 +5447,7 @@ msgstr "Abra a aba <strong>Zonas</strong>. As zonas ficam à esquerda. Digite um
 #: src/manual/index.html:1721
 #, fuzzy
 msgid "Pick a zone. Set its name, resume, dwell, the two priority channels, <strong>Scan all</strong>, <strong>Shown</strong> (in ⟦◀▶⟧ on home) and <strong>By distance</strong>."
-msgstr "Escolha uma zona. Defina o nome, a retomada, a permanência, os dois canais prioritários, <strong>Varrer tudo</strong>, <strong>Mostrado</strong> (em ⟦◀▶⟧ no início) e <strong>Por distância</strong>."
+msgstr "Escolha uma zona. Defina o nome, a retomada, a permanência, os dois canais prioritários, <strong>Varrer tudo</strong>, <strong>Mostrado</strong> (em ⟦◀▶⟧ na tela inicial) e <strong>Por distância</strong>."
 
 #: src/manual/index.html:1721
 #, fuzzy
@@ -5500,7 +5497,7 @@ msgstr "<strong>CHIRP ou RepeaterBook:</strong> <strong>Arquivo › Importar CHI
 #: src/manual/index.html:1721
 #, fuzzy
 msgid "<strong>Long lists:</strong> more than 256 channels into a new zone go into several, 256 each (\"Repeaters 1\", \"Repeaters 2\"…). A merge that would fill a zone past 256 offers <strong>Split them over new zones</strong>. In the library, <strong>Past 256, go on in a new zone</strong> (on to start) does the same; untick it to skip the rest instead."
-msgstr "<strong>Listas longas:</strong> mais de 256 canais numa zona nova vão para várias, 256 cada (\"Repeaters 1\", \"Repeaters 2\"…). Uma mesclagem que encheria uma zona além de 256 oferece <strong>Dividir em zonas novas</strong>. Na biblioteca, <strong>Passou de 256, continuar numa zona nova</strong> (ligado de início) faz o mesmo; desmarque para pular o resto."
+msgstr "<strong>Listas longas:</strong> mais de 256 canais numa zona nova vão para várias, 256 cada (\"Repeaters 1\", \"Repeaters 2\"…). Uma mesclagem que encheria uma zona além de 256 oferece <strong>Dividir em zonas novas</strong>. Na biblioteca, <strong>Passando de 256, continuar numa nova zona</strong> (ligado de início) faz o mesmo; desmarque para pular o resto."
 
 #: src/manual/index.html:1721
 #, fuzzy
@@ -5520,7 +5517,7 @@ msgstr "<strong>Empresas e serviços públicos</strong> (estações licenciadas)
 #: src/manual/index.html:1721
 #, fuzzy
 msgid "<strong>The Business &amp; public list</strong> sorts by category: public safety first, then transit, utilities, marine, schools and government, and business last. Each category is a switch under <strong>Business &amp; public</strong> in the sidebar, with its count; the map and the list follow them. Business starts off: it is over half the sites, most of the clutter on the map, and one click brings it back. Under each category, a licensee's names are grouped as one organization (\"Vancouver, City of\" and \"City of Vancouver\" are the same), nearest first: tick the organization to take all of it, or open it to pick frequencies. Each frequency shows once per organization, from its nearest site, with how many of its sites share it. The filter matches an organization, a category or the start of the MHz."
-msgstr "<strong>A lista Empresas e serviços públicos</strong> ordena por categoria: segurança pública primeiro, depois transporte, serviços de utilidade pública, marítimo, escolas e governo, e empresas por último. Cada categoria é uma chave sob <strong>Empresas e serviços públicos</strong> na barra lateral, com sua contagem; o mapa e a lista as seguem. Empresas começa desligada: é mais da metade das estações, a maior parte da poluição no mapa, e um clique a traz de volta. Em cada categoria, os nomes de um licenciado são agrupados como uma organização (\"Vancouver, City of\" e \"City of Vancouver\" são a mesma), a mais próxima primeiro: marque a organização para levar tudo, ou abra-a para escolher frequências. Cada frequência aparece uma vez por organização, da estação mais próxima, com quantas estações dela a compartilham. O filtro encontra uma organização, uma categoria ou o início dos MHz."
+msgstr "<strong>A lista Empresas e serviços públicos</strong> ordena por categoria: segurança pública primeiro, depois transporte público, serviços de utilidade pública, marítimo, escolas e governo, e empresas por último. Cada categoria é uma chave sob <strong>Empresas e serviços públicos</strong> na barra lateral, com sua contagem; o mapa e a lista as seguem. Empresas começa desligada: é mais da metade das estações, a maior parte da poluição no mapa, e um clique a traz de volta. Em cada categoria, os nomes de um licenciado são agrupados como uma organização (\"Vancouver, City of\" e \"City of Vancouver\" são a mesma), a mais próxima primeiro: marque a organização para levar tudo, ou abra-a para escolher frequências. Cada frequência aparece uma vez por organização, da estação mais próxima, com quantas estações dela a compartilham. O filtro encontra uma organização, uma categoria ou o início dos MHz."
 
 #: src/manual/index.html:1721
 #, fuzzy
@@ -5560,7 +5557,7 @@ msgstr "<strong>Por quê</strong> guardar uma cópia, levar uma configuração p
 #: src/manual/index.html:1721
 #, fuzzy
 msgid "<strong>File › Save as…</strong> saves one <code>.ferrite</code> file: the channels and zones (with positions), the range presets (with their skipped frequencies), Radio Settings, APRS settings, contacts, quick messages, waypoints and DTMF memories, whatever Console has read or opened, unwritten changes included. It is named with your callsign and the date."
-msgstr "<strong>Arquivo › Salvar como…</strong> salva um arquivo <code>.ferrite</code>: os canais e zonas (com posições), as predefinições de faixa (com suas frequências puladas), Ajustes do rádio, ajustes APRS, contatos, mensagens rápidas, pontos e memórias DTMF, tudo o que o Console leu ou abriu, incluindo mudanças não gravadas. Ele leva seu indicativo e a data no nome."
+msgstr "<strong>Arquivo › Salvar como…</strong> salva um arquivo <code>.ferrite</code>: os canais e zonas (com posições), as predefinições de faixa (com suas frequências puladas), Ajustes do rádio, ajustes APRS, contatos, mensagens rápidas, waypoints e memórias DTMF, tudo o que o Console leu ou abriu, incluindo mudanças não gravadas. Ele leva seu indicativo e a data no nome."
 
 #: src/manual/index.html:1721
 #, fuzzy
@@ -5640,7 +5637,7 @@ msgstr "O <strong>cartão do dono</strong> (nome, indicativo, telefone, e-mail) 
 #: src/manual/index.html:1721
 #, fuzzy
 msgid "The <strong>Crossband repeater</strong> group holds the repeater's sides, power, timeout, hang time, tone gate, ID and speaker, as on its start page (⟦MENU 0 3 4⟧). The repeater itself starts only on the radio."
-msgstr "O grupo <strong>Repetidora de banda cruzada</strong> guarda os lados da repetidora, potência, timeout, tempo de espera, porta de tom, ID e alto-falante, como na sua página inicial (⟦MENU 0 3 4⟧). A repetidora em si só é iniciada no rádio."
+msgstr "O grupo <strong>Repetidora crossband</strong> guarda os lados da repetidora, potência, timeout, tempo de espera, porta de tom, ID e alto-falante, como na sua página inicial (⟦MENU 0 3 4⟧). A repetidora em si só é iniciada no rádio."
 
 #: src/manual/index.html:1722
 #, fuzzy
@@ -5725,7 +5722,7 @@ msgstr "<strong>Rádio</strong> mostra os detalhes do rádio."
 #: src/manual/index.html:1776
 #, fuzzy
 msgid "The screen shows a channel's distance and direction on home, as the radio does."
-msgstr "A tela mostra a distância e a direção de um canal no início, como o rádio."
+msgstr "A tela mostra a distância e a direção de um canal na tela inicial, como o rádio."
 
 #: src/manual/index.html:1776
 #, fuzzy
@@ -5750,7 +5747,7 @@ msgstr "<strong>Por quê</strong> ler e enviar mensagens APRS e ver quem está p
 #: src/manual/index.html:1776
 #, fuzzy
 msgid "<strong>Messages:</strong> one conversation per station. <strong>New message</strong>, type the callsign-SSID and the text (up to 67 characters), then <strong>Send</strong>. The radio sends it by its own rules: at once if APRS mode is on, otherwise when you turn it on. Each message shows its state: pending, retrying, acked or failed. <strong>Stop sending</strong> ends the retries; <strong>Delete</strong> removes a message on the radio, after you confirm. Opening a conversation marks it read on the radio too."
-msgstr "<strong>Mensagens:</strong> uma conversa por estação. <strong>Nova mensagem</strong>, digite o indicativo-SSID e o texto (até 67 caracteres), depois <strong>Enviar</strong>. O rádio a envia pelas suas próprias regras: na hora, se o modo APRS estiver ligado, senão quando você o ligar. Cada mensagem mostra seu estado: pendente, reenviando, confirmada ou falhou. <strong>Parar envio</strong> encerra as tentativas; <strong>Apagar</strong> remove uma mensagem do rádio, depois que você confirma. Abrir uma conversa também a marca como lida no rádio."
+msgstr "<strong>Mensagens:</strong> uma conversa por estação. <strong>Nova mensagem</strong>, digite o indicativo-SSID e o texto (até 67 caracteres), depois <strong>Enviar</strong>. O rádio a envia pelas suas próprias regras: na hora, se o modo APRS estiver ligado, senão quando você o ligar. Cada mensagem mostra seu estado: pendente, reenviando, confirmada ou falhou. <strong>Parar de enviar</strong> encerra as tentativas; <strong>Apagar</strong> remove uma mensagem do rádio, depois que você confirma. Abrir uma conversa também a marca como lida no rádio."
 
 #: src/manual/index.html:1776
 #, fuzzy
@@ -5765,12 +5762,12 @@ msgstr "<strong>Mensagens rápidas:</strong> os nove textos que o editor de mens
 #: src/manual/index.html:1776
 #, fuzzy
 msgid "<strong>Map:</strong> the stations heard with a position, and your own, on OpenStreetMap. The radio's waypoints show as diamonds; untick <strong>Waypoints</strong> to hide them."
-msgstr "<strong>Mapa:</strong> as estações ouvidas com posição, e a sua, no OpenStreetMap. Os pontos do rádio aparecem como losangos; desmarque <strong>Pontos</strong> para ocultá-los."
+msgstr "<strong>Mapa:</strong> as estações ouvidas com posição, e a sua, no OpenStreetMap. Os waypoints do rádio aparecem como losangos; desmarque <strong>Waypoints</strong> para ocultá-los."
 
 #: src/manual/index.html:1776
 #, fuzzy
 msgid "<strong>Waypoints:</strong> the places the radio keeps, newest first (up to 2,032). <strong>+ Add</strong> puts a new one on top. Type its position as degrees (<code>49.2827, -123.1207</code>) or a grid square (<code>CN89lg</code>). Each shows where it came from (marked on the radio, an APRS station, Console or a grid square). <strong>Map</strong> shows it on the map. Write them with <strong>Write to radio</strong>."
-msgstr "<strong>Pontos:</strong> os lugares que o rádio guarda, os mais recentes primeiro (até 2.032). <strong>+ Adicionar</strong> coloca um novo no topo. Digite a posição em graus (<code>49.2827, -123.1207</code>) ou um grid locator (<code>CN89lg</code>). Cada um mostra de onde veio (marcado no rádio, uma estação APRS, o Console ou um grid locator). <strong>Mapa</strong> o mostra no mapa. Grave-os com <strong>Gravar no rádio</strong>."
+msgstr "<strong>Waypoints:</strong> os lugares que o rádio guarda, os mais recentes primeiro (até 2.032). <strong>+ Adicionar</strong> coloca um novo no topo. Digite a posição em graus (<code>49.2827, -123.1207</code>) ou um grid locator (<code>CN89lg</code>). Cada um mostra de onde veio (marcado no rádio, uma estação APRS, o Console ou um grid locator). <strong>Mapa</strong> o mostra no mapa. Grave-os com <strong>Gravar no rádio</strong>."
 
 #: src/manual/index.html:1776
 #, fuzzy
@@ -5780,12 +5777,12 @@ msgstr "<strong>Contatos:</strong> a agenda do rádio, até 128. Adicione, renom
 #: src/manual/index.html:1776
 #, fuzzy
 msgid "<strong>Settings:</strong> the APRS menu (⟦MENU 0 5⟧): the frequency (2 m or 70 cm), beacon (with the smart beacon preset and its seven values), path, symbol, comment and the rest. Read and written as Radio Settings are."
-msgstr "<strong>Ajustes:</strong> o menu APRS (⟦MENU 0 5⟧): a frequência (2 m ou 70 cm), o beacon (com o preset de smart beacon e seus sete valores), rota, símbolo, comentário e o resto. Lidos e gravados como os Ajustes do rádio."
+msgstr "<strong>Ajustes:</strong> o menu APRS (⟦MENU 0 5⟧): a frequência (2 m ou 70 cm), o beacon (com o preset de smart beacon e seus sete valores), path, símbolo, comentário e o resto. Lidos e gravados como os Ajustes do rádio."
 
 #: src/manual/index.html:1776
 #, fuzzy
 msgid "Distances, speeds and altitudes, on Heard, the map, Waypoints and the station graphs, follow the radio's units (⟦MENU 0 6 4⟧)."
-msgstr "Distâncias, velocidades e altitudes, em Ouvidas, no mapa, em Pontos e nos gráficos das estações, seguem as unidades do rádio (⟦MENU 0 6 4⟧)."
+msgstr "Distâncias, velocidades e altitudes, em Ouvidas, no mapa, em Waypoints e nos gráficos das estações, seguem as unidades do rádio (⟦MENU 0 6 4⟧)."
 
 #: src/manual/index.html:1776
 #, fuzzy
@@ -5845,7 +5842,7 @@ msgstr "A lista é ordenada pela próxima passagem: um que está passando primei
 #: src/manual/index.html:1776
 #, fuzzy
 msgid "Tick the satellites you want on the radio: it keeps 32. To start, your own and the two-way ones (with an uplink) are ticked; receive-only ones wait for a tick. A line counts them (\"Picked for the radio: 19 of 32\"); <strong>Back to the default picks</strong> starts again."
-msgstr "Marque os satélites que quer no rádio: ele guarda 32. De início, os seus e os bidirecionais (com uplink) vêm marcados; os só de recepção esperam uma marcação. Uma linha os conta (\"Picked for the radio: 19 of 32\"); <strong>Voltar às escolhas padrão</strong> recomeça."
+msgstr "Marque os satélites que quer no rádio: ele guarda 32. De início, os seus e os bidirecionais (com uplink) vêm marcados; os só de recepção esperam uma marcação. Uma linha os conta (\"Escolhidos para o rádio: 19 de 32\"); <strong>Voltar às escolhas padrão</strong> recomeça."
 
 #: src/manual/index.html:1776
 #, fuzzy
@@ -5865,7 +5862,7 @@ msgstr "<strong>Seu próprio satélite:</strong> <strong>Adicionar seu próprio 
 #: src/manual/index.html:1776
 #, fuzzy
 msgid "<strong>Keep satellites up to date</strong> (on to start): each time you connect, if the radio's satellites aren't the list's, or the list online is newer, Console writes it again with fresh orbits, the declination and the clock. It doesn't ask. It does this at most once a day."
-msgstr "<strong>Manter satélites atualizados</strong> (ligado de início): a cada conexão, se os satélites do rádio não forem os da lista, ou se a lista online for mais nova, o Console a grava de novo com órbitas atualizadas, a declinação e o relógio. Ele não pergunta. Faz isso no máximo uma vez por dia."
+msgstr "<strong>Manter os satélites atualizados</strong> (ligado de início): a cada conexão, se os satélites do rádio não forem os da lista, ou se a lista online for mais nova, o Console a grava de novo com órbitas atualizadas, a declinação e o relógio. Ele não pergunta. Faz isso no máximo uma vez por dia."
 
 #: src/manual/index.html:1776
 #, fuzzy
@@ -5905,7 +5902,7 @@ msgstr "<strong>Registro de eventos</strong> (em Mais): o que o registro de even
 #: src/manual/index.html:1776
 #, fuzzy
 msgid "Quick messages, waypoints, DTMF memories, skipped frequencies and live events need the current Ferrite. On an older radio Console says to update it. The sidebar shows how many changes in each section aren't written yet."
-msgstr "Mensagens rápidas, pontos, memórias DTMF, frequências puladas e eventos ao vivo precisam do Ferrite atual. Num rádio mais antigo, o Console pede para atualizá-lo. A barra lateral mostra quantas mudanças em cada seção ainda não foram gravadas."
+msgstr "Mensagens rápidas, waypoints, memórias DTMF, frequências puladas e eventos ao vivo precisam do Ferrite atual. Num rádio mais antigo, o Console pede para atualizá-lo. A barra lateral mostra quantas mudanças em cada seção ainda não foram gravadas."
 
 #: src/manual/index.html:1776
 #, fuzzy
@@ -5925,12 +5922,12 @@ msgstr "Cartão de teclas e mapa do menu"
 #: src/manual/index.html:1777
 #, fuzzy
 msgid "<a href=\"#keys-on-home\">Keys on home</a>"
-msgstr "<a href=\"#keys-on-home\">Teclas no início</a>"
+msgstr "<a href=\"#keys-on-home\">Teclas na tela inicial</a>"
 
 #: src/manual/index.html:1778
 #, fuzzy
 msgid "<a href=\"#hold-a-digit-on-home\">Hold a digit on home</a>"
-msgstr "<a href=\"#hold-a-digit-on-home\">Segurar um dígito no início</a>"
+msgstr "<a href=\"#hold-a-digit-on-home\">Segurar um dígito na tela inicial</a>"
 
 #: src/manual/index.html:1778
 #, fuzzy
@@ -5960,7 +5957,7 @@ msgstr "<a href=\"#menu-map\">Mapa do menu</a>"
 #: src/manual/index.html:1778
 #, fuzzy
 msgid "<a class=\"self\" href=\"#keys-on-home\">Keys on home</a>"
-msgstr "<a class=\"self\" href=\"#keys-on-home\">Teclas no início</a>"
+msgstr "<a class=\"self\" href=\"#keys-on-home\">Teclas na tela inicial</a>"
 
 #: src/manual/index.html:1778 src/manual/index.html:1807
 #: src/manual/index.html:1819
@@ -5983,7 +5980,7 @@ msgstr "Volta um passo"
 #: src/manual/shortcut-card.html:10
 #, fuzzy
 msgid "Home, from anywhere"
-msgstr "Início, de qualquer lugar"
+msgstr "Tela inicial, de qualquer lugar"
 
 #: src/manual/index.html:1781 src/manual/shortcut-card.html:10
 #: src/manual/shortcut-card.html:53
@@ -6055,7 +6052,7 @@ msgstr "Silenciar ou reativar o som do slot. Duas vezes rápido: slot desligado"
 #: src/manual/shortcut-card.html:70
 #, fuzzy
 msgid "Help (or pause watch; Single + scope: pause the strip)"
-msgstr "Ajuda (ou pausar a vigilância; Single + scope: pausar a faixa)"
+msgstr "Ajuda (ou pausar o Watch; Single + scope: pausar a faixa)"
 
 #: src/manual/index.html:1787 src/manual/shortcut-card.html:27
 #: src/manual/shortcut-card.html:71
@@ -6103,7 +6100,7 @@ msgstr "Tone burst de 1750 Hz"
 #: src/manual/shortcut-card.html:44
 #, fuzzy
 msgid "Leave Low Power Mode"
-msgstr "Sair do Modo econômico"
+msgstr "Sair do modo de baixo consumo"
 
 #: src/manual/index.html:1795
 #, fuzzy

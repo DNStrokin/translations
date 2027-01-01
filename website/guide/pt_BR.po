@@ -6120,7 +6120,7 @@ msgstr "Sair do Modo econômico"
 #: src/manual/index.html:1795
 #, fuzzy
 msgid "<a class=\"self\" href=\"#hold-a-digit-on-home\">Hold a digit on home</a>"
-msgstr "<a class=\"self\" href=\"#hold-a-digit-on-home\">Segurar um dígito no início</a>"
+msgstr "<a class=\"self\" href=\"#hold-a-digit-on-home\">Segurar um dígito na tela inicial</a>"
 
 #: src/manual/index.html:1795 src/manual/index.html:1801
 #, fuzzy
@@ -6276,7 +6276,7 @@ msgstr "Passo (VFO)"
 #: src/manual/index.html:1816 src/manual/shortcut-card.html:104
 #, fuzzy
 msgid "Watch"
-msgstr "Vigilância"
+msgstr "Watch"
 
 #: src/manual/index.html:1817 src/manual/shortcut-card.html:104
 #, fuzzy
@@ -6348,7 +6348,7 @@ msgstr "Voltar um nível"
 #: src/manual/index.html:1822 src/manual/shortcut-card.html:104
 #, fuzzy
 msgid "Keep the change, go home and transmit"
-msgstr "Manter a mudança, ir ao início e transmitir"
+msgstr "Manter a mudança, ir à tela inicial e transmitir"
 
 #: src/manual/index.html:1822 src/manual/shortcut-card.html:104
 #, fuzzy
@@ -6363,17 +6363,17 @@ msgstr "<a class=\"self\" href=\"#menu-map\">Mapa do menu</a>"
 #: src/manual/index.html:1828
 #, fuzzy
 msgid "From home: ⟦MENU 0⟧, then the digits. ⟦hold MENU⟧ is the same as ⟦MENU 0⟧."
-msgstr "A partir do início: ⟦MENU 0⟧, depois os dígitos. ⟦hold MENU⟧ é o mesmo que ⟦MENU 0⟧."
+msgstr "A partir da tela inicial: ⟦MENU 0⟧, depois os dígitos. ⟦hold MENU⟧ é o mesmo que ⟦MENU 0⟧."
 
 #: src/manual/index.html:1831
 #, fuzzy
 msgid "<strong>1 Watch and scan</strong>"
-msgstr "<strong>1 Vigilância e varredura</strong>"
+msgstr "<strong>1 Watch e varredura</strong>"
 
 #: src/manual/index.html:1832
 #, fuzzy
 msgid "1 Watch · 2 Resume · 3 Priority check · 4 Range presets · 5 Skip list"
-msgstr "1 Vigilância · 2 Retomada · 3 Conferir prioridade · 4 Predefinições de faixa · 5 Lista de pulos"
+msgstr "1 Watch · 2 Retomada · 3 Conferir prioridade · 4 Predefinições de faixa · 5 Lista de frequências puladas"
 
 #: src/manual/index.html:1832
 #, fuzzy
@@ -6386,9 +6386,8 @@ msgid "<strong>2 Channels</strong>"
 msgstr "<strong>2 Canais</strong>"
 
 #: src/manual/index.html:1834
-#, fuzzy
 msgid "1 Browse · 2 Add repeater · 3 Zones · 4 Channel shows · 5 Local zone"
-msgstr "1 Navegar · 2 Adicionar repetidora · 3 Zonas · 4 Canal mostra · 5 Zona local"
+msgstr "1 Navegar · 2 Adicionar repetidora · 3 Zonas · 4 O que o canal mostra · 5 Zona local"
 
 #: src/manual/index.html:1834
 #, fuzzy
@@ -6403,7 +6402,7 @@ msgstr "<strong>3 Ferramentas</strong>"
 #: src/manual/index.html:1834
 #, fuzzy
 msgid "1 Band scope (its settings; 5 Waterfall row, 6 opens it) · 2 Frequency counter · 3 HF mode · 4 Crossband repeater · 5 Tone search · 6 Satellites · 7 SSTV · 8 ACARS (on trial)"
-msgstr "1 Band scope (seus ajustes; 5 Linha da cascata, 6 o abre) · 2 Contador de frequência · 3 Modo HF · 4 Repetidora de banda cruzada · 5 Busca de tom · 6 Satélites · 7 SSTV · 8 ACARS (em teste)"
+msgstr "1 Band scope (seus ajustes; 5 Linha da cascata, 6 o abre) · 2 Contador de frequência · 3 Modo HF · 4 Repetidora crossband · 5 Busca de tom · 6 Satélites · 7 SSTV · 8 ACARS (em teste)"
 
 #: src/manual/index.html:1836
 #, fuzzy
@@ -6463,7 +6462,7 @@ msgstr "8 Porta KISS"
 #: src/manual/index.html:1840
 #, fuzzy
 msgid "9 Advanced: 1 Path · 2 Custom path · 3 TX delay · 4 Deviation · 5 FX.25 · 6 Mute speaker · 7 Shared VHF (APRS first or A·B first) · 8 Decode log · 9 Auto reply"
-msgstr "9 Avançado: 1 Rota · 2 Rota personalizada · 3 Atraso de TX · 4 Desvio · 5 FX.25 · 6 Silenciar alto-falante · 7 VHF compartilhado (APRS primeiro ou A·B primeiro) · 8 Registro de decodificação · 9 Resposta automática"
+msgstr "9 Avançado: 1 Path · 2 Path próprio · 3 Atraso de TX · 4 Desvio · 5 FX.25 · 6 Silenciar alto-falante · 7 VHF compartilhado (APRS primeiro ou A·B primeiro) · 8 Registro de decodificação · 9 Resposta automática"
 
 #: src/manual/index.html:1840
 #, fuzzy
@@ -6473,7 +6472,7 @@ msgstr "<strong>6 GPS e hora</strong>"
 #: src/manual/index.html:1840
 #, fuzzy
 msgid "1 GPS (Off, Auto, On) · 2 Position · 3 Coordinates · 4 Units · 5 Time zone · 6 Clock · 7 Waypoints · 8 GPS off during · 9 Fixed position"
-msgstr "1 GPS (Off, Auto, On) · 2 Posição · 3 Coordenadas · 4 Unidades · 5 Fuso horário · 6 Relógio · 7 Pontos · 8 GPS desligado durante · 9 Posição fixa"
+msgstr "1 GPS (Off, Auto, On) · 2 Posição · 3 Coordenadas · 4 Unidades · 5 Fuso horário · 6 Relógio · 7 Waypoints · 8 GPS desligado durante · 9 Posição fixa"
 
 #: src/manual/index.html:1840
 #, fuzzy
@@ -6513,7 +6512,7 @@ msgstr "6 LEDs"
 #: src/manual/index.html:1861
 #, fuzzy
 msgid "7 Power saving: 1 Battery Save · 2 Low Power Mode · 3 Auto below"
-msgstr "7 Economia de energia: 1 Economia de bateria · 2 Modo econômico · 3 Auto abaixo de"
+msgstr "7 Economia de energia: 1 Economia de bateria · 2 Modo de baixo consumo · 3 Auto abaixo de"
 
 #: src/manual/index.html:1862
 #, fuzzy
@@ -6551,9 +6550,8 @@ msgid "6 Callsign and ID: 1 Callsign · 2 CW ID"
 msgstr "6 Indicativo e ID: 1 Indicativo · 2 ID CW"
 
 #: src/manual/index.html:1876
-#, fuzzy
 msgid "7 Busy lockout default"
-msgstr "7 Bloqueio por ocupado padrão"
+msgstr "7 Bloqueio de canal ocupado (padrão)"
 
 #: src/manual/index.html:1876
 #, fuzzy
@@ -6651,19 +6649,18 @@ msgid "Restarts on the Dynamic MCU clock: a few radios restarted where ours neve
 msgstr "Reinícios com o clock dinâmico da MCU: alguns rádios reiniciaram onde os nossos nunca reiniciaram. A 0.9.12 faz com que uma troca de clock travada mantenha o rádio na velocidade atual em vez de reiniciá-lo, e o arquivo de depuração do Console mostra quando isso aconteceu. Por que acontece nesses rádios ainda está em aberto. Enquanto isso, o clock fixo (⟦MENU 0 9 9 3⟧, clock da MCU) evita o problema."
 
 #: src/manual/index.html:1942
-#, fuzzy
 msgid "Squelch at 0 after an update: a few people found a slot's squelch at 0, which makes it hiss and stops scans. We haven't been able to reproduce it. Set that slot's squelch back up (4 is the default), and please tell us how you updated."
-msgstr "Squelch em 0 após uma atualização: algumas pessoas encontraram o squelch de um slot em 0, o que o faz chiar e para as varreduras. Não conseguimos reproduzir. Volte o squelch desse slot para cima (4 é o padrão) e conte-nos como você atualizou."
+msgstr "Squelch em 0 após uma atualização: algumas pessoas encontraram o squelch de um slot em 0, o que o faz chiar e interrompe as varreduras. Não conseguimos reproduzir. Volte o squelch desse slot para cima (4 é o padrão) e conte-nos como você atualizou."
 
 #: src/manual/index.html:1951
 #, fuzzy
 msgid "APRS with a watched slot on the same receiver as slot C can miss about 1 packet in 20, while the receiver checks the other slot."
-msgstr "O APRS com um slot vigiado no mesmo receptor do slot C pode perder cerca de 1 pacote em 20, enquanto o receptor confere o outro slot."
+msgstr "O APRS com outro slot na escuta no mesmo receptor do slot C pode perder cerca de 1 pacote em 20, enquanto o receptor confere o outro slot."
 
 #: src/manual/index.html:1953
 #, fuzzy
 msgid "Pager mode with watch on: a faint click about every half second while slot C takes its turns (<a href=\"https://github.com/FerriteFW/ferrite/issues/553\">ferrite#553</a>)."
-msgstr "Modo pager com vigilância ligada: um leve clique a cada meio segundo enquanto o slot C tem seus turnos (<a href=\"https://github.com/FerriteFW/ferrite/issues/553\">ferrite#553</a>)."
+msgstr "Modo pager com o Watch ligado: um leve clique a cada meio segundo enquanto o slot C tem seus turnos (<a href=\"https://github.com/FerriteFW/ferrite/issues/553\">ferrite#553</a>)."
 
 #: src/manual/index.html:1959
 #, fuzzy
@@ -6711,9 +6708,8 @@ msgid "APRS, pager and KISS mode use more battery than plain receive: C's receiv
 msgstr "Os modos APRS, pager e KISS gastam mais bateria que a recepção simples: o receptor de C e o do slot ativo ficam acordados."
 
 #: src/manual/index.html:2009
-#, fuzzy
 msgid "English only."
-msgstr "Só em inglês."
+msgstr "A tela do rádio ainda é só em inglês."
 
 #: src/manual/index.html:2013
 #, fuzzy
@@ -6818,7 +6814,7 @@ msgstr "<a href=\"#one-antenna-one-way-in-at-a-time\">Uma antena, uma entrada po
 #: src/manual/index.html:2104
 #, fuzzy
 msgid "<a href=\"#how-watch-shares-time\">How watch shares time</a>"
-msgstr "<a href=\"#how-watch-shares-time\">Como a vigilância divide o tempo</a>"
+msgstr "<a href=\"#how-watch-shares-time\">Como o Watch divide o tempo</a>"
 
 #: src/manual/index.html:2107
 #, fuzzy
@@ -6833,7 +6829,7 @@ msgstr "<a href=\"#squelch-two-ways-to-decide\">Squelch: duas formas de decidir<
 #: src/manual/index.html:2111
 #, fuzzy
 msgid "<a href=\"#sleep-and-speed\">Sleep and speed</a>"
-msgstr "<a href=\"#sleep-and-speed\">Sono e velocidade</a>"
+msgstr "<a href=\"#sleep-and-speed\">Repouso e velocidade</a>"
 
 #: src/manual/index.html:2115
 #, fuzzy
@@ -6878,7 +6874,7 @@ msgstr "Abaixo de 64 MHz, e de 300 MHz para cima: HF, 6 m, 70 cm, UHF"
 #: src/manual/index.html:2120
 #, fuzzy
 msgid "A third chip handles broadcast FM, AM and shortwave on its own. That's why FM broadcast can play while the radio still watches your slots."
-msgstr "Um terceiro chip cuida sozinho da radiodifusão FM, AM e ondas curtas. Por isso a radiodifusão FM pode tocar enquanto o rádio ainda vigia seus slots."
+msgstr "Um terceiro chip cuida sozinho da radiodifusão FM, AM e ondas curtas. Por isso a radiodifusão FM pode tocar enquanto o rádio continua escutando seus slots."
 
 #: src/manual/index.html:2120
 #, fuzzy
@@ -6903,17 +6899,17 @@ msgstr "O rádio foi feito para ter <strong>um caminho de recepção ligado por 
 #: src/manual/index.html:2126
 #, fuzzy
 msgid "Transmit is different: the crossband repeater listens on one band while it transmits on the other. Each chip does one job, and both paths are on together."
-msgstr "A transmissão é diferente: a repetidora de banda cruzada escuta numa banda enquanto transmite na outra. Cada chip faz uma função, e os dois caminhos ficam ligados juntos."
+msgstr "A transmissão é diferente: a repetidora crossband escuta numa banda enquanto transmite na outra. Cada chip faz uma função, e os dois caminhos ficam ligados juntos."
 
 #: src/manual/index.html:2133
 #, fuzzy
 msgid "<a class=\"self\" href=\"#how-watch-shares-time\">How watch shares time</a>"
-msgstr "<a class=\"self\" href=\"#how-watch-shares-time\">Como a vigilância divide o tempo</a>"
+msgstr "<a class=\"self\" href=\"#how-watch-shares-time\">Como o Watch divide o tempo</a>"
 
 #: src/manual/index.html:2135
 #, fuzzy
 msgid "With watch on, the radio takes turns. Each slot gets the receive path for a moment:"
-msgstr "Com a vigilância ligada, o rádio reveza. Cada slot ganha o caminho de recepção por um instante:"
+msgstr "Com o Watch ligado, o rádio reveza. Cada slot ganha o caminho de recepção por um instante:"
 
 #: src/manual/index.html:2135
 #, fuzzy
@@ -6923,7 +6919,7 @@ msgstr "O turno do slot ativo é de 150 ms."
 #: src/manual/index.html:2137
 #, fuzzy
 msgid "A watched slot's turn is 70 ms."
-msgstr "O turno de um slot vigiado é de 70 ms."
+msgstr "O turno de um slot na escuta é de 70 ms."
 
 #: src/manual/index.html:2139
 #, fuzzy
@@ -6943,7 +6939,7 @@ msgstr "Dois slots em <strong>chips diferentes</strong> alternam rápido: cada c
 #: src/manual/index.html:2149
 #, fuzzy
 msgid "<strong>Tip:</strong> to watch two frequencies well, put them on different chips, such as one on 2 m and one on 70 cm."
-msgstr "<strong>Dica:</strong> para vigiar bem duas frequências, coloque-as em chips diferentes, como uma em 2 m e outra em 70 cm."
+msgstr "<strong>Dica:</strong> para escutar bem duas frequências, coloque-as em chips diferentes, como uma em 2 m e outra em 70 cm."
 
 #: src/manual/index.html:2152
 #, fuzzy
@@ -6978,7 +6974,7 @@ msgstr "Depois que o rádio envia um beacon ou mensagem, C fica com o chip por u
 #: src/manual/index.html:2177
 #, fuzzy
 msgid "After you talk on A or B, watch pauses for 30 seconds, but C keeps listening."
-msgstr "Depois que você fala em A ou B, a vigilância pausa por 30 segundos, mas C continua escutando."
+msgstr "Depois que você fala em A ou B, o Watch pausa por 30 segundos, mas C continua escutando."
 
 #: src/manual/index.html:2177
 #, fuzzy
@@ -6993,7 +6989,7 @@ msgstr "<strong>Dicas para a melhor recepção APRS:</strong>"
 #: src/manual/index.html:2181
 #, fuzzy
 msgid "Put C on a different chip from the slots you watch: A and B on 70 cm."
-msgstr "Coloque C num chip diferente dos slots que você vigia: A e B em 70 cm."
+msgstr "Coloque C num chip diferente dos slots que você escuta: A e B em 70 cm."
 
 #: src/manual/index.html:2182
 #, fuzzy
@@ -7003,7 +6999,7 @@ msgstr "Desligue um slot de que não precisa (⟦* *⟧): os turnos dele vão pa
 #: src/manual/index.html:2184
 #, fuzzy
 msgid "Keep A and B quiet, or turn watch off, when APRS matters most."
-msgstr "Mantenha A e B em silêncio, ou desligue a vigilância, quando o APRS for o mais importante."
+msgstr "Mantenha A e B em silêncio, ou desligue o Watch, quando o APRS for o mais importante."
 
 #: src/manual/index.html:2184
 #, fuzzy
@@ -7043,7 +7039,7 @@ msgstr "A decodificação APRS e DTMF escuta o mesmo áudio que o alto-falante. 
 #: src/manual/index.html:2193
 #, fuzzy
 msgid "<a class=\"self\" href=\"#sleep-and-speed\">Sleep and speed</a>"
-msgstr "<a class=\"self\" href=\"#sleep-and-speed\">Sono e velocidade</a>"
+msgstr "<a class=\"self\" href=\"#sleep-and-speed\">Repouso e velocidade</a>"
 
 #: src/manual/index.html:2193
 #, fuzzy
@@ -7053,7 +7049,7 @@ msgstr "Na maior parte do tempo, o rádio espera um sinal. Duas coisas poupam ba
 #: src/manual/index.html:2193
 #, fuzzy
 msgid "<strong>Battery Save</strong> puts the receivers to sleep between short checks (⟦MENU 9⟧). Watched slots follow the same cycle."
-msgstr "<strong>Economia de bateria</strong> põe os receptores para dormir entre verificações curtas (⟦MENU 9⟧). Os slots vigiados seguem o mesmo ciclo."
+msgstr "<strong>Economia de bateria</strong> põe os receptores em repouso entre escutas curtas (⟦MENU 9⟧). Os slots na escuta seguem o mesmo ciclo."
 
 #: src/manual/index.html:2194
 #, fuzzy
@@ -7402,12 +7398,11 @@ msgstr "Ver todos os canais"
 #: src/manual/quick-reference.html:72
 #, fuzzy
 msgid "Scan and watch"
-msgstr "Varredura e vigilância"
+msgstr "Varredura e Watch"
 
 #: src/manual/quick-reference.html:74
-#, fuzzy
 msgid "Skip: this scan, always"
-msgstr "Pular: nesta varredura, sempre"
+msgstr "Pular: só nesta varredura, ou sempre"
 
 #: src/manual/quick-reference.html:74
 #, fuzzy
@@ -7417,17 +7412,17 @@ msgstr "⟦*⟧, ⟦#⟧ (durante a varredura)"
 #: src/manual/quick-reference.html:81
 #, fuzzy
 msgid "Which slots to watch"
-msgstr "Quais slots vigiar"
+msgstr "Quais slots escutar"
 
 #: src/manual/quick-reference.html:85
 #, fuzzy
 msgid "Pause watch"
-msgstr "Pausar a vigilância"
+msgstr "Pausar o Watch"
 
 #: src/manual/quick-reference.html:85
 #, fuzzy
 msgid "⟦#⟧ (while a watched slot receives)"
-msgstr "⟦#⟧ (enquanto um slot vigiado recebe)"
+msgstr "⟦#⟧ (enquanto um slot na escuta recebe)"
 
 #: src/manual/quick-reference.html:87
 #, fuzzy
@@ -7607,7 +7602,7 @@ msgstr "Versão (Sobre)"
 #: src/manual/quick-reference.html:94
 #, fuzzy
 msgid "⟦MENU 0 1⟧ Watch and scan"
-msgstr "⟦MENU 0 1⟧ Vigilância e varredura"
+msgstr "⟦MENU 0 1⟧ Watch e varredura"
 
 #: src/manual/quick-reference.html:94
 #, fuzzy
